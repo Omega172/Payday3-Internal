@@ -20,6 +20,12 @@ jobs:
         submodules: recursive
         fetch-depth: 0
         token: ${{ secrets.OMEGAWARE_REPOSITORIES_TOKEN || github.token }}
+    - name: Update LLVM for the runner's MSVC STL
+      shell: pwsh
+      run: |
+        choco upgrade llvm -y --no-progress
+        & "$env:ProgramFiles\LLVM\bin\clang-cl.exe" --version
+
     - name: Build, test and package
       timeout-minutes: 130
       shell: pwsh

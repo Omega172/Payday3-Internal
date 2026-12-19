@@ -41,6 +41,12 @@ jobs:
     - name: Restore source times for the cached objects
       shell: pwsh
       run: ./src/Scripts/RestoreObjectTimes.ps1 -Action Restore
+    - name: Update LLVM for the runner's MSVC STL
+      shell: pwsh
+      run: |
+        choco upgrade llvm -y --no-progress
+        & "$env:ProgramFiles\LLVM\bin\clang-cl.exe" --version
+
     - name: Build, test and package
       timeout-minutes: 75
       shell: pwsh
