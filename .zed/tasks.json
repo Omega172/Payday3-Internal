@@ -1,0 +1,60 @@
+// Windows tasks run on a Windows host through Scripts/VsEnv.bat (Visual Studio environment for the arch).
+// Linux tasks run on a Linux host and cross compile for Windows with xwin (see CMake/ClangCl-Windows.cmake).
+// Set Config only configures (and refreshes Build/CMake/compile_commands.json for clangd), Compile only builds the
+// tree that was configured last, so run Set Config first and use the Compile task with the same arch.
+[
+  {
+    "label": "Set Config: Windows x64 Debug",
+    "command": "cmd",
+    "args": [
+      "/c",
+      "Scripts\\VsEnv.bat x64 && cmake --preset windows-x64-debug"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Set Config: Windows x64 Release",
+    "command": "cmd",
+    "args": [
+      "/c",
+      "Scripts\\VsEnv.bat x64 && cmake --preset windows-x64-release"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Set Config: Linux x64 Debug",
+    "command": "cmake",
+    "args": [
+      "--preset",
+      "linux-x64-debug"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Set Config: Linux x64 Release",
+    "command": "cmake",
+    "args": [
+      "--preset",
+      "linux-x64-release"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Compile: Windows x64",
+    "command": "cmd",
+    "args": [
+      "/c",
+      "Scripts\\VsEnv.bat x64 && cmake --build Build/CMake"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Compile: Linux",
+    "command": "cmake",
+    "args": [
+      "--build",
+      "Build/CMake"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]

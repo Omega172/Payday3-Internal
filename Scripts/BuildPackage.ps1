@@ -6,19 +6,24 @@ $ErrorActionPreference = "Stop"
 $Repo = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $Out = [System.IO.Path]::GetFullPath($(if ([System.IO.Path]::IsPathRooted($Out)) { $Out } else { Join-Path (Get-Location) $Out }))
 
+$VsEnv = Join-Path $PSScriptRoot "VsEnv.bat"
+# Runs cmake inside the Visual Studio environment of the arch (clang-cl needs its SDK and CRT paths).
+function Invoke-Cmake([string]$Arch, [string[]]$Arguments) {
+    cmd /c "call `"$VsEnv`" $Arch && cmake $($Arguments -join ' ')"
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+}
+
 Push-Location $Repo
 try {
     foreach ($Mode in $Modes) {
         $Folder = if ($Mode -eq "debug") { "Debug" } else { "Release" }
         $Build = Join-Path $Repo "Build\$Folder\x64"
         Write-Host "== $Mode"
-        $ConfigureArguments = @("f", "-p", "windows", "-m", $Mode, "-a", "x64", "--proxy=version", "-y")
-        if ($env:OMEGAWARE_DIAGNOSE_BUILD) { $ConfigureArguments += "--policies=diagnosis.check_build_deps:y" }
-        xmake @ConfigureArguments
-        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+        Invoke-Cmake x64 @("--preset", "windows-x64-$Mode", "-DOMEGAWARE_PROXY=version")
         & (Join-Path $PSScriptRoot "RestoreObjectTimes.ps1") -Action Packages
-        xmake build -v
-        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+        $BuildArguments = @("--build", "Build/CMake", "--verbose")
+        if ($env:OMEGAWARE_DIAGNOSE_BUILD) { $BuildArguments += @("--", "-d", "explain") }
+        Invoke-Cmake x64 $BuildArguments
         & (Join-Path $Build "OmegaWareTests\OmegaWareTests.exe")
         if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 

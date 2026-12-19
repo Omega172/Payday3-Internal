@@ -24,8 +24,6 @@ function Get-SourceHashes {
 
 function Get-PackageRoots {
     $Roots = @()
-    $XmakeGlobal = if ($env:XMAKE_GLOBALDIR) { $env:XMAKE_GLOBALDIR } else { $env:LOCALAPPDATA }
-    if ($XmakeGlobal) { $Roots += Join-Path $XmakeGlobal ".xmake\packages" }
     $Vcpkg = if ($env:VCPKG_INSTALLATION_ROOT) { $env:VCPKG_INSTALLATION_ROOT } else { $env:VCPKG_ROOT }
     if ($Vcpkg) { $Roots += Join-Path $Vcpkg "installed" }
     return @($Roots | Where-Object { Test-Path -LiteralPath $_ })

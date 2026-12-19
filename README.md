@@ -35,11 +35,11 @@ Two tools show whether the mod is behind a slowdown or a leak:
 
 ## Building
 
-Built on [OmegaWare-Framework](https://github.com/Omega172/OmegaWare-Framework) v4. Requires xmake, Visual Studio with the C++ build tools and vcpkg (for `nlohmann-json`).
+Built on [OmegaWare-Framework](https://github.com/Omega172/OmegaWare-Framework) v4. Requires CMake 3.30 or newer, Ninja, LLVM (clang-cl, lld-link, llvm-lib, llvm-rc) and Visual Studio with the C++ build tools for the Windows SDK. `nlohmann-json` and `safetyhook` are fetched by CMake.
 
 ```cmd
 git clone --recursive https://github.com/Omega172/Payday3-Internal.git
-Build.bat release x64
+Build.bat release
 ```
 
 In an existing clone run `git submodule update --init --recursive` first. Outputs land in `Build/<Debug|Release>/x64/`:
@@ -49,7 +49,9 @@ In an existing clone run `git submodule update --init --recursive` first. Output
 | `OmegaWare` | `OmegaWare/Payday3-Internal.dll` for injection |
 | `OmegaWareProxy` | `OmegaWareProxy/version.dll`, drop next to the game executable to load without an injector |
 
-`Test.bat debug x64` runs the framework's test suite. After adding or moving files run `UpdateCompileCommands.bat` to refresh IntelliSense.
+`Test.bat debug` runs the framework's test suite. `Build.bat <debug|release>` configures the matching preset (`windows-x64-release` and so on) and builds into the shared `Build/CMake` tree, so switching configuration rebuilds. Options such as `OMEGAWARE_ENGINE`, `OMEGAWARE_UNREAL_SDK`, `OMEGAWARE_GAME` and `OMEGAWARE_PROCESS` are CMake cache variables, pass them with `-D` (`cmake --preset windows-x64-release -DOMEGAWARE_GAME=...`) and they stick. `UpdateCompileCommands.bat` reconfigures and writes `Build/CMake/compile_commands.json`, which `.zed/settings.json` points clangd at.
+
+On Linux the same scripts exist as `.sh` files (`Build.sh`, `Test.sh` and so on). They cross compile the Windows DLLs with clang-cl against the Windows SDK from [xwin](https://github.com/Jake-Shadle/xwin): run `xwin --accept-license --arch x86_64 --variant desktop --include-debug-runtime --cache-dir ~/.xwin-cache splat --output ~/.xwin` once (or export `XWIN_ROOT`). Debug builds also need the static debug libs xwin leaves out: copy `libcmtd.lib` and its siblings from `~/.xwin-cache/unpack/Microsoft.VC.*.CRT.x64.Desktop.base.vsix/lib/x64/` into `~/.xwin/crt/lib/x86_64/`, and `libucrtd.lib` and `ucrtd.lib` from `~/.xwin-cache/unpack/ucrt.msi/lib/ucrt/x64/` into `~/.xwin/sdk/lib/ucrt/x86_64/`, then use the `linux-x64-<mode>` presets. `Test.sh` runs the tests under wine.
 
 ### Dependencies
 - [OmegaWare-GUI](https://github.com/OmegaWareProjects/OmegaWare-GUI), [OmegaWare-RenderHook](https://github.com/OmegaWareProjects/OmegaWare-RenderHook) and [OmegaWare-Localization](https://github.com/OmegaWareProjects/OmegaWare-Localization) as submodules under `Source/Third-Party/OmegaWareProjects/`

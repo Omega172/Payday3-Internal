@@ -1,0 +1,12 @@
+{
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "arguments": ["--compile-commands-dir=Build/CMake", "--background-index"]
+      }
+    }
+  },
+  "languages": {
+    "C++": { "tab_size": 4, "hard_tabs": false }
+  }
+}

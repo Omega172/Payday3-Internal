@@ -1,25 +1,30 @@
 @echo off
 setlocal
-if exist "%ProgramFiles%\LLVM\bin" set "PATH=%ProgramFiles%\LLVM\bin;%PATH%"
 cd /d "%~dp0"
 set MODE=%~1
-set ARCH=%~2
-set BACKENDS=%~3
+set BACKENDS=%~2
 if "%MODE%"=="" set MODE=release
-if "%ARCH%"=="" set ARCH=x64
+set ARCH=x64
 if "%BACKENDS%"=="" set BACKENDS=dx9,dx10,dx11,dx12,opengl,vulkan
 set FOLDER=Debug
 if /i "%MODE%"=="release" set FOLDER=Release
-set SAVED=
-for /f "usebackq delims=" %%L in (`powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0Scripts\SavedConfig.ps1" -Arch %ARCH%`) do set SAVED=%%L
+set CACHE=Build\CMake\CMakeCache.txt
+set OLDENGINE=
+set OLDPROXY=
+if exist "%CACHE%" (
+    for /f "tokens=2 delims==" %%V in ('findstr /b "OMEGAWARE_ENGINE:" "%CACHE%"') do set OLDENGINE=%%V
+    for /f "tokens=2 delims==" %%V in ('findstr /b "OMEGAWARE_PROXY:" "%CACHE%"') do set OLDPROXY=%%V
+)
+call "%~dp0Scripts\VsEnv.bat" %ARCH% || exit /b 1
+rem The GUI demo still builds with the OmegaWare-GUI submodule's own xmake script.
 call "%~dp0Source\Third-Party\OmegaWareProjects\OmegaWare-GUI\Build.bat" %MODE% %ARCH% || exit /b 1
-xmake config -P . -p windows -a %ARCH% -m %MODE% --proxy=version --engine=none -y || exit /b 1
-xmake build -P . OmegaWareProxy || exit /b 1
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0Scripts\OverlayTest\HostMatrix.ps1" -Configs "%ARCH% %FOLDER%" -Backends "%BACKENDS%" %4
+cmake --preset windows-%ARCH%-%MODE% -DOMEGAWARE_PROXY=version -DOMEGAWARE_ENGINE=none || exit /b 1
+cmake --build Build/CMake --target OmegaWareProxy || exit /b 1
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0Scripts\OverlayTest\HostMatrix.ps1" -Configs "%ARCH% %FOLDER%" -Backends "%BACKENDS%" %3
 set RESULT=%ERRORLEVEL%
-if defined SAVED (
-    echo Restoring the previous build options: %SAVED%
-    xmake config -P . -p windows %SAVED% -y
-    xmake build -P . OmegaWareProxy
+if defined OLDENGINE if defined OLDPROXY (
+    echo Restoring the previous build options: engine=%OLDENGINE% proxy=%OLDPROXY%
+    cmake --preset windows-%ARCH%-%MODE% -DOMEGAWARE_PROXY=%OLDPROXY% -DOMEGAWARE_ENGINE=%OLDENGINE%
+    cmake --build Build/CMake --target OmegaWareProxy
 )
 exit /b %RESULT%

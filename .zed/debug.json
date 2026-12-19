@@ -1,0 +1,19 @@
+// Fields checked against zed.dev/docs/debugger and the CodeLLDB manual.
+// The output is a Windows DLL: debugging works on a Windows host only. Attach: Zed's process picker is node-only,
+// so "pid" must be supplied by hand (the game process the DLL is injected into).
+[
+  {
+    "label": "Launch tests with debugger",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/Build/Debug/x64/OmegaWareTests/OmegaWareTests.exe",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "build": "Compile: Windows x64"
+  },
+  {
+    "label": "Attach to process",
+    "adapter": "CodeLLDB",
+    "request": "attach",
+    "pid": 0
+  }
+]

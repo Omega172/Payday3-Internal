@@ -20,10 +20,6 @@ jobs:
         submodules: recursive
         fetch-depth: 0
         token: ${{ secrets.OMEGAWARE_REPOSITORIES_TOKEN || github.token }}
-    - name: Setup xmake
-      uses: xmake-io/github-action-setup-xmake@v1
-      with:
-        xmake-version: latest
     - name: Build, test and package
       timeout-minutes: 130
       shell: pwsh

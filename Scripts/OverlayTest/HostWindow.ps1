@@ -60,10 +60,10 @@ function Save-HostShot([IntPtr]$Window, [string]$Out) {
 function Get-DataRoot([string]$Arch = "x64") {
     $Repo = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
     $Name = "OmegaWare"
-    $Conf = Join-Path $Repo ".xmake\windows\$Arch\xmake.conf"
+    $Conf = Join-Path $Repo "Build\CMake\CMakeCache.txt"
     if (Test-Path $Conf) {
-        $Match = [regex]::Match((Get-Content $Conf -Raw), '(?m)^\s*framework_name\s*=\s*"([^"]*)"')
-        if ($Match.Success -and $Match.Groups[1].Value) { $Name = $Match.Groups[1].Value }
+        $Match = [regex]::Match((Get-Content $Conf -Raw), '(?m)^OMEGAWARE_FRAMEWORK_NAME:[A-Z]+=(.*)$')
+        if ($Match.Success -and $Match.Groups[1].Value.Trim()) { $Name = $Match.Groups[1].Value.Trim() }
     }
     Join-Path ([Environment]::GetFolderPath("MyDocuments")) $Name
 }

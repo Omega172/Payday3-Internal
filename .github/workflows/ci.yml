@@ -22,13 +22,6 @@ jobs:
         path: src
         submodules: recursive
         token: ${{ secrets.OMEGAWARE_REPOSITORIES_TOKEN || github.token }}
-    - name: Setup xmake
-      uses: xmake-io/github-action-setup-xmake@v1
-      with:
-        xmake-version: latest
-        package-cache: true
-        package-cache-key: packages-${{ matrix.build_configuration }}
-        project-path: src
     - name: Read the runner image version
       id: image
       shell: pwsh
@@ -39,9 +32,7 @@ jobs:
       uses: actions/cache@v5
       with:
         path: |
-          src/Build/.objs
-          src/Build/.deps
-          src/Build/.gens
+          src/Build/CMake
           src/Build/Config
           src/Build/SourceManifest.txt
         key: objects-${{ matrix.build_configuration }}-${{ steps.image.outputs.version }}-${{ hashFiles('src/Scripts/RestoreObjectTimes.ps1', 'src/Source/Third-Party/Dumper-7/CppSDK/SDK/Basic.hpp', 'src/Source/Third-Party/Dumper-7/CppSDK/SDK/Engine_classes.hpp', 'src/Source/Third-Party/Dumper-7/CppSDK/SDK/Starbreeze_classes.hpp') }}-${{ github.sha }}
@@ -59,7 +50,7 @@ jobs:
         & ./src/Scripts/BuildPackage.ps1 -Modes ${{ matrix.build_configuration }} -Out packages
         if ($LASTEXITCODE -ne 0 -and '${{ steps.objects.outputs.cache-matched-key }}' -ne '') {
           Write-Host "the build failed with cached objects, retrying from scratch"
-          Remove-Item -Recurse -Force src/Build/.objs, src/Build/.deps, src/Build/.gens, src/Build/Config, src/Build/SourceManifest.txt -ErrorAction SilentlyContinue
+          Remove-Item -Recurse -Force src/Build/CMake, src/Build/Config, src/Build/SourceManifest.txt -ErrorAction SilentlyContinue
           & ./src/Scripts/RestoreObjectTimes.ps1 -Action Restore
           & ./src/Scripts/BuildPackage.ps1 -Modes ${{ matrix.build_configuration }} -Out packages
         }
