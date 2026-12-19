@@ -16,43 +16,15 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.AddXboxFriendsControlRefToArray
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// TArray<struct FSBZButtonControlReference>&InControlsRefArray                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.Add Default Controls Reference
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 
-void UWBP_UI_Preplanning_MainMenu_C::AddXboxFriendsControlRefToArray(TArray<struct FSBZButtonControlReference>& InControlsRefArray)
+void UWBP_UI_Preplanning_MainMenu_C::Add_Default_Controls_Reference()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddXboxFriendsControlRefToArray", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Add Default Controls Reference", FnName));
 
-	Params::WBP_UI_Preplanning_MainMenu_C_AddXboxFriendsControlRefToArray Parms{};
-
-	Parms.InControlsRefArray = std::move(InControlsRefArray);
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	InControlsRefArray = std::move(Parms.InControlsRefArray);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BndEvt__WBP_UI_Preplanning_MainMenu_LoadingButton_K2Node_ComponentBoundEvent_0_OnMenuButtonStateChanged__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsEnabled_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_LoadingButton_K2Node_ComponentBoundEvent_0_OnMenuButtonStateChanged__DelegateSignature(class USBZMenuButton* Button, bool bIsEnabled_0)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_Preplanning_MainMenu_LoadingButton_K2Node_ComponentBoundEvent_0_OnMenuButtonStateChanged__DelegateSignature", FnName));
-
-	Params::WBP_UI_Preplanning_MainMenu_C_BndEvt__WBP_UI_Preplanning_MainMenu_LoadingButton_K2Node_ComponentBoundEvent_0_OnMenuButtonStateChanged__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-	Parms.bIsEnabled_0 = bIsEnabled_0;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -74,178 +46,48 @@ void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_NewRead
 }
 
 
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BndEvt__WBP_UI_Preplanning_MainMenu_NewReady_K2Node_ComponentBoundEvent_3_OnMenuButtonStateChanged__DelegateSignature
-// (BlueprintEvent)
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BndEvt__WBP_UI_Preplanning_MainMenu_WBP_FavorPopup_K2Node_ComponentBoundEvent_6_OnAcceptPressed__DelegateSignature
+// (HasOutParams, BlueprintEvent)
 // Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsEnabled_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// TArray<class USBZPreplanningAssetData*>&SelectedAssets                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// bool                                    bWasCanceled                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_NewReady_K2Node_ComponentBoundEvent_3_OnMenuButtonStateChanged__DelegateSignature(class USBZMenuButton* Button, bool bIsEnabled_0)
+void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_WBP_FavorPopup_K2Node_ComponentBoundEvent_6_OnAcceptPressed__DelegateSignature(TArray<class USBZPreplanningAssetData*>& SelectedAssets, bool bWasCanceled)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_Preplanning_MainMenu_NewReady_K2Node_ComponentBoundEvent_3_OnMenuButtonStateChanged__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_Preplanning_MainMenu_WBP_FavorPopup_K2Node_ComponentBoundEvent_6_OnAcceptPressed__DelegateSignature", FnName));
 
-	Params::WBP_UI_Preplanning_MainMenu_C_BndEvt__WBP_UI_Preplanning_MainMenu_NewReady_K2Node_ComponentBoundEvent_3_OnMenuButtonStateChanged__DelegateSignature Parms{};
+	Params::WBP_UI_Preplanning_MainMenu_C_BndEvt__WBP_UI_Preplanning_MainMenu_WBP_FavorPopup_K2Node_ComponentBoundEvent_6_OnAcceptPressed__DelegateSignature Parms{};
 
-	Parms.Button = Button;
-	Parms.bIsEnabled_0 = bIsEnabled_0;
+	Parms.SelectedAssets = std::move(SelectedAssets);
+	Parms.bWasCanceled = bWasCanceled;
 
 	UObject::ProcessEvent(Func, &Parms);
+
+	SelectedAssets = std::move(Parms.SelectedAssets);
 }
 
 
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BndEvt__WBP_UI_Preplanning_MainMenu_NewUnready_K2Node_ComponentBoundEvent_12_OnMenuButtonStateChanged__DelegateSignature
-// (BlueprintEvent)
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BP_OnPreplanningAssetUpdated_Event
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsEnabled_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const TArray<class USBZPreplanningAssetData*>&SelectedPreplanningAssets                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 
-void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_NewUnready_K2Node_ComponentBoundEvent_12_OnMenuButtonStateChanged__DelegateSignature(class USBZMenuButton* Button, bool bIsEnabled_0)
+void UWBP_UI_Preplanning_MainMenu_C::BP_OnPreplanningAssetUpdated_Event(const TArray<class USBZPreplanningAssetData*>& SelectedPreplanningAssets)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_Preplanning_MainMenu_NewUnready_K2Node_ComponentBoundEvent_12_OnMenuButtonStateChanged__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPreplanningAssetUpdated_Event", FnName));
 
-	Params::WBP_UI_Preplanning_MainMenu_C_BndEvt__WBP_UI_Preplanning_MainMenu_NewUnready_K2Node_ComponentBoundEvent_12_OnMenuButtonStateChanged__DelegateSignature Parms{};
+	Params::WBP_UI_Preplanning_MainMenu_C_BP_OnPreplanningAssetUpdated_Event Parms{};
 
-	Parms.Button = Button;
-	Parms.bIsEnabled_0 = bIsEnabled_0;
+	Parms.SelectedPreplanningAssets = std::move(SelectedPreplanningAssets);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BndEvt__WBP_UI_Preplanning_MainMenu_NewUnready_K2Node_ComponentBoundEvent_13_OnMenuButtonSelected__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_NewUnready_K2Node_ComponentBoundEvent_13_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_Preplanning_MainMenu_NewUnready_K2Node_ComponentBoundEvent_13_OnMenuButtonSelected__DelegateSignature", FnName));
-
-	Params::WBP_UI_Preplanning_MainMenu_C_BndEvt__WBP_UI_Preplanning_MainMenu_NewUnready_K2Node_ComponentBoundEvent_13_OnMenuButtonSelected__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BndEvt__WBP_UI_Preplanning_MainMenu_Widget_LoadoutButton_K2Node_ComponentBoundEvent_4_OnMenuButtonStateChanged__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsEnabled_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_Widget_LoadoutButton_K2Node_ComponentBoundEvent_4_OnMenuButtonStateChanged__DelegateSignature(class USBZMenuButton* Button, bool bIsEnabled_0)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_Preplanning_MainMenu_Widget_LoadoutButton_K2Node_ComponentBoundEvent_4_OnMenuButtonStateChanged__DelegateSignature", FnName));
-
-	Params::WBP_UI_Preplanning_MainMenu_C_BndEvt__WBP_UI_Preplanning_MainMenu_Widget_LoadoutButton_K2Node_ComponentBoundEvent_4_OnMenuButtonStateChanged__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-	Parms.bIsEnabled_0 = bIsEnabled_0;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player1ReadyStatus_K2Node_ComponentBoundEvent_8_OnMenuButtonStateChanged__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsEnabled_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player1ReadyStatus_K2Node_ComponentBoundEvent_8_OnMenuButtonStateChanged__DelegateSignature(class USBZMenuButton* Button, bool bIsEnabled_0)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player1ReadyStatus_K2Node_ComponentBoundEvent_8_OnMenuButtonStateChanged__DelegateSignature", FnName));
-
-	Params::WBP_UI_Preplanning_MainMenu_C_BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player1ReadyStatus_K2Node_ComponentBoundEvent_8_OnMenuButtonStateChanged__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-	Parms.bIsEnabled_0 = bIsEnabled_0;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player2ReadyStatus_K2Node_ComponentBoundEvent_9_OnMenuButtonStateChanged__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsEnabled_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player2ReadyStatus_K2Node_ComponentBoundEvent_9_OnMenuButtonStateChanged__DelegateSignature(class USBZMenuButton* Button, bool bIsEnabled_0)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player2ReadyStatus_K2Node_ComponentBoundEvent_9_OnMenuButtonStateChanged__DelegateSignature", FnName));
-
-	Params::WBP_UI_Preplanning_MainMenu_C_BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player2ReadyStatus_K2Node_ComponentBoundEvent_9_OnMenuButtonStateChanged__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-	Parms.bIsEnabled_0 = bIsEnabled_0;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player3ReadyStatus_K2Node_ComponentBoundEvent_10_OnMenuButtonStateChanged__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsEnabled_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player3ReadyStatus_K2Node_ComponentBoundEvent_10_OnMenuButtonStateChanged__DelegateSignature(class USBZMenuButton* Button, bool bIsEnabled_0)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player3ReadyStatus_K2Node_ComponentBoundEvent_10_OnMenuButtonStateChanged__DelegateSignature", FnName));
-
-	Params::WBP_UI_Preplanning_MainMenu_C_BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player3ReadyStatus_K2Node_ComponentBoundEvent_10_OnMenuButtonStateChanged__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-	Parms.bIsEnabled_0 = bIsEnabled_0;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player4ReadyStatus_K2Node_ComponentBoundEvent_11_OnMenuButtonStateChanged__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsEnabled_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Preplanning_MainMenu_C::BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player4ReadyStatus_K2Node_ComponentBoundEvent_11_OnMenuButtonStateChanged__DelegateSignature(class USBZMenuButton* Button, bool bIsEnabled_0)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player4ReadyStatus_K2Node_ComponentBoundEvent_11_OnMenuButtonStateChanged__DelegateSignature", FnName));
-
-	Params::WBP_UI_Preplanning_MainMenu_C_BndEvt__WBP_UI_Preplanning_MainMenu_Widget_Player4ReadyStatus_K2Node_ComponentBoundEvent_11_OnMenuButtonStateChanged__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-	Parms.bIsEnabled_0 = bIsEnabled_0;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.CancelAction
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_UI_Preplanning_MainMenu_C::CancelAction()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelAction", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.CustomizeLoadout
-// (Public, BlueprintCallable, BlueprintEvent)
+// (BlueprintCallable, BlueprintEvent)
 
 void UWBP_UI_Preplanning_MainMenu_C::CustomizeLoadout()
 {
@@ -256,15 +98,45 @@ void UWBP_UI_Preplanning_MainMenu_C::CustomizeLoadout()
 }
 
 
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.DecreaseLoadoutIndex
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.CustomNavigation_NavigateToRiskPanel
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EUINavigation                           Navigation_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UWidget*                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_UI_Preplanning_MainMenu_C::DecreaseLoadoutIndex()
+class UWidget* UWBP_UI_Preplanning_MainMenu_C::CustomNavigation_NavigateToRiskPanel(EUINavigation Navigation_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DecreaseLoadoutIndex", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomNavigation_NavigateToRiskPanel", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::WBP_UI_Preplanning_MainMenu_C_CustomNavigation_NavigateToRiskPanel Parms{};
+
+	Parms.Navigation_0 = Navigation_0;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.CustomNavigation_ToPlayerBox
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EUINavigation                           Navigation_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UWidget*                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class UWidget* UWBP_UI_Preplanning_MainMenu_C::CustomNavigation_ToPlayerBox(EUINavigation Navigation_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomNavigation_ToPlayerBox", FnName));
+
+	Params::WBP_UI_Preplanning_MainMenu_C_CustomNavigation_ToPlayerBox Parms{};
+
+	Parms.Navigation_0 = Navigation_0;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 
@@ -286,13 +158,70 @@ void UWBP_UI_Preplanning_MainMenu_C::ExecuteUbergraph_WBP_UI_Preplanning_MainMen
 }
 
 
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.IncreaseLoadoutIndex
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.Get Local Player Box
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// class UWBP_Preplanning_PlayerBox_C**    Array_Element                                          (Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_UI_Preplanning_MainMenu_C::IncreaseLoadoutIndex()
+void UWBP_UI_Preplanning_MainMenu_C::Get_Local_Player_Box(class UWBP_Preplanning_PlayerBox_C** Array_Element)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IncreaseLoadoutIndex", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Local Player Box", FnName));
+
+	Params::WBP_UI_Preplanning_MainMenu_C_Get_Local_Player_Box Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (Array_Element != nullptr)
+		*Array_Element = Parms.Array_Element;
+}
+
+
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.GetDefaultUserFocus
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// class UWidget**                         Return_Value                                           (Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_UI_Preplanning_MainMenu_C::GetDefaultUserFocus(class UWidget** Return_Value)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultUserFocus", FnName));
+
+	Params::WBP_UI_Preplanning_MainMenu_C_GetDefaultUserFocus Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (Return_Value != nullptr)
+		*Return_Value = Parms.Return_Value;
+}
+
+
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.GetPlayerBoxes
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// TArray<class UWBP_Preplanning_PlayerBox_C*>*Array                                                  (Parm, OutParm, ContainsInstancedReference)
+
+void UWBP_UI_Preplanning_MainMenu_C::GetPlayerBoxes(TArray<class UWBP_Preplanning_PlayerBox_C*>* Array)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerBoxes", FnName));
+
+	Params::WBP_UI_Preplanning_MainMenu_C_GetPlayerBoxes Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (Array != nullptr)
+		*Array = std::move(Parms.Array);
+}
+
+
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.Hide Favor Popup
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_Preplanning_MainMenu_C::Hide_Favor_Popup()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Favor Popup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -329,13 +258,13 @@ void UWBP_UI_Preplanning_MainMenu_C::IsLobbyInGame(bool* bInGame)
 }
 
 
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.NewLoadout
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.On Exit To Main Menu
 // (BlueprintCallable, BlueprintEvent)
 
-void UWBP_UI_Preplanning_MainMenu_C::NewLoadout()
+void UWBP_UI_Preplanning_MainMenu_C::On_Exit_To_Main_Menu()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NewLoadout", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Exit To Main Menu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -348,18 +277,6 @@ void UWBP_UI_Preplanning_MainMenu_C::OnAddedToStack()
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAddedToStack", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.OnAsyncLoadingDone
-// (Event, Protected, BlueprintEvent)
-
-void UWBP_UI_Preplanning_MainMenu_C::OnAsyncLoadingDone()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAsyncLoadingDone", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -401,6 +318,24 @@ void UWBP_UI_Preplanning_MainMenu_C::OnControlsReferenceClicked(class FName InAc
 }
 
 
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.OnFavorPressed_Event
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   LobbySlot                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_UI_Preplanning_MainMenu_C::OnFavorPressed_Event(int32 LobbySlot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFavorPressed_Event", FnName));
+
+	Params::WBP_UI_Preplanning_MainMenu_C_OnFavorPressed_Event Parms{};
+
+	Parms.LobbySlot = LobbySlot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.OnGainedStackFocused
 // (Event, Protected, HasOutParams, BlueprintEvent)
 // Parameters:
@@ -414,6 +349,36 @@ void UWBP_UI_Preplanning_MainMenu_C::OnGainedStackFocused(const class FName& Pre
 	Params::WBP_UI_Preplanning_MainMenu_C_OnGainedStackFocused Parms{};
 
 	Parms.PreviousValue = PreviousValue;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.OnInitialized
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_UI_Preplanning_MainMenu_C::OnInitialized()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialized", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.OnLoadoutPressed_Event
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   LobbySlot                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_UI_Preplanning_MainMenu_C::OnLoadoutPressed_Event(int32 LobbySlot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoadoutPressed_Event", FnName));
+
+	Params::WBP_UI_Preplanning_MainMenu_C_OnLoadoutPressed_Event Parms{};
+
+	Parms.LobbySlot = LobbySlot;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -449,35 +414,23 @@ void UWBP_UI_Preplanning_MainMenu_C::OnLostStackFocused()
 }
 
 
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.OnPlayerStatusWidgetFocusChanged
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.OnPlayerBoxPressed
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class USBZMenuButton*                   Widget                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    IsFocused                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   LobbySlot                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsFilled                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_UI_Preplanning_MainMenu_C::OnPlayerStatusWidgetFocusChanged(class USBZMenuButton* Widget, bool IsFocused)
+void UWBP_UI_Preplanning_MainMenu_C::OnPlayerBoxPressed(int32 LobbySlot, bool bIsFilled)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerStatusWidgetFocusChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerBoxPressed", FnName));
 
-	Params::WBP_UI_Preplanning_MainMenu_C_OnPlayerStatusWidgetFocusChanged Parms{};
+	Params::WBP_UI_Preplanning_MainMenu_C_OnPlayerBoxPressed Parms{};
 
-	Parms.Widget = Widget;
-	Parms.IsFocused = IsFocused;
+	Parms.LobbySlot = LobbySlot;
+	Parms.bIsFilled = bIsFilled;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.OnRemovedFromStack
-// (Event, Protected, BlueprintEvent)
-
-void UWBP_UI_Preplanning_MainMenu_C::OnRemovedFromStack()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRemovedFromStack", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -494,24 +447,6 @@ void UWBP_UI_Preplanning_MainMenu_C::PostPush_93D81847476BF4E074C1628189487515(c
 	Params::WBP_UI_Preplanning_MainMenu_C_PostPush_93D81847476BF4E074C1628189487515 Parms{};
 
 	Parms.MenuWidget = MenuWidget;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.PreConstruct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-// Parameters:
-// bool                                    IsDesignTime                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Preplanning_MainMenu_C::PreConstruct(bool IsDesignTime)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
-
-	Params::WBP_UI_Preplanning_MainMenu_C_PreConstruct Parms{};
-
-	Parms.IsDesignTime = IsDesignTime;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -547,62 +482,6 @@ void UWBP_UI_Preplanning_MainMenu_C::ReachedLockedReadyTimeState()
 }
 
 
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.RebindActions
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void UWBP_UI_Preplanning_MainMenu_C::RebindActions()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RebindActions", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.SetActiveLoadout
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_UI_Preplanning_MainMenu_C::SetActiveLoadout()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetActiveLoadout", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.SetActiveLoadoutIndex
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void UWBP_UI_Preplanning_MainMenu_C::SetActiveLoadoutIndex()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetActiveLoadoutIndex", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.SetButtonFocus
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   ActiveButton_0                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    Condition                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Preplanning_MainMenu_C::SetButtonFocus(class USBZMenuButton* ActiveButton_0, bool Condition)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetButtonFocus", FnName));
-
-	Params::WBP_UI_Preplanning_MainMenu_C_SetButtonFocus Parms{};
-
-	Parms.ActiveButton_0 = ActiveButton_0;
-	Parms.Condition = Condition;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.Setup Solo Mode Visuals
 // (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 
@@ -610,6 +489,18 @@ void UWBP_UI_Preplanning_MainMenu_C::Setup_Solo_Mode_Visuals()
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Solo Mode Visuals", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.Show Favor Popup
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_Preplanning_MainMenu_C::Show_Favor_Popup()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Favor Popup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -650,6 +541,30 @@ void UWBP_UI_Preplanning_MainMenu_C::Tick(const struct FGeometry& MyGeometry, fl
 	Parms.InDeltaTime = InDeltaTime;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.Update Favor Assets
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_Preplanning_MainMenu_C::Update_Favor_Assets()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Favor Assets", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_Preplanning_MainMenu.WBP_UI_Preplanning_MainMenu_C.UpdateAsyncloadingState
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_Preplanning_MainMenu_C::UpdateAsyncloadingState()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateAsyncloadingState", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

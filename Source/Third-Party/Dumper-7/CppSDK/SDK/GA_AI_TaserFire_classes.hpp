@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass GA_AI_TaserFire.GA_AI_TaserFire_C
-// 0x0000 (0x0570 - 0x0570)
+// 0x0000 (0x0598 - 0x0598)
 class UGA_AI_TaserFire_C final : public USBZAIFireTaserAbility
 {
 public:

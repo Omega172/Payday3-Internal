@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -31,9 +31,9 @@ public:
 	TMulticastInlineDelegate<void()>              BoxDestroyed;                                      // 0x0388(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void ExecuteUbergraph_BP_Chus_ShootableElectricalBox(int32 EntryPoint);
 	void BndEvt__BP_Chus_ShootableElectricalBox_SBZPropDamage_K2Node_ComponentBoundEvent_2_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
+	void ExecuteUbergraph_BP_Chus_ShootableElectricalBox(int32 EntryPoint);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
 
 public:
 	static class UClass* StaticClass()

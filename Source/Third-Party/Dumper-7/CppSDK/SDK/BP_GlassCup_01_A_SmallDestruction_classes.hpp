@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "SBZSmallCosmeticDestruction_fading_classes.hpp"
 #include "Starbreeze_structs.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -28,8 +28,8 @@ public:
 	class USBZCosmeticDestructionComponent*       SBZCosmeticDestruction;                            // 0x0370(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_GlassCup_01_A_SmallDestruction(int32 EntryPoint);
 	void BndEvt__BP_GlassCup_01_A_SmallDestruction_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext);
+	void ExecuteUbergraph_BP_GlassCup_01_A_SmallDestruction(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

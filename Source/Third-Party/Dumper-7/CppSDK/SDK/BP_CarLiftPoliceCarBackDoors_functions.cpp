@@ -16,27 +16,43 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_CarLiftPoliceCarBackDoors.BP_CarLiftPoliceCarBackDoors_C.Open__UpdateFunc
+// Function BP_CarLiftPoliceCarBackDoors.BP_CarLiftPoliceCarBackDoors_C.BndEvt__BP_CarLiftPoliceCarBackDoors_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
+// Parameters:
+// const class USBZBaseInteractableComponent*InteractableComponent_0                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bInNewState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_CarLiftPoliceCarBackDoors_C::Open__UpdateFunc()
+void ABP_CarLiftPoliceCarBackDoors_C::BndEvt__BP_CarLiftPoliceCarBackDoors_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent_0, bool bInNewState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open__UpdateFunc", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_CarLiftPoliceCarBackDoors_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_CarLiftPoliceCarBackDoors_C_BndEvt__BP_CarLiftPoliceCarBackDoors_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.InteractableComponent_0 = InteractableComponent_0;
+	Parms.bInNewState = bInNewState;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_CarLiftPoliceCarBackDoors.BP_CarLiftPoliceCarBackDoors_C.Open__FinishedFunc
-// (BlueprintEvent)
+// Function BP_CarLiftPoliceCarBackDoors.BP_CarLiftPoliceCarBackDoors_C.BP_OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bNewState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmentics                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_CarLiftPoliceCarBackDoors_C::Open__FinishedFunc()
+void ABP_CarLiftPoliceCarBackDoors_C::BP_OnStateChanged(bool bNewState, bool bDoCosmentics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open__FinishedFunc", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_CarLiftPoliceCarBackDoors_C_BP_OnStateChanged Parms{};
+
+	Parms.bNewState = bNewState;
+	Parms.bDoCosmentics = bDoCosmentics;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -58,43 +74,27 @@ void ABP_CarLiftPoliceCarBackDoors_C::ExecuteUbergraph_BP_CarLiftPoliceCarBackDo
 }
 
 
-// Function BP_CarLiftPoliceCarBackDoors.BP_CarLiftPoliceCarBackDoors_C.BP_OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bNewState_BP_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmentics_BP_OnStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_CarLiftPoliceCarBackDoors.BP_CarLiftPoliceCarBackDoors_C.Open__FinishedFunc
+// (BlueprintEvent)
 
-void ABP_CarLiftPoliceCarBackDoors_C::BP_OnStateChanged(bool bNewState_BP_OnStateChanged, bool bDoCosmentics_BP_OnStateChanged)
+void ABP_CarLiftPoliceCarBackDoors_C::Open__FinishedFunc()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open__FinishedFunc", FnName));
 
-	Params::BP_CarLiftPoliceCarBackDoors_C_BP_OnStateChanged Parms{};
-
-	Parms.bNewState_BP_OnStateChanged = bNewState_BP_OnStateChanged;
-	Parms.bDoCosmentics_BP_OnStateChanged = bDoCosmentics_BP_OnStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_CarLiftPoliceCarBackDoors.BP_CarLiftPoliceCarBackDoors_C.BndEvt__BP_CarLiftPoliceCarBackDoors_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature
+// Function BP_CarLiftPoliceCarBackDoors.BP_CarLiftPoliceCarBackDoors_C.Open__UpdateFunc
 // (BlueprintEvent)
-// Parameters:
-// const class USBZBaseInteractableComponent*InteractableComponent                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bInNewState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_CarLiftPoliceCarBackDoors_C::BndEvt__BP_CarLiftPoliceCarBackDoors_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState)
+void ABP_CarLiftPoliceCarBackDoors_C::Open__UpdateFunc()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_CarLiftPoliceCarBackDoors_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open__UpdateFunc", FnName));
 
-	Params::BP_CarLiftPoliceCarBackDoors_C_BndEvt__BP_CarLiftPoliceCarBackDoors_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.InteractableComponent = InteractableComponent;
-	Parms.bInNewState = bInNewState;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

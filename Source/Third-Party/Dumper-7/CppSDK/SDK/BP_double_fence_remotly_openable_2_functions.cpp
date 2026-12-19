@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_double_fence_remotly_openable_2.BP_double_fence_remotly_openable_2_C.Open_remotly
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_double_fence_remotly_openable_2_C::Open_remotly()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open_remotly", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_double_fence_remotly_openable_2.BP_double_fence_remotly_openable_2_C.Close_remotly
 // (Public, BlueprintCallable, BlueprintEvent)
 
@@ -35,6 +23,18 @@ void ABP_double_fence_remotly_openable_2_C::Close_remotly()
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close_remotly", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_double_fence_remotly_openable_2.BP_double_fence_remotly_openable_2_C.Open_remotly
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_double_fence_remotly_openable_2_C::Open_remotly()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open_remotly", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -30,10 +30,10 @@ public:
 	TMulticastInlineDelegate<void()>              OnDigitalKeyReaderComplete;                        // 0x03F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void UserConstructionScript();
-	void ExecuteUbergraph_BP_DigitalKeyReader(int32 EntryPoint);
-	void BP_OnStateChanged(ESBZModuleActorState NewState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged);
 	void BndEvt__BP_DigitalKeyReader_InteractableComponent_K2Node_ComponentBoundEvent_4_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BP_OnStateChanged(ESBZModuleActorState NewState, bool bDoCosmetics);
+	void ExecuteUbergraph_BP_DigitalKeyReader(int32 EntryPoint);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

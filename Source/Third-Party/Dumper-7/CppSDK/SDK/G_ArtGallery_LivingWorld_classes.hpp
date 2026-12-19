@@ -82,8 +82,8 @@ public:
 	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_LiveAction4_ExecuteUbergraph_G_ArtGallery_LivingWorld_RefProperty; // 0x05A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_G_ArtGallery_LivingWorld(int32 EntryPoint);
 	void BlackScreenStarted();
+	void ExecuteUbergraph_G_ArtGallery_LivingWorld(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

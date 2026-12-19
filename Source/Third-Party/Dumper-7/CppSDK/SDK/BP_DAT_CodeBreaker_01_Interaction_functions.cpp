@@ -16,27 +16,23 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_DAT_CodeBreaker_01_Interaction.BP_DAT_CodeBreaker_01_Interaction_C.TurnOn
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_DAT_CodeBreaker_01_Interaction.BP_DAT_CodeBreaker_01_Interaction_C.BndEvt__BP_ElevatorDoor_ControlPanel_InteractableComponent_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// const class USBZBaseInteractableComponent*InteractableComponent_0                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bInNewState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DAT_CodeBreaker_01_Interaction_C::TurnOn()
+void ABP_DAT_CodeBreaker_01_Interaction_C::BndEvt__BP_ElevatorDoor_ControlPanel_InteractableComponent_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent_0, bool bInNewState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOn", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_ElevatorDoor_ControlPanel_InteractableComponent_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
-}
+	Params::BP_DAT_CodeBreaker_01_Interaction_C_BndEvt__BP_ElevatorDoor_ControlPanel_InteractableComponent_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature Parms{};
 
+	Parms.InteractableComponent_0 = InteractableComponent_0;
+	Parms.bInNewState = bInNewState;
 
-// Function BP_DAT_CodeBreaker_01_Interaction.BP_DAT_CodeBreaker_01_Interaction_C.TurnOff
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_DAT_CodeBreaker_01_Interaction_C::TurnOff()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOff", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -58,23 +54,27 @@ void ABP_DAT_CodeBreaker_01_Interaction_C::ExecuteUbergraph_BP_DAT_CodeBreaker_0
 }
 
 
-// Function BP_DAT_CodeBreaker_01_Interaction.BP_DAT_CodeBreaker_01_Interaction_C.BndEvt__BP_ElevatorDoor_ControlPanel_InteractableComponent_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// const class USBZBaseInteractableComponent*InteractableComponent                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bInNewState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_DAT_CodeBreaker_01_Interaction.BP_DAT_CodeBreaker_01_Interaction_C.TurnOff
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_DAT_CodeBreaker_01_Interaction_C::BndEvt__BP_ElevatorDoor_ControlPanel_InteractableComponent_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState)
+void ABP_DAT_CodeBreaker_01_Interaction_C::TurnOff()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_ElevatorDoor_ControlPanel_InteractableComponent_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOff", FnName));
 
-	Params::BP_DAT_CodeBreaker_01_Interaction_C_BndEvt__BP_ElevatorDoor_ControlPanel_InteractableComponent_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.InteractableComponent = InteractableComponent;
-	Parms.bInNewState = bInNewState;
 
-	UObject::ProcessEvent(Func, &Parms);
+// Function BP_DAT_CodeBreaker_01_Interaction.BP_DAT_CodeBreaker_01_Interaction_C.TurnOn
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_DAT_CodeBreaker_01_Interaction_C::TurnOn()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOn", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

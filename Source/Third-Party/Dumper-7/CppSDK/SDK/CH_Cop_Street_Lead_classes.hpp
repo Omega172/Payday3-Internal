@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_Cop_Street_Lead.CH_Cop_Street_Lead_C
-// 0x0000 (0x2270 - 0x2270)
+// 0x0000 (0x22F0 - 0x22F0)
 class ACH_Cop_Street_Lead_C final : public ACH_Cop_Street_C
 {
 public:

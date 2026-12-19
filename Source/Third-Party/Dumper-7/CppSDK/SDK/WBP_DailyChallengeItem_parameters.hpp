@@ -37,16 +37,6 @@ public:
 };
 DUMPER7_ASSERTS_WBP_DailyChallengeItem_C_BndEvt__WBP_DailyChallenges_ChallengeButton_K2Node_ComponentBoundEvent_1_OnMenuButtonStateChanged__DelegateSignature;
 
-// Function WBP_DailyChallengeItem.WBP_DailyChallengeItem_C.ConvertProgressMinMaxToMeters
-// 0x0008 (0x0008 - 0x0000)
-struct WBP_DailyChallengeItem_C_ConvertProgressMinMaxToMeters final
-{
-public:
-	int32                                         InMaxValueToUse;                                   // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         InMinValueToUse;                                   // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_DailyChallengeItem_C_ConvertProgressMinMaxToMeters;
-
 // Function WBP_DailyChallengeItem.WBP_DailyChallengeItem_C.ExecuteUbergraph_WBP_DailyChallengeItem
 // 0x0068 (0x0068 - 0x0000)
 struct WBP_DailyChallengeItem_C_ExecuteUbergraph_WBP_DailyChallengeItem final
@@ -291,12 +281,11 @@ DUMPER7_ASSERTS_WBP_DailyChallengeItem_C_SetupInfamyReward;
 struct WBP_DailyChallengeItem_C_SetupProgress final
 {
 public:
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2[0x2];                                        // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Divide_IntInt_ReturnValue;                // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Min_ReturnValue;                          // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Divide_IntInt_ReturnValue_1;              // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1[0x3];                                        // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Min_ReturnValue;                          // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_GetChallengeDisplayValue_ReturnValue;     // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_GetChallengeDisplayValue_ReturnValue_1;   // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_DailyChallengeItem_C_SetupProgress;
 

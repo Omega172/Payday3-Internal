@@ -16,855 +16,17 @@
 
 SDK_NAMESPACE_START
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.VaultEmpty
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::VaultEmpty()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VaultEmpty", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TriggeredAlarm
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::TriggeredAlarm()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggeredAlarm", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SpawnVIPAndBodyguards
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::SpawnVIPAndBodyguards()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnVIPAndBodyguards", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SpawnInsider
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::SpawnInsider()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnInsider", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SPARKS CALL
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// EAkCallbackType                         CallbackType                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UAkCallbackInfo*                  CallbackInfo                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::SPARKS_CALL(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SPARKS CALL", FnName));
-
-	Params::G_NightClub_Scripting_C_SPARKS_CALL Parms{};
-
-	Parms.CallbackType = CallbackType;
-	Parms.CallbackInfo = CallbackInfo;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SkylightDestroyed_Event_0
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::SkylightDestroyed_Event_0()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkylightDestroyed_Event_0", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetZiplineAreaEnabled
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    IsEnabled                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::SetZiplineAreaEnabled(bool IsEnabled)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetZiplineAreaEnabled", FnName));
-
-	Params::G_NightClub_Scripting_C_SetZiplineAreaEnabled Parms{};
-
-	Parms.IsEnabled = IsEnabled;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetupOwnerPC
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::SetupOwnerPC()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupOwnerPC", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetupEscapeVan
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::SetupEscapeVan()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupEscapeVan", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetupAccountantPC
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::SetupAccountantPC()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupAccountantPC", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetRandRoom_Vault
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FString&                    RoomName                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::SetRandRoom_Vault(const class FString& RoomName)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandRoom_Vault", FnName));
-
-	Params::G_NightClub_Scripting_C_SetRandRoom_Vault Parms{};
-
-	Parms.RoomName = std::move(RoomName);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetRandRoom_ServerRoom
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FString&                    RoomName                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::SetRandRoom_ServerRoom(const class FString& RoomName)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandRoom_ServerRoom", FnName));
-
-	Params::G_NightClub_Scripting_C_SetRandRoom_ServerRoom Parms{};
-
-	Parms.RoomName = std::move(RoomName);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetRandRoom_SecurityRoom
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FString&                    RoomName                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::SetRandRoom_SecurityRoom(const class FString& RoomName)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandRoom_SecurityRoom", FnName));
-
-	Params::G_NightClub_Scripting_C_SetRandRoom_SecurityRoom Parms{};
-
-	Parms.RoomName = std::move(RoomName);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetRandomRooms
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::SetRandomRooms()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandomRooms", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxL115
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ServerRoomBoxL115(const int32& Integer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxL115", FnName));
-
-	Params::G_NightClub_Scripting_C_ServerRoomBoxL115 Parms{};
-
-	Parms.Integer = Integer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxJ700
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ServerRoomBoxJ700(const int32& Integer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxJ700", FnName));
-
-	Params::G_NightClub_Scripting_C_ServerRoomBoxJ700 Parms{};
-
-	Parms.Integer = Integer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxH200
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ServerRoomBoxH200(const int32& Integer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxH200", FnName));
-
-	Params::G_NightClub_Scripting_C_ServerRoomBoxH200 Parms{};
-
-	Parms.Integer = Integer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxG310
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ServerRoomBoxG310(const int32& Integer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxG310", FnName));
-
-	Params::G_NightClub_Scripting_C_ServerRoomBoxG310 Parms{};
-
-	Parms.Integer = Integer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxF430
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ServerRoomBoxF430(const int32& Integer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxF430", FnName));
-
-	Params::G_NightClub_Scripting_C_ServerRoomBoxF430 Parms{};
-
-	Parms.Integer = Integer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxE670
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ServerRoomBoxE670(const int32& Integer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxE670", FnName));
-
-	Params::G_NightClub_Scripting_C_ServerRoomBoxE670 Parms{};
-
-	Parms.Integer = Integer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxD175
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ServerRoomBoxD175(const int32& Integer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxD175", FnName));
-
-	Params::G_NightClub_Scripting_C_ServerRoomBoxD175 Parms{};
-
-	Parms.Integer = Integer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxC250
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ServerRoomBoxC250(const int32& Integer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxC250", FnName));
-
-	Params::G_NightClub_Scripting_C_ServerRoomBoxC250 Parms{};
-
-	Parms.Integer = Integer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxB300
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ServerRoomBoxB300(const int32& Integer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxB300", FnName));
-
-	Params::G_NightClub_Scripting_C_ServerRoomBoxB300 Parms{};
-
-	Parms.Integer = Integer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxA400
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ServerRoomBoxA400(const int32& Integer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxA400", FnName));
-
-	Params::G_NightClub_Scripting_C_ServerRoomBoxA400 Parms{};
-
-	Parms.Integer = Integer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerDoorUnlocked
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::ServerDoorUnlocked()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerDoorUnlocked", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerDoorLocked
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::ServerDoorLocked()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerDoorLocked", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeVIPLaptop
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::RandomizeVIPLaptop()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeVIPLaptop", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeVaultHack
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::RandomizeVaultHack()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeVaultHack", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeSubwayRooms
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::RandomizeSubwayRooms()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeSubwayRooms", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizePrivateEvent
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::RandomizePrivateEvent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizePrivateEvent", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeAccountantPhone
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::RandomizeAccountantPhone()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeAccountantPhone", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeAccountantLocation
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::RandomizeAccountantLocation()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeAccountantLocation", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayHeisterVO
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class USBZVoiceCommentDataAsset*  CommentDataAsset                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const class AActor*                     Actor                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::PlayHeisterVO(const class USBZVoiceCommentDataAsset* CommentDataAsset, const class AActor* Actor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayHeisterVO", FnName));
-
-	Params::G_NightClub_Scripting_C_PlayHeisterVO Parms{};
-
-	Parms.CommentDataAsset = CommentDataAsset;
-	Parms.Actor = Actor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayerFoundVaultRoom
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::PlayerFoundVaultRoom()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerFoundVaultRoom", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayerFoundServerRoom
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::PlayerFoundServerRoom()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerFoundServerRoom", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayerEnteredTrigger
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UPrimitiveComponent*              OverlappedComponent                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           OtherActor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class UPrimitiveComponent*              OtherComp                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// int32                                   OtherBodyIndex                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bFromSweep                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct FHitResult&                SweepResult                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
-
-void AG_NightClub_Scripting_C::PlayerEnteredTrigger(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerEnteredTrigger", FnName));
-
-	Params::G_NightClub_Scripting_C_PlayerEnteredTrigger Parms{};
-
-	Parms.OverlappedComponent = OverlappedComponent;
-	Parms.OtherActor = OtherActor;
-	Parms.OtherComp = OtherComp;
-	Parms.OtherBodyIndex = OtherBodyIndex;
-	Parms.bFromSweep = bFromSweep;
-	Parms.SweepResult = std::move(SweepResult);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OwnerLeftCurrentSlot
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   NextSlot                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::OwnerLeftCurrentSlot(int32 NextSlot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OwnerLeftCurrentSlot", FnName));
-
-	Params::G_NightClub_Scripting_C_OwnerLeftCurrentSlot Parms{};
-
-	Parms.NextSlot = NextSlot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OwnerEvent
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::OwnerEvent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OwnerEvent", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnServerCompleteInteraction
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::OnServerCompleteInteraction(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnServerCompleteInteraction", FnName));
-
-	Params::G_NightClub_Scripting_C_OnServerCompleteInteraction Parms{};
-
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnRandomPlacementStarted
-// (Event, Public, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::OnRandomPlacementStarted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomPlacementStarted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnPreplanningAssetsTagsApplied
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FGameplayTagContainer&     PreplanningTagContainer_OnPreplanningAssetsTagsApplied (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_NightClub_Scripting_C::OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer_OnPreplanningAssetsTagsApplied)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreplanningAssetsTagsApplied", FnName));
-
-	Params::G_NightClub_Scripting_C_OnPreplanningAssetsTagsApplied Parms{};
-
-	Parms.PreplanningTagContainer_OnPreplanningAssetsTagsApplied = std::move(PreplanningTagContainer_OnPreplanningAssetsTagsApplied);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnPlayersCarryBagChanged
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FSBZPlayersCarryBagChangedEvent&Data_OnPlayersCarryBagChanged                          (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
-
-void AG_NightClub_Scripting_C::OnPlayersCarryBagChanged(const struct FSBZPlayersCarryBagChangedEvent& Data_OnPlayersCarryBagChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayersCarryBagChanged", FnName));
-
-	Params::G_NightClub_Scripting_C_OnPlayersCarryBagChanged Parms{};
-
-	Parms.Data_OnPlayersCarryBagChanged = std::move(Data_OnPlayersCarryBagChanged);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnPlayerPickedUpBag
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// const struct FSBZBagHandle&             BagHandle_OnPlayerPickedUpBag                          (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle_OnPlayerPickedUpBag)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerPickedUpBag", FnName));
-
-	Params::G_NightClub_Scripting_C_OnPlayerPickedUpBag Parms{};
-
-	Parms.BagHandle_OnPlayerPickedUpBag = std::move(BagHandle_OnPlayerPickedUpBag);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnOverkillWeaponRequested
-// (Event, Public, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::OnOverkillWeaponRequested()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOverkillWeaponRequested", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnLevelModifiersApplied
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// ESBZDifficulty                          InDifficulty_OnLevelModifiersApplied                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TArray<ESBZSecurityCompany>&      InCompanies_OnLevelModifiersApplied                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_NightClub_Scripting_C::OnLevelModifiersApplied(ESBZDifficulty InDifficulty_OnLevelModifiersApplied, const TArray<ESBZSecurityCompany>& InCompanies_OnLevelModifiersApplied)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLevelModifiersApplied", FnName));
-
-	Params::G_NightClub_Scripting_C_OnLevelModifiersApplied Parms{};
-
-	Parms.InDifficulty_OnLevelModifiersApplied = InDifficulty_OnLevelModifiersApplied;
-	Parms.InCompanies_OnLevelModifiersApplied = std::move(InCompanies_OnLevelModifiersApplied);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnComplete_Event
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Accountant found
 // (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::OnComplete_Event()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComplete_Event", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnCanceled_event
-// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::OnCanceled_event()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCanceled_event", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LureGuards
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::LureGuards()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LureGuards", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LAZER CALL
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// EAkCallbackType                         CallbackType                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UAkCallbackInfo*                  CallbackInfo                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::LAZER_CALL(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LAZER CALL", FnName));
-
-	Params::G_NightClub_Scripting_C_LAZER_CALL Parms{};
-
-	Parms.CallbackType = CallbackType;
-	Parms.CallbackInfo = CallbackInfo;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HeistStateChanged
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// EPD3HeistState                          OldHeistState_HeistStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EPD3HeistState                          CurrentHeistState_HeistStateChanged                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeistStateChanged", FnName));
-
-	Params::G_NightClub_Scripting_C_HeistStateChanged Parms{};
-
-	Parms.OldHeistState_HeistStateChanged = OldHeistState_HeistStateChanged;
-	Parms.CurrentHeistState_HeistStateChanged = CurrentHeistState_HeistStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HandleNPCsDuringDJDistraction
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::HandleNPCsDuringDJDistraction()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleNPCsDuringDJDistraction", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Give_VIP_access_challenge
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::Give_VIP_access_challenge()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Give_VIP_access_challenge", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.FirstVaultBagPicked
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::FirstVaultBagPicked()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FirstVaultBagPicked", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ExecuteUbergraph_G_NightClub_Scripting
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::ExecuteUbergraph_G_NightClub_Scripting(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "G_NightClub_Scripting_C", "ExecuteUbergraph_G_NightClub_Scripting", FuncInfo);
-
-	Params::G_NightClub_Scripting_C_ExecuteUbergraph_G_NightClub_Scripting Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EventClubOwnerFound
-// (BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class ASBZCharacter*                    FoundBy                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::EventClubOwnerFound(class ASBZCharacter* FoundBy)
+void AG_NightClub_Scripting_C::Accountant_found(class ASBZCharacter* FoundBy)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventClubOwnerFound", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Accountant found", FnName));
 
-	Params::G_NightClub_Scripting_C_EventClubOwnerFound Parms{};
+	Params::G_NightClub_Scripting_C_Accountant_found Parms{};
 
 	Parms.FoundBy = FoundBy;
 
@@ -872,1765 +34,469 @@ void AG_NightClub_Scripting_C::EventClubOwnerFound(class ASBZCharacter* FoundBy)
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Enable Heli Cage
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.AccountantEyeScanAndStorageRoomUnlock
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESBZLifeActionStopReason                Result                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   Variant                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::Enable_Heli_Cage()
+void AG_NightClub_Scripting_C::AccountantEyeScanAndStorageRoomUnlock(ESBZLifeActionStopReason Result, int32 Variant)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Enable Heli Cage", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AccountantEyeScanAndStorageRoomUnlock", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::G_NightClub_Scripting_C_AccountantEyeScanAndStorageRoomUnlock Parms{};
+
+	Parms.Result = Result;
+	Parms.Variant = Variant;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DriveAwayStealthGetaway
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.AccountantFound_Process
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::DriveAwayStealthGetaway()
+void AG_NightClub_Scripting_C::AccountantFound_Process()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DriveAwayStealthGetaway", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AccountantFound_Process", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DeactivateVentSecureZone
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.AccountantResumePatrol
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESBZLifeActionStopReason                Result                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::DeactivateVentSecureZone()
+void AG_NightClub_Scripting_C::AccountantResumePatrol(ESBZLifeActionStopReason Result)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateVentSecureZone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AccountantResumePatrol", FnName));
+
+	Params::G_NightClub_Scripting_C_AccountantResumePatrol Parms{};
+
+	Parms.Result = Result;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActionPhaseStarted
+// (Event, Public, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActionPhaseStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DeactivateSubwaySecureZones
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::DeactivateSubwaySecureZones()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateSubwaySecureZones", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DeactivateSubwayEscapeZone
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::DeactivateSubwayEscapeZone()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateSubwayEscapeZone", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DeactivateStealthStuff
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::DeactivateStealthStuff()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateStealthStuff", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CheckAmountBagsSecured
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::CheckAmountBagsSecured()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckAmountBagsSecured", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CardPickedUp
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActionPhaseStarted_EnvironmentChanges
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::CardPickedUp()
+void AG_NightClub_Scripting_C::ActionPhaseStarted_EnvironmentChanges()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CardPickedUp", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted_EnvironmentChanges", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CablesCut
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActionPhaseStarted_EnvironmentChanges_AssignSkylightDestroyed
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::CablesCut()
+void AG_NightClub_Scripting_C::ActionPhaseStarted_EnvironmentChanges_AssignSkylightDestroyed()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CablesCut", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted_EnvironmentChanges_AssignSkylightDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BTCWalletPickedUp
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActionPhaseStarted_ForceSpawnBouncers
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BTCWalletPickedUp()
+void AG_NightClub_Scripting_C::ActionPhaseStarted_ForceSpawnBouncers()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BTCWalletPickedUp", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted_ForceSpawnBouncers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__SBZTrafficSpline_FirstResponders2_K2Node_ActorBoundEvent_43_SBZSplineOnEnter__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActionPhaseStarted_LockdownAndLeadGuard
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__SBZTrafficSpline_FirstResponders2_K2Node_ActorBoundEvent_43_SBZSplineOnEnter__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+void AG_NightClub_Scripting_C::ActionPhaseStarted_LockdownAndLeadGuard()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__SBZTrafficSpline_FirstResponders2_K2Node_ActorBoundEvent_43_SBZSplineOnEnter__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__SBZTrafficSpline_FirstResponders2_K2Node_ActorBoundEvent_43_SBZSplineOnEnter__DelegateSignature Parms{};
-
-	Parms.Spline = Spline;
-	Parms.Actor = Actor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZTrafficSpline_4_K2Node_ActorBoundEvent_51_SBZSplineOnEndReached__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZTrafficSpline_4_K2Node_ActorBoundEvent_51_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZTrafficSpline_4_K2Node_ActorBoundEvent_51_SBZSplineOnEndReached__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZTrafficSpline_4_K2Node_ActorBoundEvent_51_SBZSplineOnEndReached__DelegateSignature Parms{};
-
-	Parms.Spline = Spline;
-	Parms.Actor = Actor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolumeInsider_1_K2Node_ActorBoundEvent_81_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolumeInsider_1_K2Node_ActorBoundEvent_81_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolumeInsider_1_K2Node_ActorBoundEvent_81_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolumeInsider_1_K2Node_ActorBoundEvent_81_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_VIPentrance_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_VIPentrance_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_VIPentrance_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_VIPentrance_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_03_K2Node_ActorBoundEvent_155_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_03_K2Node_ActorBoundEvent_155_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_03_K2Node_ActorBoundEvent_155_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_03_K2Node_ActorBoundEvent_155_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_02_K2Node_ActorBoundEvent_154_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_02_K2Node_ActorBoundEvent_154_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_02_K2Node_ActorBoundEvent_154_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_02_K2Node_ActorBoundEvent_154_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_01_K2Node_ActorBoundEvent_153_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_01_K2Node_ActorBoundEvent_153_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_01_K2Node_ActorBoundEvent_153_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_01_K2Node_ActorBoundEvent_153_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant_K2Node_ActorBoundEvent_119_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant_K2Node_ActorBoundEvent_119_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant_K2Node_ActorBoundEvent_119_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant_K2Node_ActorBoundEvent_119_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant3_K2Node_ActorBoundEvent_134_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant3_K2Node_ActorBoundEvent_134_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant3_K2Node_ActorBoundEvent_134_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant3_K2Node_ActorBoundEvent_134_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant2_K2Node_ActorBoundEvent_135_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant2_K2Node_ActorBoundEvent_135_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant2_K2Node_ActorBoundEvent_135_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant2_K2Node_ActorBoundEvent_135_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundDJBooth_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundDJBooth_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundDJBooth_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundDJBooth_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OwnerOffice_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OwnerOffice_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OwnerOffice_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OwnerOffice_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ3_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ3_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ3_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ3_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ13_K2Node_ActorBoundEvent_4_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ13_K2Node_ActorBoundEvent_4_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ13_K2Node_ActorBoundEvent_4_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ13_K2Node_ActorBoundEvent_4_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ12_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ12_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ12_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ12_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ11_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ11_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ11_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ11_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_MainENtrance_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_MainENtrance_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_MainENtrance_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_MainENtrance_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume_1_K2Node_ActorBoundEvent_145_SBZEscapeTimerDelegate__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume_1_K2Node_ActorBoundEvent_145_SBZEscapeTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume_1_K2Node_ActorBoundEvent_145_SBZEscapeTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted_LockdownAndLeadGuard", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_126_SBZEscapeTimerDelegate__DelegateSignature
-// (BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActionPhaseStarted_MainObjectiveHandling
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_126_SBZEscapeTimerDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::ActionPhaseStarted_MainObjectiveHandling()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_126_SBZEscapeTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted_MainObjectiveHandling", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Insider1_K2Node_ActorBoundEvent_82_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActionPhaseStarted_SpawnGuards
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActionPhaseStarted_SpawnGuards()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted_SpawnGuards", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActionPhaseStarted_SpecialCharacters
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActionPhaseStarted_SpecialCharacters()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted_SpecialCharacters", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateAlleyEscapeZone
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateAlleyEscapeZone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateAlleyEscapeZone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateAlleySecureZone
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateAlleySecureZone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateAlleySecureZone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateFirstObjective
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateFirstObjective()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateFirstObjective", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateHelicopterEscape
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateHelicopterEscape()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateHelicopterEscape", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateObjective_GetToVIPAreas
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateObjective_GetToVIPAreas()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateObjective_GetToVIPAreas", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateObjective_GetToVIPAreas_ActivateGetToVIPAreas
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateObjective_GetToVIPAreas_ActivateGetToVIPAreas()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateObjective_GetToVIPAreas_ActivateGetToVIPAreas", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateObjective_GetToVIPAreas_ActivateMeetInsiderObjective
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateObjective_GetToVIPAreas_ActivateMeetInsiderObjective()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateObjective_GetToVIPAreas_ActivateMeetInsiderObjective", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateObjective_GetToVIPAreas_AddHintLookVIPEntrance
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateObjective_GetToVIPAreas_AddHintLookVIPEntrance()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateObjective_GetToVIPAreas_AddHintLookVIPEntrance", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateSecureZones_BagPickup
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateSecureZones_BagPickup()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateSecureZones_BagPickup", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateSubwayEscapeZone
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateSubwayEscapeZone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateSubwayEscapeZone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateSubwaySecureZones
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateSubwaySecureZones()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateSubwaySecureZones", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateVentSecureZone
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ActivateVentSecureZone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateVentSecureZone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.AddLaptopHintMarkers
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::AddLaptopHintMarkers()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddLaptopHintMarkers", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.AddStationaryGuardTag
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Insider1_K2Node_ActorBoundEvent_82_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_NightClub_Scripting_C::AddStationaryGuardTag(class APawn* SpawnedPawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Insider1_K2Node_ActorBoundEvent_82_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddStationaryGuardTag", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Insider1_K2Node_ActorBoundEvent_82_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_VIP2_K2Node_ActorBoundEvent_152_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_VIP2_K2Node_ActorBoundEvent_152_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_VIP2_K2Node_ActorBoundEvent_152_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_VIP2_K2Node_ActorBoundEvent_152_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_AddStationaryGuardTag Parms{};
 
 	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Right_K2Node_ActorBoundEvent_121_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Alarm_PlayAlarmSounds
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Right_K2Node_ActorBoundEvent_121_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_NightClub_Scripting_C::Alarm_PlayAlarmSounds()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Right_K2Node_ActorBoundEvent_121_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Right_K2Node_ActorBoundEvent_121_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Left_K2Node_ActorBoundEvent_120_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Left_K2Node_ActorBoundEvent_120_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Left_K2Node_ActorBoundEvent_120_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Left_K2Node_ActorBoundEvent_120_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard5_K2Node_ActorBoundEvent_143_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard5_K2Node_ActorBoundEvent_143_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard5_K2Node_ActorBoundEvent_143_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard5_K2Node_ActorBoundEvent_143_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_131_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_131_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_131_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_131_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
-
-	Parms.DeadPawn = DeadPawn;
-	Parms.Spawner = Spawner;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard13_K2Node_ActorBoundEvent_29_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard13_K2Node_ActorBoundEvent_29_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard13_K2Node_ActorBoundEvent_29_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard13_K2Node_ActorBoundEvent_29_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard12_K2Node_ActorBoundEvent_30_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard12_K2Node_ActorBoundEvent_30_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard12_K2Node_ActorBoundEvent_30_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard12_K2Node_ActorBoundEvent_30_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard10_K2Node_ActorBoundEvent_28_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard10_K2Node_ActorBoundEvent_28_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard10_K2Node_ActorBoundEvent_28_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard10_K2Node_ActorBoundEvent_28_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_AccountantBodyguard_K2Node_ActorBoundEvent_74_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_AccountantBodyguard_K2Node_ActorBoundEvent_74_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_AccountantBodyguard_K2Node_ActorBoundEvent_74_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_AccountantBodyguard_K2Node_ActorBoundEvent_74_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_1_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_1_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_1_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_1_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnEmployee_DJ8_K2Node_ActorBoundEvent_125_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnEmployee_DJ8_K2Node_ActorBoundEvent_125_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnEmployee_DJ8_K2Node_ActorBoundEvent_125_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnEmployee_DJ8_K2Node_ActorBoundEvent_125_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_K2Node_ActorBoundEvent_25_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_K2Node_ActorBoundEvent_25_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_K2Node_ActorBoundEvent_25_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_K2Node_ActorBoundEvent_25_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index2_K2Node_ActorBoundEvent_148_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index2_K2Node_ActorBoundEvent_148_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index2_K2Node_ActorBoundEvent_148_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index2_K2Node_ActorBoundEvent_148_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index1_K2Node_ActorBoundEvent_147_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index1_K2Node_ActorBoundEvent_147_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index1_K2Node_ActorBoundEvent_147_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index1_K2Node_ActorBoundEvent_147_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index0_K2Node_ActorBoundEvent_0_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index0_K2Node_ActorBoundEvent_0_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index0_K2Node_ActorBoundEvent_0_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index0_K2Node_ActorBoundEvent_0_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
-
-	Parms.DeadPawn = DeadPawn;
-	Parms.Spawner = Spawner;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant_K2Node_ActorBoundEvent_65_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant_K2Node_ActorBoundEvent_65_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant_K2Node_ActorBoundEvent_65_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant_K2Node_ActorBoundEvent_65_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
-
-	Parms.DeadPawn = DeadPawn;
-	Parms.Spawner = Spawner;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_48_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_48_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_48_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_48_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
-
-	Parms.DeadPawn = DeadPawn;
-	Parms.Spawner = Spawner;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_132_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_132_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_132_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_132_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_9_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_9_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_9_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_9_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
-
-	Parms.DeadPawn = DeadPawn;
-	Parms.Spawner = Spawner;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_133_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_133_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_133_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_133_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_StealCash_K2Node_ActorBoundEvent_41_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_StealCash_K2Node_ActorBoundEvent_41_SBZOnObjective__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_StealCash_K2Node_ActorBoundEvent_41_SBZOnObjective__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Alarm_PlayAlarmSounds", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_SecureCash_K2Node_ActorBoundEvent_93_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Alarm_UpdateLockedDoors
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_SecureCash_K2Node_ActorBoundEvent_93_SBZOnObjective__DelegateSignature()
+void AG_NightClub_Scripting_C::Alarm_UpdateLockedDoors()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_SecureCash_K2Node_ActorBoundEvent_93_SBZOnObjective__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Alarm_UpdateLockedDoors", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_BreakSkylight_K2Node_ActorBoundEvent_94_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Alarm_UpdateObjectives_DetermineNewObjectives
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_BreakSkylight_K2Node_ActorBoundEvent_94_SBZOnObjective__DelegateSignature()
+void AG_NightClub_Scripting_C::Alarm_UpdateObjectives_DetermineNewObjectives()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_BreakSkylight_K2Node_ActorBoundEvent_94_SBZOnObjective__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Alarm_UpdateObjectives_DetermineNewObjectives", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_AssembleCage_K2Node_ActorBoundEvent_45_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Alarm_UpdateObjectives_FailOutstandingObjectives
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_AssembleCage_K2Node_ActorBoundEvent_45_SBZOnObjective__DelegateSignature()
+void AG_NightClub_Scripting_C::Alarm_UpdateObjectives_FailOutstandingObjectives()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_AssembleCage_K2Node_ActorBoundEvent_45_SBZOnObjective__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Alarm_UpdateObjectives_FailOutstandingObjectives", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_19_SBZProgressionReachedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// int32                                   ProgressionIndexReached                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Alarm_UpdateObjectives_StartAssembleCage
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_19_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached)
+void AG_NightClub_Scripting_C::Alarm_UpdateObjectives_StartAssembleCage()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_19_SBZProgressionReachedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_19_SBZProgressionReachedDelegate__DelegateSignature Parms{};
-
-	Parms.ProgressionIndexReached = ProgressionIndexReached;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_15_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_15_SBZTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_15_SBZTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Alarm_UpdateObjectives_StartAssembleCage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_53_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Alarm_UpdateObjectives_StartAssembleCage_StartLoudStealCash
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_53_SBZTimerDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::Alarm_UpdateObjectives_StartAssembleCage_StartLoudStealCash()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_53_SBZTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Alarm_UpdateObjectives_StartAssembleCage_StartLoudStealCash", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_27_SBZProgressionReachedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// int32                                   ProgressionIndexReached                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Alarm_UpdateObjectives_StartEscape
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_27_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached)
+void AG_NightClub_Scripting_C::Alarm_UpdateObjectives_StartEscape()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_27_SBZProgressionReachedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_27_SBZProgressionReachedDelegate__DelegateSignature Parms{};
-
-	Parms.ProgressionIndexReached = ProgressionIndexReached;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_16_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_16_SBZTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_16_SBZTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Alarm_UpdateObjectives_StartEscape", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_AlarmSounded_K2Node_ActorBoundEvent_33_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Alarm_UpdateObjectives_StartLoudGetTheCryptoWallet
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_AlarmSounded_K2Node_ActorBoundEvent_33_SBZTimerDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::Alarm_UpdateObjectives_StartLoudGetTheCryptoWallet()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_AlarmSounded_K2Node_ActorBoundEvent_33_SBZTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Alarm_UpdateObjectives_StartLoudGetTheCryptoWallet", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuardDJBooth_K2Node_ActorBoundEvent_40_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.AllLootSecured
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuardDJBooth_K2Node_ActorBoundEvent_40_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+void AG_NightClub_Scripting_C::AllLootSecured()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuardDJBooth_K2Node_ActorBoundEvent_40_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuardDJBooth_K2Node_ActorBoundEvent_40_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_6_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_6_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_6_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_6_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_10_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_10_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_10_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_10_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_66_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_66_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_66_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_66_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_64_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_64_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_64_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_64_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_zipline_K2Node_ActorBoundEvent_150_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_zipline_K2Node_ActorBoundEvent_150_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_zipline_K2Node_ActorBoundEvent_150_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_zipline_K2Node_ActorBoundEvent_150_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_vent_K2Node_ActorBoundEvent_140_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_vent_K2Node_ActorBoundEvent_140_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_vent_K2Node_ActorBoundEvent_140_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_vent_K2Node_ActorBoundEvent_140_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Van_BTCWallet_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Van_BTCWallet_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Van_BTCWallet_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Van_BTCWallet_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Right_K2Node_ActorBoundEvent_26_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Right_K2Node_ActorBoundEvent_26_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Right_K2Node_ActorBoundEvent_26_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Right_K2Node_ActorBoundEvent_26_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Left_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Left_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Left_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Left_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_47_SBZBagCountChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   Overlapping                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   Secured                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_47_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_47_SBZBagCountChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_47_SBZBagCountChangedDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Overlapping = Overlapping;
-	Parms.Secured = Secured;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_11_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_11_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_11_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_11_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Money_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Money_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Money_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Money_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_K2Node_ActorBoundEvent_92_SBZBagCountChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   Overlapping                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   Secured                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_K2Node_ActorBoundEvent_92_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_K2Node_ActorBoundEvent_92_SBZBagCountChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_K2Node_ActorBoundEvent_92_SBZBagCountChangedDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Overlapping = Overlapping;
-	Parms.Secured = Secured;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageSecure_K2Node_ActorBoundEvent_56_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageSecure_K2Node_ActorBoundEvent_56_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageSecure_K2Node_ActorBoundEvent_56_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageSecure_K2Node_ActorBoundEvent_56_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Vent_K2Node_ActorBoundEvent_71_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Vent_K2Node_ActorBoundEvent_71_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Vent_K2Node_ActorBoundEvent_71_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Vent_K2Node_ActorBoundEvent_71_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Right_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Right_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Right_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Right_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Left_K2Node_ActorBoundEvent_62_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Left_K2Node_ActorBoundEvent_62_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Left_K2Node_ActorBoundEvent_62_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Left_K2Node_ActorBoundEvent_62_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_1_K2Node_ActorBoundEvent_37_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_1_K2Node_ActorBoundEvent_37_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_1_K2Node_ActorBoundEvent_37_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_1_K2Node_ActorBoundEvent_37_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ZiplineBag_2_K2Node_ActorBoundEvent_149_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ZiplineBag_2_K2Node_ActorBoundEvent_149_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ZiplineBag_2_K2Node_ActorBoundEvent_149_SBZBagPickedUp__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllLootSecured", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BlackScreenStarted
+// (Event, Public, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_NightClub_Scripting_C::BlackScreenStarted()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature Parms{};
-
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature Parms{};
-
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_SmallArtDisplayCase_2_K2Node_ActorBoundEvent_49_SBZDisplayCaseStateChangedEvent__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZDisplayCaseState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_SmallArtDisplayCase_2_K2Node_ActorBoundEvent_49_SBZDisplayCaseStateChangedEvent__DelegateSignature(ESBZDisplayCaseState NewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_SmallArtDisplayCase_2_K2Node_ActorBoundEvent_49_SBZDisplayCaseStateChangedEvent__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_SmallArtDisplayCase_2_K2Node_ActorBoundEvent_49_SBZDisplayCaseStateChangedEvent__DelegateSignature Parms{};
-
-	Parms.NewState = NewState;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_Safe_01_2_K2Node_ActorBoundEvent_59_SBZOnMinigameDoneDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_Safe_01_2_K2Node_ActorBoundEvent_59_SBZOnMinigameDoneDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_Safe_01_2_K2Node_ActorBoundEvent_59_SBZOnMinigameDoneDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_SabotagePoint_2_K2Node_ActorBoundEvent_136_SBZSabotagePointDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BlackscreenStarted_SpawnPedestrians
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_SabotagePoint_2_K2Node_ActorBoundEvent_136_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
+void AG_NightClub_Scripting_C::BlackscreenStarted_SpawnPedestrians()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_SabotagePoint_2_K2Node_ActorBoundEvent_136_SBZSabotagePointDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_SabotagePoint_2_K2Node_ActorBoundEvent_136_SBZSabotagePointDelegate__DelegateSignature Parms{};
-
-	Parms.bSabotaged = bSabotaged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_SabotagePoint2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_SabotagePoint2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_SabotagePoint2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_SabotagePoint2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature Parms{};
-
-	Parms.bSabotaged = bSabotaged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter_2_K2Node_ActorBoundEvent_32_TemplateInside__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter_2_K2Node_ActorBoundEvent_32_TemplateInside__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter_2_K2Node_ActorBoundEvent_32_TemplateInside__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackscreenStarted_SpawnPedestrians", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter3_K2Node_ActorBoundEvent_8_TemplateInside__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter3_K2Node_ActorBoundEvent_8_TemplateInside__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter3_K2Node_ActorBoundEvent_8_TemplateInside__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter2_K2Node_ActorBoundEvent_7_TemplateInside__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter2_K2Node_ActorBoundEvent_7_TemplateInside__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter2_K2Node_ActorBoundEvent_7_TemplateInside__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone_2_K2Node_ActorBoundEvent_123_PhoneUsed__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone_2_K2Node_ActorBoundEvent_123_PhoneUsed__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone_2_K2Node_ActorBoundEvent_123_PhoneUsed__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone2_K2Node_ActorBoundEvent_130_PhoneUsed__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone2_K2Node_ActorBoundEvent_130_PhoneUsed__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone2_K2Node_ActorBoundEvent_130_PhoneUsed__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_ElevatorButton_2_K2Node_ActorBoundEvent_17_ButtonUsed__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_ElevatorButton_2_K2Node_ActorBoundEvent_17_ButtonUsed__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_ElevatorButton_2_K2Node_ActorBoundEvent_17_ButtonUsed__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers_4_K2Node_ActorBoundEvent_36_SBZOnInteractionBinaryStateDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// bool                                    BNewState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers_4_K2Node_ActorBoundEvent_36_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers_4_K2Node_ActorBoundEvent_36_SBZOnInteractionBinaryStateDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers_4_K2Node_ActorBoundEvent_36_SBZOnInteractionBinaryStateDelegate__DelegateSignature Parms{};
-
-	Parms.BNewState = BNewState;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers4_K2Node_ActorBoundEvent_118_SBZOnInteractionBinaryStateDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// bool                                    BNewState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers4_K2Node_ActorBoundEvent_118_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers4_K2Node_ActorBoundEvent_118_SBZOnInteractionBinaryStateDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers4_K2Node_ActorBoundEvent_118_SBZOnInteractionBinaryStateDelegate__DelegateSignature Parms{};
-
-	Parms.BNewState = BNewState;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers3_K2Node_ActorBoundEvent_105_SBZOnInteractionBinaryStateDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// bool                                    BNewState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers3_K2Node_ActorBoundEvent_105_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers3_K2Node_ActorBoundEvent_105_SBZOnInteractionBinaryStateDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers3_K2Node_ActorBoundEvent_105_SBZOnInteractionBinaryStateDelegate__DelegateSignature Parms{};
-
-	Parms.BNewState = BNewState;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers2_K2Node_ActorBoundEvent_103_SBZOnInteractionBinaryStateDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// bool                                    BNewState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers2_K2Node_ActorBoundEvent_103_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers2_K2Node_ActorBoundEvent_103_SBZOnInteractionBinaryStateDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers2_K2Node_ActorBoundEvent_103_SBZOnInteractionBinaryStateDelegate__DelegateSignature Parms{};
-
-	Parms.BNewState = BNewState;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_68_MusicReset__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_68_MusicReset__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_68_MusicReset__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_67_DJKeyboardUsed__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_67_DJKeyboardUsed__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_67_DJKeyboardUsed__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_RedKeycardReader_2_K2Node_ActorBoundEvent_52_SBZModuleActorStateChangedDelegate__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader3_2_K2Node_ActorBoundEvent_70_SBZModuleActorStateChangedDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
 // Parameters:
 // ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_RedKeycardReader_2_K2Node_ActorBoundEvent_52_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader3_2_K2Node_ActorBoundEvent_70_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_RedKeycardReader_2_K2Node_ActorBoundEvent_52_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader3_2_K2Node_ActorBoundEvent_70_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_RedKeycardReader_2_K2Node_ActorBoundEvent_52_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader3_2_K2Node_ActorBoundEvent_70_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
 
 	Parms.NewState = NewState;
 
@@ -2638,141 +504,811 @@ void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_RedKeycardReader
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_55_SBZBreachingEquipmentDelegate__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader4_4_K2Node_ActorBoundEvent_42_SBZModuleActorStateChangedDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_55_SBZBreachingEquipmentDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader4_4_K2Node_ActorBoundEvent_42_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_55_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader4_4_K2Node_ActorBoundEvent_42_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader4_4_K2Node_ActorBoundEvent_42_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_50_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_50_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_50_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_50_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxA400_K2Node_ActorBoundEvent_77_SBZOnCompleteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxA400_K2Node_ActorBoundEvent_77_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxA400_K2Node_ActorBoundEvent_77_SBZOnCompleteDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxA400_K2Node_ActorBoundEvent_77_SBZOnCompleteDelegate__DelegateSignature Parms{};
+
+	Parms.bWasSuccess = bWasSuccess;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxB300_K2Node_ActorBoundEvent_83_SBZOnCompleteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxB300_K2Node_ActorBoundEvent_83_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxB300_K2Node_ActorBoundEvent_83_SBZOnCompleteDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxB300_K2Node_ActorBoundEvent_83_SBZOnCompleteDelegate__DelegateSignature Parms{};
+
+	Parms.bWasSuccess = bWasSuccess;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxC250_K2Node_ActorBoundEvent_84_SBZOnCompleteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxC250_K2Node_ActorBoundEvent_84_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxC250_K2Node_ActorBoundEvent_84_SBZOnCompleteDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxC250_K2Node_ActorBoundEvent_84_SBZOnCompleteDelegate__DelegateSignature Parms{};
+
+	Parms.bWasSuccess = bWasSuccess;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxD175_K2Node_ActorBoundEvent_85_SBZOnCompleteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxD175_K2Node_ActorBoundEvent_85_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxD175_K2Node_ActorBoundEvent_85_SBZOnCompleteDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxD175_K2Node_ActorBoundEvent_85_SBZOnCompleteDelegate__DelegateSignature Parms{};
+
+	Parms.bWasSuccess = bWasSuccess;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxE670_K2Node_ActorBoundEvent_86_SBZOnCompleteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxE670_K2Node_ActorBoundEvent_86_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxE670_K2Node_ActorBoundEvent_86_SBZOnCompleteDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxE670_K2Node_ActorBoundEvent_86_SBZOnCompleteDelegate__DelegateSignature Parms{};
+
+	Parms.bWasSuccess = bWasSuccess;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxF430_K2Node_ActorBoundEvent_87_SBZOnCompleteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxF430_K2Node_ActorBoundEvent_87_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxF430_K2Node_ActorBoundEvent_87_SBZOnCompleteDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxF430_K2Node_ActorBoundEvent_87_SBZOnCompleteDelegate__DelegateSignature Parms{};
+
+	Parms.bWasSuccess = bWasSuccess;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxG310_K2Node_ActorBoundEvent_88_SBZOnCompleteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxG310_K2Node_ActorBoundEvent_88_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxG310_K2Node_ActorBoundEvent_88_SBZOnCompleteDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxG310_K2Node_ActorBoundEvent_88_SBZOnCompleteDelegate__DelegateSignature Parms{};
+
+	Parms.bWasSuccess = bWasSuccess;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxH200_K2Node_ActorBoundEvent_89_SBZOnCompleteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxH200_K2Node_ActorBoundEvent_89_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxH200_K2Node_ActorBoundEvent_89_SBZOnCompleteDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxH200_K2Node_ActorBoundEvent_89_SBZOnCompleteDelegate__DelegateSignature Parms{};
+
+	Parms.bWasSuccess = bWasSuccess;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxJ700_K2Node_ActorBoundEvent_91_SBZOnCompleteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxJ700_K2Node_ActorBoundEvent_91_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxJ700_K2Node_ActorBoundEvent_91_SBZOnCompleteDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxJ700_K2Node_ActorBoundEvent_91_SBZOnCompleteDelegate__DelegateSignature Parms{};
+
+	Parms.bWasSuccess = bWasSuccess;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxL115_K2Node_ActorBoundEvent_90_SBZOnCompleteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxL115_K2Node_ActorBoundEvent_90_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxL115_K2Node_ActorBoundEvent_90_SBZOnCompleteDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxL115_K2Node_ActorBoundEvent_90_SBZOnCompleteDelegate__DelegateSignature Parms{};
+
+	Parms.bWasSuccess = bWasSuccess;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_151_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_151_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_151_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_151_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_44_SBZBreachingEquipmentDelegate__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_44_SBZBreachingEquipmentDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_44_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_23_SBZBreachingEquipmentDelegate__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_1_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_23_SBZBreachingEquipmentDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_1_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_23_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_1_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_Mkp_Int_Door_01_Double_double_hinge_2_K2Node_ActorBoundEvent_46_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_2_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_Mkp_Int_Door_01_Double_double_hinge_2_K2Node_ActorBoundEvent_46_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_2_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_Mkp_Int_Door_01_Double_double_hinge_2_K2Node_ActorBoundEvent_46_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_2_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_Mkp_Int_Door_01_Double_double_hinge_2_K2Node_ActorBoundEvent_46_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.OldState = OldState;
-	Parms.State = State;
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_3_K2Node_ActorBoundEvent_106_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_3_K2Node_ActorBoundEvent_106_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_3_K2Node_ActorBoundEvent_106_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_NC_2_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_NC_2_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_NC_2_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_108_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_108_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_108_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_110_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_110_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_110_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_20_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_20_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_20_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_75_SBZHackableActorInterruptedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZHackableActorInterruptReason        Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_75_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_75_SBZHackableActorInterruptedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_75_SBZHackableActorInterruptedDelegate__DelegateSignature Parms{};
+
+	Parms.Reason = Reason;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TR_K2Node_ActorBoundEvent_146_ActionCompleted__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_101_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_101_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_101_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_109_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_109_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_109_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_122_SBZHackableActorInterruptedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZHackableActorInterruptReason        Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_122_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_122_SBZHackableActorInterruptedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_122_SBZHackableActorInterruptedDelegate__DelegateSignature Parms{};
+
+	Parms.Reason = Reason;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_21_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_21_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_21_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue2_K2Node_ActorBoundEvent_113_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue2_K2Node_ActorBoundEvent_113_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue2_K2Node_ActorBoundEvent_113_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue3_K2Node_ActorBoundEvent_114_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue3_K2Node_ActorBoundEvent_114_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue3_K2Node_ActorBoundEvent_114_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue4_K2Node_ActorBoundEvent_115_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue4_K2Node_ActorBoundEvent_115_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue4_K2Node_ActorBoundEvent_115_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue5_K2Node_ActorBoundEvent_116_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue5_K2Node_ActorBoundEvent_116_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue5_K2Node_ActorBoundEvent_116_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue6_K2Node_ActorBoundEvent_117_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue6_K2Node_ActorBoundEvent_117_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue6_K2Node_ActorBoundEvent_117_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue_5_K2Node_ActorBoundEvent_69_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue_5_K2Node_ActorBoundEvent_69_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue_5_K2Node_ActorBoundEvent_69_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Accountant_K2Node_ActorBoundEvent_137_OnButtonPress__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Accountant_K2Node_ActorBoundEvent_137_OnButtonPress__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Accountant_K2Node_ActorBoundEvent_137_OnButtonPress__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Owner_K2Node_ActorBoundEvent_38_OnMenuOnePressed__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Owner_K2Node_ActorBoundEvent_38_OnMenuOnePressed__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Owner_K2Node_ActorBoundEvent_38_OnMenuOnePressed__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue3_5_K2Node_ActorBoundEvent_61_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue3_5_K2Node_ActorBoundEvent_61_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue3_5_K2Node_ActorBoundEvent_61_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue4_8_K2Node_ActorBoundEvent_63_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue4_8_K2Node_ActorBoundEvent_63_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue4_8_K2Node_ActorBoundEvent_63_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue7_0_K2Node_ActorBoundEvent_1_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue7_0_K2Node_ActorBoundEvent_1_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue7_0_K2Node_ActorBoundEvent_1_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue8_K2Node_ActorBoundEvent_156_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue8_K2Node_ActorBoundEvent_156_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue8_K2Node_ActorBoundEvent_156_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_60_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_60_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_60_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue2_K2Node_ActorBoundEvent_98_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue2_K2Node_ActorBoundEvent_98_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue2_K2Node_ActorBoundEvent_98_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue3_K2Node_ActorBoundEvent_97_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue3_K2Node_ActorBoundEvent_97_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue3_K2Node_ActorBoundEvent_97_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue4_K2Node_ActorBoundEvent_142_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue4_K2Node_ActorBoundEvent_142_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue4_K2Node_ActorBoundEvent_142_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue5_K2Node_ActorBoundEvent_141_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue5_K2Node_ActorBoundEvent_141_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue5_K2Node_ActorBoundEvent_141_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue_2_K2Node_ActorBoundEvent_99_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue_2_K2Node_ActorBoundEvent_99_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue_2_K2Node_ActorBoundEvent_99_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomBL_K2Node_ActorBoundEvent_107_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomBL_K2Node_ActorBoundEvent_107_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomBL_K2Node_ActorBoundEvent_107_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomBL_K2Node_ActorBoundEvent_107_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTL_K2Node_ActorBoundEvent_111_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTL_K2Node_ActorBoundEvent_111_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTL_K2Node_ActorBoundEvent_111_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTL_K2Node_ActorBoundEvent_111_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTR_K2Node_ActorBoundEvent_112_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTR_K2Node_ActorBoundEvent_112_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTR_K2Node_ActorBoundEvent_112_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTR_K2Node_ActorBoundEvent_112_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerBL_K2Node_ActorBoundEvent_47_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerBL_K2Node_ActorBoundEvent_47_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerBL_K2Node_ActorBoundEvent_47_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerBL_K2Node_ActorBoundEvent_47_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTL_K2Node_ActorBoundEvent_64_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTL_K2Node_ActorBoundEvent_64_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTL_K2Node_ActorBoundEvent_64_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTL_K2Node_ActorBoundEvent_64_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTR_K2Node_ActorBoundEvent_66_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTR_K2Node_ActorBoundEvent_66_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTR_K2Node_ActorBoundEvent_66_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTR_K2Node_ActorBoundEvent_66_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_Keypad2_2_K2Node_ActorBoundEvent_78_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_Keypad2_2_K2Node_ActorBoundEvent_78_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_Keypad2_2_K2Node_ActorBoundEvent_78_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_Keypad2_2_K2Node_ActorBoundEvent_78_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2Node_ActorBoundEvent_80_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2Node_ActorBoundEvent_80_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2Node_ActorBoundEvent_80_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2Node_ActorBoundEvent_80_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2Node_ActorBoundEvent_79_SBZModuleActorStateChangedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2Node_ActorBoundEvent_79_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2Node_ActorBoundEvent_79_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2Node_ActorBoundEvent_79_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_BL_K2Node_ActorBoundEvent_129_ActionCompleted__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // ESBZLifeActionStopReason                Result                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class ASBZCharacter*                    Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class USBZLifeActionSlot*               ActionSlot                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TR_K2Node_ActorBoundEvent_146_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_BL_K2Node_ActorBoundEvent_129_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TR_K2Node_ActorBoundEvent_146_ActionCompleted__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_BL_K2Node_ActorBoundEvent_129_ActionCompleted__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TR_K2Node_ActorBoundEvent_146_ActionCompleted__DelegateSignature Parms{};
-
-	Parms.Result = Result;
-	Parms.Character = Character;
-	Parms.ActionSlot = ActionSlot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TL_1_K2Node_ActorBoundEvent_124_ActionCompleted__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZLifeActionStopReason                Result                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class ASBZCharacter*                    Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZLifeActionSlot*               ActionSlot                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TL_1_K2Node_ActorBoundEvent_124_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TL_1_K2Node_ActorBoundEvent_124_ActionCompleted__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TL_1_K2Node_ActorBoundEvent_124_ActionCompleted__DelegateSignature Parms{};
-
-	Parms.Result = Result;
-	Parms.Character = Character;
-	Parms.ActionSlot = ActionSlot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_BL_K2Node_ActorBoundEvent_144_ActionCompleted__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZLifeActionStopReason                Result                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class ASBZCharacter*                    Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZLifeActionSlot*               ActionSlot                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_BL_K2Node_ActorBoundEvent_144_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_BL_K2Node_ActorBoundEvent_144_ActionCompleted__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_BL_K2Node_ActorBoundEvent_144_ActionCompleted__DelegateSignature Parms{};
-
-	Parms.Result = Result;
-	Parms.Character = Character;
-	Parms.ActionSlot = ActionSlot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TR_K2Node_ActorBoundEvent_128_ActionCompleted__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZLifeActionStopReason                Result                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class ASBZCharacter*                    Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZLifeActionSlot*               ActionSlot                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TR_K2Node_ActorBoundEvent_128_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TR_K2Node_ActorBoundEvent_128_ActionCompleted__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TR_K2Node_ActorBoundEvent_128_ActionCompleted__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_BL_K2Node_ActorBoundEvent_129_ActionCompleted__DelegateSignature Parms{};
 
 	Parms.Result = Result;
 	Parms.Character = Character;
@@ -2804,19 +1340,19 @@ void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_BL_K2Node_ActorBoundEvent_129_ActionCompleted__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TR_K2Node_ActorBoundEvent_128_ActionCompleted__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // ESBZLifeActionStopReason                Result                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class ASBZCharacter*                    Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class USBZLifeActionSlot*               ActionSlot                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_BL_K2Node_ActorBoundEvent_129_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TR_K2Node_ActorBoundEvent_128_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_BL_K2Node_ActorBoundEvent_129_ActionCompleted__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TR_K2Node_ActorBoundEvent_128_ActionCompleted__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_BL_K2Node_ActorBoundEvent_129_ActionCompleted__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TR_K2Node_ActorBoundEvent_128_ActionCompleted__DelegateSignature Parms{};
 
 	Parms.Result = Result;
 	Parms.Character = Character;
@@ -2826,17 +1362,139 @@ void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2Node_ActorBoundEvent_79_SBZModuleActorStateChangedDelegate__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_BL_K2Node_ActorBoundEvent_144_ActionCompleted__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZLifeActionStopReason                Result                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZCharacter*                    Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZLifeActionSlot*               ActionSlot                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_BL_K2Node_ActorBoundEvent_144_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_BL_K2Node_ActorBoundEvent_144_ActionCompleted__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_BL_K2Node_ActorBoundEvent_144_ActionCompleted__DelegateSignature Parms{};
+
+	Parms.Result = Result;
+	Parms.Character = Character;
+	Parms.ActionSlot = ActionSlot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TL_1_K2Node_ActorBoundEvent_124_ActionCompleted__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZLifeActionStopReason                Result                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZCharacter*                    Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZLifeActionSlot*               ActionSlot                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TL_1_K2Node_ActorBoundEvent_124_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TL_1_K2Node_ActorBoundEvent_124_ActionCompleted__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TL_1_K2Node_ActorBoundEvent_124_ActionCompleted__DelegateSignature Parms{};
+
+	Parms.Result = Result;
+	Parms.Character = Character;
+	Parms.ActionSlot = ActionSlot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TR_K2Node_ActorBoundEvent_146_ActionCompleted__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZLifeActionStopReason                Result                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZCharacter*                    Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZLifeActionSlot*               ActionSlot                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TR_K2Node_ActorBoundEvent_146_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TR_K2Node_ActorBoundEvent_146_ActionCompleted__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TR_K2Node_ActorBoundEvent_146_ActionCompleted__DelegateSignature Parms{};
+
+	Parms.Result = Result;
+	Parms.Character = Character;
+	Parms.ActionSlot = ActionSlot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_Mkp_Int_Door_01_Double_double_hinge_2_K2Node_ActorBoundEvent_46_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_Mkp_Int_Door_01_Double_double_hinge_2_K2Node_ActorBoundEvent_46_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_Mkp_Int_Door_01_Double_double_hinge_2_K2Node_ActorBoundEvent_46_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_Mkp_Int_Door_01_Double_double_hinge_2_K2Node_ActorBoundEvent_46_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_23_SBZBreachingEquipmentDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_23_SBZBreachingEquipmentDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_23_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_44_SBZBreachingEquipmentDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_44_SBZBreachingEquipmentDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_44_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_55_SBZBreachingEquipmentDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_55_SBZBreachingEquipmentDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_55_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_RedKeycardReader_2_K2Node_ActorBoundEvent_52_SBZModuleActorStateChangedDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
 // Parameters:
 // ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2Node_ActorBoundEvent_79_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_RedKeycardReader_2_K2Node_ActorBoundEvent_52_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2Node_ActorBoundEvent_79_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_RedKeycardReader_2_K2Node_ActorBoundEvent_52_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2Node_ActorBoundEvent_79_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_RedKeycardReader_2_K2Node_ActorBoundEvent_52_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
 
 	Parms.NewState = NewState;
 
@@ -2844,17 +1502,233 @@ void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2Node_ActorBoundEvent_80_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_67_DJKeyboardUsed__DelegateSignature
+// (BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2Node_ActorBoundEvent_80_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_67_DJKeyboardUsed__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2Node_ActorBoundEvent_80_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_67_DJKeyboardUsed__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2Node_ActorBoundEvent_80_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_68_MusicReset__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_68_MusicReset__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_68_MusicReset__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers2_K2Node_ActorBoundEvent_103_SBZOnInteractionBinaryStateDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    BNewState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers2_K2Node_ActorBoundEvent_103_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers2_K2Node_ActorBoundEvent_103_SBZOnInteractionBinaryStateDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers2_K2Node_ActorBoundEvent_103_SBZOnInteractionBinaryStateDelegate__DelegateSignature Parms{};
+
+	Parms.BNewState = BNewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers3_K2Node_ActorBoundEvent_105_SBZOnInteractionBinaryStateDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    BNewState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers3_K2Node_ActorBoundEvent_105_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers3_K2Node_ActorBoundEvent_105_SBZOnInteractionBinaryStateDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers3_K2Node_ActorBoundEvent_105_SBZOnInteractionBinaryStateDelegate__DelegateSignature Parms{};
+
+	Parms.BNewState = BNewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers4_K2Node_ActorBoundEvent_118_SBZOnInteractionBinaryStateDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    BNewState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers4_K2Node_ActorBoundEvent_118_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers4_K2Node_ActorBoundEvent_118_SBZOnInteractionBinaryStateDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers4_K2Node_ActorBoundEvent_118_SBZOnInteractionBinaryStateDelegate__DelegateSignature Parms{};
+
+	Parms.BNewState = BNewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers_4_K2Node_ActorBoundEvent_36_SBZOnInteractionBinaryStateDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    BNewState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers_4_K2Node_ActorBoundEvent_36_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers_4_K2Node_ActorBoundEvent_36_SBZOnInteractionBinaryStateDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers_4_K2Node_ActorBoundEvent_36_SBZOnInteractionBinaryStateDelegate__DelegateSignature Parms{};
+
+	Parms.BNewState = BNewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_ElevatorButton_2_K2Node_ActorBoundEvent_17_ButtonUsed__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_ElevatorButton_2_K2Node_ActorBoundEvent_17_ButtonUsed__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_ElevatorButton_2_K2Node_ActorBoundEvent_17_ButtonUsed__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone2_K2Node_ActorBoundEvent_130_PhoneUsed__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone2_K2Node_ActorBoundEvent_130_PhoneUsed__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone2_K2Node_ActorBoundEvent_130_PhoneUsed__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone_2_K2Node_ActorBoundEvent_123_PhoneUsed__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone_2_K2Node_ActorBoundEvent_123_PhoneUsed__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone_2_K2Node_ActorBoundEvent_123_PhoneUsed__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter2_K2Node_ActorBoundEvent_7_TemplateInside__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter2_K2Node_ActorBoundEvent_7_TemplateInside__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter2_K2Node_ActorBoundEvent_7_TemplateInside__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter3_K2Node_ActorBoundEvent_8_TemplateInside__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter3_K2Node_ActorBoundEvent_8_TemplateInside__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter3_K2Node_ActorBoundEvent_8_TemplateInside__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter_2_K2Node_ActorBoundEvent_32_TemplateInside__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter_2_K2Node_ActorBoundEvent_32_TemplateInside__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter_2_K2Node_ActorBoundEvent_32_TemplateInside__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_SabotagePoint2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_SabotagePoint2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_SabotagePoint2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_SabotagePoint2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature Parms{};
+
+	Parms.bSabotaged = bSabotaged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_SabotagePoint_2_K2Node_ActorBoundEvent_136_SBZSabotagePointDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_SabotagePoint_2_K2Node_ActorBoundEvent_136_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_SabotagePoint_2_K2Node_ActorBoundEvent_136_SBZSabotagePointDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_SabotagePoint_2_K2Node_ActorBoundEvent_136_SBZSabotagePointDelegate__DelegateSignature Parms{};
+
+	Parms.bSabotaged = bSabotaged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_Safe_01_2_K2Node_ActorBoundEvent_59_SBZOnMinigameDoneDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_Safe_01_2_K2Node_ActorBoundEvent_59_SBZOnMinigameDoneDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_Safe_01_2_K2Node_ActorBoundEvent_59_SBZOnMinigameDoneDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_SmallArtDisplayCase_2_K2Node_ActorBoundEvent_49_SBZDisplayCaseStateChangedEvent__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZDisplayCaseState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_SmallArtDisplayCase_2_K2Node_ActorBoundEvent_49_SBZDisplayCaseStateChangedEvent__DelegateSignature(ESBZDisplayCaseState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_SmallArtDisplayCase_2_K2Node_ActorBoundEvent_49_SBZDisplayCaseStateChangedEvent__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_SmallArtDisplayCase_2_K2Node_ActorBoundEvent_49_SBZDisplayCaseStateChangedEvent__DelegateSignature Parms{};
 
 	Parms.NewState = NewState;
 
@@ -2862,927 +1736,4261 @@ void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_Keypad2_2_K2Node_ActorBoundEvent_78_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_Keypad2_2_K2Node_ActorBoundEvent_78_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_Keypad2_2_K2Node_ActorBoundEvent_78_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_Keypad2_2_K2Node_ActorBoundEvent_78_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature Parms{};
 
-	Parms.NewState = NewState;
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTR_K2Node_ActorBoundEvent_66_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTR_K2Node_ActorBoundEvent_66_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTR_K2Node_ActorBoundEvent_66_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTR_K2Node_ActorBoundEvent_66_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature Parms{};
 
-	Parms.NewState = NewState;
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTL_K2Node_ActorBoundEvent_64_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTL_K2Node_ActorBoundEvent_64_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTL_K2Node_ActorBoundEvent_64_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTL_K2Node_ActorBoundEvent_64_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.NewState = NewState;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerBL_K2Node_ActorBoundEvent_47_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerBL_K2Node_ActorBoundEvent_47_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerBL_K2Node_ActorBoundEvent_47_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerBL_K2Node_ActorBoundEvent_47_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.NewState = NewState;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTR_K2Node_ActorBoundEvent_112_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTR_K2Node_ActorBoundEvent_112_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTR_K2Node_ActorBoundEvent_112_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTR_K2Node_ActorBoundEvent_112_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.NewState = NewState;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTL_K2Node_ActorBoundEvent_111_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTL_K2Node_ActorBoundEvent_111_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTL_K2Node_ActorBoundEvent_111_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTL_K2Node_ActorBoundEvent_111_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.NewState = NewState;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomBL_K2Node_ActorBoundEvent_107_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomBL_K2Node_ActorBoundEvent_107_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomBL_K2Node_ActorBoundEvent_107_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomBL_K2Node_ActorBoundEvent_107_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.NewState = NewState;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue_2_K2Node_ActorBoundEvent_99_SBZBagPickedUp__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ZiplineBag_2_K2Node_ActorBoundEvent_149_SBZBagPickedUp__DelegateSignature
 // (BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue_2_K2Node_ActorBoundEvent_99_SBZBagPickedUp__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ZiplineBag_2_K2Node_ActorBoundEvent_149_SBZBagPickedUp__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue_2_K2Node_ActorBoundEvent_99_SBZBagPickedUp__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ZiplineBag_2_K2Node_ActorBoundEvent_149_SBZBagPickedUp__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue5_K2Node_ActorBoundEvent_141_SBZBagPickedUp__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_1_K2Node_ActorBoundEvent_37_SBZBagEnteredDelegate__DelegateSignature
 // (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue5_K2Node_ActorBoundEvent_141_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue5_K2Node_ActorBoundEvent_141_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue4_K2Node_ActorBoundEvent_142_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue4_K2Node_ActorBoundEvent_142_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue4_K2Node_ActorBoundEvent_142_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue3_K2Node_ActorBoundEvent_97_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue3_K2Node_ActorBoundEvent_97_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue3_K2Node_ActorBoundEvent_97_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue2_K2Node_ActorBoundEvent_98_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue2_K2Node_ActorBoundEvent_98_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue2_K2Node_ActorBoundEvent_98_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_60_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_60_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_60_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue8_K2Node_ActorBoundEvent_156_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue8_K2Node_ActorBoundEvent_156_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue8_K2Node_ActorBoundEvent_156_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue7_0_K2Node_ActorBoundEvent_1_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue7_0_K2Node_ActorBoundEvent_1_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue7_0_K2Node_ActorBoundEvent_1_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue4_8_K2Node_ActorBoundEvent_63_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue4_8_K2Node_ActorBoundEvent_63_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue4_8_K2Node_ActorBoundEvent_63_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue3_5_K2Node_ActorBoundEvent_61_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue3_5_K2Node_ActorBoundEvent_61_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue3_5_K2Node_ActorBoundEvent_61_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Owner_K2Node_ActorBoundEvent_38_OnMenuOnePressed__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Owner_K2Node_ActorBoundEvent_38_OnMenuOnePressed__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Owner_K2Node_ActorBoundEvent_38_OnMenuOnePressed__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Accountant_K2Node_ActorBoundEvent_137_OnButtonPress__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Accountant_K2Node_ActorBoundEvent_137_OnButtonPress__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Accountant_K2Node_ActorBoundEvent_137_OnButtonPress__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue_5_K2Node_ActorBoundEvent_69_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue_5_K2Node_ActorBoundEvent_69_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue_5_K2Node_ActorBoundEvent_69_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue6_K2Node_ActorBoundEvent_117_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue6_K2Node_ActorBoundEvent_117_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue6_K2Node_ActorBoundEvent_117_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue5_K2Node_ActorBoundEvent_116_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue5_K2Node_ActorBoundEvent_116_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue5_K2Node_ActorBoundEvent_116_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue4_K2Node_ActorBoundEvent_115_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue4_K2Node_ActorBoundEvent_115_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue4_K2Node_ActorBoundEvent_115_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue3_K2Node_ActorBoundEvent_114_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue3_K2Node_ActorBoundEvent_114_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue3_K2Node_ActorBoundEvent_114_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue2_K2Node_ActorBoundEvent_113_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue2_K2Node_ActorBoundEvent_113_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue2_K2Node_ActorBoundEvent_113_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_21_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_21_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_21_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_122_SBZHackableActorInterruptedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
 // Parameters:
-// ESBZHackableActorInterruptReason        Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_122_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_1_K2Node_ActorBoundEvent_37_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_122_SBZHackableActorInterruptedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_1_K2Node_ActorBoundEvent_37_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_122_SBZHackableActorInterruptedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_1_K2Node_ActorBoundEvent_37_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
-	Parms.Reason = Reason;
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_109_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Left_K2Node_ActorBoundEvent_62_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_109_SBZHackableActorDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Left_K2Node_ActorBoundEvent_62_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_109_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Left_K2Node_ActorBoundEvent_62_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Left_K2Node_ActorBoundEvent_62_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Right_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Right_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Right_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Right_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Vent_K2Node_ActorBoundEvent_71_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Vent_K2Node_ActorBoundEvent_71_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Vent_K2Node_ActorBoundEvent_71_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Vent_K2Node_ActorBoundEvent_71_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageSecure_K2Node_ActorBoundEvent_56_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageSecure_K2Node_ActorBoundEvent_56_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageSecure_K2Node_ActorBoundEvent_56_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageSecure_K2Node_ActorBoundEvent_56_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_K2Node_ActorBoundEvent_92_SBZBagCountChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   Overlapping                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   Secured                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_K2Node_ActorBoundEvent_92_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_K2Node_ActorBoundEvent_92_SBZBagCountChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_K2Node_ActorBoundEvent_92_SBZBagCountChangedDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Overlapping = Overlapping;
+	Parms.Secured = Secured;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Money_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Money_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Money_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Money_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_11_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_11_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_11_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_11_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_47_SBZBagCountChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   Overlapping                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   Secured                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_47_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_47_SBZBagCountChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_47_SBZBagCountChangedDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Overlapping = Overlapping;
+	Parms.Secured = Secured;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Left_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Left_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Left_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Left_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Right_K2Node_ActorBoundEvent_26_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Right_K2Node_ActorBoundEvent_26_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Right_K2Node_ActorBoundEvent_26_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Right_K2Node_ActorBoundEvent_26_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Van_BTCWallet_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Van_BTCWallet_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Van_BTCWallet_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Van_BTCWallet_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_vent_K2Node_ActorBoundEvent_140_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_vent_K2Node_ActorBoundEvent_140_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_vent_K2Node_ActorBoundEvent_140_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_vent_K2Node_ActorBoundEvent_140_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_zipline_K2Node_ActorBoundEvent_150_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_zipline_K2Node_ActorBoundEvent_150_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_zipline_K2Node_ActorBoundEvent_150_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_zipline_K2Node_ActorBoundEvent_150_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_64_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_64_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_64_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_64_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_66_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_66_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_66_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_66_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_10_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_10_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_10_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_10_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_6_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_6_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_6_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_6_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuardDJBooth_K2Node_ActorBoundEvent_40_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuardDJBooth_K2Node_ActorBoundEvent_40_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuardDJBooth_K2Node_ActorBoundEvent_40_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuardDJBooth_K2Node_ActorBoundEvent_40_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_AlarmSounded_K2Node_ActorBoundEvent_33_SBZTimerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_AlarmSounded_K2Node_ActorBoundEvent_33_SBZTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_AlarmSounded_K2Node_ActorBoundEvent_33_SBZTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_101_SBZHackableActorDelegate__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_16_SBZTimerDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_101_SBZHackableActorDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_16_SBZTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_101_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_16_SBZTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_75_SBZHackableActorInterruptedDelegate__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_27_SBZProgressionReachedDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
 // Parameters:
-// ESBZHackableActorInterruptReason        Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   ProgressionIndexReached                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_75_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_27_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_75_SBZHackableActorInterruptedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_27_SBZProgressionReachedDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_75_SBZHackableActorInterruptedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_27_SBZProgressionReachedDelegate__DelegateSignature Parms{};
 
-	Parms.Reason = Reason;
+	Parms.ProgressionIndexReached = ProgressionIndexReached;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_20_SBZHackableActorDelegate__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_53_SBZTimerDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_20_SBZHackableActorDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_53_SBZTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_20_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_53_SBZTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_110_SBZHackableActorDelegate__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_15_SBZTimerDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_110_SBZHackableActorDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_15_SBZTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_110_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_15_SBZTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_108_SBZHackableActorDelegate__DelegateSignature
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_19_SBZProgressionReachedDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// int32                                   ProgressionIndexReached                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_108_SBZHackableActorDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_19_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_108_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_19_SBZProgressionReachedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_19_SBZProgressionReachedDelegate__DelegateSignature Parms{};
+
+	Parms.ProgressionIndexReached = ProgressionIndexReached;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_AssembleCage_K2Node_ActorBoundEvent_45_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_AssembleCage_K2Node_ActorBoundEvent_45_SBZOnObjective__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_AssembleCage_K2Node_ActorBoundEvent_45_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_NC_2_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_BreakSkylight_K2Node_ActorBoundEvent_94_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_NC_2_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_BreakSkylight_K2Node_ActorBoundEvent_94_SBZOnObjective__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_NC_2_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_BreakSkylight_K2Node_ActorBoundEvent_94_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_3_K2Node_ActorBoundEvent_106_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_SecureCash_K2Node_ActorBoundEvent_93_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_3_K2Node_ActorBoundEvent_106_SBZHackableActorDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_SecureCash_K2Node_ActorBoundEvent_93_SBZOnObjective__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_3_K2Node_ActorBoundEvent_106_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_SecureCash_K2Node_ActorBoundEvent_93_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_2_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_StealCash_K2Node_ActorBoundEvent_41_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_2_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_StealCash_K2Node_ActorBoundEvent_41_SBZOnObjective__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_2_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_StealCash_K2Node_ActorBoundEvent_41_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_1_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_133_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_1_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_133_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_1_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_133_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_133_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_9_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_9_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_9_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_9_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
+
+	Parms.DeadPawn = DeadPawn;
+	Parms.Spawner = Spawner;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_132_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_132_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_132_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_132_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_48_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_48_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_48_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_48_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
+
+	Parms.DeadPawn = DeadPawn;
+	Parms.Spawner = Spawner;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant_K2Node_ActorBoundEvent_65_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant_K2Node_ActorBoundEvent_65_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant_K2Node_ActorBoundEvent_65_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant_K2Node_ActorBoundEvent_65_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
+
+	Parms.DeadPawn = DeadPawn;
+	Parms.Spawner = Spawner;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index0_K2Node_ActorBoundEvent_0_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index0_K2Node_ActorBoundEvent_0_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index0_K2Node_ActorBoundEvent_0_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index0_K2Node_ActorBoundEvent_0_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
+
+	Parms.DeadPawn = DeadPawn;
+	Parms.Spawner = Spawner;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index1_K2Node_ActorBoundEvent_147_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index1_K2Node_ActorBoundEvent_147_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index1_K2Node_ActorBoundEvent_147_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index1_K2Node_ActorBoundEvent_147_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index2_K2Node_ActorBoundEvent_148_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index2_K2Node_ActorBoundEvent_148_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index2_K2Node_ActorBoundEvent_148_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index2_K2Node_ActorBoundEvent_148_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_K2Node_ActorBoundEvent_25_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_K2Node_ActorBoundEvent_25_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_K2Node_ActorBoundEvent_25_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_K2Node_ActorBoundEvent_25_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnEmployee_DJ8_K2Node_ActorBoundEvent_125_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnEmployee_DJ8_K2Node_ActorBoundEvent_125_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnEmployee_DJ8_K2Node_ActorBoundEvent_125_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnEmployee_DJ8_K2Node_ActorBoundEvent_125_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_1_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_1_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_1_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_1_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_AccountantBodyguard_K2Node_ActorBoundEvent_74_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_AccountantBodyguard_K2Node_ActorBoundEvent_74_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_AccountantBodyguard_K2Node_ActorBoundEvent_74_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_AccountantBodyguard_K2Node_ActorBoundEvent_74_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard10_K2Node_ActorBoundEvent_28_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard10_K2Node_ActorBoundEvent_28_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard10_K2Node_ActorBoundEvent_28_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard10_K2Node_ActorBoundEvent_28_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard12_K2Node_ActorBoundEvent_30_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard12_K2Node_ActorBoundEvent_30_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard12_K2Node_ActorBoundEvent_30_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard12_K2Node_ActorBoundEvent_30_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard13_K2Node_ActorBoundEvent_29_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard13_K2Node_ActorBoundEvent_29_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard13_K2Node_ActorBoundEvent_29_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard13_K2Node_ActorBoundEvent_29_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_131_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_131_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_131_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_131_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
+
+	Parms.DeadPawn = DeadPawn;
+	Parms.Spawner = Spawner;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard5_K2Node_ActorBoundEvent_143_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard5_K2Node_ActorBoundEvent_143_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard5_K2Node_ActorBoundEvent_143_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard5_K2Node_ActorBoundEvent_143_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Left_K2Node_ActorBoundEvent_120_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Left_K2Node_ActorBoundEvent_120_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Left_K2Node_ActorBoundEvent_120_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Left_K2Node_ActorBoundEvent_120_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Right_K2Node_ActorBoundEvent_121_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Right_K2Node_ActorBoundEvent_121_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Right_K2Node_ActorBoundEvent_121_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Right_K2Node_ActorBoundEvent_121_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_VIP2_K2Node_ActorBoundEvent_152_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_VIP2_K2Node_ActorBoundEvent_152_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_VIP2_K2Node_ActorBoundEvent_152_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_VIP2_K2Node_ActorBoundEvent_152_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Insider1_K2Node_ActorBoundEvent_82_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Insider1_K2Node_ActorBoundEvent_82_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Insider1_K2Node_ActorBoundEvent_82_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Insider1_K2Node_ActorBoundEvent_82_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_126_SBZEscapeTimerDelegate__DelegateSignature
+// (BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_126_SBZEscapeTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_126_SBZEscapeTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume_1_K2Node_ActorBoundEvent_145_SBZEscapeTimerDelegate__DelegateSignature
+// (BlueprintEvent)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume_1_K2Node_ActorBoundEvent_145_SBZEscapeTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume_1_K2Node_ActorBoundEvent_145_SBZEscapeTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_151_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_MainENtrance_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_151_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_MainENtrance_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_151_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_MainENtrance_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_151_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_MainENtrance_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.NewState = NewState;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxL115_K2Node_ActorBoundEvent_90_SBZOnCompleteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ11_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxL115_K2Node_ActorBoundEvent_90_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ11_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxL115_K2Node_ActorBoundEvent_90_SBZOnCompleteDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ11_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxL115_K2Node_ActorBoundEvent_90_SBZOnCompleteDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ11_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.bWasSuccess = bWasSuccess;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxJ700_K2Node_ActorBoundEvent_91_SBZOnCompleteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ12_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxJ700_K2Node_ActorBoundEvent_91_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ12_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxJ700_K2Node_ActorBoundEvent_91_SBZOnCompleteDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ12_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxJ700_K2Node_ActorBoundEvent_91_SBZOnCompleteDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ12_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.bWasSuccess = bWasSuccess;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxH200_K2Node_ActorBoundEvent_89_SBZOnCompleteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ13_K2Node_ActorBoundEvent_4_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxH200_K2Node_ActorBoundEvent_89_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ13_K2Node_ActorBoundEvent_4_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxH200_K2Node_ActorBoundEvent_89_SBZOnCompleteDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ13_K2Node_ActorBoundEvent_4_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxH200_K2Node_ActorBoundEvent_89_SBZOnCompleteDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ13_K2Node_ActorBoundEvent_4_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.bWasSuccess = bWasSuccess;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxG310_K2Node_ActorBoundEvent_88_SBZOnCompleteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ3_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxG310_K2Node_ActorBoundEvent_88_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ3_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxG310_K2Node_ActorBoundEvent_88_SBZOnCompleteDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ3_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxG310_K2Node_ActorBoundEvent_88_SBZOnCompleteDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ3_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.bWasSuccess = bWasSuccess;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxF430_K2Node_ActorBoundEvent_87_SBZOnCompleteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OwnerOffice_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxF430_K2Node_ActorBoundEvent_87_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OwnerOffice_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxF430_K2Node_ActorBoundEvent_87_SBZOnCompleteDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OwnerOffice_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxF430_K2Node_ActorBoundEvent_87_SBZOnCompleteDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OwnerOffice_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.bWasSuccess = bWasSuccess;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxE670_K2Node_ActorBoundEvent_86_SBZOnCompleteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundDJBooth_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxE670_K2Node_ActorBoundEvent_86_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundDJBooth_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxE670_K2Node_ActorBoundEvent_86_SBZOnCompleteDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundDJBooth_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxE670_K2Node_ActorBoundEvent_86_SBZOnCompleteDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundDJBooth_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.bWasSuccess = bWasSuccess;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxD175_K2Node_ActorBoundEvent_85_SBZOnCompleteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxD175_K2Node_ActorBoundEvent_85_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxD175_K2Node_ActorBoundEvent_85_SBZOnCompleteDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxD175_K2Node_ActorBoundEvent_85_SBZOnCompleteDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.bWasSuccess = bWasSuccess;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxC250_K2Node_ActorBoundEvent_84_SBZOnCompleteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant2_K2Node_ActorBoundEvent_135_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxC250_K2Node_ActorBoundEvent_84_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant2_K2Node_ActorBoundEvent_135_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxC250_K2Node_ActorBoundEvent_84_SBZOnCompleteDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant2_K2Node_ActorBoundEvent_135_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxC250_K2Node_ActorBoundEvent_84_SBZOnCompleteDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant2_K2Node_ActorBoundEvent_135_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.bWasSuccess = bWasSuccess;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxB300_K2Node_ActorBoundEvent_83_SBZOnCompleteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant3_K2Node_ActorBoundEvent_134_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxB300_K2Node_ActorBoundEvent_83_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant3_K2Node_ActorBoundEvent_134_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxB300_K2Node_ActorBoundEvent_83_SBZOnCompleteDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant3_K2Node_ActorBoundEvent_134_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxB300_K2Node_ActorBoundEvent_83_SBZOnCompleteDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant3_K2Node_ActorBoundEvent_134_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.bWasSuccess = bWasSuccess;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxA400_K2Node_ActorBoundEvent_77_SBZOnCompleteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant_K2Node_ActorBoundEvent_119_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bWasSuccess                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxA400_K2Node_ActorBoundEvent_77_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant_K2Node_ActorBoundEvent_119_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxA400_K2Node_ActorBoundEvent_77_SBZOnCompleteDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant_K2Node_ActorBoundEvent_119_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxA400_K2Node_ActorBoundEvent_77_SBZOnCompleteDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant_K2Node_ActorBoundEvent_119_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.bWasSuccess = bWasSuccess;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_50_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_01_K2Node_ActorBoundEvent_153_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_50_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_01_K2Node_ActorBoundEvent_153_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_50_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_01_K2Node_ActorBoundEvent_153_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_50_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_01_K2Node_ActorBoundEvent_153_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.NewState = NewState;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader4_4_K2Node_ActorBoundEvent_42_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_02_K2Node_ActorBoundEvent_154_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader4_4_K2Node_ActorBoundEvent_42_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_02_K2Node_ActorBoundEvent_154_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader4_4_K2Node_ActorBoundEvent_42_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_02_K2Node_ActorBoundEvent_154_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader4_4_K2Node_ActorBoundEvent_42_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_02_K2Node_ActorBoundEvent_154_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.NewState = NewState;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader3_2_K2Node_ActorBoundEvent_70_SBZModuleActorStateChangedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_03_K2Node_ActorBoundEvent_155_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader3_2_K2Node_ActorBoundEvent_70_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState)
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_03_K2Node_ActorBoundEvent_155_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader3_2_K2Node_ActorBoundEvent_70_SBZModuleActorStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_03_K2Node_ActorBoundEvent_155_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader3_2_K2Node_ActorBoundEvent_70_SBZModuleActorStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_03_K2Node_ActorBoundEvent_155_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.NewState = NewState;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BlackScreenStarted
-// (Event, Public, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_VIPentrance_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::BlackScreenStarted()
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_VIPentrance_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_VIPentrance_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_VIPentrance_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.AllLootSecured
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolumeInsider_1_K2Node_ActorBoundEvent_81_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolumeInsider_1_K2Node_ActorBoundEvent_81_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolumeInsider_1_K2Node_ActorBoundEvent_81_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolumeInsider_1_K2Node_ActorBoundEvent_81_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__G_NightClub_Scripting_SBZTrafficSpline_4_K2Node_ActorBoundEvent_51_SBZSplineOnEndReached__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__G_NightClub_Scripting_SBZTrafficSpline_4_K2Node_ActorBoundEvent_51_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_NightClub_Scripting_SBZTrafficSpline_4_K2Node_ActorBoundEvent_51_SBZSplineOnEndReached__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__G_NightClub_Scripting_SBZTrafficSpline_4_K2Node_ActorBoundEvent_51_SBZSplineOnEndReached__DelegateSignature Parms{};
+
+	Parms.Spline = Spline;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BndEvt__SBZTrafficSpline_FirstResponders2_K2Node_ActorBoundEvent_43_SBZSplineOnEnter__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::BndEvt__SBZTrafficSpline_FirstResponders2_K2Node_ActorBoundEvent_43_SBZSplineOnEnter__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__SBZTrafficSpline_FirstResponders2_K2Node_ActorBoundEvent_43_SBZSplineOnEnter__DelegateSignature", FnName));
+
+	Params::G_NightClub_Scripting_C_BndEvt__SBZTrafficSpline_FirstResponders2_K2Node_ActorBoundEvent_43_SBZSplineOnEnter__DelegateSignature Parms{};
+
+	Parms.Spline = Spline;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BribeGuard_EvaluateOnProximity
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::AllLootSecured()
+void AG_NightClub_Scripting_C::BribeGuard_EvaluateOnProximity()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllLootSecured", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BribeGuard_EvaluateOnProximity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateVentSecureZone
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BribeGuard_OpenDoor
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::ActivateVentSecureZone()
+void AG_NightClub_Scripting_C::BribeGuard_OpenDoor()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateVentSecureZone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BribeGuard_OpenDoor", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateSubwaySecureZones
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BribeGuard_Refused
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BribeGuard_Refused()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BribeGuard_Refused", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BTCWalletPickedUp
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BTCWalletPickedUp()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BTCWalletPickedUp", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BTCWalletPickedUp_StartLoudSecure
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BTCWalletPickedUp_StartLoudSecure()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BTCWalletPickedUp_StartLoudSecure", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BTCWalletPickedUp_StartStealthSecure
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BTCWalletPickedUp_StartStealthSecure()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BTCWalletPickedUp_StartStealthSecure", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BuildingEntered_CompatibleWIthInsider
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BuildingEntered_CompatibleWIthInsider()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BuildingEntered_CompatibleWIthInsider", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BuildingEntered_GeneralHandling
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BuildingEntered_GeneralHandling()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BuildingEntered_GeneralHandling", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BuildingEntered_UpdateLevelInteracts
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BuildingEntered_UpdateLevelInteracts()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BuildingEntered_UpdateLevelInteracts", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.BuildingEntered_UpdateObjectives
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::BuildingEntered_UpdateObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BuildingEntered_UpdateObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CableBoxInput_CablesCut
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CableBoxInput_CablesCut()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CableBoxInput_CablesCut", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CableBoxInput_Dispatch_Alarm_Arm
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CableBoxInput_Dispatch_Alarm_Arm()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CableBoxInput_Dispatch_Alarm_Arm", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CableBoxInput_Dispatch_Alarm_Execute
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CableBoxInput_Dispatch_Alarm_Execute()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CableBoxInput_Dispatch_Alarm_Execute", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CableBoxInput_Dispatch_Evaluate
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CableBoxInput_Dispatch_Evaluate()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CableBoxInput_Dispatch_Evaluate", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CableBoxInput_Dispatch_Search
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CableBoxInput_Dispatch_Search()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CableBoxInput_Dispatch_Search", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CableBoxInput_Evaluation
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    WasSuccess                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ABP_ConnectedCableBox_C*          ReportingCableBox                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::CableBoxInput_Evaluation(bool WasSuccess, class ABP_ConnectedCableBox_C* ReportingCableBox)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CableBoxInput_Evaluation", FnName));
+
+	Params::G_NightClub_Scripting_C_CableBoxInput_Evaluation Parms{};
+
+	Parms.WasSuccess = WasSuccess;
+	Parms.ReportingCableBox = ReportingCableBox;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CableBoxInput_ReenableCorrectBox
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CableBoxInput_ReenableCorrectBox()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CableBoxInput_ReenableCorrectBox", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CableBoxInput_RemoveAccountantRemoveMarkers
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CableBoxInput_RemoveAccountantRemoveMarkers()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CableBoxInput_RemoveAccountantRemoveMarkers", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CablesCut
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CablesCut()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CablesCut", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CageAssemblyCompleted
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CageAssemblyCompleted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CageAssemblyCompleted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CageAssemblyCompleted_StartObjectiveSecureCryptoWallet
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CageAssemblyCompleted_StartObjectiveSecureCryptoWallet()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CageAssemblyCompleted_StartObjectiveSecureCryptoWallet", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CageAssemblyCompleted_StartObjectiveStealCash
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CageAssemblyCompleted_StartObjectiveStealCash()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CageAssemblyCompleted_StartObjectiveStealCash", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CageAssemblyCompleted_StartObjectiveStealCash_AdditionalSetup
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CageAssemblyCompleted_StartObjectiveStealCash_AdditionalSetup()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CageAssemblyCompleted_StartObjectiveStealCash_AdditionalSetup", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CardPickedUp
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CardPickedUp()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CardPickedUp", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CheckAmountBagsSecured
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::ActivateSubwaySecureZones()
+void AG_NightClub_Scripting_C::CheckAmountBagsSecured()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateSubwaySecureZones", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckAmountBagsSecured", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateSubwayEscapeZone
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Scripting_C::ActivateSubwayEscapeZone()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateSubwayEscapeZone", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivatePedestrians
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CheckBagsSecured_CageOnly
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::ActivatePedestrians()
+void AG_NightClub_Scripting_C::CheckBagsSecured_CageOnly()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePedestrians", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckBagsSecured_CageOnly", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateHelicopterEscape
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ChopperDelay_Setup
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::ActivateHelicopterEscape()
+void AG_NightClub_Scripting_C::ChopperDelay_Setup()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateHelicopterEscape", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChopperDelay_Setup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateFirstObjective
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ChopperEvent_PlayHeisterVO
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::ActivateFirstObjective()
+void AG_NightClub_Scripting_C::ChopperEvent_PlayHeisterVO()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateFirstObjective", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChopperEvent_PlayHeisterVO", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateAlleySecureZone
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CompleteObjective_SecureTheCryptoWallet
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CompleteObjective_SecureTheCryptoWallet()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CompleteObjective_SecureTheCryptoWallet", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CompleteVIPEntranceStartOwnerOffice
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CompleteVIPEntranceStartOwnerOffice()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CompleteVIPEntranceStartOwnerOffice", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CompleteVIPEntranceStartOwnerOffice_HintAtOwnerOffice
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CompleteVIPEntranceStartOwnerOffice_HintAtOwnerOffice()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CompleteVIPEntranceStartOwnerOffice_HintAtOwnerOffice", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CompleteVIPEntranceStartOwnerOffice_UpdateObjectives
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CompleteVIPEntranceStartOwnerOffice_UpdateObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CompleteVIPEntranceStartOwnerOffice_UpdateObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CryptoWalletWiped_PrepareEscape
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CryptoWalletWiped_PrepareEscape()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CryptoWalletWiped_PrepareEscape", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.CryptoWalletWiped_UpdateObjectives
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::CryptoWalletWiped_UpdateObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CryptoWalletWiped_UpdateObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DeactivateStealthStuff
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::ActivateAlleySecureZone()
+void AG_NightClub_Scripting_C::DeactivateStealthStuff()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateAlleySecureZone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateStealthStuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActivateAlleyEscapeZone
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DeactivateSubwayEscapeZone
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::ActivateAlleyEscapeZone()
+void AG_NightClub_Scripting_C::DeactivateSubwayEscapeZone()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateAlleyEscapeZone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateSubwayEscapeZone", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ActionPhaseStarted
-// (Event, Public, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DeactivateSubwaySecureZones
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void AG_NightClub_Scripting_C::ActionPhaseStarted()
+void AG_NightClub_Scripting_C::DeactivateSubwaySecureZones()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateSubwaySecureZones", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Accountant found
-// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DeactivateVentSecureZone
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::DeactivateVentSecureZone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateVentSecureZone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DisableClubownerObjectiveAndMarker
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::DisableClubownerObjectiveAndMarker()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableClubownerObjectiveAndMarker", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DisableDistractGuardVIP
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::DisableDistractGuardVIP()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableDistractGuardVIP", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DisableObjectiveMeetInsider
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::DisableObjectiveMeetInsider()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableObjectiveMeetInsider", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DisableZiplineArea
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::DisableZiplineArea()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableZiplineArea", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DistractVIPEntranceGuard
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::DistractVIPEntranceGuard()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DistractVIPEntranceGuard", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.DriveAwayStealthGetaway
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::DriveAwayStealthGetaway()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DriveAwayStealthGetaway", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Enable Heli Cage
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::Enable_Heli_Cage()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Enable Heli Cage", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EnableAssaultVentVolumes
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::EnableAssaultVentVolumes()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableAssaultVentVolumes", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EnableObjectiveTamperWithSpeakers
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::EnableObjectiveTamperWithSpeakers()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableObjectiveTamperWithSpeakers", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EnablePaintingAndInvitationOnCondition
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::EnablePaintingAndInvitationOnCondition()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnablePaintingAndInvitationOnCondition", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EndMission_FinalCountDown
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::EndMission_FinalCountDown()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndMission_FinalCountDown", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EndMission_Loud
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::EndMission_Loud()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndMission_Loud", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EndMission_Stealth
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::EndMission_Stealth()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndMission_Stealth", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EntranceGuard1_AddLoot
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::EntranceGuard1_AddLoot()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EntranceGuard1_AddLoot", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EntranceGuard1_SetCharacter
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::EntranceGuard1_SetCharacter(class UObject* SpawnedPawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EntranceGuard1_SetCharacter", FnName));
+
+	Params::G_NightClub_Scripting_C_EntranceGuard1_SetCharacter Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EntranceGuard2_SetCharacter
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::EntranceGuard2_SetCharacter(class UObject* SpawnedPawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EntranceGuard2_SetCharacter", FnName));
+
+	Params::G_NightClub_Scripting_C_EntranceGuard2_SetCharacter Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.EventClubOwnerFound
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class ASBZCharacter*                    FoundBy                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_NightClub_Scripting_C::Accountant_found(class ASBZCharacter* FoundBy)
+void AG_NightClub_Scripting_C::EventClubOwnerFound(class ASBZCharacter* FoundBy)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Accountant found", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventClubOwnerFound", FnName));
 
-	Params::G_NightClub_Scripting_C_Accountant_found Parms{};
+	Params::G_NightClub_Scripting_C_EventClubOwnerFound Parms{};
 
 	Parms.FoundBy = FoundBy;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ExecuteUbergraph_G_NightClub_Scripting
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ExecuteUbergraph_G_NightClub_Scripting(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "G_NightClub_Scripting_C", "ExecuteUbergraph_G_NightClub_Scripting", FuncInfo);
+
+	Params::G_NightClub_Scripting_C_ExecuteUbergraph_G_NightClub_Scripting Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.FailObjective_AccountantFindLure
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::FailObjective_AccountantFindLure()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FailObjective_AccountantFindLure", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.FirstVaultBagPicked
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::FirstVaultBagPicked()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FirstVaultBagPicked", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ForgeVIPInvitation_CompleteObjective_StartNewObjectiveShowToBouncer
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ForgeVIPInvitation_CompleteObjective_StartNewObjectiveShowToBouncer()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ForgeVIPInvitation_CompleteObjective_StartNewObjectiveShowToBouncer", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ForgeVIPInvitation_SetVIPGuardAnimation
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ForgeVIPInvitation_SetVIPGuardAnimation()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ForgeVIPInvitation_SetVIPGuardAnimation", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ForgeVIPInvitation_StartPrint
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ForgeVIPInvitation_StartPrint()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ForgeVIPInvitation_StartPrint", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.Give_VIP_access_challenge
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::Give_VIP_access_challenge()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Give_VIP_access_challenge", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HackRifkinsPhone_ObjectiveHandling
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HackRifkinsPhone_ObjectiveHandling()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HackRifkinsPhone_ObjectiveHandling", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HackRifkinsPhone_ResolveOwnersOffice
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HackRifkinsPhone_ResolveOwnersOffice()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HackRifkinsPhone_ResolveOwnersOffice", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HackRifkinsPhone_SpawnRifkin
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HackRifkinsPhone_SpawnRifkin()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HackRifkinsPhone_SpawnRifkin", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HackRifkinsPhone_Start
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HackRifkinsPhone_Start()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HackRifkinsPhone_Start", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HackRifkinsPhone_Success
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HackRifkinsPhone_Success()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HackRifkinsPhone_Success", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HackRifkinsPhone_Success_CompleteObjectiveHackOwnerPhone
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HackRifkinsPhone_Success_CompleteObjectiveHackOwnerPhone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HackRifkinsPhone_Success_CompleteObjectiveHackOwnerPhone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HackRifkinsPhone_Success_StartObjectiveUnlockDisplayCase
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HackRifkinsPhone_Success_StartObjectiveUnlockDisplayCase()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HackRifkinsPhone_Success_StartObjectiveUnlockDisplayCase", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HackRifkinsPhone_ToggleObjectiveDigitalPickpocketing
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HackRifkinsPhone_ToggleObjectiveDigitalPickpocketing()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HackRifkinsPhone_ToggleObjectiveDigitalPickpocketing", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HackRifkinsPhone_ToggleObjectiveHackOwnerPhone
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HackRifkinsPhone_ToggleObjectiveHackOwnerPhone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HackRifkinsPhone_ToggleObjectiveHackOwnerPhone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HandleNPCsDuringDJDistraction
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HandleNPCsDuringDJDistraction()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleNPCsDuringDJDistraction", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HeistStateChanged
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// EPD3HeistState                          OldHeistState                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPD3HeistState                          CurrentHeistState                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeistStateChanged", FnName));
+
+	Params::G_NightClub_Scripting_C_HeistStateChanged Parms{};
+
+	Parms.OldHeistState = OldHeistState;
+	Parms.CurrentHeistState = CurrentHeistState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HelicageUpdate_BagProgress
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HelicageUpdate_BagProgress()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HelicageUpdate_BagProgress", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.HelicageUpdate_BagProgress_UpdateHelicageInteracts
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::HelicageUpdate_BagProgress_UpdateHelicageInteracts()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HelicageUpdate_BagProgress_UpdateHelicageInteracts", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.InsideVIP_Authority_Stealth_UpdateObjectives
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::InsideVIP_Authority_Stealth_UpdateObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InsideVIP_Authority_Stealth_UpdateObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.InsideVIP_Authority_UpdateProgressAndObjectives
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::InsideVIP_Authority_UpdateProgressAndObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InsideVIP_Authority_UpdateProgressAndObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.InsideVIP_EnableForAssault
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::InsideVIP_EnableForAssault()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InsideVIP_EnableForAssault", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.InsideVIP_OpenDoors
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::InsideVIP_OpenDoors()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InsideVIP_OpenDoors", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.InsideVIP_SendEventShowServerRoomWP
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::InsideVIP_SendEventShowServerRoomWP()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InsideVIP_SendEventShowServerRoomWP", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.InsideVIP_SendLeadGuardDown
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::InsideVIP_SendLeadGuardDown()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InsideVIP_SendLeadGuardDown", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.InsideVIP_StealthUpdates
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::InsideVIP_StealthUpdates()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InsideVIP_StealthUpdates", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.InsideVIP_UpdateInteractables
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::InsideVIP_UpdateInteractables()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InsideVIP_UpdateInteractables", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LAZER CALL
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EAkCallbackType                         CallbackType                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UAkCallbackInfo*                  CallbackInfo                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::LAZER_CALL(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LAZER CALL", FnName));
+
+	Params::G_NightClub_Scripting_C_LAZER_CALL Parms{};
+
+	Parms.CallbackType = CallbackType;
+	Parms.CallbackInfo = CallbackInfo;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LazerCall_ForwardA
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EAkCallbackType                         CallbackType                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UAkCallbackInfo*                  CallbackInfo                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::LazerCall_ForwardA(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LazerCall_ForwardA", FnName));
+
+	Params::G_NightClub_Scripting_C_LazerCall_ForwardA Parms{};
+
+	Parms.CallbackType = CallbackType;
+	Parms.CallbackInfo = CallbackInfo;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LazerCall_ForwardB
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EAkCallbackType                         CallbackType                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UAkCallbackInfo*                  CallbackInfo                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::LazerCall_ForwardB(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LazerCall_ForwardB", FnName));
+
+	Params::G_NightClub_Scripting_C_LazerCall_ForwardB Parms{};
+
+	Parms.CallbackType = CallbackType;
+	Parms.CallbackInfo = CallbackInfo;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LootProgress_EvaluateValue_Loud
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FSBZBagHandle&             SBZBagHandle                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+
+void AG_NightClub_Scripting_C::LootProgress_EvaluateValue_Loud(const struct FSBZBagHandle& SBZBagHandle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LootProgress_EvaluateValue_Loud", FnName));
+
+	Params::G_NightClub_Scripting_C_LootProgress_EvaluateValue_Loud Parms{};
+
+	Parms.SBZBagHandle = std::move(SBZBagHandle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LootProgress_EvaluateValue_Stealth
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FSBZBagHandle&             SBZBagHandle                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+
+void AG_NightClub_Scripting_C::LootProgress_EvaluateValue_Stealth(const struct FSBZBagHandle& SBZBagHandle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LootProgress_EvaluateValue_Stealth", FnName));
+
+	Params::G_NightClub_Scripting_C_LootProgress_EvaluateValue_Stealth Parms{};
+
+	Parms.SBZBagHandle = std::move(SBZBagHandle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LootProgress_UpdateLoud
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Progress                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::LootProgress_UpdateLoud(int32 Progress)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LootProgress_UpdateLoud", FnName));
+
+	Params::G_NightClub_Scripting_C_LootProgress_UpdateLoud Parms{};
+
+	Parms.Progress = Progress;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LootProgress_UpdateStealth
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Progress                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::LootProgress_UpdateStealth(int32 Progress)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LootProgress_UpdateStealth", FnName));
+
+	Params::G_NightClub_Scripting_C_LootProgress_UpdateStealth Parms{};
+
+	Parms.Progress = Progress;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LureAccountant_DetermineVariant
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::LureAccountant_DetermineVariant()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LureAccountant_DetermineVariant", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LureAccountant_MoveAccountant
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Variant                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::LureAccountant_MoveAccountant(int32 Variant)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LureAccountant_MoveAccountant", FnName));
+
+	Params::G_NightClub_Scripting_C_LureAccountant_MoveAccountant Parms{};
+
+	Parms.Variant = Variant;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LureAccountant_Start
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::LureAccountant_Start()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LureAccountant_Start", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.LureGuards
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::LureGuards()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LureGuards", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.MeetInsider_Sequence1
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::MeetInsider_Sequence1()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MeetInsider_Sequence1", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.MeetInsider_Sequence2
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::MeetInsider_Sequence2()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MeetInsider_Sequence2", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.MeetInsider_Sequence3
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::MeetInsider_Sequence3()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MeetInsider_Sequence3", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.MeetInsider_SpawnKeyCard
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::MeetInsider_SpawnKeyCard()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MeetInsider_SpawnKeyCard", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.MeetInsider_UpdateObjectives
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::MeetInsider_UpdateObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MeetInsider_UpdateObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.MusicalDistraction_MusicAndVFX
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::MusicalDistraction_MusicAndVFX()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MusicalDistraction_MusicAndVFX", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.NetworkBoxHacked_PlayDialogue
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::NetworkBoxHacked_PlayDialogue()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NetworkBoxHacked_PlayDialogue", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.NetworkBoxHacked_PlayHeisterVO
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::NetworkBoxHacked_PlayHeisterVO()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NetworkBoxHacked_PlayHeisterVO", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.NetworkBoxHacked_UpdateInteractions
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::NetworkBoxHacked_UpdateInteractions()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NetworkBoxHacked_UpdateInteractions", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.NetworkBoxHacked_UpdateObjectives
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::NetworkBoxHacked_UpdateObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NetworkBoxHacked_UpdateObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.NotifyPlayerToScanTemplateVIP
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::NotifyPlayerToScanTemplateVIP()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NotifyPlayerToScanTemplateVIP", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnCanceled_event
+// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::OnCanceled_event()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCanceled_event", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnComplete_Event
+// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::OnComplete_Event()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComplete_Event", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnEscapeVanCompleted
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::OnEscapeVanCompleted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEscapeVanCompleted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnEscapeVanCompleted_UpdateEscapeVan
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::OnEscapeVanCompleted_UpdateEscapeVan()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEscapeVanCompleted_UpdateEscapeVan", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnEscapeVanCompleted_UpdateObjectives
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::OnEscapeVanCompleted_UpdateObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEscapeVanCompleted_UpdateObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnLevelModifiersApplied
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// ESBZDifficulty                          InDifficulty                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const TArray<ESBZSecurityCompany>&      InCompanies                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void AG_NightClub_Scripting_C::OnLevelModifiersApplied(ESBZDifficulty InDifficulty, const TArray<ESBZSecurityCompany>& InCompanies)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLevelModifiersApplied", FnName));
+
+	Params::G_NightClub_Scripting_C_OnLevelModifiersApplied Parms{};
+
+	Parms.InDifficulty = InDifficulty;
+	Parms.InCompanies = std::move(InCompanies);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnOverkillWeaponRequested
+// (Event, Public, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::OnOverkillWeaponRequested()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOverkillWeaponRequested", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnPlayerPickedUpBag
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// const struct FSBZBagHandle&             BagHandle                                              (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_NightClub_Scripting_C::OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerPickedUpBag", FnName));
+
+	Params::G_NightClub_Scripting_C_OnPlayerPickedUpBag Parms{};
+
+	Parms.BagHandle = std::move(BagHandle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnPlayersCarryBagChanged
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FSBZPlayersCarryBagChangedEvent&Data                                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+
+void AG_NightClub_Scripting_C::OnPlayersCarryBagChanged(const struct FSBZPlayersCarryBagChangedEvent& Data)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayersCarryBagChanged", FnName));
+
+	Params::G_NightClub_Scripting_C_OnPlayersCarryBagChanged Parms{};
+
+	Parms.Data = std::move(Data);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnPreplanningAssetsTagsApplied
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FGameplayTagContainer&     PreplanningTagContainer                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void AG_NightClub_Scripting_C::OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreplanningAssetsTagsApplied", FnName));
+
+	Params::G_NightClub_Scripting_C_OnPreplanningAssetsTagsApplied Parms{};
+
+	Parms.PreplanningTagContainer = std::move(PreplanningTagContainer);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnRandomPlacementStarted
+// (Event, Public, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::OnRandomPlacementStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomPlacementStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OnServerCompleteInteraction
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::OnServerCompleteInteraction(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnServerCompleteInteraction", FnName));
+
+	Params::G_NightClub_Scripting_C_OnServerCompleteInteraction Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OverrideVaultDoors_Evaluate
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::OverrideVaultDoors_Evaluate(ESBZModuleActorState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverrideVaultDoors_Evaluate", FnName));
+
+	Params::G_NightClub_Scripting_C_OverrideVaultDoors_Evaluate Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OverrideVaultDoors_Execute
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::OverrideVaultDoors_Execute()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverrideVaultDoors_Execute", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OverrideVaultDoors_UpdateObjectives_Loud
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::OverrideVaultDoors_UpdateObjectives_Loud()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverrideVaultDoors_UpdateObjectives_Loud", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OverrideVaultDoors_UpdateObjectives_Stealth
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::OverrideVaultDoors_UpdateObjectives_Stealth()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverrideVaultDoors_UpdateObjectives_Stealth", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.OwnerLeftCurrentSlot
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   NextSlot                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::OwnerLeftCurrentSlot(int32 NextSlot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OwnerLeftCurrentSlot", FnName));
+
+	Params::G_NightClub_Scripting_C_OwnerLeftCurrentSlot Parms{};
+
+	Parms.NextSlot = NextSlot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayerEnteredTrigger
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UPrimitiveComponent*              OverlappedComponent                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           OtherActor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class UPrimitiveComponent*              OtherComp                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// int32                                   OtherBodyIndex                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bFromSweep                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FHitResult&                SweepResult                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
+
+void AG_NightClub_Scripting_C::PlayerEnteredTrigger(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerEnteredTrigger", FnName));
+
+	Params::G_NightClub_Scripting_C_PlayerEnteredTrigger Parms{};
+
+	Parms.OverlappedComponent = OverlappedComponent;
+	Parms.OtherActor = OtherActor;
+	Parms.OtherComp = OtherComp;
+	Parms.OtherBodyIndex = OtherBodyIndex;
+	Parms.bFromSweep = bFromSweep;
+	Parms.SweepResult = std::move(SweepResult);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayerFoundServerRoom
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::PlayerFoundServerRoom()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerFoundServerRoom", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayerFoundServerRoom_PlayConditionalDialogue
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::PlayerFoundServerRoom_PlayConditionalDialogue()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerFoundServerRoom_PlayConditionalDialogue", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayerFoundServerRoom_UpdateMarkers
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::PlayerFoundServerRoom_UpdateMarkers()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerFoundServerRoom_UpdateMarkers", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayerFoundServerRoom_UpdateObjectives
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::PlayerFoundServerRoom_UpdateObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerFoundServerRoom_UpdateObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayerFoundVaultRoom
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::PlayerFoundVaultRoom()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerFoundVaultRoom", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.PlayHeisterVO
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class USBZVoiceCommentDataAsset*  CommentDataAsset                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const class AActor*                     Actor                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::PlayHeisterVO(const class USBZVoiceCommentDataAsset* CommentDataAsset, const class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayHeisterVO", FnName));
+
+	Params::G_NightClub_Scripting_C_PlayHeisterVO Parms{};
+
+	Parms.CommentDataAsset = CommentDataAsset;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeAccountantLocation
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::RandomizeAccountantLocation()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeAccountantLocation", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeAccountantLocation_DestroyUnused
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::RandomizeAccountantLocation_DestroyUnused()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeAccountantLocation_DestroyUnused", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeAccountantLocation_SpawnVIP
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::RandomizeAccountantLocation_SpawnVIP()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeAccountantLocation_SpawnVIP", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeAccountantPhone
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::RandomizeAccountantPhone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeAccountantPhone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizePrivateEvent
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::RandomizePrivateEvent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizePrivateEvent", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeSubwayRooms
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::RandomizeSubwayRooms()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeSubwayRooms", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeVaultHack
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::RandomizeVaultHack()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeVaultHack", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RandomizeVIPLaptop
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::RandomizeVIPLaptop()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeVIPLaptop", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ReadyHelicopter_ActivateEscape
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ReadyHelicopter_ActivateEscape()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReadyHelicopter_ActivateEscape", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ReadyHelicopter_EvaluateConditions
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ReadyHelicopter_EvaluateConditions()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReadyHelicopter_EvaluateConditions", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ReadyHelicopter_ObtainMoreCash
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ReadyHelicopter_ObtainMoreCash()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReadyHelicopter_ObtainMoreCash", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.RemoveVIPInvitation
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::RemoveVIPInvitation()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveVIPInvitation", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SabotagePointInteraction
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    Sabotaged                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SabotagePointInteraction(bool Sabotaged)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SabotagePointInteraction", FnName));
+
+	Params::G_NightClub_Scripting_C_SabotagePointInteraction Parms{};
+
+	Parms.Sabotaged = Sabotaged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SabotagePointInteraction_DisableHackableNetworkBoxes
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SabotagePointInteraction_DisableHackableNetworkBoxes()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SabotagePointInteraction_DisableHackableNetworkBoxes", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SabotagePointInteraction_EnableHackingAndSabotage
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SabotagePointInteraction_EnableHackingAndSabotage()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SabotagePointInteraction_EnableHackingAndSabotage", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerDoorAccess_CompleteOverrideEyeScanner
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ServerDoorAccess_CompleteOverrideEyeScanner()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerDoorAccess_CompleteOverrideEyeScanner", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerDoorAccess_StartOverrideEyeScanner
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ServerDoorAccess_StartOverrideEyeScanner()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerDoorAccess_StartOverrideEyeScanner", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerDoorLocked
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ServerDoorLocked()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerDoorLocked", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerDoorLocked_StartCutThePower
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ServerDoorLocked_StartCutThePower()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerDoorLocked_StartCutThePower", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerDoorUnlocked
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::ServerDoorUnlocked()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerDoorUnlocked", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxA400
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ServerRoomBoxA400(const int32& Integer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxA400", FnName));
+
+	Params::G_NightClub_Scripting_C_ServerRoomBoxA400 Parms{};
+
+	Parms.Integer = Integer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxB300
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ServerRoomBoxB300(const int32& Integer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxB300", FnName));
+
+	Params::G_NightClub_Scripting_C_ServerRoomBoxB300 Parms{};
+
+	Parms.Integer = Integer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxC250
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ServerRoomBoxC250(const int32& Integer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxC250", FnName));
+
+	Params::G_NightClub_Scripting_C_ServerRoomBoxC250 Parms{};
+
+	Parms.Integer = Integer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxD175
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ServerRoomBoxD175(const int32& Integer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxD175", FnName));
+
+	Params::G_NightClub_Scripting_C_ServerRoomBoxD175 Parms{};
+
+	Parms.Integer = Integer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxE670
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ServerRoomBoxE670(const int32& Integer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxE670", FnName));
+
+	Params::G_NightClub_Scripting_C_ServerRoomBoxE670 Parms{};
+
+	Parms.Integer = Integer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxF430
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ServerRoomBoxF430(const int32& Integer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxF430", FnName));
+
+	Params::G_NightClub_Scripting_C_ServerRoomBoxF430 Parms{};
+
+	Parms.Integer = Integer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxG310
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ServerRoomBoxG310(const int32& Integer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxG310", FnName));
+
+	Params::G_NightClub_Scripting_C_ServerRoomBoxG310 Parms{};
+
+	Parms.Integer = Integer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxH200
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ServerRoomBoxH200(const int32& Integer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxH200", FnName));
+
+	Params::G_NightClub_Scripting_C_ServerRoomBoxH200 Parms{};
+
+	Parms.Integer = Integer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxJ700
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ServerRoomBoxJ700(const int32& Integer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxJ700", FnName));
+
+	Params::G_NightClub_Scripting_C_ServerRoomBoxJ700 Parms{};
+
+	Parms.Integer = Integer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.ServerRoomBoxL115
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32&                            Integer                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::ServerRoomBoxL115(const int32& Integer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRoomBoxL115", FnName));
+
+	Params::G_NightClub_Scripting_C_ServerRoomBoxL115 Parms{};
+
+	Parms.Integer = Integer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetAccountant
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPlayerTriggerVolume*          VolumeToEnable                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetAccountant(class UObject* SpawnedPawn, class ASBZPlayerTriggerVolume* VolumeToEnable)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAccountant", FnName));
+
+	Params::G_NightClub_Scripting_C_SetAccountant Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.VolumeToEnable = VolumeToEnable;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetAccountantBodyguardAndAssignPatrols
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetAccountantBodyguardAndAssignPatrols(class UObject* SpawnedPawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAccountantBodyguardAndAssignPatrols", FnName));
+
+	Params::G_NightClub_Scripting_C_SetAccountantBodyguardAndAssignPatrols Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetDisplayCaseLockdownDisabled
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetDisplayCaseLockdownDisabled()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDisplayCaseLockdownDisabled", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetGuardInPlace
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetGuardInPlace()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGuardInPlace", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetGuardInPlace_CheckDisableAsObjective
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetGuardInPlace_CheckDisableAsObjective()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGuardInPlace_CheckDisableAsObjective", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetPrivateEvent_Disable
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetPrivateEvent_Disable()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPrivateEvent_Disable", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetPrivateEvent_Enable
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetPrivateEvent_Enable()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPrivateEvent_Enable", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetRandomRooms
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetRandomRooms()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandomRooms", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetRandRoom_SecurityRoom
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FString&                    RoomName                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetRandRoom_SecurityRoom(const class FString& RoomName)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandRoom_SecurityRoom", FnName));
+
+	Params::G_NightClub_Scripting_C_SetRandRoom_SecurityRoom Parms{};
+
+	Parms.RoomName = std::move(RoomName);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetRandRoom_ServerRoom
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FString&                    RoomName                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetRandRoom_ServerRoom(const class FString& RoomName)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandRoom_ServerRoom", FnName));
+
+	Params::G_NightClub_Scripting_C_SetRandRoom_ServerRoom Parms{};
+
+	Parms.RoomName = std::move(RoomName);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetRandRoom_Vault
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FString&                    RoomName                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetRandRoom_Vault(const class FString& RoomName)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandRoom_Vault", FnName));
+
+	Params::G_NightClub_Scripting_C_SetRandRoom_Vault Parms{};
+
+	Parms.RoomName = std::move(RoomName);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetRifkinsSpawner
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   SelectedSetup                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetRifkinsSpawner(int32 SelectedSetup)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRifkinsSpawner", FnName));
+
+	Params::G_NightClub_Scripting_C_SetRifkinsSpawner Parms{};
+
+	Parms.SelectedSetup = SelectedSetup;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetRoomDoorOnInteractedState
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESBZModuleActorState                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZGate*                         DoorToUpdate                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetRoomDoorOnInteractedState(ESBZModuleActorState NewState, class ASBZGate* DoorToUpdate)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRoomDoorOnInteractedState", FnName));
+
+	Params::G_NightClub_Scripting_C_SetRoomDoorOnInteractedState Parms{};
+
+	Parms.NewState = NewState;
+	Parms.DoorToUpdate = DoorToUpdate;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetupAccountantForObjective
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetupAccountantForObjective()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupAccountantForObjective", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetupAccountantPC
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetupAccountantPC()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupAccountantPC", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetUpClubOwner
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class APawn*                            Object                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetUpClubOwner(class APawn* Object)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetUpClubOwner", FnName));
+
+	Params::G_NightClub_Scripting_C_SetUpClubOwner Parms{};
+
+	Parms.Object = Object;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetUpClubOwnerLootPhone
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetUpClubOwnerLootPhone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetUpClubOwnerLootPhone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetUpCorrectCableBox1
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const int32                             InCorrectColorIndex                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ABP_ConnectedCableBox_C*          CorrectCableBox                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetUpCorrectCableBox1(const int32 InCorrectColorIndex, class ABP_ConnectedCableBox_C* CorrectCableBox)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetUpCorrectCableBox1", FnName));
+
+	Params::G_NightClub_Scripting_C_SetUpCorrectCableBox1 Parms{};
+
+	Parms.InCorrectColorIndex = InCorrectColorIndex;
+	Parms.CorrectCableBox = CorrectCableBox;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetupEscapeVan
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetupEscapeVan()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupEscapeVan", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetupOwnerPC
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetupOwnerPC()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupOwnerPC", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetupPrinterLaptopForUse
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SetupPrinterLaptopForUse()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupPrinterLaptopForUse", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetZiplineAreaEnabled
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    IsEnabled                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetZiplineAreaEnabled(bool IsEnabled)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetZiplineAreaEnabled", FnName));
+
+	Params::G_NightClub_Scripting_C_SetZiplineAreaEnabled Parms{};
+
+	Parms.IsEnabled = IsEnabled;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SetZiplineBagState
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SetZiplineBagState(bool NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetZiplineBagState", FnName));
+
+	Params::G_NightClub_Scripting_C_SetZiplineBagState Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SkylightDestroyed_Event_0
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SkylightDestroyed_Event_0()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkylightDestroyed_Event_0", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SPARKS CALL
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EAkCallbackType                         CallbackType                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UAkCallbackInfo*                  CallbackInfo                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SPARKS_CALL(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SPARKS CALL", FnName));
+
+	Params::G_NightClub_Scripting_C_SPARKS_CALL Parms{};
+
+	Parms.CallbackType = CallbackType;
+	Parms.CallbackInfo = CallbackInfo;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SparksCall_ForwardA
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EAkCallbackType                         CallbackType                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UAkCallbackInfo*                  CallbackInfo                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SparksCall_ForwardA(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SparksCall_ForwardA", FnName));
+
+	Params::G_NightClub_Scripting_C_SparksCall_ForwardA Parms{};
+
+	Parms.CallbackType = CallbackType;
+	Parms.CallbackInfo = CallbackInfo;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SparksCall_FowardB
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EAkCallbackType                         CallbackType                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UAkCallbackInfo*                  CallbackInfo                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SparksCall_FowardB(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SparksCall_FowardB", FnName));
+
+	Params::G_NightClub_Scripting_C_SparksCall_FowardB Parms{};
+
+	Parms.CallbackType = CallbackType;
+	Parms.CallbackInfo = CallbackInfo;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SpawnInsider
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SpawnInsider()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnInsider", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SpawnVIPAndBodyguards
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SpawnVIPAndBodyguards()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnVIPAndBodyguards", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SpeakersInteraction_EnableKeyboardForDistraction
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::SpeakersInteraction_EnableKeyboardForDistraction()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpeakersInteraction_EnableKeyboardForDistraction", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.SpeakersInteraction_IncrementUses
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::SpeakersInteraction_IncrementUses(bool NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpeakersInteraction_IncrementUses", FnName));
+
+	Params::G_NightClub_Scripting_C_SpeakersInteraction_IncrementUses Parms{};
+
+	Parms.NewState = NewState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.StartObjective_EscapeMission
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::StartObjective_EscapeMission()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartObjective_EscapeMission", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.StartTimerChopperDelay
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::StartTimerChopperDelay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartTimerChopperDelay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.StartTimerVanDelay
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::StartTimerVanDelay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartTimerVanDelay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TalkToAccountant_AndPerformAnimatedResponses
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Variant                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::TalkToAccountant_AndPerformAnimatedResponses(int32 Variant)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TalkToAccountant_AndPerformAnimatedResponses", FnName));
+
+	Params::G_NightClub_Scripting_C_TalkToAccountant_AndPerformAnimatedResponses Parms{};
+
+	Parms.Variant = Variant;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TalkToAccountant_AssignEventVisitCardPickUp
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::TalkToAccountant_AssignEventVisitCardPickUp()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TalkToAccountant_AssignEventVisitCardPickUp", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TalkToAccountant_DisableSetup
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::TalkToAccountant_DisableSetup()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TalkToAccountant_DisableSetup", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TalkToVIPGuard_Accepted_HandleObjectiveAndDialogue
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::TalkToVIPGuard_Accepted_HandleObjectiveAndDialogue()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TalkToVIPGuard_Accepted_HandleObjectiveAndDialogue", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TalkToVIPGuard_Refused
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::TalkToVIPGuard_Refused()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TalkToVIPGuard_Refused", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TalkToVIPGuard_Start
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::TalkToVIPGuard_Start()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TalkToVIPGuard_Start", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TriggeredAlarm
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::TriggeredAlarm()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggeredAlarm", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TriggeredAlarm_DisableSecureZones
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::TriggeredAlarm_DisableSecureZones()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggeredAlarm_DisableSecureZones", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TriggeredAlarm_SealVIPAreas
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::TriggeredAlarm_SealVIPAreas()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggeredAlarm_SealVIPAreas", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.TriggeredAlarm_SetVaultAccessToHackable
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::TriggeredAlarm_SetVaultAccessToHackable()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggeredAlarm_SetVaultAccessToHackable", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.UpdateIsVIPGuardInPlace
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   FilteredTotalActorsInVolume                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_NightClub_Scripting_C::UpdateIsVIPGuardInPlace(int32 FilteredTotalActorsInVolume)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateIsVIPGuardInPlace", FnName));
+
+	Params::G_NightClub_Scripting_C_UpdateIsVIPGuardInPlace Parms{};
+
+	Parms.FilteredTotalActorsInVolume = FilteredTotalActorsInVolume;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.UpdateObjectiveUnlockDisplayCase
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::UpdateObjectiveUnlockDisplayCase()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateObjectiveUnlockDisplayCase", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.VaultEmpty
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::VaultEmpty()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VaultEmpty", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.VaultHackStarted_EnableSabotagePoints
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::VaultHackStarted_EnableSabotagePoints()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VaultHackStarted_EnableSabotagePoints", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.VaultHackStarted_Event
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::VaultHackStarted_Event()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VaultHackStarted_Event", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Scripting.G_NightClub_Scripting_C.WaypointHackableNetworkBoxAndDisableSabotage
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Scripting_C::WaypointHackableNetworkBoxAndDisableSabotage()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WaypointHackableNetworkBoxAndDisableSabotage", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

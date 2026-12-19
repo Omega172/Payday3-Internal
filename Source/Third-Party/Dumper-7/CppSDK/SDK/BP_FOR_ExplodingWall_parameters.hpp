@@ -17,14 +17,14 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.spawnExplosionVFX
+// Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.BP_OnExplosion
 // 0x0001 (0x0001 - 0x0000)
-struct BP_FOR_ExplodingWall_C_spawnExplosionVFX final
+struct BP_FOR_ExplodingWall_C_BP_OnExplosion final
 {
 public:
-	bool                                          doCosmetics_spawnExplosionVFX;                     // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_FOR_ExplodingWall_C_spawnExplosionVFX;
+DUMPER7_ASSERTS_BP_FOR_ExplodingWall_C_BP_OnExplosion;
 
 // Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.ExecuteUbergraph_BP_FOR_ExplodingWall
 // 0x0060 (0x0060 - 0x0000)
@@ -49,14 +49,14 @@ public:
 };
 DUMPER7_ASSERTS_BP_FOR_ExplodingWall_C_ExecuteUbergraph_BP_FOR_ExplodingWall;
 
-// Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.BP_OnExplosion
+// Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.spawnExplosionVFX
 // 0x0001 (0x0001 - 0x0000)
-struct BP_FOR_ExplodingWall_C_BP_OnExplosion final
+struct BP_FOR_ExplodingWall_C_spawnExplosionVFX final
 {
 public:
-	bool                                          bDoCosmetics_BP_OnExplosion;                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          doCosmetics;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_FOR_ExplodingWall_C_BP_OnExplosion;
+DUMPER7_ASSERTS_BP_FOR_ExplodingWall_C_spawnExplosionVFX;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

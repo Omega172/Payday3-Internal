@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "E_Contracts_AssignmentStatus_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Starbreeze_classes.hpp"
+#include "E_Contracts_AssignmentStatus_structs.hpp"
 
 
 SDK_NAMESPACE_START

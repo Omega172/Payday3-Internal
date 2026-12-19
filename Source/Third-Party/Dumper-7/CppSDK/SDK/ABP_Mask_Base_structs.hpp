@@ -33,4 +33,11 @@ public:
 };
 DUMPER7_ASSERTS_ABP_Mask_Base__FAnimBlueprintGeneratedConstantData;
 
+// ScriptStruct ABP_Mask_Base.ABP_Mask_Base_C.AnimBlueprintGeneratedMutableData
+// 0x0000 (0x0001 - 0x0001)
+struct ABP_Mask_Base::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
+{
+};
+DUMPER7_ASSERTS_ABP_Mask_Base__FAnimBlueprintGeneratedMutableData;
+
 SDK_NAMESPACE_END

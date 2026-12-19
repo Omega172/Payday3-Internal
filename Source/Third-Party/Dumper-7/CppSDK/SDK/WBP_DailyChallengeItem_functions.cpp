@@ -66,26 +66,6 @@ void UWBP_DailyChallengeItem_C::Construct()
 }
 
 
-// Function WBP_DailyChallengeItem.WBP_DailyChallengeItem_C.ConvertProgressMinMaxToMeters
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   InMaxValueToUse                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   InMinValueToUse                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_DailyChallengeItem_C::ConvertProgressMinMaxToMeters(int32 InMaxValueToUse, int32 InMinValueToUse)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConvertProgressMinMaxToMeters", FnName));
-
-	Params::WBP_DailyChallengeItem_C_ConvertProgressMinMaxToMeters Parms{};
-
-	Parms.InMaxValueToUse = InMaxValueToUse;
-	Parms.InMinValueToUse = InMinValueToUse;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_DailyChallengeItem.WBP_DailyChallengeItem_C.ExecuteUbergraph_WBP_DailyChallengeItem
 // (Final, UbergraphFunction)
 // Parameters:

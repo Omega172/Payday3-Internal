@@ -16,57 +16,43 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_TemperatureGauge.BP_TemperatureGauge_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_TemperatureGauge_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_TemperatureGauge.BP_TemperatureGauge_C.updateTemperature
-// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_TemperatureGauge_C::updateTemperature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateTemperature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_TemperatureGauge.BP_TemperatureGauge_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
+// Function BP_TemperatureGauge.BP_TemperatureGauge_C.activateGauge
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// float                                   DeltaSeconds_ReceiveTick                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    reverse                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_TemperatureGauge_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
+void ABP_TemperatureGauge_C::activateGauge(bool reverse)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"activateGauge", FnName));
 
-	Params::BP_TemperatureGauge_C_ReceiveTick Parms{};
+	Params::BP_TemperatureGauge_C_activateGauge Parms{};
 
-	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
+	Parms.reverse = reverse;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_TemperatureGauge.BP_TemperatureGauge_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_TemperatureGauge.BP_TemperatureGauge_C.BP_OnStateChanged
+// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
+// Parameters:
+// ESBZTimerState                          NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZTimerState                          OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_TemperatureGauge_C::ReceiveBeginPlay()
+void ABP_TemperatureGauge_C::BP_OnStateChanged(ESBZTimerState NewState, ESBZTimerState OldState, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_TemperatureGauge_C_BP_OnStateChanged Parms{};
+
+	Parms.NewState = NewState;
+	Parms.OldState = OldState;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -88,43 +74,57 @@ void ABP_TemperatureGauge_C::ExecuteUbergraph_BP_TemperatureGauge(int32 EntryPoi
 }
 
 
-// Function BP_TemperatureGauge.BP_TemperatureGauge_C.BP_OnStateChanged
-// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
-// Parameters:
-// ESBZTimerState                          NewState_BP_OnStateChanged                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZTimerState                          OldState_BP_OnStateChanged                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_BP_OnStateChanged                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_TemperatureGauge.BP_TemperatureGauge_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_TemperatureGauge_C::BP_OnStateChanged(ESBZTimerState NewState_BP_OnStateChanged, ESBZTimerState OldState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged)
+void ABP_TemperatureGauge_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_TemperatureGauge_C_BP_OnStateChanged Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.NewState_BP_OnStateChanged = NewState_BP_OnStateChanged;
-	Parms.OldState_BP_OnStateChanged = OldState_BP_OnStateChanged;
-	Parms.bDoCosmetics_BP_OnStateChanged = bDoCosmetics_BP_OnStateChanged;
+
+// Function BP_TemperatureGauge.BP_TemperatureGauge_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_TemperatureGauge_C::ReceiveTick(float DeltaSeconds)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+
+	Params::BP_TemperatureGauge_C_ReceiveTick Parms{};
+
+	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_TemperatureGauge.BP_TemperatureGauge_C.activateGauge
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    reverse                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_TemperatureGauge.BP_TemperatureGauge_C.updateTemperature
+// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
 
-void ABP_TemperatureGauge_C::activateGauge(bool reverse)
+void ABP_TemperatureGauge_C::updateTemperature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"activateGauge", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateTemperature", FnName));
 
-	Params::BP_TemperatureGauge_C_activateGauge Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.reverse = reverse;
 
-	UObject::ProcessEvent(Func, &Parms);
+// Function BP_TemperatureGauge.BP_TemperatureGauge_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_TemperatureGauge_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

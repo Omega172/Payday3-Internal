@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_breakableGlassAttractor_base.BP_breakableGlassAttractor_base_C.ExecuteUbergraph_BP_breakableGlassAttractor_base
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_breakableGlassAttractor_base_C::ExecuteUbergraph_BP_breakableGlassAttractor_base(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_breakableGlassAttractor_base_C", "ExecuteUbergraph_BP_breakableGlassAttractor_base", FuncInfo);
-
-	Params::BP_breakableGlassAttractor_base_C_ExecuteUbergraph_BP_breakableGlassAttractor_base Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_breakableGlassAttractor_base.BP_breakableGlassAttractor_base_C.BndEvt__NewBlueprint_PropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -53,6 +35,24 @@ void ABP_breakableGlassAttractor_base_C::BndEvt__NewBlueprint_PropDamage_K2Node_
 	Parms.Hits = Hits;
 	Parms.bDoCosmetics = bDoCosmetics;
 	Parms.DamageContext = std::move(DamageContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_breakableGlassAttractor_base.BP_breakableGlassAttractor_base_C.ExecuteUbergraph_BP_breakableGlassAttractor_base
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_breakableGlassAttractor_base_C::ExecuteUbergraph_BP_breakableGlassAttractor_base(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_breakableGlassAttractor_base_C", "ExecuteUbergraph_BP_breakableGlassAttractor_base", FuncInfo);
+
+	Params::BP_breakableGlassAttractor_base_C_ExecuteUbergraph_BP_breakableGlassAttractor_base Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_SpotEmbedded_Small.BPL_SpotEmbedded_Small_C.ExecuteUbergraph_BPL_SpotEmbedded_Small
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPL_SpotEmbedded_Small_C::ExecuteUbergraph_BPL_SpotEmbedded_Small(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_SpotEmbedded_Small_C", "ExecuteUbergraph_BPL_SpotEmbedded_Small", FuncInfo);
-
-	Params::BPL_SpotEmbedded_Small_C_ExecuteUbergraph_BPL_SpotEmbedded_Small Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_SpotEmbedded_Small.BPL_SpotEmbedded_Small_C.BndEvt__BPL_SpotEmbedded_Small_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPL_SpotEmbedded_Small_C::BndEvt__BPL_SpotEmbedded_Small_SBZCosmeticDestru
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_SpotEmbedded_Small.BPL_SpotEmbedded_Small_C.ExecuteUbergraph_BPL_SpotEmbedded_Small
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPL_SpotEmbedded_Small_C::ExecuteUbergraph_BPL_SpotEmbedded_Small(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_SpotEmbedded_Small_C", "ExecuteUbergraph_BPL_SpotEmbedded_Small", FuncInfo);
+
+	Params::BPL_SpotEmbedded_Small_C_ExecuteUbergraph_BPL_SpotEmbedded_Small Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

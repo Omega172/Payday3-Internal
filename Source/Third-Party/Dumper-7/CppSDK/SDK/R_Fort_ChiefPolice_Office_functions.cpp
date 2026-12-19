@@ -16,182 +16,30 @@
 
 SDK_NAMESPACE_START
 
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.RemoveQuestionWaypointCarKeys
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Fort_ChiefPolice_Office_C::RemoveQuestionWaypointCarKeys()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveQuestionWaypointCarKeys", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.R_ChiefOffice_IsPP
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Fort_ChiefPolice_Office_C::R_ChiefOffice_IsPP()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"R_ChiefOffice_IsPP", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.R_ChiefOffice_DistributeRest
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Fort_ChiefPolice_Office_C::R_ChiefOffice_DistributeRest()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"R_ChiefOffice_DistributeRest", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.R_ChiefOffice_DistributeCarKeys
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Fort_ChiefPolice_Office_C::R_ChiefOffice_DistributeCarKeys()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"R_ChiefOffice_DistributeCarKeys", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.R_ChiefOffice_ActivateObj
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Fort_ChiefPolice_Office_C::R_ChiefOffice_ActivateObj()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"R_ChiefOffice_ActivateObj", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.PPCarKeysSafeDestroy
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Fort_ChiefPolice_Office_C::PPCarKeysSafeDestroy()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PPCarKeysSafeDestroy", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.ExecuteUbergraph_R_Fort_ChiefPolice_Office
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AR_Fort_ChiefPolice_Office_C::ExecuteUbergraph_R_Fort_ChiefPolice_Office(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "R_Fort_ChiefPolice_Office_C", "ExecuteUbergraph_R_Fort_ChiefPolice_Office", FuncInfo);
-
-	Params::R_Fort_ChiefPolice_Office_C_ExecuteUbergraph_R_Fort_ChiefPolice_Office Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.DestroyCheifCarKey
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Fort_ChiefPolice_Office_C::DestroyCheifCarKey()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyCheifCarKey", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_Generic_Office_BP_Safe_01_2_K2Node_ActorBoundEvent_0_SBZOnMinigameDoneDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_Generic_Office_BP_Safe_01_2_K2Node_ActorBoundEvent_0_SBZOnMinigameDoneDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_Generic_Office_BP_Safe_01_2_K2Node_ActorBoundEvent_0_SBZOnMinigameDoneDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_SBZPlayerTrigger_PlayerEnteredOffice_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_SBZPlayerTrigger_PlayerEnteredOffice_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_SBZPlayerTrigger_PlayerEnteredOffice_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::R_Fort_ChiefPolice_Office_C_BndEvt__R_Fort_ChiefPolice_Office_SBZPlayerTrigger_PlayerEnteredOffice_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_7_SBZBagPickedUp__DelegateSignature
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_BP_CarKeys_Safe_K2Node_ActorBoundEvent_1_onObjectPickedUp__DelegateSignature
 // (BlueprintEvent)
 
-void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_7_SBZBagPickedUp__DelegateSignature()
+void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_CarKeys_Safe_K2Node_ActorBoundEvent_1_onObjectPickedUp__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_7_SBZBagPickedUp__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_BP_CarKeys_Safe_K2Node_ActorBoundEvent_1_onObjectPickedUp__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_4_K2Node_ActorBoundEvent_12_SBZLootedSignature__DelegateSignature
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_03_2_K2Node_ActorBoundEvent_11_SBZLootedSignature__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class ASBZInstantLoot*                  InstantLoot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class ASBZPlayerCharacter*              TakenByPlayer                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_4_K2Node_ActorBoundEvent_12_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer)
+void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_03_2_K2Node_ActorBoundEvent_11_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_4_K2Node_ActorBoundEvent_12_SBZLootedSignature__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_03_2_K2Node_ActorBoundEvent_11_SBZLootedSignature__DelegateSignature", FnName));
 
-	Params::R_Fort_ChiefPolice_Office_C_BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_4_K2Node_ActorBoundEvent_12_SBZLootedSignature__DelegateSignature Parms{};
-
-	Parms.InstantLoot = InstantLoot;
-	Parms.TakenByPlayer = TakenByPlayer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_3_K2Node_ActorBoundEvent_9_SBZLootedSignature__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZInstantLoot*                  InstantLoot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPlayerCharacter*              TakenByPlayer                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_3_K2Node_ActorBoundEvent_9_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_3_K2Node_ActorBoundEvent_9_SBZLootedSignature__DelegateSignature", FnName));
-
-	Params::R_Fort_ChiefPolice_Office_C_BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_3_K2Node_ActorBoundEvent_9_SBZLootedSignature__DelegateSignature Parms{};
+	Params::R_Fort_ChiefPolice_Office_C_BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_03_2_K2Node_ActorBoundEvent_11_SBZLootedSignature__DelegateSignature Parms{};
 
 	Parms.InstantLoot = InstantLoot;
 	Parms.TakenByPlayer = TakenByPlayer;
@@ -220,18 +68,18 @@ void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_InstantL
 }
 
 
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_03_2_K2Node_ActorBoundEvent_11_SBZLootedSignature__DelegateSignature
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_3_K2Node_ActorBoundEvent_9_SBZLootedSignature__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class ASBZInstantLoot*                  InstantLoot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class ASBZPlayerCharacter*              TakenByPlayer                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_03_2_K2Node_ActorBoundEvent_11_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer)
+void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_3_K2Node_ActorBoundEvent_9_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_03_2_K2Node_ActorBoundEvent_11_SBZLootedSignature__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_3_K2Node_ActorBoundEvent_9_SBZLootedSignature__DelegateSignature", FnName));
 
-	Params::R_Fort_ChiefPolice_Office_C_BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_03_2_K2Node_ActorBoundEvent_11_SBZLootedSignature__DelegateSignature Parms{};
+	Params::R_Fort_ChiefPolice_Office_C_BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_3_K2Node_ActorBoundEvent_9_SBZLootedSignature__DelegateSignature Parms{};
 
 	Parms.InstantLoot = InstantLoot;
 	Parms.TakenByPlayer = TakenByPlayer;
@@ -240,13 +88,165 @@ void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_InstantL
 }
 
 
-// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_BP_CarKeys_Safe_K2Node_ActorBoundEvent_1_onObjectPickedUp__DelegateSignature
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_4_K2Node_ActorBoundEvent_12_SBZLootedSignature__DelegateSignature
 // (BlueprintEvent)
+// Parameters:
+// class ASBZInstantLoot*                  InstantLoot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPlayerCharacter*              TakenByPlayer                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_CarKeys_Safe_K2Node_ActorBoundEvent_1_onObjectPickedUp__DelegateSignature()
+void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_4_K2Node_ActorBoundEvent_12_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_BP_CarKeys_Safe_K2Node_ActorBoundEvent_1_onObjectPickedUp__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_4_K2Node_ActorBoundEvent_12_SBZLootedSignature__DelegateSignature", FnName));
+
+	Params::R_Fort_ChiefPolice_Office_C_BndEvt__R_Fort_ChiefPolice_Office_BP_InstantLoot_Money_4_K2Node_ActorBoundEvent_12_SBZLootedSignature__DelegateSignature Parms{};
+
+	Parms.InstantLoot = InstantLoot;
+	Parms.TakenByPlayer = TakenByPlayer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_7_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_7_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_7_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_ChiefPolice_Office_SBZPlayerTrigger_PlayerEnteredOffice_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_ChiefPolice_Office_SBZPlayerTrigger_PlayerEnteredOffice_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_ChiefPolice_Office_SBZPlayerTrigger_PlayerEnteredOffice_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::R_Fort_ChiefPolice_Office_C_BndEvt__R_Fort_ChiefPolice_Office_SBZPlayerTrigger_PlayerEnteredOffice_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.BndEvt__R_Fort_Generic_Office_BP_Safe_01_2_K2Node_ActorBoundEvent_0_SBZOnMinigameDoneDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AR_Fort_ChiefPolice_Office_C::BndEvt__R_Fort_Generic_Office_BP_Safe_01_2_K2Node_ActorBoundEvent_0_SBZOnMinigameDoneDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Fort_Generic_Office_BP_Safe_01_2_K2Node_ActorBoundEvent_0_SBZOnMinigameDoneDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.DestroyCheifCarKey
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Fort_ChiefPolice_Office_C::DestroyCheifCarKey()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyCheifCarKey", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.ExecuteUbergraph_R_Fort_ChiefPolice_Office
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AR_Fort_ChiefPolice_Office_C::ExecuteUbergraph_R_Fort_ChiefPolice_Office(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "R_Fort_ChiefPolice_Office_C", "ExecuteUbergraph_R_Fort_ChiefPolice_Office", FuncInfo);
+
+	Params::R_Fort_ChiefPolice_Office_C_ExecuteUbergraph_R_Fort_ChiefPolice_Office Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.PPCarKeysSafeDestroy
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Fort_ChiefPolice_Office_C::PPCarKeysSafeDestroy()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PPCarKeysSafeDestroy", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.R_ChiefOffice_ActivateObj
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Fort_ChiefPolice_Office_C::R_ChiefOffice_ActivateObj()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"R_ChiefOffice_ActivateObj", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.R_ChiefOffice_DistributeCarKeys
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Fort_ChiefPolice_Office_C::R_ChiefOffice_DistributeCarKeys()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"R_ChiefOffice_DistributeCarKeys", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.R_ChiefOffice_DistributeRest
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Fort_ChiefPolice_Office_C::R_ChiefOffice_DistributeRest()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"R_ChiefOffice_DistributeRest", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.R_ChiefOffice_IsPP
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Fort_ChiefPolice_Office_C::R_ChiefOffice_IsPP()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"R_ChiefOffice_IsPP", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Fort_ChiefPolice_Office.R_Fort_ChiefPolice_Office_C.RemoveQuestionWaypointCarKeys
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Fort_ChiefPolice_Office_C::RemoveQuestionWaypointCarKeys()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveQuestionWaypointCarKeys", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_LGT_NeonTube_01_256_a.BP_LGT_NeonTube_01_256_a_C.ExecuteUbergraph_BP_LGT_NeonTube_01_256_a
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LGT_NeonTube_01_256_a_C::ExecuteUbergraph_BP_LGT_NeonTube_01_256_a(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_LGT_NeonTube_01_256_a_C", "ExecuteUbergraph_BP_LGT_NeonTube_01_256_a", FuncInfo);
-
-	Params::BP_LGT_NeonTube_01_256_a_C_ExecuteUbergraph_BP_LGT_NeonTube_01_256_a Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_LGT_NeonTube_01_256_a.BP_LGT_NeonTube_01_256_a_C.BndEvt__BP_LGT_ArtCielingLamp_a_02_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -53,6 +35,24 @@ void ABP_LGT_NeonTube_01_256_a_C::BndEvt__BP_LGT_ArtCielingLamp_a_02_SBZPropDama
 	Parms.Hits = Hits;
 	Parms.bDoCosmetics = bDoCosmetics;
 	Parms.DamageContext = std::move(DamageContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LGT_NeonTube_01_256_a.BP_LGT_NeonTube_01_256_a_C.ExecuteUbergraph_BP_LGT_NeonTube_01_256_a
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LGT_NeonTube_01_256_a_C::ExecuteUbergraph_BP_LGT_NeonTube_01_256_a(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_LGT_NeonTube_01_256_a_C", "ExecuteUbergraph_BP_LGT_NeonTube_01_256_a", FuncInfo);
+
+	Params::BP_LGT_NeonTube_01_256_a_C_ExecuteUbergraph_BP_LGT_NeonTube_01_256_a Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

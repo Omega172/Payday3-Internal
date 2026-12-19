@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -35,10 +35,10 @@ public:
 	class ASBZTrafficSpline*                      TrafficSpline;                                     // 0x0A60(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void On_Spline_End_Reach(class ASBZWheeledVehicle* Vehicle, class ASBZSpline* Spline);
-	void ExecuteUbergraph_BP_MovingForklift(int32 EntryPoint);
-	void BndEvt__BP_MovingForklift_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
 	void BndEvt__BP_MovingForklift_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BndEvt__BP_MovingForklift_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void ExecuteUbergraph_BP_MovingForklift(int32 EntryPoint);
+	void On_Spline_End_Reach(class ASBZWheeledVehicle* Vehicle, class ASBZSpline* Spline);
 
 public:
 	static class UClass* StaticClass()

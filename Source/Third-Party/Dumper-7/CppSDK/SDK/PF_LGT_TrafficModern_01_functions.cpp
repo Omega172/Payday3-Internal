@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function PF_LGT_TrafficModern_01.PF_LGT_TrafficModern_01_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void APF_LGT_TrafficModern_01_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function PF_LGT_TrafficModern_01.PF_LGT_TrafficModern_01_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void APF_LGT_TrafficModern_01_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function PF_LGT_TrafficModern_01.PF_LGT_TrafficModern_01_C.ExecuteUbergraph_PF_LGT_TrafficModern_01
 // (Final, UbergraphFunction)
 // Parameters:
@@ -55,6 +31,30 @@ void APF_LGT_TrafficModern_01_C::ExecuteUbergraph_PF_LGT_TrafficModern_01(int32 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function PF_LGT_TrafficModern_01.PF_LGT_TrafficModern_01_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void APF_LGT_TrafficModern_01_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function PF_LGT_TrafficModern_01.PF_LGT_TrafficModern_01_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void APF_LGT_TrafficModern_01_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

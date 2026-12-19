@@ -32,12 +32,12 @@ public:
 	double                                        DuarationStageB;                                   // 0x0408(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void VFXProgress();
-	void UserConstructionScript();
-	void TimelineProgress__UpdateFunc();
-	void TimelineProgress__FinishedFunc();
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_BoBl_mask(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void TimelineProgress__FinishedFunc();
+	void TimelineProgress__UpdateFunc();
+	void UserConstructionScript();
+	void VFXProgress();
 
 public:
 	static class UClass* StaticClass()

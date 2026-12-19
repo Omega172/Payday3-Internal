@@ -28,10 +28,10 @@ public:
 	TArray<class AActor*>                         actorsInside;                                      // 0x0480(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
 
 public:
-	void UserConstructionScript();
-	void ReceiveDestroyed();
-	void ExecuteUbergraph_BP_WoodenCrate_SatellitePart_LowValue(int32 EntryPoint);
 	void autoAddObjects(double OverlapMultiplier);
+	void ExecuteUbergraph_BP_WoodenCrate_SatellitePart_LowValue(int32 EntryPoint);
+	void ReceiveDestroyed();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

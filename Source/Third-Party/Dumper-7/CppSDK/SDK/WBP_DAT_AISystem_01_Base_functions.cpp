@@ -16,103 +16,25 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.UpdateUnlockDisplayText
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const struct FSBZHackableDisplayText&   NewDisplayText                                         (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_DAT_AISystem_01_Base_C::UpdateUnlockDisplayText(const struct FSBZHackableDisplayText& NewDisplayText)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateUnlockDisplayText", FnName));
-
-	Params::WBP_DAT_AISystem_01_Base_C_UpdateUnlockDisplayText Parms{};
-
-	Parms.NewDisplayText = std::move(NewDisplayText);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.UpdateSuccessText
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_DAT_AISystem_01_Base_C::UpdateSuccessText(const class FText& InText)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSuccessText", FnName));
-
-	Params::WBP_DAT_AISystem_01_Base_C_UpdateSuccessText Parms{};
-
-	Parms.InText = std::move(InText);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.Unlocked
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.Active
 // (BlueprintCallable, BlueprintEvent)
 
-void UWBP_DAT_AISystem_01_Base_C::Unlocked()
+void UWBP_DAT_AISystem_01_Base_C::Active()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Unlocked", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Active", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.setProgress
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_DAT_AISystem_01_Base_C::setProgress(int32 InputPin)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setProgress", FnName));
-
-	Params::WBP_DAT_AISystem_01_Base_C_setProgress Parms{};
-
-	Parms.InputPin = InputPin;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.Progressing
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.Done
 // (BlueprintCallable, BlueprintEvent)
 
-void UWBP_DAT_AISystem_01_Base_C::Progressing()
+void UWBP_DAT_AISystem_01_Base_C::Done()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Progressing", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.NotActive
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_DAT_AISystem_01_Base_C::NotActive()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NotActive", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.Interupted
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_DAT_AISystem_01_Base_C::Interupted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Interupted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Done", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -136,27 +58,105 @@ void UWBP_DAT_AISystem_01_Base_C::ExecuteUbergraph_WBP_DAT_AISystem_01_Base(int3
 }
 
 
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.Done
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.Interupted
 // (BlueprintCallable, BlueprintEvent)
 
-void UWBP_DAT_AISystem_01_Base_C::Done()
+void UWBP_DAT_AISystem_01_Base_C::Interupted()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Done", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Interupted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.Active
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.NotActive
 // (BlueprintCallable, BlueprintEvent)
 
-void UWBP_DAT_AISystem_01_Base_C::Active()
+void UWBP_DAT_AISystem_01_Base_C::NotActive()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Active", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NotActive", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.Progressing
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_DAT_AISystem_01_Base_C::Progressing()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Progressing", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.setProgress
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_DAT_AISystem_01_Base_C::setProgress(int32 InputPin)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setProgress", FnName));
+
+	Params::WBP_DAT_AISystem_01_Base_C_setProgress Parms{};
+
+	Parms.InputPin = InputPin;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.Unlocked
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_DAT_AISystem_01_Base_C::Unlocked()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Unlocked", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.UpdateSuccessText
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_DAT_AISystem_01_Base_C::UpdateSuccessText(const class FText& InText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSuccessText", FnName));
+
+	Params::WBP_DAT_AISystem_01_Base_C_UpdateSuccessText Parms{};
+
+	Parms.InText = std::move(InText);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.UpdateUnlockDisplayText
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FSBZHackableDisplayText&   NewDisplayText                                         (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_DAT_AISystem_01_Base_C::UpdateUnlockDisplayText(const struct FSBZHackableDisplayText& NewDisplayText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateUnlockDisplayText", FnName));
+
+	Params::WBP_DAT_AISystem_01_Base_C_UpdateUnlockDisplayText Parms{};
+
+	Parms.NewDisplayText = std::move(NewDisplayText);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_PlaceableTripMine.BP_PlaceableTripMine_C.OnActivated
-// (Event, Protected, BlueprintEvent)
-
-void ABP_PlaceableTripMine_C::OnActivated()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivated", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_PlaceableTripMine.BP_PlaceableTripMine_C.ExecuteUbergraph_BP_PlaceableTripMine
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void ABP_PlaceableTripMine_C::ExecuteUbergraph_BP_PlaceableTripMine(int32 EntryP
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_PlaceableTripMine.BP_PlaceableTripMine_C.OnActivated
+// (Event, Protected, BlueprintEvent)
+
+void ABP_PlaceableTripMine_C::OnActivated()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivated", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

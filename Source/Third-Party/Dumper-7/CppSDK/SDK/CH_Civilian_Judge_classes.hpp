@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_Civilian_Judge.CH_Civilian_Judge_C
-// 0x0000 (0x2290 - 0x2290)
+// 0x0000 (0x2310 - 0x2310)
 class ACH_Civilian_Judge_C final : public ACH_Civilian_Employee_Male_01_C
 {
 public:

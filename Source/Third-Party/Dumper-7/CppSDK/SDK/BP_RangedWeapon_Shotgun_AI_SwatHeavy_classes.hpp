@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_RangedWeapon_Shotgun_AI_SwatHeavy.BP_RangedWeapon_Shotgun_AI_SwatHeavy_C
-// 0x0000 (0x0810 - 0x0810)
+// 0x0000 (0x0820 - 0x0820)
 class ABP_RangedWeapon_Shotgun_AI_SwatHeavy_C final : public ASBZRangedWeapon
 {
 public:

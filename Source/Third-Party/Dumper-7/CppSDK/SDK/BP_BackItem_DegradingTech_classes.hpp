@@ -24,8 +24,8 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_BP_BackItem_DegradingTech_C;        // 0x03B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
+	void BP_OnDegradationChanged(const int32 DegredationLevel);
 	void ExecuteUbergraph_BP_BackItem_DegradingTech(int32 EntryPoint);
-	void BP_OnDegradationChanged(const int32 DegredationLevel_BP_OnDegradationChanged);
 
 public:
 	static class UClass* StaticClass()

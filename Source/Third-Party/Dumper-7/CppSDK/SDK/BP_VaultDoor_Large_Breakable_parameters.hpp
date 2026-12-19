@@ -18,89 +18,286 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.spawnExplosionVFX
-// 0x0001 (0x0001 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_spawnExplosionVFX final
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable1_handle_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable1_handle_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature final
 {
 public:
-	bool                                          doCosmetics;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_spawnExplosionVFX;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable1_handle_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.setMarker
-// 0x00B8 (0x00B8 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_setMarker final
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_12_SBZOnInteractableStateChangedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_12_SBZOnInteractableStateChangedDelegate__DelegateSignature final
 {
 public:
-	const class USBZMarkerDataAsset*              MarkerDataAsset;                                   // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USceneComponent*                        attachComponent;                                   // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_GetComponentBounds_Origin;                // 0x0010(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_GetComponentBounds_BoxExtent;             // 0x0028(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_GetComponentBounds_SphereRadius;          // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Map_Remove_ReturnValue;                   // 0x0044(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0045(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_46[0x2];                                       // 0x0046(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector                                CallFunc_GetActorUpVector_ReturnValue;             // 0x0048(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_Conv_DoubleToVector_ReturnValue;          // 0x0060(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_Multiply_VectorVector_ReturnValue;        // 0x0078(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Map_Find_Value;                           // 0x0090(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0094(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_95[0x3];                                       // 0x0095(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector                                CallFunc_Add_VectorVector_ReturnValue;             // 0x0098(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue;               // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_setMarker;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_12_SBZOnInteractableStateChangedDelegate__DelegateSignature;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.ReactToCloset
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_19_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_19_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_19_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_20_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_20_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_20_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_21_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_21_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_21_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_22_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_22_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_22_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_4_SBZOnInteractableStateChangedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_4_SBZOnInteractableStateChangedDelegate__DelegateSignature final
+{
+public:
+	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_4_SBZOnInteractableStateChangedDelegate__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_isTimerCounting_SBZBinaryState_K2Node_ComponentBoundEvent_3_SBZBinaryStateChangedSignature__DelegateSignature
 // 0x0002 (0x0002 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_ReactToCloset final
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_isTimerCounting_SBZBinaryState_K2Node_ComponentBoundEvent_3_SBZBinaryStateChangedSignature__DelegateSignature final
 {
 public:
-	bool                                          bActorsInCloset;                                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bState;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_ReactToCloset;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_isTimerCounting_SBZBinaryState_K2Node_ComponentBoundEvent_3_SBZBinaryStateChangedSignature__DelegateSignature;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.openDoor
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_13_SBZOnInteractableStateChangedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_13_SBZOnInteractableStateChangedDelegate__DelegateSignature final
+{
+public:
+	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_13_SBZOnInteractableStateChangedDelegate__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_6_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_6_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_6_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_14_SBZOnInteractableStateChangedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_14_SBZOnInteractableStateChangedDelegate__DelegateSignature final
+{
+public:
+	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_14_SBZOnInteractableStateChangedDelegate__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_16_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_16_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_16_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_9_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_9_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_9_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_15_SBZOnInteractableStateChangedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_15_SBZOnInteractableStateChangedDelegate__DelegateSignature final
+{
+public:
+	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_15_SBZOnInteractableStateChangedDelegate__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_17_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_17_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_17_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_8_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_8_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_8_SBZOnInteraction__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_01_K2Node_ComponentBoundEvent_7_SBZBinaryStateChangedSignature__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_01_K2Node_ComponentBoundEvent_7_SBZBinaryStateChangedSignature__DelegateSignature final
+{
+public:
+	bool                                          bState;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_01_K2Node_ComponentBoundEvent_7_SBZBinaryStateChangedSignature__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_02_K2Node_ComponentBoundEvent_10_SBZBinaryStateChangedSignature__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_02_K2Node_ComponentBoundEvent_10_SBZBinaryStateChangedSignature__DelegateSignature final
+{
+public:
+	bool                                          bState;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_02_K2Node_ComponentBoundEvent_10_SBZBinaryStateChangedSignature__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_03_K2Node_ComponentBoundEvent_11_SBZBinaryStateChangedSignature__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_03_K2Node_ComponentBoundEvent_11_SBZBinaryStateChangedSignature__DelegateSignature final
+{
+public:
+	bool                                          bState;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_03_K2Node_ComponentBoundEvent_11_SBZBinaryStateChangedSignature__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_vault_SBZIntState_K2Node_ComponentBoundEvent_0_SBZIntStateChangedSignature__DelegateSignature
+// 0x000C (0x000C - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_vault_SBZIntState_K2Node_ComponentBoundEvent_0_SBZIntStateChangedSignature__DelegateSignature final
+{
+public:
+	int32                                         OldState;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         NewState;                                          // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_vault_SBZIntState_K2Node_ComponentBoundEvent_0_SBZIntStateChangedSignature__DelegateSignature;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BP_EnabledChanged
+// 0x0002 (0x0002 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_BP_EnabledChanged final
+{
+public:
+	bool                                          bEnabled;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BP_EnabledChanged;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BP_OnExplosion
 // 0x0001 (0x0001 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_openDoor final
+struct BP_VaultDoor_Large_Breakable_C_BP_OnExplosion final
 {
 public:
-	bool                                          doCosmetics;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_openDoor;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BP_OnExplosion;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.onServerOnChargesChanged
-// 0x0004 (0x0004 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_onServerOnChargesChanged final
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.checkIfAllSmallChargesPlaced
+// 0x0003 (0x0003 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_checkIfAllSmallChargesPlaced final
 {
 public:
-	int32                                         NewCount;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          isAllPlaced;                                       // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanAND_ReturnValue_1;                 // 0x0002(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_onServerOnChargesChanged;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_checkIfAllSmallChargesPlaced;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.onChargeChanged
-// 0x0004 (0x0004 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_onChargeChanged final
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.destroyHandle
+// 0x00D0 (0x00D0 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_destroyHandle final
 {
 public:
-	int32                                         newCount;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_RandomFloatInRange_ReturnValue;           // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_GetActorRightVector_ReturnValue;          // 0x0008(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_GetActorForwardVector_ReturnValue;        // 0x0020(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue;         // 0x0038(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue_1;       // 0x0050(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue_2;       // 0x0068(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_Add_VectorVector_ReturnValue;             // 0x0080(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_RandomFloatInRange_ReturnValue_1;         // 0x0098(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue_3;       // 0x00A0(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_Add_VectorVector_ReturnValue_1;           // 0x00B8(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_onChargeChanged;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.GetMarkerText
-// 0x0048 (0x0048 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_GetMarkerText final
-{
-public:
-	class FText                                   ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ReturnParm)
-	bool                                          Temp_bool_Variable;                                // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   Temp_text_Variable;                                // 0x0018(0x0010)()
-	class FText                                   Temp_text_Variable_1;                              // 0x0028(0x0010)()
-	class FText                                   K2Node_Select_Default;                             // 0x0038(0x0010)()
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_GetMarkerText;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_destroyHandle;
 
 // Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.ExecuteUbergraph_BP_VaultDoor_Large_Breakable
 // 0x0758 (0x0758 - 0x0000)
@@ -336,286 +533,93 @@ public:
 };
 DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_ExecuteUbergraph_BP_VaultDoor_Large_Breakable;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.destroyHandle
-// 0x00D0 (0x00D0 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_destroyHandle final
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.GetMarkerText
+// 0x0070 (0x0070 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_GetMarkerText final
 {
 public:
-	double                                        CallFunc_RandomFloatInRange_ReturnValue;           // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_GetActorRightVector_ReturnValue;          // 0x0008(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_GetActorForwardVector_ReturnValue;        // 0x0020(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue;         // 0x0038(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue_1;       // 0x0050(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue_2;       // 0x0068(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_Add_VectorVector_ReturnValue;             // 0x0080(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_RandomFloatInRange_ReturnValue_1;         // 0x0098(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue_3;       // 0x00A0(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_Add_VectorVector_ReturnValue_1;           // 0x00B8(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FText                                   ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ReturnParm)
+	bool                                          Temp_bool_Variable;                                // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   Temp_text_Variable;                                // 0x0018(0x0010)()
+	bool                                          Temp_bool_Variable_1;                              // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_29[0x7];                                       // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   Temp_text_Variable_1;                              // 0x0030(0x0010)()
+	class FText                                   Temp_text_Variable_2;                              // 0x0040(0x0010)()
+	class FText                                   K2Node_Select_Default;                             // 0x0050(0x0010)()
+	class FText                                   K2Node_Select_Default_1;                           // 0x0060(0x0010)()
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_destroyHandle;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_GetMarkerText;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.checkIfAllSmallChargesPlaced
-// 0x0003 (0x0003 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_checkIfAllSmallChargesPlaced final
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.onChargeChanged
+// 0x0004 (0x0004 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_onChargeChanged final
 {
 public:
-	bool                                          isAllPlaced;                                       // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanAND_ReturnValue_1;                 // 0x0002(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         newCount;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_checkIfAllSmallChargesPlaced;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_onChargeChanged;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BP_OnExplosion
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.onServerOnChargesChanged
+// 0x0004 (0x0004 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_onServerOnChargesChanged final
+{
+public:
+	int32                                         NewCount;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_onServerOnChargesChanged;
+
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.openDoor
 // 0x0001 (0x0001 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BP_OnExplosion final
+struct BP_VaultDoor_Large_Breakable_C_openDoor final
 {
 public:
-	bool                                          bDoCosmetics_BP_OnExplosion;                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          doCosmetics;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BP_OnExplosion;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_openDoor;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BP_EnabledChanged
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.ReactToCloset
 // 0x0002 (0x0002 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BP_EnabledChanged final
+struct BP_VaultDoor_Large_Breakable_C_ReactToCloset final
 {
 public:
-	bool                                          bEnabled_BP_EnabledChanged;                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics_BP_EnabledChanged;                    // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BP_EnabledChanged;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_vault_SBZIntState_K2Node_ComponentBoundEvent_0_SBZIntStateChangedSignature__DelegateSignature
-// 0x000C (0x000C - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_vault_SBZIntState_K2Node_ComponentBoundEvent_0_SBZIntStateChangedSignature__DelegateSignature final
-{
-public:
-	int32                                         OldState;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         NewState;                                          // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics;                                      // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_vault_SBZIntState_K2Node_ComponentBoundEvent_0_SBZIntStateChangedSignature__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_03_K2Node_ComponentBoundEvent_11_SBZBinaryStateChangedSignature__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_03_K2Node_ComponentBoundEvent_11_SBZBinaryStateChangedSignature__DelegateSignature final
-{
-public:
-	bool                                          bState;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bActorsInCloset;                                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_03_K2Node_ComponentBoundEvent_11_SBZBinaryStateChangedSignature__DelegateSignature;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_ReactToCloset;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_02_K2Node_ComponentBoundEvent_10_SBZBinaryStateChangedSignature__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_02_K2Node_ComponentBoundEvent_10_SBZBinaryStateChangedSignature__DelegateSignature final
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.setMarker
+// 0x00B8 (0x00B8 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_setMarker final
 {
 public:
-	bool                                          bState;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	const class USBZMarkerDataAsset*              MarkerDataAsset;                                   // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USceneComponent*                        attachComponent;                                   // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_GetComponentBounds_Origin;                // 0x0010(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_GetComponentBounds_BoxExtent;             // 0x0028(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_GetComponentBounds_SphereRadius;          // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Map_Remove_ReturnValue;                   // 0x0044(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0045(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_46[0x2];                                       // 0x0046(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FVector                                CallFunc_GetActorUpVector_ReturnValue;             // 0x0048(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_Conv_DoubleToVector_ReturnValue;          // 0x0060(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_Multiply_VectorVector_ReturnValue;        // 0x0078(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Map_Find_Value;                           // 0x0090(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0094(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_95[0x3];                                       // 0x0095(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FVector                                CallFunc_Add_VectorVector_ReturnValue;             // 0x0098(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue;               // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_02_K2Node_ComponentBoundEvent_10_SBZBinaryStateChangedSignature__DelegateSignature;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_setMarker;
 
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_01_K2Node_ComponentBoundEvent_7_SBZBinaryStateChangedSignature__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_01_K2Node_ComponentBoundEvent_7_SBZBinaryStateChangedSignature__DelegateSignature final
+// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.spawnExplosionVFX
+// 0x0001 (0x0001 - 0x0000)
+struct BP_VaultDoor_Large_Breakable_C_spawnExplosionVFX final
 {
 public:
-	bool                                          bState;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          doCosmetics;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallChargePlaced_SBZBinaryState_01_K2Node_ComponentBoundEvent_7_SBZBinaryStateChangedSignature__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_8_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_8_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_8_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_17_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_17_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_17_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_15_SBZOnInteractableStateChangedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_15_SBZOnInteractableStateChangedDelegate__DelegateSignature final
-{
-public:
-	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_03_K2Node_ComponentBoundEvent_15_SBZOnInteractableStateChangedDelegate__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_9_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_9_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_9_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_16_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_16_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_16_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_14_SBZOnInteractableStateChangedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_14_SBZOnInteractableStateChangedDelegate__DelegateSignature final
-{
-public:
-	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_02_K2Node_ComponentBoundEvent_14_SBZOnInteractableStateChangedDelegate__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_6_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_6_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_6_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_13_SBZOnInteractableStateChangedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_13_SBZOnInteractableStateChangedDelegate__DelegateSignature final
-{
-public:
-	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_smallCharge_SBZInteractable_01_K2Node_ComponentBoundEvent_13_SBZOnInteractableStateChangedDelegate__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_isTimerCounting_SBZBinaryState_K2Node_ComponentBoundEvent_3_SBZBinaryStateChangedSignature__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_isTimerCounting_SBZBinaryState_K2Node_ComponentBoundEvent_3_SBZBinaryStateChangedSignature__DelegateSignature final
-{
-public:
-	bool                                          bState;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_isTimerCounting_SBZBinaryState_K2Node_ComponentBoundEvent_3_SBZBinaryStateChangedSignature__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_4_SBZOnInteractableStateChangedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_4_SBZOnInteractableStateChangedDelegate__DelegateSignature final
-{
-public:
-	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_4_SBZOnInteractableStateChangedDelegate__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_22_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_22_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_22_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_21_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_21_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_21_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_20_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_20_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_handle_SBZInteractable_K2Node_ComponentBoundEvent_20_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_19_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_19_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_19_SBZOnInteraction__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_12_SBZOnInteractableStateChangedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_12_SBZOnInteractableStateChangedDelegate__DelegateSignature final
-{
-public:
-	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable_activateC4_SBZInteractable_K2Node_ComponentBoundEvent_12_SBZOnInteractableStateChangedDelegate__DelegateSignature;
-
-// Function BP_VaultDoor_Large_Breakable.BP_VaultDoor_Large_Breakable_C.BndEvt__BP_VaultDoor_Large_Breakable1_handle_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable1_handle_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_BndEvt__BP_VaultDoor_Large_Breakable1_handle_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature;
+DUMPER7_ASSERTS_BP_VaultDoor_Large_Breakable_C_spawnExplosionVFX;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

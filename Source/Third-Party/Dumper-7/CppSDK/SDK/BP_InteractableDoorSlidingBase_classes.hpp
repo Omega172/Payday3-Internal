@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "BP_interactableDoor_Base_classes.hpp"
-#include "CoreUObject_structs.hpp"
 #include "doorStateSimple_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "BP_interactableDoor_Base_classes.hpp"
 #include "Starbreeze_structs.hpp"
 
 
@@ -32,10 +32,10 @@ public:
 	struct FVector                                initialDoorRelativeLocation;                       // 0x0710(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void onOpenAnimUpdateTick(double alpha);
-	void initToValidPosition(ESBZGateState oldState);
 	void ExecuteUbergraph_BP_InteractableDoorSlidingBase(int32 EntryPoint);
+	void initToValidPosition(ESBZGateState oldState);
+	void onOpenAnimUpdateTick(double alpha);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

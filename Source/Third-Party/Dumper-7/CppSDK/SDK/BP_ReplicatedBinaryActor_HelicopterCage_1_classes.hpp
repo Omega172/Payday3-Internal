@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
 #include "Enum_HelicopterCageStates_structs.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -54,9 +54,9 @@ public:
 	TMulticastInlineDelegate<void()>              CageComplete;                                      // 0x0468(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void SetStateFunction(Enum_HelicopterCageStates State);
-	void OnStateChanged(int32 OldState_OnStateChanged, int32 NewState_OnStateChanged, bool bDoCosmetics_OnStateChanged);
 	void ExecuteUbergraph_BP_ReplicatedBinaryActor_HelicopterCage_1(int32 EntryPoint);
+	void OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics);
+	void SetStateFunction(Enum_HelicopterCageStates State_0);
 
 public:
 	static class UClass* StaticClass()

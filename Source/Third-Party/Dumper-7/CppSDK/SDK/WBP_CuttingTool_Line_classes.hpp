@@ -26,10 +26,10 @@ public:
 	class UProgressBar*                           ProgressBar_87;                                    // 0x0300(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void OnWidgetInitialCut(float AtSegment_OnWidgetInitialCut);
-	void OnWidgetCutCompleted();
-	void OnWidgetCut(float AtSegment_OnWidgetCut);
 	void ExecuteUbergraph_WBP_CuttingTool_Line(int32 EntryPoint);
+	void OnWidgetCut(float AtSegment);
+	void OnWidgetCutCompleted();
+	void OnWidgetInitialCut(float AtSegment);
 
 public:
 	static class UClass* StaticClass()

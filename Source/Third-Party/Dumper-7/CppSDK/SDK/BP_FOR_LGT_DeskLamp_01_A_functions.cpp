@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_FOR_LGT_DeskLamp_01_A.BP_FOR_LGT_DeskLamp_01_A_C.ExecuteUbergraph_BP_FOR_LGT_DeskLamp_01_A
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_FOR_LGT_DeskLamp_01_A_C::ExecuteUbergraph_BP_FOR_LGT_DeskLamp_01_A(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_FOR_LGT_DeskLamp_01_A_C", "ExecuteUbergraph_BP_FOR_LGT_DeskLamp_01_A", FuncInfo);
-
-	Params::BP_FOR_LGT_DeskLamp_01_A_C_ExecuteUbergraph_BP_FOR_LGT_DeskLamp_01_A Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_FOR_LGT_DeskLamp_01_A.BP_FOR_LGT_DeskLamp_01_A_C.BndEvt__BP_CHU_RectangularSkylight_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -53,6 +35,24 @@ void ABP_FOR_LGT_DeskLamp_01_A_C::BndEvt__BP_CHU_RectangularSkylight_SBZPropDama
 	Parms.Hits = Hits;
 	Parms.bDoCosmetics = bDoCosmetics;
 	Parms.DamageContext = std::move(DamageContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_FOR_LGT_DeskLamp_01_A.BP_FOR_LGT_DeskLamp_01_A_C.ExecuteUbergraph_BP_FOR_LGT_DeskLamp_01_A
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_FOR_LGT_DeskLamp_01_A_C::ExecuteUbergraph_BP_FOR_LGT_DeskLamp_01_A(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_FOR_LGT_DeskLamp_01_A_C", "ExecuteUbergraph_BP_FOR_LGT_DeskLamp_01_A", FuncInfo);
+
+	Params::BP_FOR_LGT_DeskLamp_01_A_C_ExecuteUbergraph_BP_FOR_LGT_DeskLamp_01_A Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_BranchBank_PillarDestructible_01_Chunk_03.BP_BranchBank_PillarDestructible_01_Chunk_03_C.ExecuteUbergraph_BP_BranchBank_PillarDestructible_01_Chunk_03
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_BranchBank_PillarDestructible_01_Chunk_03_C::ExecuteUbergraph_BP_BranchBank_PillarDestructible_01_Chunk_03(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_BranchBank_PillarDestructible_01_Chunk_03_C", "ExecuteUbergraph_BP_BranchBank_PillarDestructible_01_Chunk_03", FuncInfo);
-
-	Params::BP_BranchBank_PillarDestructible_01_Chunk_03_C_ExecuteUbergraph_BP_BranchBank_PillarDestructible_01_Chunk_03 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_BranchBank_PillarDestructible_01_Chunk_03.BP_BranchBank_PillarDestructible_01_Chunk_03_C.BndEvt__BP_NeoClassical_Pillar_Destructible_Chunk_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_BranchBank_PillarDestructible_01_Chunk_03_C::BndEvt__BP_NeoClassical_Pi
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_BranchBank_PillarDestructible_01_Chunk_03.BP_BranchBank_PillarDestructible_01_Chunk_03_C.ExecuteUbergraph_BP_BranchBank_PillarDestructible_01_Chunk_03
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_BranchBank_PillarDestructible_01_Chunk_03_C::ExecuteUbergraph_BP_BranchBank_PillarDestructible_01_Chunk_03(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_BranchBank_PillarDestructible_01_Chunk_03_C", "ExecuteUbergraph_BP_BranchBank_PillarDestructible_01_Chunk_03", FuncInfo);
+
+	Params::BP_BranchBank_PillarDestructible_01_Chunk_03_C_ExecuteUbergraph_BP_BranchBank_PillarDestructible_01_Chunk_03 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

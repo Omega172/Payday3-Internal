@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "RigVM_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "ComputeFramework_structs.hpp"
+#include "RigVM_structs.hpp"
 #include "ControlRig_structs.hpp"
 
 
@@ -218,15 +218,6 @@ public:
 };
 DUMPER7_ASSERTS_FOptimus_ShaderBinding;
 
-// ScriptStruct OptimusCore.OptimusAction
-// 0x0018 (0x0018 - 0x0000)
-struct alignas(0x08) FOptimusAction
-{
-public:
-	uint8                                         Pad_0[0x18];                                       // 0x0000(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusAction;
-
 // ScriptStruct OptimusCore.OptimusValidatedName
 // 0x000C (0x000C - 0x0000)
 struct FOptimusValidatedName final
@@ -266,49 +257,6 @@ public:
 };
 DUMPER7_ASSERTS_FOptimusParameterBinding;
 
-// ScriptStruct OptimusCore.OptimusNodeAction_MoveNode
-// 0x0030 (0x0048 - 0x0018)
-struct FOptimusNodeAction_MoveNode final : public FOptimusAction
-{
-public:
-	uint8                                         Pad_18[0x30];                                      // 0x0018(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusNodeAction_MoveNode;
-
-// ScriptStruct OptimusCore.RigVMTrait_OptimusVariableBase
-// 0x0000 (0x0018 - 0x0018)
-struct FRigVMTrait_OptimusVariableBase : public FRigVMTrait
-{
-};
-DUMPER7_ASSERTS_FRigVMTrait_OptimusVariableBase;
-
-// ScriptStruct OptimusCore.RigVMTrait_SetDeformerNameArrayVariable
-// 0x0010 (0x0028 - 0x0018)
-struct FRigVMTrait_SetDeformerNameArrayVariable final : public FRigVMTrait_OptimusVariableBase
-{
-public:
-	TArray<class FName>                           Value;                                             // 0x0018(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FRigVMTrait_SetDeformerNameArrayVariable;
-
-// ScriptStruct OptimusCore.OptimusFunctionReferenceNodeSet
-// 0x0050 (0x0050 - 0x0000)
-struct FOptimusFunctionReferenceNodeSet final
-{
-public:
-	TSet<TSoftObjectPtr<class UOptimusNode_FunctionReference>> Nodes;                                // 0x0000(0x0050)(UObjectWrapper, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FOptimusFunctionReferenceNodeSet;
-
-// ScriptStruct OptimusCore.OptimusFunctionReferenceData
-// 0x0050 (0x0050 - 0x0000)
-struct FOptimusFunctionReferenceData final
-{
-public:
-	TMap<struct FSoftObjectPath, struct FOptimusFunctionReferenceNodeSet> FunctionReferences;        // 0x0000(0x0050)(NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FOptimusFunctionReferenceData;
-
 // ScriptStruct OptimusCore.OptimusParameterBindingArray
 // 0x0010 (0x0010 - 0x0000)
 struct FOptimusParameterBindingArray final
@@ -328,15 +276,6 @@ public:
 	class FName                                   ConstantName;                                      // 0x0018(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FOptimusConstantIdentifier;
-
-// ScriptStruct OptimusCore.OptimusComponentBindingAction_RemoveBinding
-// 0x0040 (0x0058 - 0x0018)
-struct FOptimusComponentBindingAction_RemoveBinding final : public FOptimusAction
-{
-public:
-	uint8                                         Pad_18[0x40];                                      // 0x0018(0x0040)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusComponentBindingAction_RemoveBinding;
 
 // ScriptStruct OptimusCore.OptimusConstantDefinition
 // 0x0038 (0x0038 - 0x0000)
@@ -373,15 +312,6 @@ public:
 };
 DUMPER7_ASSERTS_FOptimusConstantIndex;
 
-// ScriptStruct OptimusCore.OptimusNodeAction_SetPinValue
-// 0x0030 (0x0048 - 0x0018)
-struct FOptimusNodeAction_SetPinValue final : public FOptimusAction
-{
-public:
-	uint8                                         Pad_18[0x30];                                      // 0x0018(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusNodeAction_SetPinValue;
-
 // ScriptStruct OptimusCore.OptimusKernelConstantContainer
 // 0x0070 (0x0070 - 0x0000)
 struct FOptimusKernelConstantContainer final
@@ -392,22 +322,6 @@ public:
 	TMap<class FName, int32>                      GroupNameToBindingIndex;                           // 0x0020(0x0050)(NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FOptimusKernelConstantContainer;
-
-// ScriptStruct OptimusCore.OptimusNodeAction_AddRemovePin
-// 0x00A8 (0x00C0 - 0x0018)
-struct FOptimusNodeAction_AddRemovePin : public FOptimusAction
-{
-public:
-	uint8                                         Pad_18[0xA8];                                      // 0x0018(0x00A8)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusNodeAction_AddRemovePin;
-
-// ScriptStruct OptimusCore.OptimusNodeAction_RemovePin
-// 0x0000 (0x00C0 - 0x00C0)
-struct FOptimusNodeAction_RemovePin final : public FOptimusNodeAction_AddRemovePin
-{
-};
-DUMPER7_ASSERTS_FOptimusNodeAction_RemovePin;
 
 // ScriptStruct OptimusCore.OptimusConstantContainer
 // 0x0010 (0x0010 - 0x0000)
@@ -439,15 +353,6 @@ public:
 };
 DUMPER7_ASSERTS_FOptimusValueIdentifier;
 
-// ScriptStruct OptimusCore.OptimusComponentBindingAction_SetComponentSource
-// 0x0040 (0x0058 - 0x0018)
-struct FOptimusComponentBindingAction_SetComponentSource final : public FOptimusAction
-{
-public:
-	uint8                                         Pad_18[0x40];                                      // 0x0018(0x0040)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusComponentBindingAction_SetComponentSource;
-
 // ScriptStruct OptimusCore.OptimusValueContainerStruct
 // 0x0010 (0x0010 - 0x0000)
 struct FOptimusValueContainerStruct final
@@ -470,15 +375,6 @@ public:
 };
 DUMPER7_ASSERTS_FOptimusValueDescription;
 
-// ScriptStruct OptimusCore.OptimusNodeAction_SetPinDataDomain
-// 0x0090 (0x00A8 - 0x0018)
-struct FOptimusNodeAction_SetPinDataDomain final : public FOptimusAction
-{
-public:
-	uint8                                         Pad_18[0x90];                                      // 0x0018(0x0090)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusNodeAction_SetPinDataDomain;
-
 // ScriptStruct OptimusCore.OptimusDataInterfacePropertyOverrideInfo
 // 0x0050 (0x0050 - 0x0000)
 struct FOptimusDataInterfacePropertyOverrideInfo final
@@ -487,6 +383,18 @@ public:
 	TMap<class FName, struct FOptimusValueIdentifier> PinNameToValueIdMap;                           // 0x0000(0x0050)(NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FOptimusDataInterfacePropertyOverrideInfo;
+
+// ScriptStruct OptimusCore.OptimusNode_GetVariable_DuplicationInfo
+// 0x0060 (0x0060 - 0x0000)
+struct FOptimusNode_GetVariable_DuplicationInfo final
+{
+public:
+	class FName                                   VariableName;                                      // 0x0000(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FOptimusDataTypeRef                    DataType;                                          // 0x0010(0x0040)(NativeAccessSpecifierPublic)
+	class FString                                 DefaultValue;                                      // 0x0050(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FOptimusNode_GetVariable_DuplicationInfo;
 
 // ScriptStruct OptimusCore.RigVMTrait_OptimusDeformer
 // 0x0030 (0x0048 - 0x0018)
@@ -520,15 +428,33 @@ public:
 };
 DUMPER7_ASSERTS_FRigUnit_AddOptimusDeformer;
 
-// ScriptStruct OptimusCore.RigVMTrait_SetDeformerQuatVariable
-// 0x0028 (0x0040 - 0x0018)
-struct FRigVMTrait_SetDeformerQuatVariable final : public FRigVMTrait_OptimusVariableBase
+// ScriptStruct OptimusCore.RigVMTrait_OptimusVariableBase
+// 0x0000 (0x0018 - 0x0018)
+struct FRigVMTrait_OptimusVariableBase : public FRigVMTrait
+{
+};
+DUMPER7_ASSERTS_FRigVMTrait_OptimusVariableBase;
+
+// ScriptStruct OptimusCore.OptimusDataType
+// 0x0058 (0x0058 - 0x0000)
+struct FOptimusDataType final
 {
 public:
-	uint8                                         Pad_18[0x8];                                       // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FQuat                                  Value;                                             // 0x0020(0x0020)(Edit, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FName                                   TypeName;                                          // 0x0000(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   DisplayName;                                       // 0x0010(0x0010)(NativeAccessSpecifierPublic)
+	struct FShaderValueTypeHandle                 ShaderValueType;                                   // 0x0020(0x0008)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         ShaderValueSize;                                   // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FName                                   TypeCategory;                                      // 0x002C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TWeakObjectPtr<class UObject>                 TypeObject;                                        // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bHasCustomPinColor;                                // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_41[0x3];                                       // 0x0041(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FLinearColor                           CustomPinColor;                                    // 0x0044(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EOptimusDataTypeUsageFlags                    UsageFlags;                                        // 0x0054(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EOptimusDataTypeFlags                         TypeFlags;                                         // 0x0055(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_56[0x2];                                       // 0x0056(0x0002)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
-DUMPER7_ASSERTS_FRigVMTrait_SetDeformerQuatVariable;
+DUMPER7_ASSERTS_FOptimusDataType;
 
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerIntVariable
 // 0x0008 (0x0020 - 0x0018)
@@ -539,23 +465,6 @@ public:
 	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerIntVariable;
-
-// ScriptStruct OptimusCore.OptimusNodeAction_AddPin
-// 0x0000 (0x00C0 - 0x00C0)
-struct FOptimusNodeAction_AddPin final : public FOptimusNodeAction_AddRemovePin
-{
-};
-DUMPER7_ASSERTS_FOptimusNodeAction_AddPin;
-
-// ScriptStruct OptimusCore.RigVMTrait_SetDeformerNameVariable
-// 0x0010 (0x0028 - 0x0018)
-struct FRigVMTrait_SetDeformerNameVariable final : public FRigVMTrait_OptimusVariableBase
-{
-public:
-	class FName                                   Value;                                             // 0x0018(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FRigVMTrait_SetDeformerNameVariable;
 
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerIntArrayVariable
 // 0x0010 (0x0028 - 0x0018)
@@ -583,15 +492,6 @@ public:
 	TArray<struct FIntPoint>                      Value;                                             // 0x0018(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerInt2ArrayVariable;
-
-// ScriptStruct OptimusCore.RigVMTrait_SetDeformerRotatorArrayVariable
-// 0x0010 (0x0028 - 0x0018)
-struct FRigVMTrait_SetDeformerRotatorArrayVariable final : public FRigVMTrait_OptimusVariableBase
-{
-public:
-	TArray<struct FRotator>                       Value;                                             // 0x0018(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FRigVMTrait_SetDeformerRotatorArrayVariable;
 
 // ScriptStruct OptimusCore.OptimusExecutionDomain
 // 0x0020 (0x0020 - 0x0000)
@@ -632,16 +532,6 @@ public:
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerInt4Variable;
 
-// ScriptStruct OptimusCore.RigVMTrait_SetDeformerBoolVariable
-// 0x0008 (0x0020 - 0x0018)
-struct FRigVMTrait_SetDeformerBoolVariable final : public FRigVMTrait_OptimusVariableBase
-{
-public:
-	bool                                          Value;                                             // 0x0018(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FRigVMTrait_SetDeformerBoolVariable;
-
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerInt4ArrayVariable
 // 0x0010 (0x0028 - 0x0018)
 struct FRigVMTrait_SetDeformerInt4ArrayVariable final : public FRigVMTrait_OptimusVariableBase
@@ -651,14 +541,23 @@ public:
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerInt4ArrayVariable;
 
-// ScriptStruct OptimusCore.OptimusNodeGraphAction_DuplicateNode
-// 0x00A8 (0x00C0 - 0x0018)
-struct alignas(0x10) FOptimusNodeGraphAction_DuplicateNode final : public FOptimusAction
+// ScriptStruct OptimusCore.OptimusFunctionReferenceNodeSet
+// 0x0050 (0x0050 - 0x0000)
+struct FOptimusFunctionReferenceNodeSet final
 {
 public:
-	uint8                                         Pad_18[0xA8];                                      // 0x0018(0x00A8)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	TSet<TSoftObjectPtr<class UOptimusNode_FunctionReference>> Nodes;                                // 0x0000(0x0050)(UObjectWrapper, NativeAccessSpecifierPublic)
 };
-DUMPER7_ASSERTS_FOptimusNodeGraphAction_DuplicateNode;
+DUMPER7_ASSERTS_FOptimusFunctionReferenceNodeSet;
+
+// ScriptStruct OptimusCore.OptimusFunctionReferenceData
+// 0x0050 (0x0050 - 0x0000)
+struct FOptimusFunctionReferenceData final
+{
+public:
+	TMap<struct FSoftObjectPath, struct FOptimusFunctionReferenceNodeSet> FunctionReferences;        // 0x0000(0x0050)(NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FOptimusFunctionReferenceData;
 
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerFloatVariable
 // 0x0008 (0x0020 - 0x0018)
@@ -668,15 +567,6 @@ public:
 	double                                        Value;                                             // 0x0018(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerFloatVariable;
-
-// ScriptStruct OptimusCore.OptimusComponentBindingAction_RenameBinding
-// 0x0018 (0x0030 - 0x0018)
-struct FOptimusComponentBindingAction_RenameBinding final : public FOptimusAction
-{
-public:
-	uint8                                         Pad_18[0x18];                                      // 0x0018(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusComponentBindingAction_RenameBinding;
 
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerFloatArrayVariable
 // 0x0010 (0x0028 - 0x0018)
@@ -696,16 +586,6 @@ public:
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerVector2Variable;
 
-// ScriptStruct OptimusCore.RigVMTrait_SetDeformerTransformVariable
-// 0x0068 (0x0080 - 0x0018)
-struct FRigVMTrait_SetDeformerTransformVariable final : public FRigVMTrait_OptimusVariableBase
-{
-public:
-	uint8                                         Pad_18[0x8];                                       // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             Value;                                             // 0x0020(0x0060)(Edit, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FRigVMTrait_SetDeformerTransformVariable;
-
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerVector2ArrayVariable
 // 0x0010 (0x0028 - 0x0018)
 struct FRigVMTrait_SetDeformerVector2ArrayVariable final : public FRigVMTrait_OptimusVariableBase
@@ -714,15 +594,6 @@ public:
 	TArray<struct FVector2D>                      Value;                                             // 0x0018(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerVector2ArrayVariable;
-
-// ScriptStruct OptimusCore.OptimusCompoundAction
-// 0x0010 (0x0028 - 0x0018)
-struct FOptimusCompoundAction final : public FOptimusAction
-{
-public:
-	uint8                                         Pad_18[0x10];                                      // 0x0018(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusCompoundAction;
 
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerVectorVariable
 // 0x0018 (0x0030 - 0x0018)
@@ -752,15 +623,6 @@ public:
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerVector4Variable;
 
-// ScriptStruct OptimusCore.OptimusNodeAction_RenameNode
-// 0x0030 (0x0048 - 0x0018)
-struct FOptimusNodeAction_RenameNode final : public FOptimusAction
-{
-public:
-	uint8                                         Pad_18[0x30];                                      // 0x0018(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusNodeAction_RenameNode;
-
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerVector4ArrayVariable
 // 0x0010 (0x0028 - 0x0018)
 struct FRigVMTrait_SetDeformerVector4ArrayVariable final : public FRigVMTrait_OptimusVariableBase
@@ -788,6 +650,16 @@ public:
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerLinearColorArrayVariable;
 
+// ScriptStruct OptimusCore.RigVMTrait_SetDeformerQuatVariable
+// 0x0028 (0x0040 - 0x0018)
+struct FRigVMTrait_SetDeformerQuatVariable final : public FRigVMTrait_OptimusVariableBase
+{
+public:
+	uint8                                         Pad_18[0x8];                                       // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FQuat                                  Value;                                             // 0x0020(0x0020)(Edit, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FRigVMTrait_SetDeformerQuatVariable;
+
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerQuatArrayVariable
 // 0x0010 (0x0028 - 0x0018)
 struct FRigVMTrait_SetDeformerQuatArrayVariable final : public FRigVMTrait_OptimusVariableBase
@@ -806,6 +678,25 @@ public:
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerRotatorVariable;
 
+// ScriptStruct OptimusCore.RigVMTrait_SetDeformerRotatorArrayVariable
+// 0x0010 (0x0028 - 0x0018)
+struct FRigVMTrait_SetDeformerRotatorArrayVariable final : public FRigVMTrait_OptimusVariableBase
+{
+public:
+	TArray<struct FRotator>                       Value;                                             // 0x0018(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FRigVMTrait_SetDeformerRotatorArrayVariable;
+
+// ScriptStruct OptimusCore.RigVMTrait_SetDeformerTransformVariable
+// 0x0068 (0x0080 - 0x0018)
+struct FRigVMTrait_SetDeformerTransformVariable final : public FRigVMTrait_OptimusVariableBase
+{
+public:
+	uint8                                         Pad_18[0x8];                                       // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             Value;                                             // 0x0020(0x0060)(Edit, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FRigVMTrait_SetDeformerTransformVariable;
+
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerTransformArrayVariable
 // 0x0010 (0x0028 - 0x0018)
 struct FRigVMTrait_SetDeformerTransformArrayVariable final : public FRigVMTrait_OptimusVariableBase
@@ -814,6 +705,35 @@ public:
 	TArray<struct FTransform>                     Value;                                             // 0x0018(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerTransformArrayVariable;
+
+// ScriptStruct OptimusCore.RigVMTrait_SetDeformerNameVariable
+// 0x0010 (0x0028 - 0x0018)
+struct FRigVMTrait_SetDeformerNameVariable final : public FRigVMTrait_OptimusVariableBase
+{
+public:
+	class FName                                   Value;                                             // 0x0018(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FRigVMTrait_SetDeformerNameVariable;
+
+// ScriptStruct OptimusCore.RigVMTrait_SetDeformerNameArrayVariable
+// 0x0010 (0x0028 - 0x0018)
+struct FRigVMTrait_SetDeformerNameArrayVariable final : public FRigVMTrait_OptimusVariableBase
+{
+public:
+	TArray<class FName>                           Value;                                             // 0x0018(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FRigVMTrait_SetDeformerNameArrayVariable;
+
+// ScriptStruct OptimusCore.RigVMTrait_SetDeformerBoolVariable
+// 0x0008 (0x0020 - 0x0018)
+struct FRigVMTrait_SetDeformerBoolVariable final : public FRigVMTrait_OptimusVariableBase
+{
+public:
+	bool                                          Value;                                             // 0x0018(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FRigVMTrait_SetDeformerBoolVariable;
 
 // ScriptStruct OptimusCore.RigVMTrait_SetDeformerBoolArrayVariable
 // 0x0010 (0x0028 - 0x0018)
@@ -824,6 +744,24 @@ public:
 };
 DUMPER7_ASSERTS_FRigVMTrait_SetDeformerBoolArrayVariable;
 
+// ScriptStruct OptimusCore.OptimusAction
+// 0x0018 (0x0018 - 0x0000)
+struct alignas(0x08) FOptimusAction
+{
+public:
+	uint8                                         Pad_0[0x18];                                       // 0x0000(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusAction;
+
+// ScriptStruct OptimusCore.OptimusCompoundAction
+// 0x0010 (0x0028 - 0x0018)
+struct FOptimusCompoundAction final : public FOptimusAction
+{
+public:
+	uint8                                         Pad_18[0x10];                                      // 0x0018(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusCompoundAction;
+
 // ScriptStruct OptimusCore.OptimusComponentBindingAction_AddBinding
 // 0x0028 (0x0040 - 0x0018)
 struct FOptimusComponentBindingAction_AddBinding final : public FOptimusAction
@@ -832,6 +770,60 @@ public:
 	uint8                                         Pad_18[0x28];                                      // 0x0018(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FOptimusComponentBindingAction_AddBinding;
+
+// ScriptStruct OptimusCore.OptimusComponentBindingAction_RemoveBinding
+// 0x0040 (0x0058 - 0x0018)
+struct FOptimusComponentBindingAction_RemoveBinding final : public FOptimusAction
+{
+public:
+	uint8                                         Pad_18[0x40];                                      // 0x0018(0x0040)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusComponentBindingAction_RemoveBinding;
+
+// ScriptStruct OptimusCore.OptimusComponentBindingAction_RenameBinding
+// 0x0018 (0x0030 - 0x0018)
+struct FOptimusComponentBindingAction_RenameBinding final : public FOptimusAction
+{
+public:
+	uint8                                         Pad_18[0x18];                                      // 0x0018(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusComponentBindingAction_RenameBinding;
+
+// ScriptStruct OptimusCore.OptimusComponentBindingAction_SetComponentSource
+// 0x0040 (0x0058 - 0x0018)
+struct FOptimusComponentBindingAction_SetComponentSource final : public FOptimusAction
+{
+public:
+	uint8                                         Pad_18[0x40];                                      // 0x0018(0x0040)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusComponentBindingAction_SetComponentSource;
+
+// ScriptStruct OptimusCore.OptimusNodeAction_RenameNode
+// 0x0030 (0x0048 - 0x0018)
+struct FOptimusNodeAction_RenameNode final : public FOptimusAction
+{
+public:
+	uint8                                         Pad_18[0x30];                                      // 0x0018(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusNodeAction_RenameNode;
+
+// ScriptStruct OptimusCore.OptimusNodeAction_MoveNode
+// 0x0030 (0x0048 - 0x0018)
+struct FOptimusNodeAction_MoveNode final : public FOptimusAction
+{
+public:
+	uint8                                         Pad_18[0x30];                                      // 0x0018(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusNodeAction_MoveNode;
+
+// ScriptStruct OptimusCore.OptimusNodeAction_SetPinValue
+// 0x0030 (0x0048 - 0x0018)
+struct FOptimusNodeAction_SetPinValue final : public FOptimusAction
+{
+public:
+	uint8                                         Pad_18[0x30];                                      // 0x0018(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusNodeAction_SetPinValue;
 
 // ScriptStruct OptimusCore.OptimusNodeAction_SetPinName
 // 0x0028 (0x0040 - 0x0018)
@@ -851,12 +843,44 @@ public:
 };
 DUMPER7_ASSERTS_FOptimusNodeAction_SetPinType;
 
+// ScriptStruct OptimusCore.OptimusNodeAction_SetPinDataDomain
+// 0x0090 (0x00A8 - 0x0018)
+struct FOptimusNodeAction_SetPinDataDomain final : public FOptimusAction
+{
+public:
+	uint8                                         Pad_18[0x90];                                      // 0x0018(0x0090)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusNodeAction_SetPinDataDomain;
+
+// ScriptStruct OptimusCore.OptimusNodeAction_AddRemovePin
+// 0x00A8 (0x00C0 - 0x0018)
+struct FOptimusNodeAction_AddRemovePin : public FOptimusAction
+{
+public:
+	uint8                                         Pad_18[0xA8];                                      // 0x0018(0x00A8)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusNodeAction_AddRemovePin;
+
+// ScriptStruct OptimusCore.OptimusNodeAction_AddPin
+// 0x0000 (0x00C0 - 0x00C0)
+struct FOptimusNodeAction_AddPin final : public FOptimusNodeAction_AddRemovePin
+{
+};
+DUMPER7_ASSERTS_FOptimusNodeAction_AddPin;
+
 // ScriptStruct OptimusCore.OptimusNodeAction_AddGroupingPin
 // 0x0000 (0x00C0 - 0x00C0)
 struct FOptimusNodeAction_AddGroupingPin final : public FOptimusNodeAction_AddRemovePin
 {
 };
 DUMPER7_ASSERTS_FOptimusNodeAction_AddGroupingPin;
+
+// ScriptStruct OptimusCore.OptimusNodeAction_RemovePin
+// 0x0000 (0x00C0 - 0x00C0)
+struct FOptimusNodeAction_RemovePin final : public FOptimusNodeAction_AddRemovePin
+{
+};
+DUMPER7_ASSERTS_FOptimusNodeAction_RemovePin;
 
 // ScriptStruct OptimusCore.OptimusNodeAction_MovePin
 // 0x0030 (0x0048 - 0x0018)
@@ -902,6 +926,15 @@ public:
 	uint8                                         Pad_18[0x88];                                      // 0x0018(0x0088)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FOptimusNodeGraphAction_AddNode;
+
+// ScriptStruct OptimusCore.OptimusNodeGraphAction_DuplicateNode
+// 0x00A8 (0x00C0 - 0x0018)
+struct alignas(0x10) FOptimusNodeGraphAction_DuplicateNode final : public FOptimusAction
+{
+public:
+	uint8                                         Pad_18[0xA8];                                      // 0x0018(0x00A8)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FOptimusNodeGraphAction_DuplicateNode;
 
 // ScriptStruct OptimusCore.OptimusNodeGraphAction_RemoveNode
 // 0x0050 (0x0068 - 0x0018)
@@ -1169,18 +1202,6 @@ public:
 };
 DUMPER7_ASSERTS_FOptimusSecondaryInputBindingsGroup;
 
-// ScriptStruct OptimusCore.OptimusNode_GetVariable_DuplicationInfo
-// 0x0060 (0x0060 - 0x0000)
-struct FOptimusNode_GetVariable_DuplicationInfo final
-{
-public:
-	class FName                                   VariableName;                                      // 0x0000(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FOptimusDataTypeRef                    DataType;                                          // 0x0010(0x0040)(NativeAccessSpecifierPublic)
-	class FString                                 DefaultValue;                                      // 0x0050(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FOptimusNode_GetVariable_DuplicationInfo;
-
 // ScriptStruct OptimusCore.OptimusPinPairInfo
 // 0x0020 (0x0020 - 0x0000)
 struct FOptimusPinPairInfo final
@@ -1213,27 +1234,6 @@ public:
 	struct FOptimusDataDomain                     DataDomain;                                        // 0x0050(0x0040)(NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FOptimusNode_ResourceAccessorBase_DuplicationInfo;
-
-// ScriptStruct OptimusCore.OptimusDataType
-// 0x0058 (0x0058 - 0x0000)
-struct FOptimusDataType final
-{
-public:
-	class FName                                   TypeName;                                          // 0x0000(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   DisplayName;                                       // 0x0010(0x0010)(NativeAccessSpecifierPublic)
-	struct FShaderValueTypeHandle                 ShaderValueType;                                   // 0x0020(0x0008)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         ShaderValueSize;                                   // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FName                                   TypeCategory;                                      // 0x002C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TWeakObjectPtr<class UObject>                 TypeObject;                                        // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bHasCustomPinColor;                                // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_41[0x3];                                       // 0x0041(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FLinearColor                           CustomPinColor;                                    // 0x0044(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EOptimusDataTypeUsageFlags                    UsageFlags;                                        // 0x0054(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EOptimusDataTypeFlags                         TypeFlags;                                         // 0x0055(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_56[0x2];                                       // 0x0056(0x0002)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FOptimusDataType;
 
 // ScriptStruct OptimusCore.OptimusComputeGraphInfo
 // 0x0018 (0x0018 - 0x0000)

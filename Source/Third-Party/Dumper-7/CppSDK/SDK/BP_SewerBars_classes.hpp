@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -29,9 +29,9 @@ public:
 	TArray<class UStaticMeshComponent*>           meshesToRemove;                                    // 0x0400(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
 
 public:
-	void setInteraction(bool bEnabled);
-	void OnCutCompleted();
 	void ExecuteUbergraph_BP_SewerBars(int32 EntryPoint);
+	void OnCutCompleted();
+	void setInteraction(bool bEnabled);
 
 public:
 	static class UClass* StaticClass()

@@ -16,127 +16,95 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_SecurityCamera.BP_SecurityCamera_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_SecurityCamera_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_SecurityCamera.BP_SecurityCamera_C.updateLaserConeBounds
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_SecurityCamera_C::updateLaserConeBounds()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateLaserConeBounds", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_SecurityCamera.BP_SecurityCamera_C.Update Detection Pattern Visuals
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_SecurityCamera_C::Update_Detection_Pattern_Visuals()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Detection Pattern Visuals", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_SecurityCamera.BP_SecurityCamera_C.Update Detection Pattern
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_SecurityCamera_C::Update_Detection_Pattern()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Detection Pattern", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_SecurityCamera.BP_SecurityCamera_C.SetCameraColours
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function BP_SecurityCamera.BP_SecurityCamera_C.BP_OnCameraColorStateChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// const struct FLinearColor&              Target_Colour                                          (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZCameraColorState                    NewCameraColorState                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_SecurityCamera_C::SetCameraColours(const struct FLinearColor& Target_Colour)
+void ABP_SecurityCamera_C::BP_OnCameraColorStateChanged(ESBZCameraColorState NewCameraColorState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCameraColours", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCameraColorStateChanged", FnName));
 
-	Params::BP_SecurityCamera_C_SetCameraColours Parms{};
+	Params::BP_SecurityCamera_C_BP_OnCameraColorStateChanged Parms{};
 
-	Parms.Target_Colour = std::move(Target_Colour);
+	Parms.NewCameraColorState = NewCameraColorState;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_SecurityCamera.BP_SecurityCamera_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_SecurityCamera_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_SecurityCamera.BP_SecurityCamera_C.OnSecurityCameraVisionConeChanged
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_SecurityCamera_C::OnSecurityCameraVisionConeChanged()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSecurityCameraVisionConeChanged", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_SecurityCamera.BP_SecurityCamera_C.OnRuntimeStateApplied
-// (Event, Protected, BlueprintEvent)
+// Function BP_SecurityCamera.BP_SecurityCamera_C.BP_OnCameraDetectionChanged
+// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
 // Parameters:
-// ESBZRuntimeState                        AppliedState_OnRuntimeStateApplied                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsDetecting                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_SecurityCamera_C::OnRuntimeStateApplied(ESBZRuntimeState AppliedState_OnRuntimeStateApplied)
+void ABP_SecurityCamera_C::BP_OnCameraDetectionChanged(bool bIsDetecting)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRuntimeStateApplied", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCameraDetectionChanged", FnName));
 
-	Params::BP_SecurityCamera_C_OnRuntimeStateApplied Parms{};
+	Params::BP_SecurityCamera_C_BP_OnCameraDetectionChanged Parms{};
 
-	Parms.AppliedState_OnRuntimeStateApplied = AppliedState_OnRuntimeStateApplied;
+	Parms.bIsDetecting = bIsDetecting;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_SecurityCamera.BP_SecurityCamera_C.HighlightHackable_1
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_SecurityCamera.BP_SecurityCamera_C.BP_OnCanBeDamagedChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// bool                                    bInHighlight                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsDamageAllowed                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_SecurityCamera_C::HighlightHackable_1(bool bInHighlight)
+void ABP_SecurityCamera_C::BP_OnCanBeDamagedChanged(bool bIsDamageAllowed)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HighlightHackable_1", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCanBeDamagedChanged", FnName));
 
-	Params::BP_SecurityCamera_C_HighlightHackable_1 Parms{};
+	Params::BP_SecurityCamera_C_BP_OnCanBeDamagedChanged Parms{};
 
-	Parms.bInHighlight = bInHighlight;
+	Parms.bIsDamageAllowed = bIsDamageAllowed;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_SecurityCamera.BP_SecurityCamera_C.BP_OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// ESBZCameraState                         OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZCameraState                         NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_SecurityCamera_C::BP_OnStateChanged(ESBZCameraState OldState, ESBZCameraState NewState, bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
+
+	Params::BP_SecurityCamera_C_BP_OnStateChanged Parms{};
+
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_SecurityCamera.BP_SecurityCamera_C.ExecuteUbergraph_BP_SecurityCamera
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_SecurityCamera_C::ExecuteUbergraph_BP_SecurityCamera(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_SecurityCamera_C", "ExecuteUbergraph_BP_SecurityCamera", FuncInfo);
+
+	Params::BP_SecurityCamera_C_ExecuteUbergraph_BP_SecurityCamera Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -170,91 +138,129 @@ void ABP_SecurityCamera_C::getBoundsFromLocations(TArray<struct FVector>& locati
 }
 
 
-// Function BP_SecurityCamera.BP_SecurityCamera_C.ExecuteUbergraph_BP_SecurityCamera
-// (Final, UbergraphFunction, HasDefaults)
+// Function BP_SecurityCamera.BP_SecurityCamera_C.HighlightHackable_1
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bInHighlight                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_SecurityCamera_C::ExecuteUbergraph_BP_SecurityCamera(int32 EntryPoint)
+void ABP_SecurityCamera_C::HighlightHackable_1(bool bInHighlight)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_SecurityCamera_C", "ExecuteUbergraph_BP_SecurityCamera", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HighlightHackable_1", FnName));
 
-	Params::BP_SecurityCamera_C_ExecuteUbergraph_BP_SecurityCamera Parms{};
+	Params::BP_SecurityCamera_C_HighlightHackable_1 Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.bInHighlight = bInHighlight;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_SecurityCamera.BP_SecurityCamera_C.BP_OnStateChanged
+// Function BP_SecurityCamera.BP_SecurityCamera_C.OnRuntimeStateApplied
 // (Event, Protected, BlueprintEvent)
 // Parameters:
-// ESBZCameraState                         OldState_BP_OnStateChanged                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZCameraState                         NewState_BP_OnStateChanged                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_BP_OnStateChanged                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZRuntimeState                        AppliedState                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_SecurityCamera_C::BP_OnStateChanged(ESBZCameraState OldState_BP_OnStateChanged, ESBZCameraState NewState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged)
+void ABP_SecurityCamera_C::OnRuntimeStateApplied(ESBZRuntimeState AppliedState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRuntimeStateApplied", FnName));
 
-	Params::BP_SecurityCamera_C_BP_OnStateChanged Parms{};
+	Params::BP_SecurityCamera_C_OnRuntimeStateApplied Parms{};
 
-	Parms.OldState_BP_OnStateChanged = OldState_BP_OnStateChanged;
-	Parms.NewState_BP_OnStateChanged = NewState_BP_OnStateChanged;
-	Parms.bDoCosmetics_BP_OnStateChanged = bDoCosmetics_BP_OnStateChanged;
+	Parms.AppliedState = AppliedState;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_SecurityCamera.BP_SecurityCamera_C.BP_OnIndestructibleCamera
-// (Event, Protected, BlueprintEvent)
+// Function BP_SecurityCamera.BP_SecurityCamera_C.OnSecurityCameraVisionConeChanged
+// (BlueprintCallable, BlueprintEvent)
 
-void ABP_SecurityCamera_C::BP_OnIndestructibleCamera()
+void ABP_SecurityCamera_C::OnSecurityCameraVisionConeChanged()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnIndestructibleCamera", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSecurityCameraVisionConeChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_SecurityCamera.BP_SecurityCamera_C.BP_OnCameraDetectionChanged
-// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bIsDetecting_BP_OnCameraDetectionChanged               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_SecurityCamera.BP_SecurityCamera_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_SecurityCamera_C::BP_OnCameraDetectionChanged(bool bIsDetecting_BP_OnCameraDetectionChanged)
+void ABP_SecurityCamera_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCameraDetectionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_SecurityCamera_C_BP_OnCameraDetectionChanged Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.bIsDetecting_BP_OnCameraDetectionChanged = bIsDetecting_BP_OnCameraDetectionChanged;
+
+// Function BP_SecurityCamera.BP_SecurityCamera_C.SetCameraColours
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FLinearColor&              Target_Colour                                          (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_SecurityCamera_C::SetCameraColours(const struct FLinearColor& Target_Colour)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCameraColours", FnName));
+
+	Params::BP_SecurityCamera_C_SetCameraColours Parms{};
+
+	Parms.Target_Colour = std::move(Target_Colour);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_SecurityCamera.BP_SecurityCamera_C.BP_OnCameraColorStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// ESBZCameraColorState                    NewCameraColorState_BP_OnCameraColorStateChanged       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_SecurityCamera.BP_SecurityCamera_C.Update Detection Pattern
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_SecurityCamera_C::BP_OnCameraColorStateChanged(ESBZCameraColorState NewCameraColorState_BP_OnCameraColorStateChanged)
+void ABP_SecurityCamera_C::Update_Detection_Pattern()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCameraColorStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Detection Pattern", FnName));
 
-	Params::BP_SecurityCamera_C_BP_OnCameraColorStateChanged Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.NewCameraColorState_BP_OnCameraColorStateChanged = NewCameraColorState_BP_OnCameraColorStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+// Function BP_SecurityCamera.BP_SecurityCamera_C.Update Detection Pattern Visuals
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_SecurityCamera_C::Update_Detection_Pattern_Visuals()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Detection Pattern Visuals", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_SecurityCamera.BP_SecurityCamera_C.updateLaserConeBounds
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_SecurityCamera_C::updateLaserConeBounds()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateLaserConeBounds", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_SecurityCamera.BP_SecurityCamera_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_SecurityCamera_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_NiagaraWwiseActor_Flies.BP_NiagaraWwiseActor_Flies_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_NiagaraWwiseActor_Flies_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_NiagaraWwiseActor_Flies.BP_NiagaraWwiseActor_Flies_C.ExecuteUbergraph_BP_NiagaraWwiseActor_Flies
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void ABP_NiagaraWwiseActor_Flies_C::ExecuteUbergraph_BP_NiagaraWwiseActor_Flies(
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_NiagaraWwiseActor_Flies.BP_NiagaraWwiseActor_Flies_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_NiagaraWwiseActor_Flies_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -16,46 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function SHI_BPL_DeskLamp_01.SHI_BPL_DeskLamp_01_C.SetStateFunction
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// Enum_LampStages                         State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ASHI_BPL_DeskLamp_01_C::SetStateFunction(Enum_LampStages State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateFunction", FnName));
-
-	Params::SHI_BPL_DeskLamp_01_C_SetStateFunction Parms{};
-
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function SHI_BPL_DeskLamp_01.SHI_BPL_DeskLamp_01_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// int32                                   OldState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ASHI_BPL_DeskLamp_01_C::OnStateChanged(int32 OldState_OnStateChanged, int32 NewState_OnStateChanged, bool bDoCosmetics_OnStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
-
-	Params::SHI_BPL_DeskLamp_01_C_OnStateChanged Parms{};
-
-	Parms.OldState_OnStateChanged = OldState_OnStateChanged;
-	Parms.NewState_OnStateChanged = NewState_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function SHI_BPL_DeskLamp_01.SHI_BPL_DeskLamp_01_C.ExecuteUbergraph_SHI_BPL_DeskLamp_01
 // (Final, UbergraphFunction)
 // Parameters:
@@ -69,6 +29,46 @@ void ASHI_BPL_DeskLamp_01_C::ExecuteUbergraph_SHI_BPL_DeskLamp_01(int32 EntryPoi
 	Params::SHI_BPL_DeskLamp_01_C_ExecuteUbergraph_SHI_BPL_DeskLamp_01 Parms{};
 
 	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function SHI_BPL_DeskLamp_01.SHI_BPL_DeskLamp_01_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ASHI_BPL_DeskLamp_01_C::OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+
+	Params::SHI_BPL_DeskLamp_01_C_OnStateChanged Parms{};
+
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function SHI_BPL_DeskLamp_01.SHI_BPL_DeskLamp_01_C.SetStateFunction
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// Enum_LampStages                         State_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ASHI_BPL_DeskLamp_01_C::SetStateFunction(Enum_LampStages State_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateFunction", FnName));
+
+	Params::SHI_BPL_DeskLamp_01_C_SetStateFunction Parms{};
+
+	Parms.State_0 = State_0;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

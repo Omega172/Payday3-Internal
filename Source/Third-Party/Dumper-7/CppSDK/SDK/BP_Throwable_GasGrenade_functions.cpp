@@ -16,45 +16,23 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Throwable_GasGrenade.BP_Throwable_GasGrenade_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
+// Function BP_Throwable_GasGrenade.BP_Throwable_GasGrenade_C.BndEvt__BP_Throwable_GasGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature
+// (HasOutParams, BlueprintEvent)
 // Parameters:
-// float                                   DeltaSeconds_ReceiveTick                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FHitResult&                ImpactResult                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
+// const struct FVector&                   ImpactVelocity                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Throwable_GasGrenade_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
+void ABP_Throwable_GasGrenade_C::BndEvt__BP_Throwable_GasGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature(const struct FHitResult& ImpactResult, const struct FVector& ImpactVelocity)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_Throwable_GasGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature", FnName));
 
-	Params::BP_Throwable_GasGrenade_C_ReceiveTick Parms{};
+	Params::BP_Throwable_GasGrenade_C_BndEvt__BP_Throwable_GasGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature Parms{};
 
-	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
+	Parms.ImpactResult = std::move(ImpactResult);
+	Parms.ImpactVelocity = std::move(ImpactVelocity);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_Throwable_GasGrenade.BP_Throwable_GasGrenade_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_Throwable_GasGrenade_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Throwable_GasGrenade.BP_Throwable_GasGrenade_C.OnThrow
-// (Event, Protected, BlueprintEvent)
-
-void ABP_Throwable_GasGrenade_C::OnThrow()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnThrow", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -76,21 +54,43 @@ void ABP_Throwable_GasGrenade_C::ExecuteUbergraph_BP_Throwable_GasGrenade(int32 
 }
 
 
-// Function BP_Throwable_GasGrenade.BP_Throwable_GasGrenade_C.BndEvt__BP_Throwable_GasGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature
-// (HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FHitResult&                ImpactResult                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
-// const struct FVector&                   ImpactVelocity                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_Throwable_GasGrenade.BP_Throwable_GasGrenade_C.OnThrow
+// (Event, Protected, BlueprintEvent)
 
-void ABP_Throwable_GasGrenade_C::BndEvt__BP_Throwable_GasGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature(const struct FHitResult& ImpactResult, const struct FVector& ImpactVelocity)
+void ABP_Throwable_GasGrenade_C::OnThrow()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_Throwable_GasGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnThrow", FnName));
 
-	Params::BP_Throwable_GasGrenade_C_BndEvt__BP_Throwable_GasGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.ImpactResult = std::move(ImpactResult);
-	Parms.ImpactVelocity = std::move(ImpactVelocity);
+
+// Function BP_Throwable_GasGrenade.BP_Throwable_GasGrenade_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_Throwable_GasGrenade_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Throwable_GasGrenade.BP_Throwable_GasGrenade_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Throwable_GasGrenade_C::ReceiveTick(float DeltaSeconds)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+
+	Params::BP_Throwable_GasGrenade_C_ReceiveTick Parms{};
+
+	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

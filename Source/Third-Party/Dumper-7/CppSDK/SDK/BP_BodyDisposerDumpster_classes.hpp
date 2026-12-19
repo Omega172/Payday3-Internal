@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
-#include "BP_BodyDisposerTopOpenBase_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "BP_BodyDisposerTopOpenBase_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -38,11 +38,11 @@ public:
 	struct FTransform                             startTransform_lid02;                              // 0x0620(0x0060)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void ExecuteUbergraph_BP_BodyDisposerDumpster(int32 EntryPoint);
-	void dumpBodyOpen_tick(double alpha_dumpBodyOpen_tick);
+	void BP_OnActorDisposed(int32 NumDisposed, bool bDoCosmetics);
 	void dumpBodyOpen_finished();
-	void BP_OnActorDisposed(int32 NumDisposed_BP_OnActorDisposed, bool bDoCosmetics_BP_OnActorDisposed);
+	void dumpBodyOpen_tick(double alpha);
+	void ExecuteUbergraph_BP_BodyDisposerDumpster(int32 EntryPoint);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

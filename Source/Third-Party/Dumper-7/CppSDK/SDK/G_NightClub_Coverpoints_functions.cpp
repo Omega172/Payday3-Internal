@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function G_NightClub_Coverpoints.G_NightClub_Coverpoints_C.SetRoomsSecure
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Coverpoints_C::SetRoomsSecure()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRoomsSecure", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_NightClub_Coverpoints.G_NightClub_Coverpoints_C.SetRoomsPrivate
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_NightClub_Coverpoints_C::SetRoomsPrivate()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRoomsPrivate", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function G_NightClub_Coverpoints.G_NightClub_Coverpoints_C.ExecuteUbergraph_G_NightClub_Coverpoints
 // (Final, UbergraphFunction)
 // Parameters:
@@ -55,6 +31,30 @@ void AG_NightClub_Coverpoints_C::ExecuteUbergraph_G_NightClub_Coverpoints(int32 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_NightClub_Coverpoints.G_NightClub_Coverpoints_C.SetRoomsPrivate
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Coverpoints_C::SetRoomsPrivate()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRoomsPrivate", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_NightClub_Coverpoints.G_NightClub_Coverpoints_C.SetRoomsSecure
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_NightClub_Coverpoints_C::SetRoomsSecure()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRoomsSecure", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

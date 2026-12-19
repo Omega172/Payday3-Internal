@@ -29,11 +29,11 @@ public:
 	TMulticastInlineDelegate<void()>              DrinkSpiked;                                       // 0x0380(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void SetInteractionEnabled(bool Enabled);
-	void ReceiveBeginPlay();
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void ExecuteUbergraph_BP_ReplicatedBinaryActorWhiskeyGlass(int32 EntryPoint);
 	void BndEvt__BP_ReplicatedBinaryActorWhiskeyGlass_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void ExecuteUbergraph_BP_ReplicatedBinaryActorWhiskeyGlass(int32 EntryPoint);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void ReceiveBeginPlay();
+	void SetInteractionEnabled(bool Enabled);
 
 public:
 	static class UClass* StaticClass()

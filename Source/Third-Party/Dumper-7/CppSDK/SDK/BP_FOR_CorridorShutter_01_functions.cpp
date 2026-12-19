@@ -16,45 +16,80 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.SetStateFunction
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.bindPressurePlate
+// (Private, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// ESBZVehicleDoorState                    State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bind                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_FOR_CorridorShutter_01_C::SetStateFunction(ESBZVehicleDoorState State)
+void ABP_FOR_CorridorShutter_01_C::bindPressurePlate(bool bind)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateFunction", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"bindPressurePlate", FnName));
 
-	Params::BP_FOR_CorridorShutter_01_C_SetStateFunction Parms{};
+	Params::BP_FOR_CorridorShutter_01_C_bindPressurePlate Parms{};
 
-	Parms.State = State;
+	Parms.bind = bind;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.setBroken
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.ExecuteUbergraph_BP_FOR_CorridorShutter_01
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_FOR_CorridorShutter_01_C::setBroken()
+void ABP_FOR_CorridorShutter_01_C::ExecuteUbergraph_BP_FOR_CorridorShutter_01(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setBroken", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_FOR_CorridorShutter_01_C", "ExecuteUbergraph_BP_FOR_CorridorShutter_01", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_FOR_CorridorShutter_01_C_ExecuteUbergraph_BP_FOR_CorridorShutter_01 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.getAnimationTimeOffset
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// double*                                 gameTimeInSecondsOffset                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_FOR_CorridorShutter_01_C::ReceiveBeginPlay()
+void ABP_FOR_CorridorShutter_01_C::getAnimationTimeOffset(double* gameTimeInSecondsOffset)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"getAnimationTimeOffset", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_FOR_CorridorShutter_01_C_getAnimationTimeOffset Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (gameTimeInSecondsOffset != nullptr)
+		*gameTimeInSecondsOffset = Parms.gameTimeInSecondsOffset;
+}
+
+
+// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_FOR_CorridorShutter_01_C::OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+
+	Params::BP_FOR_CorridorShutter_01_C_OnStateChanged Parms{};
+
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -82,78 +117,43 @@ void ABP_FOR_CorridorShutter_01_C::onWeightChanged(bool bIsOverLimit, bool bHasC
 }
 
 
-// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.OnStateChanged
+// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.ReceiveBeginPlay
 // (Event, Protected, BlueprintEvent)
-// Parameters:
-// int32                                   OldState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_FOR_CorridorShutter_01_C::OnStateChanged(int32 OldState_OnStateChanged, int32 NewState_OnStateChanged, bool bDoCosmetics_OnStateChanged)
+void ABP_FOR_CorridorShutter_01_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_FOR_CorridorShutter_01_C_OnStateChanged Parms{};
-
-	Parms.OldState_OnStateChanged = OldState_OnStateChanged;
-	Parms.NewState_OnStateChanged = NewState_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.getAnimationTimeOffset
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// double*                                 gameTimeInSecondsOffset                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.setBroken
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_FOR_CorridorShutter_01_C::getAnimationTimeOffset(double* gameTimeInSecondsOffset)
+void ABP_FOR_CorridorShutter_01_C::setBroken()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"getAnimationTimeOffset", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setBroken", FnName));
 
-	Params::BP_FOR_CorridorShutter_01_C_getAnimationTimeOffset Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (gameTimeInSecondsOffset != nullptr)
-		*gameTimeInSecondsOffset = Parms.gameTimeInSecondsOffset;
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.ExecuteUbergraph_BP_FOR_CorridorShutter_01
-// (Final, UbergraphFunction)
+// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.SetStateFunction
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZVehicleDoorState                    State_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_FOR_CorridorShutter_01_C::ExecuteUbergraph_BP_FOR_CorridorShutter_01(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_FOR_CorridorShutter_01_C", "ExecuteUbergraph_BP_FOR_CorridorShutter_01", FuncInfo);
-
-	Params::BP_FOR_CorridorShutter_01_C_ExecuteUbergraph_BP_FOR_CorridorShutter_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_FOR_CorridorShutter_01.BP_FOR_CorridorShutter_01_C.bindPressurePlate
-// (Private, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bind                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_FOR_CorridorShutter_01_C::bindPressurePlate(bool bind)
+void ABP_FOR_CorridorShutter_01_C::SetStateFunction(ESBZVehicleDoorState State_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"bindPressurePlate", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateFunction", FnName));
 
-	Params::BP_FOR_CorridorShutter_01_C_bindPressurePlate Parms{};
+	Params::BP_FOR_CorridorShutter_01_C_SetStateFunction Parms{};
 
-	Parms.bind = bind;
+	Parms.State_0 = State_0;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

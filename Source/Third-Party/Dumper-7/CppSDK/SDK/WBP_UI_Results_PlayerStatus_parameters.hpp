@@ -11,10 +11,10 @@
 #include "Basic.hpp"
 
 #include "Starbreeze_structs.hpp"
-#include "Engine_structs.hpp"
-#include "struct_PlayerStatsToCompare_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "SBZBackend_structs.hpp"
+#include "struct_PlayerStatsToCompare_structs.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -75,22 +75,22 @@ public:
 DUMPER7_ASSERTS_WBP_UI_Results_PlayerStatus_C_ExecuteUbergraph_WBP_UI_Results_PlayerStatus;
 
 // Function WBP_UI_Results_PlayerStatus.WBP_UI_Results_PlayerStatus_C.GetPlayerStats
-// 0x06D8 (0x06D8 - 0x0000)
+// 0x0700 (0x0700 - 0x0000)
 struct WBP_UI_Results_PlayerStatus_C_GetPlayerStats final
 {
 public:
 	TArray<struct FSBZEquippableEndMissionResultData> EquippableArray;                               // 0x0000(0x0010)(Edit, BlueprintVisible)
-	struct FSBZPlayerEndMissionResultData         PlayerData;                                        // 0x0010(0x01D8)(Edit, BlueprintVisible)
-	int32                                         CallFunc_GetWeaponAccuracy_Accuracy;               // 0x01E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Round_ReturnValue;                        // 0x01EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_GetWeaponAccuracy_Accuracy_1;             // 0x01F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fstruct_PlayerStatsToCompare           K2Node_MakeStruct_struct_PlayerStatsToCompare;     // 0x01F4(0x0034)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_GetPlayerId_ReturnValue;                  // 0x0228(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_22C[0x4];                                      // 0x022C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue;           // 0x0230(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZEndMissionResultData               CallFunc_GetMissionResultData_ReturnValue;         // 0x0238(0x02C0)(ConstParm)
-	struct FSBZPlayerEndMissionResultData         CallFunc_GetPlayerData_ReturnValue;                // 0x04F8(0x01D8)(ConstParm)
-	double                                        CallFunc_Round_A_ImplicitCast;                     // 0x06D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSBZPlayerEndMissionResultData         PlayerData;                                        // 0x0010(0x01E0)(Edit, BlueprintVisible)
+	int32                                         CallFunc_GetWeaponAccuracy_Accuracy;               // 0x01F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Round_ReturnValue;                        // 0x01F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_GetWeaponAccuracy_Accuracy_1;             // 0x01F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct Fstruct_PlayerStatsToCompare           K2Node_MakeStruct_struct_PlayerStatsToCompare;     // 0x01FC(0x0034)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_GetPlayerId_ReturnValue;                  // 0x0230(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_234[0x4];                                      // 0x0234(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue;           // 0x0238(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZEndMissionResultData               CallFunc_GetMissionResultData_ReturnValue;         // 0x0240(0x02D8)(ConstParm)
+	struct FSBZPlayerEndMissionResultData         CallFunc_GetPlayerData_ReturnValue;                // 0x0518(0x01E0)(ConstParm)
+	double                                        CallFunc_Round_A_ImplicitCast;                     // 0x06F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_UI_Results_PlayerStatus_C_GetPlayerStats;
 
@@ -131,12 +131,13 @@ public:
 	bool                                          CallFunc_Array_IsValidIndex_ReturnValue;           // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1D[0x3];                                       // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	double                                        CallFunc_Conv_IntToDouble_ReturnValue;             // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_Conv_IntToDouble_ReturnValue_1;           // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	double                                        CallFunc_Divide_DoubleDouble_ReturnValue;          // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_Multiply_IntFloat_ReturnValue;            // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Round_ReturnValue;                        // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_29[0x7];                                       // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	double                                        CallFunc_Divide_DoubleDouble_ReturnValue;          // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_Multiply_IntFloat_ReturnValue;            // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Round_ReturnValue;                        // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	double                                        CallFunc_Divide_DoubleDouble_A_ImplicitCast;       // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_UI_Results_PlayerStatus_C_GetWeaponAccuracy;
 

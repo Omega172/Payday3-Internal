@@ -16,21 +16,15 @@
 
 SDK_NAMESPACE_START
 
-// Function G_Bebe_LivingWorld.G_Bebe_LivingWorld_C.ExecuteUbergraph_G_Bebe_LivingWorld
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_Bebe_LivingWorld.G_Bebe_LivingWorld_C.ATMsBroken
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_Bebe_LivingWorld_C::ExecuteUbergraph_G_Bebe_LivingWorld(int32 EntryPoint)
+void AG_Bebe_LivingWorld_C::ATMsBroken()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "G_Bebe_LivingWorld_C", "ExecuteUbergraph_G_Bebe_LivingWorld", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ATMsBroken", FnName));
 
-	Params::G_Bebe_LivingWorld_C_ExecuteUbergraph_G_Bebe_LivingWorld Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -46,15 +40,21 @@ void AG_Bebe_LivingWorld_C::BlackScreenStarted()
 }
 
 
-// Function G_Bebe_LivingWorld.G_Bebe_LivingWorld_C.ATMsBroken
-// (BlueprintCallable, BlueprintEvent)
+// Function G_Bebe_LivingWorld.G_Bebe_LivingWorld_C.ExecuteUbergraph_G_Bebe_LivingWorld
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_Bebe_LivingWorld_C::ATMsBroken()
+void AG_Bebe_LivingWorld_C::ExecuteUbergraph_G_Bebe_LivingWorld(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ATMsBroken", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "G_Bebe_LivingWorld_C", "ExecuteUbergraph_G_Bebe_LivingWorld", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::G_Bebe_LivingWorld_C_ExecuteUbergraph_G_Bebe_LivingWorld Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

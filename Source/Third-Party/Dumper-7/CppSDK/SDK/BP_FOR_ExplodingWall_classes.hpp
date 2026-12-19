@@ -10,37 +10,37 @@
 
 #include "Basic.hpp"
 
-#include "BP_BaseExplodingWall_classes.hpp"
-#include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
+#include "BP_BaseExplodingWall_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C
-// 0x0070 (0x0630 - 0x05C0)
+// 0x0070 (0x0638 - 0x05C8)
 class ABP_FOR_ExplodingWall_C final : public ABP_BaseExplodingWall_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BP_FOR_ExplodingWall_C;             // 0x05C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class USBZAIObjectiveComponent*               SBZAIObjective;                                    // 0x05C8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USBZRoomConnectorComponent*             SBZRoomConnector;                                  // 0x05D0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UAkComponent*                           Ak_BirdsScared;                                    // 0x05D8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UBoxComponent*                          navRamp_Center;                                    // 0x05E0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UStaticMeshComponent*                   wallInterior;                                      // 0x05E8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UBoxComponent*                          navBlock_02;                                       // 0x05F0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UBoxComponent*                          navBlock_01;                                       // 0x05F8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      FX_FallingDirt_DustDebris;                         // 0x0600(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UStaticMeshComponent*                   MeshDecal_Thermite_Debris_01;                      // 0x0608(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      FX_FlyingBirds_StraightLine;                       // 0x0610(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      FX_Exp_HighPressure_Fort;                          // 0x0618(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	TArray<class UStaticMeshComponent*>           ItemsToMove;                                       // 0x0620(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BP_FOR_ExplodingWall_C;             // 0x05C8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class USBZAIObjectiveComponent*               SBZAIObjective;                                    // 0x05D0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZRoomConnectorComponent*             SBZRoomConnector;                                  // 0x05D8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UAkComponent*                           Ak_BirdsScared;                                    // 0x05E0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBoxComponent*                          navRamp_Center;                                    // 0x05E8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UStaticMeshComponent*                   wallInterior;                                      // 0x05F0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBoxComponent*                          navBlock_02;                                       // 0x05F8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBoxComponent*                          navBlock_01;                                       // 0x0600(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      FX_FallingDirt_DustDebris;                         // 0x0608(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UStaticMeshComponent*                   MeshDecal_Thermite_Debris_01;                      // 0x0610(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      FX_FlyingBirds_StraightLine;                       // 0x0618(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      FX_Exp_HighPressure_Fort;                          // 0x0620(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	TArray<class UStaticMeshComponent*>           ItemsToMove;                                       // 0x0628(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
 
 public:
-	void spawnExplosionVFX(bool doCosmetics_spawnExplosionVFX);
-	void ReceiveBeginPlay();
+	void BP_OnExplosion(bool bDoCosmetics);
 	void ExecuteUbergraph_BP_FOR_ExplodingWall(int32 EntryPoint);
-	void BP_OnExplosion(bool bDoCosmetics_BP_OnExplosion);
+	void ReceiveBeginPlay();
+	void spawnExplosionVFX(bool doCosmetics);
 
 public:
 	static class UClass* StaticClass()

@@ -16,73 +16,53 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_GateCrush.BP_GateCrush_C.VAT_Destruction__UpdateFunc
-// (BlueprintEvent)
+// Function BP_GateCrush.BP_GateCrush_C.ExecuteUbergraph_BP_GateCrush
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_GateCrush_C::VAT_Destruction__UpdateFunc()
+void ABP_GateCrush_C::ExecuteUbergraph_BP_GateCrush(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VAT_Destruction__UpdateFunc", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_GateCrush_C", "ExecuteUbergraph_BP_GateCrush", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_GateCrush_C_ExecuteUbergraph_BP_GateCrush Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_GateCrush.BP_GateCrush_C.VAT_Destruction__FinishedFunc
-// (BlueprintEvent)
+// Function BP_GateCrush.BP_GateCrush_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsInitialStateChange                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_GateCrush_C::VAT_Destruction__FinishedFunc()
+void ABP_GateCrush_C::OnStateChanged(ESBZGateState OldState, ESBZGateState NewState, bool bIsInitialStateChange)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VAT_Destruction__FinishedFunc", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_GateCrush_C_OnStateChanged Parms{};
+
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bIsInitialStateChange = bIsInitialStateChange;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_GateCrush.BP_GateCrush_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_GateCrush.BP_GateCrush_C.RunEffectInitStateVisibility
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_GateCrush_C::UserConstructionScript()
+void ABP_GateCrush_C::RunEffectInitStateVisibility()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_GateCrush.BP_GateCrush_C.TL_ContainerDrop__UpdateFunc
-// (BlueprintEvent)
-
-void ABP_GateCrush_C::TL_ContainerDrop__UpdateFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TL_ContainerDrop__UpdateFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_GateCrush.BP_GateCrush_C.TL_ContainerDrop__FinishedFunc
-// (BlueprintEvent)
-
-void ABP_GateCrush_C::TL_ContainerDrop__FinishedFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TL_ContainerDrop__FinishedFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_GateCrush.BP_GateCrush_C.StopVatAndSetEndState
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_GateCrush_C::StopVatAndSetEndState()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopVatAndSetEndState", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunEffectInitStateVisibility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -108,55 +88,75 @@ void ABP_GateCrush_C::setBinaryState(bool state, bool doCosmetics)
 }
 
 
-// Function BP_GateCrush.BP_GateCrush_C.RunEffectInitStateVisibility
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_GateCrush.BP_GateCrush_C.StopVatAndSetEndState
+// (BlueprintCallable, BlueprintEvent)
 
-void ABP_GateCrush_C::RunEffectInitStateVisibility()
+void ABP_GateCrush_C::StopVatAndSetEndState()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunEffectInitStateVisibility", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopVatAndSetEndState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_GateCrush.BP_GateCrush_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           NewState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsInitialStateChange_OnStateChanged                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_GateCrush.BP_GateCrush_C.TL_ContainerDrop__FinishedFunc
+// (BlueprintEvent)
 
-void ABP_GateCrush_C::OnStateChanged(ESBZGateState OldState_OnStateChanged, ESBZGateState NewState_OnStateChanged, bool bIsInitialStateChange_OnStateChanged)
+void ABP_GateCrush_C::TL_ContainerDrop__FinishedFunc()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TL_ContainerDrop__FinishedFunc", FnName));
 
-	Params::BP_GateCrush_C_OnStateChanged Parms{};
-
-	Parms.OldState_OnStateChanged = OldState_OnStateChanged;
-	Parms.NewState_OnStateChanged = NewState_OnStateChanged;
-	Parms.bIsInitialStateChange_OnStateChanged = bIsInitialStateChange_OnStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_GateCrush.BP_GateCrush_C.ExecuteUbergraph_BP_GateCrush
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_GateCrush.BP_GateCrush_C.TL_ContainerDrop__UpdateFunc
+// (BlueprintEvent)
 
-void ABP_GateCrush_C::ExecuteUbergraph_BP_GateCrush(int32 EntryPoint)
+void ABP_GateCrush_C::TL_ContainerDrop__UpdateFunc()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_GateCrush_C", "ExecuteUbergraph_BP_GateCrush", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TL_ContainerDrop__UpdateFunc", FnName));
 
-	Params::BP_GateCrush_C_ExecuteUbergraph_BP_GateCrush Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+// Function BP_GateCrush.BP_GateCrush_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_GateCrush_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_GateCrush.BP_GateCrush_C.VAT_Destruction__FinishedFunc
+// (BlueprintEvent)
+
+void ABP_GateCrush_C::VAT_Destruction__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VAT_Destruction__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_GateCrush.BP_GateCrush_C.VAT_Destruction__UpdateFunc
+// (BlueprintEvent)
+
+void ABP_GateCrush_C::VAT_Destruction__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VAT_Destruction__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

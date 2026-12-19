@@ -16,6 +16,28 @@
 
 SDK_NAMESPACE_START
 
+// Function BP_DayOfTheDead_Mask.BP_DayOfTheDead_Mask_C.BP_MaskOn
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// float                                   AnimationDuration                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZMaskType                            MaskType                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const class FName&                      MorphTargetName                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_DayOfTheDead_Mask_C::BP_MaskOn(float AnimationDuration, ESBZMaskType MaskType, const class FName& MorphTargetName)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_MaskOn", FnName));
+
+	Params::BP_DayOfTheDead_Mask_C_BP_MaskOn Parms{};
+
+	Parms.AnimationDuration = AnimationDuration;
+	Parms.MaskType = MaskType;
+	Parms.MorphTargetName = MorphTargetName;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function BP_DayOfTheDead_Mask.BP_DayOfTheDead_Mask_C.ExecuteUbergraph_BP_DayOfTheDead_Mask
 // (Final, UbergraphFunction)
 // Parameters:
@@ -29,28 +51,6 @@ void ABP_DayOfTheDead_Mask_C::ExecuteUbergraph_BP_DayOfTheDead_Mask(int32 EntryP
 	Params::BP_DayOfTheDead_Mask_C_ExecuteUbergraph_BP_DayOfTheDead_Mask Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_DayOfTheDead_Mask.BP_DayOfTheDead_Mask_C.BP_MaskOn
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// float                                   AnimationDuration_BP_MaskOn                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZMaskType                            MaskType_BP_MaskOn                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const class FName&                      MorphTargetName_BP_MaskOn                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_DayOfTheDead_Mask_C::BP_MaskOn(float AnimationDuration_BP_MaskOn, ESBZMaskType MaskType_BP_MaskOn, const class FName& MorphTargetName_BP_MaskOn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_MaskOn", FnName));
-
-	Params::BP_DayOfTheDead_Mask_C_BP_MaskOn Parms{};
-
-	Parms.AnimationDuration_BP_MaskOn = AnimationDuration_BP_MaskOn;
-	Parms.MaskType_BP_MaskOn = MaskType_BP_MaskOn;
-	Parms.MorphTargetName_BP_MaskOn = MorphTargetName_BP_MaskOn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

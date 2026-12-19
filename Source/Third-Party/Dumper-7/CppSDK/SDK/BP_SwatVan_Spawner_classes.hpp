@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "Starbreeze_structs.hpp"
 #include "BP_SwatVan_classes.hpp"
+#include "Starbreeze_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -34,9 +34,9 @@ public:
 	class ASBZPawnSpawnPredefined*                Spawners;                                          // 0x0A78(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveBeginPlay();
-	void PawnSpawned(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
 	void ExecuteUbergraph_BP_SwatVan_Spawner(int32 EntryPoint);
+	void PawnSpawned(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

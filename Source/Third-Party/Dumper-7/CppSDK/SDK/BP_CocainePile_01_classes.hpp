@@ -11,29 +11,25 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
+#include "BP_MultiBagGeneratorPile_base_classes.hpp"
 #include "Starbreeze_structs.hpp"
-#include "Starbreeze_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_CocainePile_01.BP_CocainePile_01_C
-// 0x0038 (0x03C8 - 0x0390)
-class ABP_CocainePile_01_C final : public ASBZMultiBagGenerator
+// 0x0020 (0x0400 - 0x03E0)
+class ABP_CocainePile_01_C final : public ABP_MultiBagGeneratorPile_base_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0390(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class USBZCosmeticDestructionComponent*       SBZCosmeticDestruction;                            // 0x0398(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USBZIntStateComponent*                  SBZIntState;                                       // 0x03A0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UStaticMeshComponent*                   StaticMesh;                                        // 0x03A8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USceneComponent*                        DefaultSceneRoot;                                  // 0x03B0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	TMulticastInlineDelegate<void(bool lastBag)>  onCocainePickedUp;                                 // 0x03B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BP_CocainePile_01_C;                // 0x03E0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class USBZCosmeticDestructionComponent*       SBZCosmeticDestruction;                            // 0x03E8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	TMulticastInlineDelegate<void(bool lastBag)>  onCocainePickedUp;                                 // 0x03F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void ExecuteUbergraph_BP_CocainePile_01(int32 EntryPoint);
-	void BndEvt__BP_CocainePile_01_SBZIntState_K2Node_ComponentBoundEvent_0_SBZIntStateChangedSignature__DelegateSignature(int32 OldState, int32 NewState, bool bDoCosmetics);
 	void BndEvt__BP_CocainePile_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_3_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext);
-	void BndEvt__BP_CocainePile_01_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BP_OnBagPickedUp(int32 PickedUpBags, int32 MaxBags, bool bIsDropIn);
+	void ExecuteUbergraph_BP_CocainePile_01(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

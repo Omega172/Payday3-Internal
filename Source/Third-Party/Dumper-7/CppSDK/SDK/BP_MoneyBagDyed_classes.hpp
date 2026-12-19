@@ -10,26 +10,26 @@
 
 #include "Basic.hpp"
 
-#include "BP_BaseValuableBag_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_BaseValuableBag_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_MoneyBagDyed.BP_MoneyBagDyed_C
-// 0x0020 (0x0468 - 0x0448)
+// 0x0020 (0x0478 - 0x0458)
 class ABP_MoneyBagDyed_C final : public ABP_BaseValuableBag_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BP_MoneyBagDyed_C;                  // 0x0448(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class USkeletalMeshComponent*                 SkeletalMesh;                                      // 0x0450(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      FX_Bag_Dyed;                                       // 0x0458(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USBZOutlineComponent*                   SBZOutline;                                        // 0x0460(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BP_MoneyBagDyed_C;                  // 0x0458(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class USkeletalMeshComponent*                 SkeletalMesh;                                      // 0x0460(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      FX_Bag_Dyed;                                       // 0x0468(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZOutlineComponent*                   SBZOutline;                                        // 0x0470(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveBeginPlay();
-	void OnActorHit_Event(class AActor* SelfActor, class AActor* OtherActor, const struct FVector& NormalImpulse, const struct FHitResult& Hit);
 	void ExecuteUbergraph_BP_MoneyBagDyed(int32 EntryPoint);
+	void OnActorHit_Event(class AActor* SelfActor, class AActor* OtherActor, const struct FVector& NormalImpulse, const struct FHitResult& Hit);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

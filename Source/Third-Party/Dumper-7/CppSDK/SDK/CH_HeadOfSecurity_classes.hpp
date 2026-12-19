@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_HeadOfSecurity.CH_HeadOfSecurity_C
-// 0x0000 (0x22A0 - 0x22A0)
+// 0x0000 (0x2320 - 0x2320)
 class ACH_HeadOfSecurity_C final : public ACH_SecurityGuard_C
 {
 public:

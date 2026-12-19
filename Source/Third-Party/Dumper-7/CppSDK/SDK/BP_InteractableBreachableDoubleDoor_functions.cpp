@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_InteractableBreachableDoubleDoor.BP_InteractableBreachableDoubleDoor_C.setBreachedMeshVisibility
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    breached                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_InteractableBreachableDoubleDoor_C::setBreachedMeshVisibility(bool breached)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setBreachedMeshVisibility", FnName));
-
-	Params::BP_InteractableBreachableDoubleDoor_C_setBreachedMeshVisibility Parms{};
-
-	Parms.breached = breached;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_InteractableBreachableDoubleDoor.BP_InteractableBreachableDoubleDoor_C.ExecuteUbergraph_BP_InteractableBreachableDoubleDoor
 // (Final, UbergraphFunction)
 // Parameters:
@@ -47,6 +29,24 @@ void ABP_InteractableBreachableDoubleDoor_C::ExecuteUbergraph_BP_InteractableBre
 	Params::BP_InteractableBreachableDoubleDoor_C_ExecuteUbergraph_BP_InteractableBreachableDoubleDoor Parms{};
 
 	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_InteractableBreachableDoubleDoor.BP_InteractableBreachableDoubleDoor_C.setBreachedMeshVisibility
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    breached                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_InteractableBreachableDoubleDoor_C::setBreachedMeshVisibility(bool breached)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setBreachedMeshVisibility", FnName));
+
+	Params::BP_InteractableBreachableDoubleDoor_C_setBreachedMeshVisibility Parms{};
+
+	Parms.breached = breached;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

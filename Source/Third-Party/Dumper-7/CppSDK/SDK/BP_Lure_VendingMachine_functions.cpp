@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Lure_VendingMachine.BP_Lure_VendingMachine_C.ExecuteUbergraph_BP_Lure_VendingMachine
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Lure_VendingMachine_C::ExecuteUbergraph_BP_Lure_VendingMachine(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Lure_VendingMachine_C", "ExecuteUbergraph_BP_Lure_VendingMachine", FuncInfo);
-
-	Params::BP_Lure_VendingMachine_C_ExecuteUbergraph_BP_Lure_VendingMachine Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_Lure_VendingMachine.BP_Lure_VendingMachine_C.BndEvt__BP_Lure_Radio_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
@@ -51,6 +33,24 @@ void ABP_Lure_VendingMachine_C::BndEvt__BP_Lure_Radio_InteractableComponent_K2No
 	Parms.Interactable = Interactable;
 	Parms.Interactor = Interactor;
 	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Lure_VendingMachine.BP_Lure_VendingMachine_C.ExecuteUbergraph_BP_Lure_VendingMachine
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Lure_VendingMachine_C::ExecuteUbergraph_BP_Lure_VendingMachine(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Lure_VendingMachine_C", "ExecuteUbergraph_BP_Lure_VendingMachine", FuncInfo);
+
+	Params::BP_Lure_VendingMachine_C_ExecuteUbergraph_BP_Lure_VendingMachine Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

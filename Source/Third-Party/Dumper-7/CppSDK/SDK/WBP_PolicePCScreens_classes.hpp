@@ -23,7 +23,7 @@ class UWBP_PolicePCScreens_C final : public UWBP_ComputerBase_C
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_WBP_PolicePCScreens_C;              // 0x02F8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class UWBP_CompleteNameInfo_C*                WBP_CompleteNameInfo;                              // 0x0300(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class WBP_HackingTimer::UWBP_HackingTimer_C*  WBP_HackingTimer;                                  // 0x0308(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class WBP_HackingTimer_0::UWBP_HackingTimer_C* WBP_HackingTimer;                                 // 0x0308(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_PoliceCompleteHack_C*              WBP_PoliceCompleteHack;                            // 0x0310(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_PoliceCompleteNameInfo_C*          WBP_PoliceCompleteNameInfo;                        // 0x0318(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_PoliceComputerEmail_C*             WBP_PoliceComputerEmail;                           // 0x0320(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
@@ -35,24 +35,24 @@ public:
 	class UWidgetSwitcher*                        WidgetSwitcher_0;                                  // 0x0350(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void UpdateUnlockDisplayText(const struct FSBZHackableDisplayText& NewDisplayText_UpdateUnlockDisplayText);
-	void UpdateSuccessText(const class FText& InText_UpdateSuccessText);
-	void updateKeypadPossibleCodes(const TArray<int32>& codes_updateKeypadPossibleCodes);
-	void updateInformation(const class FText& main_updateInformation, const class FText& secondary_updateInformation, const class FText& additional_updateInformation);
-	void updateHackingTimerProcessName(const class FText& InText_updateHackingTimerProcessName);
-	void updateHackingProgress(int32 progress_updateHackingProgress);
-	void UpdateEmailDisplayText(const struct FSBZHackableDisplayText& DisplayText_UpdateEmailDisplayText);
-	void Unlocked();
-	void Progressing();
-	void NotActive();
-	void Names();
-	void Interupted();
-	void Failed();
-	void ExecuteUbergraph_WBP_PolicePCScreens(int32 EntryPoint);
-	void Email();
-	void Done();
-	void Code();
 	void Active();
+	void Code();
+	void Done();
+	void Email();
+	void ExecuteUbergraph_WBP_PolicePCScreens(int32 EntryPoint);
+	void Failed();
+	void Interupted();
+	void Names();
+	void NotActive();
+	void Progressing();
+	void Unlocked();
+	void UpdateEmailDisplayText(const struct FSBZHackableDisplayText& DisplayText);
+	void updateHackingProgress(int32 progress);
+	void updateHackingTimerProcessName(const class FText& InText);
+	void updateInformation(const class FText& main, const class FText& secondary, const class FText& additional);
+	void updateKeypadPossibleCodes(const TArray<int32>& codes);
+	void UpdateSuccessText(const class FText& InText);
+	void UpdateUnlockDisplayText(const struct FSBZHackableDisplayText& NewDisplayText);
 
 public:
 	static class UClass* StaticClass()

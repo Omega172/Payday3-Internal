@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_UVLightPlayer.BP_UVLightPlayer_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// float                                   DeltaSeconds_ReceiveTick                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_UVLightPlayer_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
-
-	Params::BP_UVLightPlayer_C_ReceiveTick Parms{};
-
-	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_UVLightPlayer.BP_UVLightPlayer_C.ExecuteUbergraph_BP_UVLightPlayer
 // (Final, UbergraphFunction)
 // Parameters:
@@ -47,6 +29,24 @@ void ABP_UVLightPlayer_C::ExecuteUbergraph_BP_UVLightPlayer(int32 EntryPoint)
 	Params::BP_UVLightPlayer_C_ExecuteUbergraph_BP_UVLightPlayer Parms{};
 
 	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_UVLightPlayer.BP_UVLightPlayer_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_UVLightPlayer_C::ReceiveTick(float DeltaSeconds)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+
+	Params::BP_UVLightPlayer_C_ReceiveTick Parms{};
+
+	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

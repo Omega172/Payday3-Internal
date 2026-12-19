@@ -25,8 +25,8 @@ public:
 	class UTextBlock*                             Intro;                                             // 0x02F8(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void setText(const class FText& InText);
 	void ExecuteUbergraph_WBP_HackingZoneControllerRunning(int32 EntryPoint);
+	void setText(const class FText& InText);
 
 public:
 	static class UClass* StaticClass()

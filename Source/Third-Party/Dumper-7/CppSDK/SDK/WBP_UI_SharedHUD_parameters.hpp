@@ -16,17 +16,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function WBP_UI_SharedHUD.WBP_UI_SharedHUD_C.ExecuteUbergraph_WBP_UI_SharedHUD
-// 0x0010 (0x0010 - 0x0000)
-struct WBP_UI_SharedHUD_C_ExecuteUbergraph_WBP_UI_SharedHUD final
-{
-public:
-	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UPD3GameIntensityAnalyzer*              CallFunc_GetGameIntensityAnalyzer_ReturnValue;     // 0x0008(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_UI_SharedHUD_C_ExecuteUbergraph_WBP_UI_SharedHUD;
-
 // Function WBP_UI_SharedHUD.WBP_UI_SharedHUD_C.SetFullHUD
 // 0x0005 (0x0005 - 0x0000)
 struct WBP_UI_SharedHUD_C_SetFullHUD final

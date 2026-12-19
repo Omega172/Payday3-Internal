@@ -17,16 +17,16 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_SWAT_SMG_HEAVY.CH_SWAT_SMG_HEAVY_C
-// 0x0010 (0x2270 - 0x2260)
+// 0x0010 (0x22F0 - 0x22E0)
 class ACH_SWAT_SMG_HEAVY_C final : public ACH_BaseCommonSwat_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x2258(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UStaticMeshComponent*                   Helmet;                                            // 0x2260(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x22D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UStaticMeshComponent*                   Helmet;                                            // 0x22E0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_CH_SWAT_SMG_HEAVY(int32 EntryPoint);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

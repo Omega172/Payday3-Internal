@@ -16,19 +16,137 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_TargetDisplay.WBP_TargetDisplay_C.updateDamage
-// (BlueprintCallable, BlueprintEvent)
+// Function WBP_TargetDisplay.WBP_TargetDisplay_C.CalculatePosition
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// double                                  damage                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  Z                                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  X                                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double*                                 X_Cord                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double*                                 Y_Cord                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_TargetDisplay_C::updateDamage(double damage)
+void UWBP_TargetDisplay_C::CalculatePosition(double Z, double X, double* X_Cord, double* Y_Cord)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateDamage", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculatePosition", FnName));
 
-	Params::WBP_TargetDisplay_C_updateDamage Parms{};
+	Params::WBP_TargetDisplay_C_CalculatePosition Parms{};
 
-	Parms.damage = damage;
+	Parms.Z = Z;
+	Parms.X = X;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (X_Cord != nullptr)
+		*X_Cord = Parms.X_Cord;
+
+	if (Y_Cord != nullptr)
+		*Y_Cord = Parms.Y_Cord;
+}
+
+
+// Function WBP_TargetDisplay.WBP_TargetDisplay_C.clearTargetDots
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_TargetDisplay_C::clearTargetDots()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"clearTargetDots", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_TargetDisplay.WBP_TargetDisplay_C.DrawTarget
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// double                                  Damage                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FHitResult&                HitInfo                                                (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
+// const struct FVector&                   CalculatedHitLocation                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  CalculatedHitDistance                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_TargetDisplay_C::DrawTarget(double Damage, const struct FHitResult& HitInfo, const struct FVector& CalculatedHitLocation, double CalculatedHitDistance)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawTarget", FnName));
+
+	Params::WBP_TargetDisplay_C_DrawTarget Parms{};
+
+	Parms.Damage = Damage;
+	Parms.HitInfo = std::move(HitInfo);
+	Parms.CalculatedHitLocation = std::move(CalculatedHitLocation);
+	Parms.CalculatedHitDistance = CalculatedHitDistance;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_TargetDisplay.WBP_TargetDisplay_C.ExecuteUbergraph_WBP_TargetDisplay
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_TargetDisplay_C::ExecuteUbergraph_WBP_TargetDisplay(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_TargetDisplay_C", "ExecuteUbergraph_WBP_TargetDisplay", FuncInfo);
+
+	Params::WBP_TargetDisplay_C_ExecuteUbergraph_WBP_TargetDisplay Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_TargetDisplay.WBP_TargetDisplay_C.PrototypeDisplayDrawTarget
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FVector&                   CalculatedHitLocation                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_TargetDisplay_C::PrototypeDisplayDrawTarget(const struct FVector& CalculatedHitLocation)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrototypeDisplayDrawTarget", FnName));
+
+	Params::WBP_TargetDisplay_C_PrototypeDisplayDrawTarget Parms{};
+
+	Parms.CalculatedHitLocation = std::move(CalculatedHitLocation);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_TargetDisplay.WBP_TargetDisplay_C.setDistance
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   distance                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_TargetDisplay_C::setDistance(int32 distance)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setDistance", FnName));
+
+	Params::WBP_TargetDisplay_C_setDistance Parms{};
+
+	Parms.distance = distance;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_TargetDisplay.WBP_TargetDisplay_C.setTargetID
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_TargetDisplay_C::setTargetID(const class FText& InText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setTargetID", FnName));
+
+	Params::WBP_TargetDisplay_C_setTargetID Parms{};
+
+	Parms.InText = std::move(InText);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -58,139 +176,21 @@ void UWBP_TargetDisplay_C::sumFloatInArray(TArray<double>& Array, double* sum)
 }
 
 
-// Function WBP_TargetDisplay.WBP_TargetDisplay_C.setTargetID
+// Function WBP_TargetDisplay.WBP_TargetDisplay_C.updateDamage
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+// double                                  damage                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_TargetDisplay_C::setTargetID(const class FText& InText)
+void UWBP_TargetDisplay_C::updateDamage(double damage)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setTargetID", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateDamage", FnName));
 
-	Params::WBP_TargetDisplay_C_setTargetID Parms{};
+	Params::WBP_TargetDisplay_C_updateDamage Parms{};
 
-	Parms.InText = std::move(InText);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_TargetDisplay.WBP_TargetDisplay_C.setDistance
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   distance                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_TargetDisplay_C::setDistance(int32 distance)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setDistance", FnName));
-
-	Params::WBP_TargetDisplay_C_setDistance Parms{};
-
-	Parms.distance = distance;
+	Parms.damage = damage;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_TargetDisplay.WBP_TargetDisplay_C.PrototypeDisplayDrawTarget
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const struct FVector&                   CalculatedHitLocation                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_TargetDisplay_C::PrototypeDisplayDrawTarget(const struct FVector& CalculatedHitLocation)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrototypeDisplayDrawTarget", FnName));
-
-	Params::WBP_TargetDisplay_C_PrototypeDisplayDrawTarget Parms{};
-
-	Parms.CalculatedHitLocation = std::move(CalculatedHitLocation);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_TargetDisplay.WBP_TargetDisplay_C.ExecuteUbergraph_WBP_TargetDisplay
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_TargetDisplay_C::ExecuteUbergraph_WBP_TargetDisplay(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_TargetDisplay_C", "ExecuteUbergraph_WBP_TargetDisplay", FuncInfo);
-
-	Params::WBP_TargetDisplay_C_ExecuteUbergraph_WBP_TargetDisplay Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_TargetDisplay.WBP_TargetDisplay_C.DrawTarget
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// double                                  Damage                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct FHitResult&                HitInfo                                                (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
-// const struct FVector&                   CalculatedHitLocation                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double                                  CalculatedHitDistance                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_TargetDisplay_C::DrawTarget(double Damage, const struct FHitResult& HitInfo, const struct FVector& CalculatedHitLocation, double CalculatedHitDistance)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawTarget", FnName));
-
-	Params::WBP_TargetDisplay_C_DrawTarget Parms{};
-
-	Parms.Damage = Damage;
-	Parms.HitInfo = std::move(HitInfo);
-	Parms.CalculatedHitLocation = std::move(CalculatedHitLocation);
-	Parms.CalculatedHitDistance = CalculatedHitDistance;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_TargetDisplay.WBP_TargetDisplay_C.clearTargetDots
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_TargetDisplay_C::clearTargetDots()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"clearTargetDots", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_TargetDisplay.WBP_TargetDisplay_C.CalculatePosition
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// double                                  Z                                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double                                  X                                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double*                                 X_Cord                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double*                                 Y_Cord                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_TargetDisplay_C::CalculatePosition(double Z, double X, double* X_Cord, double* Y_Cord)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculatePosition", FnName));
-
-	Params::WBP_TargetDisplay_C_CalculatePosition Parms{};
-
-	Parms.Z = Z;
-	Parms.X = X;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (X_Cord != nullptr)
-		*X_Cord = Parms.X_Cord;
-
-	if (Y_Cord != nullptr)
-		*Y_Cord = Parms.Y_Cord;
 }
 
 

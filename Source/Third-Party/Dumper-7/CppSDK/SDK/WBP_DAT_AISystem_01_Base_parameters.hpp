@@ -16,23 +16,15 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.UpdateUnlockDisplayText
-// 0x0040 (0x0040 - 0x0000)
-struct WBP_DAT_AISystem_01_Base_C_UpdateUnlockDisplayText final
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.ExecuteUbergraph_WBP_DAT_AISystem_01_Base
+// 0x0008 (0x0008 - 0x0000)
+struct WBP_DAT_AISystem_01_Base_C_ExecuteUbergraph_WBP_DAT_AISystem_01_Base final
 {
 public:
-	struct FSBZHackableDisplayText                NewDisplayText;                                    // 0x0000(0x0040)(BlueprintVisible, BlueprintReadOnly, Parm)
+	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         K2Node_CustomEvent_InputPin;                       // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_WBP_DAT_AISystem_01_Base_C_UpdateUnlockDisplayText;
-
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.UpdateSuccessText
-// 0x0010 (0x0010 - 0x0000)
-struct WBP_DAT_AISystem_01_Base_C_UpdateSuccessText final
-{
-public:
-	class FText                                   InText;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm)
-};
-DUMPER7_ASSERTS_WBP_DAT_AISystem_01_Base_C_UpdateSuccessText;
+DUMPER7_ASSERTS_WBP_DAT_AISystem_01_Base_C_ExecuteUbergraph_WBP_DAT_AISystem_01_Base;
 
 // Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.setProgress
 // 0x0004 (0x0004 - 0x0000)
@@ -43,15 +35,23 @@ public:
 };
 DUMPER7_ASSERTS_WBP_DAT_AISystem_01_Base_C_setProgress;
 
-// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.ExecuteUbergraph_WBP_DAT_AISystem_01_Base
-// 0x0008 (0x0008 - 0x0000)
-struct WBP_DAT_AISystem_01_Base_C_ExecuteUbergraph_WBP_DAT_AISystem_01_Base final
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.UpdateSuccessText
+// 0x0010 (0x0010 - 0x0000)
+struct WBP_DAT_AISystem_01_Base_C_UpdateSuccessText final
 {
 public:
-	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         K2Node_CustomEvent_InputPin;                       // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FText                                   InText;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm)
 };
-DUMPER7_ASSERTS_WBP_DAT_AISystem_01_Base_C_ExecuteUbergraph_WBP_DAT_AISystem_01_Base;
+DUMPER7_ASSERTS_WBP_DAT_AISystem_01_Base_C_UpdateSuccessText;
+
+// Function WBP_DAT_AISystem_01_Base.WBP_DAT_AISystem_01_Base_C.UpdateUnlockDisplayText
+// 0x0040 (0x0040 - 0x0000)
+struct WBP_DAT_AISystem_01_Base_C_UpdateUnlockDisplayText final
+{
+public:
+	struct FSBZHackableDisplayText                NewDisplayText;                                    // 0x0000(0x0040)(BlueprintVisible, BlueprintReadOnly, Parm)
+};
+DUMPER7_ASSERTS_WBP_DAT_AISystem_01_Base_C_UpdateUnlockDisplayText;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

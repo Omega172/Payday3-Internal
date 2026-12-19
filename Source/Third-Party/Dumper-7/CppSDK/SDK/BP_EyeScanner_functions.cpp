@@ -16,113 +16,31 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_EyeScanner.BP_EyeScanner_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_EyeScanner.BP_EyeScanner_C.addMarker
+// (Private, BlueprintCallable, BlueprintEvent)
 
-void ABP_EyeScanner_C::ReceiveBeginPlay()
+void ABP_EyeScanner_C::addMarker()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"addMarker", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_EyeScanner.BP_EyeScanner_C.OnHumanShieldManager
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_EyeScanner.BP_EyeScanner_C.addTrackedPawn
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class ASBZAICharacter*                  Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCharacter*                    Instigator                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// bool                                    bHumanShield                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const class ASBZAICharacter*&           pawn                                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, HasGetValueTypeHash)
 
-void ABP_EyeScanner_C::OnHumanShieldManager(class ASBZAICharacter* Character, class ASBZCharacter* Instigator, bool bHumanShield)
+void ABP_EyeScanner_C::addTrackedPawn(const class ASBZAICharacter*& pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHumanShieldManager", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"addTrackedPawn", FnName));
 
-	Params::BP_EyeScanner_C_OnHumanShieldManager Parms{};
+	Params::BP_EyeScanner_C_addTrackedPawn Parms{};
 
-	Parms.Character = Character;
-	Parms.Instigator = Instigator;
-	Parms.bHumanShield = bHumanShield;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_EyeScanner.BP_EyeScanner_C.onAISpawned
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void ABP_EyeScanner_C::onAISpawned(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onAISpawned", FnName));
-
-	Params::BP_EyeScanner_C_onAISpawned Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_EyeScanner.BP_EyeScanner_C.GetMarkerText
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
-
-class FText ABP_EyeScanner_C::GetMarkerText()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerText", FnName));
-
-	Params::BP_EyeScanner_C_GetMarkerText Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_EyeScanner.BP_EyeScanner_C.ExecuteUbergraph_BP_EyeScanner
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_EyeScanner_C::ExecuteUbergraph_BP_EyeScanner(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_EyeScanner_C", "ExecuteUbergraph_BP_EyeScanner", FuncInfo);
-
-	Params::BP_EyeScanner_C_ExecuteUbergraph_BP_EyeScanner Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_EyeScanner.BP_EyeScanner_C.BP_OnStateChanged
-// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
-// Parameters:
-// ESBZEyeScannerState                     OldState_BP_OnStateChanged                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZEyeScannerState                     NewState_BP_OnStateChanged                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_BP_OnStateChanged                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_EyeScanner_C::BP_OnStateChanged(ESBZEyeScannerState OldState_BP_OnStateChanged, ESBZEyeScannerState NewState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
-
-	Params::BP_EyeScanner_C_BP_OnStateChanged Parms{};
-
-	Parms.OldState_BP_OnStateChanged = OldState_BP_OnStateChanged;
-	Parms.NewState_BP_OnStateChanged = NewState_BP_OnStateChanged;
-	Parms.bDoCosmetics_BP_OnStateChanged = bDoCosmetics_BP_OnStateChanged;
+	Parms.pawn = pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -148,31 +66,113 @@ void ABP_EyeScanner_C::BndEvt__BP_EyeScanner_markerVisibility_SBZBinaryState_K2N
 }
 
 
-// Function BP_EyeScanner.BP_EyeScanner_C.addTrackedPawn
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function BP_EyeScanner.BP_EyeScanner_C.BP_OnStateChanged
+// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
 // Parameters:
-// const class ASBZAICharacter*&           pawn                                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, HasGetValueTypeHash)
+// ESBZEyeScannerState                     OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZEyeScannerState                     NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_EyeScanner_C::addTrackedPawn(const class ASBZAICharacter*& pawn)
+void ABP_EyeScanner_C::BP_OnStateChanged(ESBZEyeScannerState OldState, ESBZEyeScannerState NewState, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"addTrackedPawn", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
 
-	Params::BP_EyeScanner_C_addTrackedPawn Parms{};
+	Params::BP_EyeScanner_C_BP_OnStateChanged Parms{};
 
-	Parms.pawn = pawn;
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_EyeScanner.BP_EyeScanner_C.addMarker
-// (Private, BlueprintCallable, BlueprintEvent)
+// Function BP_EyeScanner.BP_EyeScanner_C.ExecuteUbergraph_BP_EyeScanner
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_EyeScanner_C::addMarker()
+void ABP_EyeScanner_C::ExecuteUbergraph_BP_EyeScanner(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_EyeScanner_C", "ExecuteUbergraph_BP_EyeScanner", FuncInfo);
+
+	Params::BP_EyeScanner_C_ExecuteUbergraph_BP_EyeScanner Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_EyeScanner.BP_EyeScanner_C.GetMarkerText
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
+
+class FText ABP_EyeScanner_C::GetMarkerText()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"addMarker", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerText", FnName));
+
+	Params::BP_EyeScanner_C_GetMarkerText Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_EyeScanner.BP_EyeScanner_C.onAISpawned
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void ABP_EyeScanner_C::onAISpawned(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onAISpawned", FnName));
+
+	Params::BP_EyeScanner_C_onAISpawned Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_EyeScanner.BP_EyeScanner_C.OnHumanShieldManager
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ASBZAICharacter*                  Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCharacter*                    Instigator_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// bool                                    bHumanShield                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_EyeScanner_C::OnHumanShieldManager(class ASBZAICharacter* Character, class ASBZCharacter* Instigator_0, bool bHumanShield)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHumanShieldManager", FnName));
+
+	Params::BP_EyeScanner_C_OnHumanShieldManager Parms{};
+
+	Parms.Character = Character;
+	Parms.Instigator_0 = Instigator_0;
+	Parms.bHumanShield = bHumanShield;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_EyeScanner.BP_EyeScanner_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_EyeScanner_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

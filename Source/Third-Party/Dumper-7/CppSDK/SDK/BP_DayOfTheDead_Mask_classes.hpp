@@ -25,8 +25,8 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
+	void BP_MaskOn(float AnimationDuration, ESBZMaskType MaskType, const class FName& MorphTargetName);
 	void ExecuteUbergraph_BP_DayOfTheDead_Mask(int32 EntryPoint);
-	void BP_MaskOn(float AnimationDuration_BP_MaskOn, ESBZMaskType MaskType_BP_MaskOn, const class FName& MorphTargetName_BP_MaskOn);
 
 public:
 	static class UClass* StaticClass()

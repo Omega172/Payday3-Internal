@@ -23,7 +23,7 @@ public:
 	class UTextBlock*                             Text;                                              // 0x02F0(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void SetText(const class FText& Text);
+	void SetText(const class FText& Text_0);
 
 public:
 	static class UClass* StaticClass()

@@ -54,4 +54,11 @@ public:
 };
 DUMPER7_ASSERTS_ABP_WP_Master__FAnimBlueprintGeneratedConstantData;
 
+// ScriptStruct ABP_WP_Master.ABP_WP_Master_C.AnimBlueprintGeneratedMutableData
+// 0x0000 (0x0001 - 0x0001)
+struct ABP_WP_Master::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
+{
+};
+DUMPER7_ASSERTS_ABP_WP_Master__FAnimBlueprintGeneratedMutableData;
+
 SDK_NAMESPACE_END

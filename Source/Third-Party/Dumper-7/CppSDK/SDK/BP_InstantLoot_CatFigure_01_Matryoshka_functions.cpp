@@ -16,37 +16,23 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_InstantLoot_CatFigure_01_Matryoshka.BP_InstantLoot_CatFigure_01_Matryoshka_C.OnLooted
-// (Event, Public, BlueprintEvent)
+// Function BP_InstantLoot_CatFigure_01_Matryoshka.BP_InstantLoot_CatFigure_01_Matryoshka_C.BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_openMatryoshka_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bDoCosmetics_OnLooted                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class USBZBaseInteractableComponent*    Interactable_0                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_InstantLoot_CatFigure_01_Matryoshka_C::OnLooted(bool bDoCosmetics_OnLooted)
+void ABP_InstantLoot_CatFigure_01_Matryoshka_C::BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_openMatryoshka_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable_0, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLooted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_openMatryoshka_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature", FnName));
 
-	Params::BP_InstantLoot_CatFigure_01_Matryoshka_C_OnLooted Parms{};
+	Params::BP_InstantLoot_CatFigure_01_Matryoshka_C_BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_openMatryoshka_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature Parms{};
 
-	Parms.bDoCosmetics_OnLooted = bDoCosmetics_OnLooted;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_InstantLoot_CatFigure_01_Matryoshka.BP_InstantLoot_CatFigure_01_Matryoshka_C.ExecuteUbergraph_BP_InstantLoot_CatFigure_01_Matryoshka
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_InstantLoot_CatFigure_01_Matryoshka_C::ExecuteUbergraph_BP_InstantLoot_CatFigure_01_Matryoshka(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_InstantLoot_CatFigure_01_Matryoshka_C", "ExecuteUbergraph_BP_InstantLoot_CatFigure_01_Matryoshka", FuncInfo);
-
-	Params::BP_InstantLoot_CatFigure_01_Matryoshka_C_ExecuteUbergraph_BP_InstantLoot_CatFigure_01_Matryoshka Parms{};
-
-	Parms.EntryPoint = EntryPoint;
+	Parms.Interactable_0 = Interactable_0;
+	Parms.Interactor = Interactor;
+	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -74,23 +60,37 @@ void ABP_InstantLoot_CatFigure_01_Matryoshka_C::BndEvt__BP_InstantLoot_CatFigure
 }
 
 
-// Function BP_InstantLoot_CatFigure_01_Matryoshka.BP_InstantLoot_CatFigure_01_Matryoshka_C.BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_openMatryoshka_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature
-// (BlueprintEvent)
+// Function BP_InstantLoot_CatFigure_01_Matryoshka.BP_InstantLoot_CatFigure_01_Matryoshka_C.ExecuteUbergraph_BP_InstantLoot_CatFigure_01_Matryoshka
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_InstantLoot_CatFigure_01_Matryoshka_C::BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_openMatryoshka_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
+void ABP_InstantLoot_CatFigure_01_Matryoshka_C::ExecuteUbergraph_BP_InstantLoot_CatFigure_01_Matryoshka(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_InstantLoot_CatFigure_01_Matryoshka_C", "ExecuteUbergraph_BP_InstantLoot_CatFigure_01_Matryoshka", FuncInfo);
+
+	Params::BP_InstantLoot_CatFigure_01_Matryoshka_C_ExecuteUbergraph_BP_InstantLoot_CatFigure_01_Matryoshka Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_InstantLoot_CatFigure_01_Matryoshka.BP_InstantLoot_CatFigure_01_Matryoshka_C.OnLooted
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_InstantLoot_CatFigure_01_Matryoshka_C::OnLooted(bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_openMatryoshka_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLooted", FnName));
 
-	Params::BP_InstantLoot_CatFigure_01_Matryoshka_C_BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_openMatryoshka_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature Parms{};
+	Params::BP_InstantLoot_CatFigure_01_Matryoshka_C_OnLooted Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

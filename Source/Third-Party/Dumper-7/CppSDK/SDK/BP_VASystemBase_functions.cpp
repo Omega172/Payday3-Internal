@@ -16,61 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_VASystemBase.BP_VASystemBase_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_VASystemBase_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_VASystemBase.BP_VASystemBase_C.toggleEmissiveLight
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_VASystemBase_C::toggleEmissiveLight()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"toggleEmissiveLight", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_VASystemBase.BP_VASystemBase_C.setEmissiveLight
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_VASystemBase.BP_VASystemBase_C.ExecuteUbergraph_BP_VASystemBase
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_VASystemBase_C::setEmissiveLight(bool enabled)
+void ABP_VASystemBase_C::ExecuteUbergraph_BP_VASystemBase(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setEmissiveLight", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_VASystemBase_C", "ExecuteUbergraph_BP_VASystemBase", FuncInfo);
 
-	Params::BP_VASystemBase_C_setEmissiveLight Parms{};
+	Params::BP_VASystemBase_C_ExecuteUbergraph_BP_VASystemBase Parms{};
 
-	Parms.enabled = enabled;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_VASystemBase.BP_VASystemBase_C.setAudioState
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_VASystemBase_C::setAudioState(int32 NewState)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setAudioState", FnName));
-
-	Params::BP_VASystemBase_C_setAudioState Parms{};
-
-	Parms.NewState = NewState;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -98,21 +56,63 @@ void ABP_VASystemBase_C::OnStateChanged(int32 OldState, int32 NewState, bool bDo
 }
 
 
-// Function BP_VASystemBase.BP_VASystemBase_C.ExecuteUbergraph_BP_VASystemBase
-// (Final, UbergraphFunction, HasDefaults)
+// Function BP_VASystemBase.BP_VASystemBase_C.setAudioState
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_VASystemBase_C::ExecuteUbergraph_BP_VASystemBase(int32 EntryPoint)
+void ABP_VASystemBase_C::setAudioState(int32 NewState)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_VASystemBase_C", "ExecuteUbergraph_BP_VASystemBase", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setAudioState", FnName));
 
-	Params::BP_VASystemBase_C_ExecuteUbergraph_BP_VASystemBase Parms{};
+	Params::BP_VASystemBase_C_setAudioState Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.NewState = NewState;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_VASystemBase.BP_VASystemBase_C.setEmissiveLight
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_VASystemBase_C::setEmissiveLight(bool enabled)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setEmissiveLight", FnName));
+
+	Params::BP_VASystemBase_C_setEmissiveLight Parms{};
+
+	Parms.enabled = enabled;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_VASystemBase.BP_VASystemBase_C.toggleEmissiveLight
+// (BlueprintCallable, BlueprintEvent)
+
+void ABP_VASystemBase_C::toggleEmissiveLight()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"toggleEmissiveLight", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_VASystemBase.BP_VASystemBase_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_VASystemBase_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

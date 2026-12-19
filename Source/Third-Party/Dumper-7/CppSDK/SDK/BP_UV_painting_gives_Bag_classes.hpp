@@ -24,8 +24,8 @@ public:
 	bool                                          Is_Hidden_Painting;                                // 0x03E0(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, IsPlainOldData, RepNotify, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
 	void OnRep_Is_Hidden_Painting();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -37,10 +37,10 @@ public:
 	struct FVector                                EndPosition;                                       // 0x03B8(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void MoveBollard__UpdateFunc();
-	void MoveBollard__FinishedFunc();
 	void ExecuteUbergraph_BP_ReplicatedBinaryActor_bollard(int32 EntryPoint);
+	void MoveBollard__FinishedFunc();
+	void MoveBollard__UpdateFunc();
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
 
 public:
 	static class UClass* StaticClass()

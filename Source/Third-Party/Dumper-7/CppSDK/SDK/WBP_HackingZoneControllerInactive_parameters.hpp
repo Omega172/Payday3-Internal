@@ -14,15 +14,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function WBP_HackingZoneControllerInactive.WBP_HackingZoneControllerInactive_C.setText
-// 0x0010 (0x0010 - 0x0000)
-struct WBP_HackingZoneControllerInactive_C_setText final
-{
-public:
-	class FText                                   InText;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm)
-};
-DUMPER7_ASSERTS_WBP_HackingZoneControllerInactive_C_setText;
-
 // Function WBP_HackingZoneControllerInactive.WBP_HackingZoneControllerInactive_C.ExecuteUbergraph_WBP_HackingZoneControllerInactive
 // 0x0018 (0x0018 - 0x0000)
 struct WBP_HackingZoneControllerInactive_C_ExecuteUbergraph_WBP_HackingZoneControllerInactive final
@@ -33,6 +24,15 @@ public:
 	class FText                                   K2Node_CustomEvent_InText;                         // 0x0008(0x0010)()
 };
 DUMPER7_ASSERTS_WBP_HackingZoneControllerInactive_C_ExecuteUbergraph_WBP_HackingZoneControllerInactive;
+
+// Function WBP_HackingZoneControllerInactive.WBP_HackingZoneControllerInactive_C.setText
+// 0x0010 (0x0010 - 0x0000)
+struct WBP_HackingZoneControllerInactive_C_setText final
+{
+public:
+	class FText                                   InText;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm)
+};
+DUMPER7_ASSERTS_WBP_HackingZoneControllerInactive_C_setText;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

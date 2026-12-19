@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function G_NewShootingRange_Scripting.G_NewShootingRange_Scripting_C.BlackScreenStarted
+// (Event, Public, BlueprintEvent)
+
+void AG_NewShootingRange_Scripting_C::BlackScreenStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function G_NewShootingRange_Scripting.G_NewShootingRange_Scripting_C.ExecuteUbergraph_G_NewShootingRange_Scripting
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -31,18 +43,6 @@ void AG_NewShootingRange_Scripting_C::ExecuteUbergraph_G_NewShootingRange_Script
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_NewShootingRange_Scripting.G_NewShootingRange_Scripting_C.BlackScreenStarted
-// (Event, Public, BlueprintEvent)
-
-void AG_NewShootingRange_Scripting_C::BlackScreenStarted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

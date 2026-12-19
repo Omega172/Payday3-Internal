@@ -16,24 +16,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_AudioTrigger_Base.BP_AudioTrigger_Base_C.ReceiveActorEndOverlap
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AudioTrigger_Base_C_ReceiveActorEndOverlap final
-{
-public:
-	class AActor*                                 OtherActor;                                        // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AudioTrigger_Base_C_ReceiveActorEndOverlap;
-
-// Function BP_AudioTrigger_Base.BP_AudioTrigger_Base_C.ReceiveActorBeginOverlap
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AudioTrigger_Base_C_ReceiveActorBeginOverlap final
-{
-public:
-	class AActor*                                 OtherActor;                                        // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AudioTrigger_Base_C_ReceiveActorBeginOverlap;
-
 // Function BP_AudioTrigger_Base.BP_AudioTrigger_Base_C.ExecuteUbergraph_BP_AudioTrigger_Base
 // 0x0030 (0x0030 - 0x0000)
 struct BP_AudioTrigger_Base_C_ExecuteUbergraph_BP_AudioTrigger_Base final
@@ -47,6 +29,24 @@ public:
 	float                                         CallFunc_Delay_Duration_ImplicitCast;              // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AudioTrigger_Base_C_ExecuteUbergraph_BP_AudioTrigger_Base;
+
+// Function BP_AudioTrigger_Base.BP_AudioTrigger_Base_C.ReceiveActorBeginOverlap
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AudioTrigger_Base_C_ReceiveActorBeginOverlap final
+{
+public:
+	class AActor*                                 OtherActor;                                        // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AudioTrigger_Base_C_ReceiveActorBeginOverlap;
+
+// Function BP_AudioTrigger_Base.BP_AudioTrigger_Base_C.ReceiveActorEndOverlap
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AudioTrigger_Base_C_ReceiveActorEndOverlap final
+{
+public:
+	class AActor*                                 OtherActor;                                        // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AudioTrigger_Base_C_ReceiveActorEndOverlap;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

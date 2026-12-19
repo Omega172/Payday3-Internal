@@ -16,61 +16,37 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.TalkPhone
+// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.AnswerPhone
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::TalkPhone()
+void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::AnswerPhone()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TalkPhone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnswerPhone", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.Talk
+// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.BangGavel
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::Talk()
+void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::BangGavel()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Talk", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BangGavel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.LoopIdle
+// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.EndPhone
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::LoopIdle()
+void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::EndPhone()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoopIdle", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.ListenPhone
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::ListenPhone()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ListenPhone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndPhone", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -94,37 +70,61 @@ void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::ExecuteUbergraph_BP_LA_Civ_Cosmetic_S
 }
 
 
-// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.EndPhone
+// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.ListenPhone
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::EndPhone()
+void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::ListenPhone()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndPhone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ListenPhone", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.BangGavel
+// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.LoopIdle
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::BangGavel()
+void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::LoopIdle()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BangGavel", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoopIdle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.AnswerPhone
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::AnswerPhone()
+void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnswerPhone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.Talk
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::Talk()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Talk", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_LA_Civ_Cosmetic_Scripted_Judge.BP_LA_Civ_Cosmetic_Scripted_Judge_C.TalkPhone
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_LA_Civ_Cosmetic_Scripted_Judge_C::TalkPhone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TalkPhone", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

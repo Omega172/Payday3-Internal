@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function dynamicSignComponent.dynamicSignComponent_C.updateWidget
-// (BlueprintCallable, BlueprintEvent)
-
-void UdynamicSignComponent_C::updateWidget()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateWidget", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function dynamicSignComponent.dynamicSignComponent_C.ReceiveBeginPlay
-// (Event, Public, BlueprintEvent)
-
-void UdynamicSignComponent_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function dynamicSignComponent.dynamicSignComponent_C.ExecuteUbergraph_dynamicSignComponent
 // (Final, UbergraphFunction)
 // Parameters:
@@ -55,6 +31,30 @@ void UdynamicSignComponent_C::ExecuteUbergraph_dynamicSignComponent(int32 EntryP
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function dynamicSignComponent.dynamicSignComponent_C.ReceiveBeginPlay
+// (Event, Public, BlueprintEvent)
+
+void UdynamicSignComponent_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function dynamicSignComponent.dynamicSignComponent_C.updateWidget
+// (BlueprintCallable, BlueprintEvent)
+
+void UdynamicSignComponent_C::updateWidget()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateWidget", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -16,19 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_Menu_1.WBP_Menu_1_C.SetBackFocus
-// (BlueprintCallable, BlueprintEvent)
+// Function WBP_Menu_1.WBP_Menu_1_C.ExecuteUbergraph_WBP_Menu_1
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// bool                                    NewParam                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_Menu_1_C::SetBackFocus(bool NewParam)
+void UWBP_Menu_1_C::ExecuteUbergraph_WBP_Menu_1(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBackFocus", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_Menu_1_C", "ExecuteUbergraph_WBP_Menu_1", FuncInfo);
 
-	Params::WBP_Menu_1_C_SetBackFocus Parms{};
+	Params::WBP_Menu_1_C_ExecuteUbergraph_WBP_Menu_1 Parms{};
 
-	Parms.NewParam = NewParam;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -52,19 +52,19 @@ void UWBP_Menu_1_C::Set_Numbers(const class FString& NewParam)
 }
 
 
-// Function WBP_Menu_1.WBP_Menu_1_C.ExecuteUbergraph_WBP_Menu_1
-// (Final, UbergraphFunction, HasDefaults)
+// Function WBP_Menu_1.WBP_Menu_1_C.SetBackFocus
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    NewParam                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_Menu_1_C::ExecuteUbergraph_WBP_Menu_1(int32 EntryPoint)
+void UWBP_Menu_1_C::SetBackFocus(bool NewParam)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_Menu_1_C", "ExecuteUbergraph_WBP_Menu_1", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBackFocus", FnName));
 
-	Params::WBP_Menu_1_C_ExecuteUbergraph_WBP_Menu_1 Parms{};
+	Params::WBP_Menu_1_C_SetBackFocus Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.NewParam = NewParam;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

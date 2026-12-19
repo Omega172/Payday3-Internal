@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass GA_Sentry_Fire.GA_Sentry_Fire_C
-// 0x0000 (0x0528 - 0x0528)
+// 0x0000 (0x0550 - 0x0550)
 class UGA_Sentry_Fire_C final : public USBZSentryGunRangedWeaponAbility
 {
 public:

@@ -58,16 +58,6 @@ public:
 };
 DUMPER7_ASSERTS_FTypedElementSelectionSetState;
 
-// ScriptStruct TypedElementRuntime.TypedElementIsSelectedOptions
-// 0x0010 (0x0010 - 0x0000)
-struct alignas(0x04) FTypedElementIsSelectedOptions final
-{
-public:
-	bool                                          bAllowIndirect;                                    // 0x0000(0x0001)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1[0xF];                                        // 0x0001(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FTypedElementIsSelectedOptions;
-
 // ScriptStruct TypedElementRuntime.TypedElementSelectionNormalizationOptions
 // 0x0010 (0x0010 - 0x0000)
 struct alignas(0x04) FTypedElementSelectionNormalizationOptions final
@@ -78,6 +68,16 @@ public:
 	uint8                                         Pad_2[0xE];                                        // 0x0002(0x000E)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FTypedElementSelectionNormalizationOptions;
+
+// ScriptStruct TypedElementRuntime.TypedElementIsSelectedOptions
+// 0x0010 (0x0010 - 0x0000)
+struct alignas(0x04) FTypedElementIsSelectedOptions final
+{
+public:
+	bool                                          bAllowIndirect;                                    // 0x0000(0x0001)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_1[0xF];                                        // 0x0001(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FTypedElementIsSelectedOptions;
 
 // ScriptStruct TypedElementRuntime.TypedElementAssetDataReferencedOptions
 // 0x0001 (0x0001 - 0x0000)

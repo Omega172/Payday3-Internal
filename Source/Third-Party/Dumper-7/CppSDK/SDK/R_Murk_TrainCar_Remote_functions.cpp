@@ -16,153 +16,15 @@
 
 SDK_NAMESPACE_START
 
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void AR_Murk_TrainCar_Remote_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.OpenRemoteDoor
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Murk_TrainCar_Remote_C::OpenRemoteDoor()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenRemoteDoor", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.ExecuteUbergraph_R_Murk_TrainCar_Remote
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AR_Murk_TrainCar_Remote_C::ExecuteUbergraph_R_Murk_TrainCar_Remote(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "R_Murk_TrainCar_Remote_C", "ExecuteUbergraph_R_Murk_TrainCar_Remote", FuncInfo);
-
-	Params::R_Murk_TrainCar_Remote_C_ExecuteUbergraph_R_Murk_TrainCar_Remote Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.Event_RemoveUnlockWaypoint_Code
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Murk_TrainCar_Remote_C::Event_RemoveUnlockWaypoint_Code()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_RemoveUnlockWaypoint_Code", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.Event_AddUnlockWaypoint_Code
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Murk_TrainCar_Remote_C::Event_AddUnlockWaypoint_Code()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_AddUnlockWaypoint_Code", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.DestroyOptionalLoot
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   Value                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AR_Murk_TrainCar_Remote_C::DestroyOptionalLoot(int32 Value)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyOptionalLoot", FnName));
-
-	Params::R_Murk_TrainCar_Remote_C_DestroyOptionalLoot Parms{};
-
-	Parms.Value = Value;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.DestroyAllMainLoot
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   Value                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AR_Murk_TrainCar_Remote_C::DestroyAllMainLoot(int32 Value)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyAllMainLoot", FnName));
-
-	Params::R_Murk_TrainCar_Remote_C_DestroyAllMainLoot Parms{};
-
-	Parms.Value = Value;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.CloseRemoteDoor
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Murk_TrainCar_Remote_C::CloseRemoteDoor()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseRemoteDoor", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideTrainCar_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.BndEvt__R_Station_TrainCar_Remote_BP_InteractableSatellitePrototype_2_K2Node_ActorBoundEvent_5_SBZBagPickedUp__DelegateSignature
 // (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AR_Murk_TrainCar_Remote_C::BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideTrainCar_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+void AR_Murk_TrainCar_Remote_C::BndEvt__R_Station_TrainCar_Remote_BP_InteractableSatellitePrototype_2_K2Node_ActorBoundEvent_5_SBZBagPickedUp__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideTrainCar_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Station_TrainCar_Remote_BP_InteractableSatellitePrototype_2_K2Node_ActorBoundEvent_5_SBZBagPickedUp__DelegateSignature", FnName));
 
-	Params::R_Murk_TrainCar_Remote_C_BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideTrainCar_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideRemote_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AR_Murk_TrainCar_Remote_C::BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideRemote_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideRemote_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::R_Murk_TrainCar_Remote_C_BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideRemote_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -186,13 +48,151 @@ void AR_Murk_TrainCar_Remote_C::BndEvt__R_Station_TrainCar_Remote_SBZLaserGrid_V
 }
 
 
-// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.BndEvt__R_Station_TrainCar_Remote_BP_InteractableSatellitePrototype_2_K2Node_ActorBoundEvent_5_SBZBagPickedUp__DelegateSignature
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideRemote_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AR_Murk_TrainCar_Remote_C::BndEvt__R_Station_TrainCar_Remote_BP_InteractableSatellitePrototype_2_K2Node_ActorBoundEvent_5_SBZBagPickedUp__DelegateSignature()
+void AR_Murk_TrainCar_Remote_C::BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideRemote_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Station_TrainCar_Remote_BP_InteractableSatellitePrototype_2_K2Node_ActorBoundEvent_5_SBZBagPickedUp__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideRemote_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::R_Murk_TrainCar_Remote_C_BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideRemote_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideTrainCar_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AR_Murk_TrainCar_Remote_C::BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideTrainCar_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideTrainCar_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::R_Murk_TrainCar_Remote_C_BndEvt__R_Station_TrainCar_Remote_SBZPlayerTriggerVolume_PlayerInsideTrainCar_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.CloseRemoteDoor
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Murk_TrainCar_Remote_C::CloseRemoteDoor()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseRemoteDoor", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.DestroyAllMainLoot
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Value                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AR_Murk_TrainCar_Remote_C::DestroyAllMainLoot(int32 Value)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyAllMainLoot", FnName));
+
+	Params::R_Murk_TrainCar_Remote_C_DestroyAllMainLoot Parms{};
+
+	Parms.Value = Value;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.DestroyOptionalLoot
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Value                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AR_Murk_TrainCar_Remote_C::DestroyOptionalLoot(int32 Value)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyOptionalLoot", FnName));
+
+	Params::R_Murk_TrainCar_Remote_C_DestroyOptionalLoot Parms{};
+
+	Parms.Value = Value;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.Event_AddUnlockWaypoint_Code
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Murk_TrainCar_Remote_C::Event_AddUnlockWaypoint_Code()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_AddUnlockWaypoint_Code", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.Event_RemoveUnlockWaypoint_Code
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Murk_TrainCar_Remote_C::Event_RemoveUnlockWaypoint_Code()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_RemoveUnlockWaypoint_Code", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.ExecuteUbergraph_R_Murk_TrainCar_Remote
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AR_Murk_TrainCar_Remote_C::ExecuteUbergraph_R_Murk_TrainCar_Remote(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "R_Murk_TrainCar_Remote_C", "ExecuteUbergraph_R_Murk_TrainCar_Remote", FuncInfo);
+
+	Params::R_Murk_TrainCar_Remote_C_ExecuteUbergraph_R_Murk_TrainCar_Remote Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.OpenRemoteDoor
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Murk_TrainCar_Remote_C::OpenRemoteDoor()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenRemoteDoor", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Murk_TrainCar_Remote.R_Murk_TrainCar_Remote_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void AR_Murk_TrainCar_Remote_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

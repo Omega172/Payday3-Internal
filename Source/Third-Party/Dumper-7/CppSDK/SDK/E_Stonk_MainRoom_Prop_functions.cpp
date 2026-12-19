@@ -16,25 +16,31 @@
 
 SDK_NAMESPACE_START
 
-// Function E_Stonk_MainRoom_Prop.E_Stonk_MainRoom_Prop_C.StonkRedFinal
-// (BlueprintCallable, BlueprintEvent)
+// Function E_Stonk_MainRoom_Prop.E_Stonk_MainRoom_Prop_C.ExecuteUbergraph_E_Stonk_MainRoom_Prop
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AE_Stonk_MainRoom_Prop_C::StonkRedFinal()
+void AE_Stonk_MainRoom_Prop_C::ExecuteUbergraph_E_Stonk_MainRoom_Prop(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkRedFinal", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "E_Stonk_MainRoom_Prop_C", "ExecuteUbergraph_E_Stonk_MainRoom_Prop", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::E_Stonk_MainRoom_Prop_C_ExecuteUbergraph_E_Stonk_MainRoom_Prop Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function E_Stonk_MainRoom_Prop.E_Stonk_MainRoom_Prop_C.StonkRedB
+// Function E_Stonk_MainRoom_Prop.E_Stonk_MainRoom_Prop_C.StonkEMPTriggered
 // (BlueprintCallable, BlueprintEvent)
 
-void AE_Stonk_MainRoom_Prop_C::StonkRedB()
+void AE_Stonk_MainRoom_Prop_C::StonkEMPTriggered()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkRedB", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkEMPTriggered", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -52,33 +58,27 @@ void AE_Stonk_MainRoom_Prop_C::StonkRedA()
 }
 
 
-// Function E_Stonk_MainRoom_Prop.E_Stonk_MainRoom_Prop_C.StonkEMPTriggered
+// Function E_Stonk_MainRoom_Prop.E_Stonk_MainRoom_Prop_C.StonkRedB
 // (BlueprintCallable, BlueprintEvent)
 
-void AE_Stonk_MainRoom_Prop_C::StonkEMPTriggered()
+void AE_Stonk_MainRoom_Prop_C::StonkRedB()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkEMPTriggered", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkRedB", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function E_Stonk_MainRoom_Prop.E_Stonk_MainRoom_Prop_C.ExecuteUbergraph_E_Stonk_MainRoom_Prop
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function E_Stonk_MainRoom_Prop.E_Stonk_MainRoom_Prop_C.StonkRedFinal
+// (BlueprintCallable, BlueprintEvent)
 
-void AE_Stonk_MainRoom_Prop_C::ExecuteUbergraph_E_Stonk_MainRoom_Prop(int32 EntryPoint)
+void AE_Stonk_MainRoom_Prop_C::StonkRedFinal()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "E_Stonk_MainRoom_Prop_C", "ExecuteUbergraph_E_Stonk_MainRoom_Prop", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkRedFinal", FnName));
 
-	Params::E_Stonk_MainRoom_Prop_C_ExecuteUbergraph_E_Stonk_MainRoom_Prop Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

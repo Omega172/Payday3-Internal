@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_SquareModern_Bebe_Green.BPL_SquareModern_Bebe_Green_C.ExecuteUbergraph_BPL_SquareModern_Bebe_Green
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPL_SquareModern_Bebe_Green_C::ExecuteUbergraph_BPL_SquareModern_Bebe_Green(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_SquareModern_Bebe_Green_C", "ExecuteUbergraph_BPL_SquareModern_Bebe_Green", FuncInfo);
-
-	Params::BPL_SquareModern_Bebe_Green_C_ExecuteUbergraph_BPL_SquareModern_Bebe_Green Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_SquareModern_Bebe_Green.BPL_SquareModern_Bebe_Green_C.BndEvt__BPL_SquareModern_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPL_SquareModern_Bebe_Green_C::BndEvt__BPL_SquareModern_SBZCosmeticDestruc
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_SquareModern_Bebe_Green.BPL_SquareModern_Bebe_Green_C.ExecuteUbergraph_BPL_SquareModern_Bebe_Green
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPL_SquareModern_Bebe_Green_C::ExecuteUbergraph_BPL_SquareModern_Bebe_Green(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_SquareModern_Bebe_Green_C", "ExecuteUbergraph_BPL_SquareModern_Bebe_Green", FuncInfo);
+
+	Params::BPL_SquareModern_Bebe_Green_C_ExecuteUbergraph_BPL_SquareModern_Bebe_Green Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

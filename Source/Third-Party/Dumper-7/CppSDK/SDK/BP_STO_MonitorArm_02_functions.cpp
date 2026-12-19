@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_STO_MonitorArm_02.BP_STO_MonitorArm_02_C.ExecuteUbergraph_BP_STO_MonitorArm_02
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_STO_MonitorArm_02_C::ExecuteUbergraph_BP_STO_MonitorArm_02(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_STO_MonitorArm_02_C", "ExecuteUbergraph_BP_STO_MonitorArm_02", FuncInfo);
-
-	Params::BP_STO_MonitorArm_02_C_ExecuteUbergraph_BP_STO_MonitorArm_02 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_STO_MonitorArm_02.BP_STO_MonitorArm_02_C.BndEvt__BP_STO_StockScreen_01_B_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_STO_MonitorArm_02_C::BndEvt__BP_STO_StockScreen_01_B_SBZCosmeticDestruc
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_STO_MonitorArm_02.BP_STO_MonitorArm_02_C.ExecuteUbergraph_BP_STO_MonitorArm_02
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_STO_MonitorArm_02_C::ExecuteUbergraph_BP_STO_MonitorArm_02(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_STO_MonitorArm_02_C", "ExecuteUbergraph_BP_STO_MonitorArm_02", FuncInfo);
+
+	Params::BP_STO_MonitorArm_02_C_ExecuteUbergraph_BP_STO_MonitorArm_02 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

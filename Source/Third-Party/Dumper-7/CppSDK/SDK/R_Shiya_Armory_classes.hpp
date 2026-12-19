@@ -29,8 +29,8 @@ public:
 	bool                                          VarCanistersEnabled;                               // 0x03E0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void RandomizedRoomTest_RemoteEvent1();
 	void ExecuteUbergraph_R_Shiya_Armory(int32 EntryPoint);
+	void RandomizedRoomTest_RemoteEvent1();
 
 public:
 	static class UClass* StaticClass()

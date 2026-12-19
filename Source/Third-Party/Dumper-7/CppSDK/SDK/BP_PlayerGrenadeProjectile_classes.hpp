@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_PlayerGrenadeProjectile.BP_PlayerGrenadeProjectile_C
-// 0x0000 (0x0638 - 0x0638)
+// 0x0000 (0x0640 - 0x0640)
 class ABP_PlayerGrenadeProjectile_C final : public ASBZPlayerMambaGrenadeProjectile
 {
 public:

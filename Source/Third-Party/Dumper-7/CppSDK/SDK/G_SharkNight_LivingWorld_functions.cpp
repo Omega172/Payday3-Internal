@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function G_SharkNight_LivingWorld.G_SharkNight_LivingWorld_C.BlackScreenStarted
+// (Event, Public, BlueprintEvent)
+
+void AG_SharkNight_LivingWorld_C::BlackScreenStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function G_SharkNight_LivingWorld.G_SharkNight_LivingWorld_C.ExecuteUbergraph_G_SharkNight_LivingWorld
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -31,18 +43,6 @@ void AG_SharkNight_LivingWorld_C::ExecuteUbergraph_G_SharkNight_LivingWorld(int3
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SharkNight_LivingWorld.G_SharkNight_LivingWorld_C.BlackScreenStarted
-// (Event, Public, BlueprintEvent)
-
-void AG_SharkNight_LivingWorld_C::BlackScreenStarted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

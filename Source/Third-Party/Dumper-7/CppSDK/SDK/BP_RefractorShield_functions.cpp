@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_RefractorShield.BP_RefractorShield_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_RefractorShield_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_RefractorShield.BP_RefractorShield_C.ExecuteUbergraph_BP_RefractorShield
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void ABP_RefractorShield_C::ExecuteUbergraph_BP_RefractorShield(int32 EntryPoint
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_RefractorShield.BP_RefractorShield_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_RefractorShield_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function WBP_ComputerUnlocked.WBP_ComputerUnlocked_C.OnRep_CodePacket
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_ComputerUnlocked_C::OnRep_CodePacket()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CodePacket", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_ComputerUnlocked.WBP_ComputerUnlocked_C.UpdateDisplayText
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -31,18 +43,6 @@ void UWBP_ComputerUnlocked_C::UpdateDisplayText(const struct FSBZHackableDisplay
 	Parms.NewDisplayText = std::move(NewDisplayText);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ComputerUnlocked.WBP_ComputerUnlocked_C.OnRep_CodePacket
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_ComputerUnlocked_C::OnRep_CodePacket()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CodePacket", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function DIM_BPL_DeskLamp_.DIM_BPL_DeskLamp__C.ExecuteUbergraph_DIM_BPL_DeskLamp_
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ADIM_BPL_DeskLamp__C::ExecuteUbergraph_DIM_BPL_DeskLamp_(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "DIM_BPL_DeskLamp__C", "ExecuteUbergraph_DIM_BPL_DeskLamp_", FuncInfo);
-
-	Params::DIM_BPL_DeskLamp__C_ExecuteUbergraph_DIM_BPL_DeskLamp_ Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function DIM_BPL_DeskLamp_.DIM_BPL_DeskLamp__C.BndEvt__BPL_DeskLamp_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ADIM_BPL_DeskLamp__C::BndEvt__BPL_DeskLamp_SBZCosmeticDestruction_K2Node_Co
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function DIM_BPL_DeskLamp_.DIM_BPL_DeskLamp__C.ExecuteUbergraph_DIM_BPL_DeskLamp_
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ADIM_BPL_DeskLamp__C::ExecuteUbergraph_DIM_BPL_DeskLamp_(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "DIM_BPL_DeskLamp__C", "ExecuteUbergraph_DIM_BPL_DeskLamp_", FuncInfo);
+
+	Params::DIM_BPL_DeskLamp__C_ExecuteUbergraph_DIM_BPL_DeskLamp_ Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

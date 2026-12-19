@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -40,14 +40,14 @@ public:
 	TArray<class ABP_LGT_IndustrialLight_Controllable_C*> lights;                                    // 0x03D8(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate)
 
 public:
-	void SetStateFunction(ESBZVehicleDoorState State);
-	void setBroken();
-	void ReceiveBeginPlay();
-	void onWeightChanged(bool bIsOverLimit, bool bHasChanged, int32 OldCount, int32 NewCount);
-	void OnStateChanged(int32 OldState_OnStateChanged, int32 NewState_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void getAnimationTimeOffset(double* gameTimeInSecondsOffset);
-	void ExecuteUbergraph_BP_FOR_CorridorShutter_01(int32 EntryPoint);
 	void bindPressurePlate(bool bind);
+	void ExecuteUbergraph_BP_FOR_CorridorShutter_01(int32 EntryPoint);
+	void getAnimationTimeOffset(double* gameTimeInSecondsOffset);
+	void OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics);
+	void onWeightChanged(bool bIsOverLimit, bool bHasChanged, int32 OldCount, int32 NewCount);
+	void ReceiveBeginPlay();
+	void setBroken();
+	void SetStateFunction(ESBZVehicleDoorState State_0);
 
 public:
 	static class UClass* StaticClass()

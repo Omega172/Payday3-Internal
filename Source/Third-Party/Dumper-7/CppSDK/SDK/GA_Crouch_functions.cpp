@@ -16,19 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function GA_Crouch.GA_Crouch_C.K2_OnEndAbility
-// (Event, Protected, BlueprintEvent)
+// Function GA_Crouch.GA_Crouch_C.ExecuteUbergraph_GA_Crouch
+// (Final, UbergraphFunction)
 // Parameters:
-// bool                                    bWasCancelled_K2_OnEndAbility                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UGA_Crouch_C::K2_OnEndAbility(bool bWasCancelled_K2_OnEndAbility)
+void UGA_Crouch_C::ExecuteUbergraph_GA_Crouch(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEndAbility", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "GA_Crouch_C", "ExecuteUbergraph_GA_Crouch", FuncInfo);
 
-	Params::GA_Crouch_C_K2_OnEndAbility Parms{};
+	Params::GA_Crouch_C_ExecuteUbergraph_GA_Crouch Parms{};
 
-	Parms.bWasCancelled_K2_OnEndAbility = bWasCancelled_K2_OnEndAbility;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -46,19 +46,19 @@ void UGA_Crouch_C::K2_ActivateAbility()
 }
 
 
-// Function GA_Crouch.GA_Crouch_C.ExecuteUbergraph_GA_Crouch
-// (Final, UbergraphFunction)
+// Function GA_Crouch.GA_Crouch_C.K2_OnEndAbility
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bWasCancelled                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UGA_Crouch_C::ExecuteUbergraph_GA_Crouch(int32 EntryPoint)
+void UGA_Crouch_C::K2_OnEndAbility(bool bWasCancelled)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "GA_Crouch_C", "ExecuteUbergraph_GA_Crouch", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEndAbility", FnName));
 
-	Params::GA_Crouch_C_ExecuteUbergraph_GA_Crouch Parms{};
+	Params::GA_Crouch_C_K2_OnEndAbility Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.bWasCancelled = bWasCancelled;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

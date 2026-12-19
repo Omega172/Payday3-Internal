@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_Civilian_Female_02.CH_Civilian_Female_02_C
-// 0x0000 (0x2290 - 0x2290)
+// 0x0000 (0x2310 - 0x2310)
 class ACH_Civilian_Female_02_C final : public ACH_BaseRegularCivilian_C
 {
 public:

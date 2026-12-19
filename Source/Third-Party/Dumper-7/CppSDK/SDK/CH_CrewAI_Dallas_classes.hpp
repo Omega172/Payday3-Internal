@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_CrewAI_Dallas.CH_CrewAI_Dallas_C
-// 0x0000 (0x1DF0 - 0x1DF0)
+// 0x0000 (0x1E40 - 0x1E40)
 class ACH_CrewAI_Dallas_C final : public ACH_CrewAI_Base_C
 {
 public:

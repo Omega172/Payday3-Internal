@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_WallLamp_ArtDeco.BPL_WallLamp_ArtDeco_C.ExecuteUbergraph_BPL_WallLamp_ArtDeco
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPL_WallLamp_ArtDeco_C::ExecuteUbergraph_BPL_WallLamp_ArtDeco(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_WallLamp_ArtDeco_C", "ExecuteUbergraph_BPL_WallLamp_ArtDeco", FuncInfo);
-
-	Params::BPL_WallLamp_ArtDeco_C_ExecuteUbergraph_BPL_WallLamp_ArtDeco Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_WallLamp_ArtDeco.BPL_WallLamp_ArtDeco_C.BndEvt__BPL_WallLamp_ArtDeco_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPL_WallLamp_ArtDeco_C::BndEvt__BPL_WallLamp_ArtDeco_SBZCosmeticDestructio
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_WallLamp_ArtDeco.BPL_WallLamp_ArtDeco_C.ExecuteUbergraph_BPL_WallLamp_ArtDeco
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPL_WallLamp_ArtDeco_C::ExecuteUbergraph_BPL_WallLamp_ArtDeco(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_WallLamp_ArtDeco_C", "ExecuteUbergraph_BPL_WallLamp_ArtDeco", FuncInfo);
+
+	Params::BPL_WallLamp_ArtDeco_C_ExecuteUbergraph_BPL_WallLamp_ArtDeco Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

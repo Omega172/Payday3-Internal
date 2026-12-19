@@ -49,8 +49,8 @@ public:
 	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x0D28(0x0030)()
 
 public:
-	void FullBodyAction(const struct FPoseLink& InPose, struct FPoseLink* FullBodyAction);
-	void AnimGraph(struct FPoseLink* AnimGraph);
+	void AnimGraph(struct FPoseLink* AnimGraph_0);
+	void FullBodyAction(const struct FPoseLink& InPose, struct FPoseLink* FullBodyAction_0);
 
 public:
 	static class UClass* StaticClass()

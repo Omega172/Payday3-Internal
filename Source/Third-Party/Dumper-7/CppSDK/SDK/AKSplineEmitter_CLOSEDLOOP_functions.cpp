@@ -16,142 +16,33 @@
 
 SDK_NAMESPACE_START
 
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AAKSplineEmitter_CLOSEDLOOP_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.UpdateEmitterLocationProxy
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.AKSE_Player_Spawned
 // (BlueprintCallable, BlueprintEvent)
 
-void AAKSplineEmitter_CLOSEDLOOP_C::UpdateEmitterLocationProxy()
+void AAKSplineEmitter_CLOSEDLOOP_C::AKSE_Player_Spawned()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateEmitterLocationProxy", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AKSE_Player_Spawned", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.Update Emitter Slowly
-// (BlueprintCallable, BlueprintEvent)
-
-void AAKSplineEmitter_CLOSEDLOOP_C::Update_Emitter_Slowly()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Emitter Slowly", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.Set AK State
-// (BlueprintCallable, BlueprintEvent)
-
-void AAKSplineEmitter_CLOSEDLOOP_C::Set_AK_State()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set AK State", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.ExecuteUbergraph_AKSplineEmitter_CLOSEDLOOP
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// float                                   DeltaSeconds_ReceiveTick                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AAKSplineEmitter_CLOSEDLOOP_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
+void AAKSplineEmitter_CLOSEDLOOP_C::ExecuteUbergraph_AKSplineEmitter_CLOSEDLOOP(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "AKSplineEmitter_CLOSEDLOOP_C", "ExecuteUbergraph_AKSplineEmitter_CLOSEDLOOP", FuncInfo);
 
-	Params::AKSplineEmitter_CLOSEDLOOP_C_ReceiveTick Parms{};
+	Params::AKSplineEmitter_CLOSEDLOOP_C_ExecuteUbergraph_AKSplineEmitter_CLOSEDLOOP Parms{};
 
-	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void AAKSplineEmitter_CLOSEDLOOP_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.GetPlayerControllerCameraRotation
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// struct FRotator*                        PlayerControllerCameraRotation                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-
-void AAKSplineEmitter_CLOSEDLOOP_C::GetPlayerControllerCameraRotation(struct FRotator* PlayerControllerCameraRotation)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerControllerCameraRotation", FnName));
-
-	Params::AKSplineEmitter_CLOSEDLOOP_C_GetPlayerControllerCameraRotation Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (PlayerControllerCameraRotation != nullptr)
-		*PlayerControllerCameraRotation = std::move(Parms.PlayerControllerCameraRotation);
-}
-
-
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.GetIsInsideSpline
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// bool*                                   IsInsideSpline_                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool*                                   IsInsideSplineChanged_                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AAKSplineEmitter_CLOSEDLOOP_C::GetIsInsideSpline(bool* IsInsideSpline_, bool* IsInsideSplineChanged_)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInsideSpline", FnName));
-
-	Params::AKSplineEmitter_CLOSEDLOOP_C_GetIsInsideSpline Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (IsInsideSpline_ != nullptr)
-		*IsInsideSpline_ = Parms.IsInsideSpline_;
-
-	if (IsInsideSplineChanged_ != nullptr)
-		*IsInsideSplineChanged_ = Parms.IsInsideSplineChanged_;
-}
-
-
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.GetDistanceToPlayerFromClosestSplinePoint
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// double*                                 DistanceToPlayerFromClosestSplinePoint                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AAKSplineEmitter_CLOSEDLOOP_C::GetDistanceToPlayerFromClosestSplinePoint(double* DistanceToPlayerFromClosestSplinePoint)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDistanceToPlayerFromClosestSplinePoint", FnName));
-
-	Params::AKSplineEmitter_CLOSEDLOOP_C_GetDistanceToPlayerFromClosestSplinePoint Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (DistanceToPlayerFromClosestSplinePoint != nullptr)
-		*DistanceToPlayerFromClosestSplinePoint = Parms.DistanceToPlayerFromClosestSplinePoint;
 }
 
 
@@ -178,31 +69,140 @@ void AAKSplineEmitter_CLOSEDLOOP_C::GetControlledPawnLocation(class APawn** Cont
 }
 
 
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.ExecuteUbergraph_AKSplineEmitter_CLOSEDLOOP
-// (Final, UbergraphFunction, HasDefaults)
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.GetDistanceToPlayerFromClosestSplinePoint
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double*                                 DistanceToPlayerFromClosestSplinePoint                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AAKSplineEmitter_CLOSEDLOOP_C::ExecuteUbergraph_AKSplineEmitter_CLOSEDLOOP(int32 EntryPoint)
+void AAKSplineEmitter_CLOSEDLOOP_C::GetDistanceToPlayerFromClosestSplinePoint(double* DistanceToPlayerFromClosestSplinePoint)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "AKSplineEmitter_CLOSEDLOOP_C", "ExecuteUbergraph_AKSplineEmitter_CLOSEDLOOP", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDistanceToPlayerFromClosestSplinePoint", FnName));
 
-	Params::AKSplineEmitter_CLOSEDLOOP_C_ExecuteUbergraph_AKSplineEmitter_CLOSEDLOOP Parms{};
+	Params::AKSplineEmitter_CLOSEDLOOP_C_GetDistanceToPlayerFromClosestSplinePoint Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (DistanceToPlayerFromClosestSplinePoint != nullptr)
+		*DistanceToPlayerFromClosestSplinePoint = Parms.DistanceToPlayerFromClosestSplinePoint;
+}
+
+
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.GetIsInsideSpline
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// bool*                                   IsInsideSpline_                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool*                                   IsInsideSplineChanged_                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AAKSplineEmitter_CLOSEDLOOP_C::GetIsInsideSpline(bool* IsInsideSpline_, bool* IsInsideSplineChanged_)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInsideSpline", FnName));
+
+	Params::AKSplineEmitter_CLOSEDLOOP_C_GetIsInsideSpline Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (IsInsideSpline_ != nullptr)
+		*IsInsideSpline_ = Parms.IsInsideSpline_;
+
+	if (IsInsideSplineChanged_ != nullptr)
+		*IsInsideSplineChanged_ = Parms.IsInsideSplineChanged_;
+}
+
+
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.GetPlayerControllerCameraRotation
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// struct FRotator*                        PlayerControllerCameraRotation                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
+
+void AAKSplineEmitter_CLOSEDLOOP_C::GetPlayerControllerCameraRotation(struct FRotator* PlayerControllerCameraRotation)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerControllerCameraRotation", FnName));
+
+	Params::AKSplineEmitter_CLOSEDLOOP_C_GetPlayerControllerCameraRotation Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (PlayerControllerCameraRotation != nullptr)
+		*PlayerControllerCameraRotation = std::move(Parms.PlayerControllerCameraRotation);
+}
+
+
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void AAKSplineEmitter_CLOSEDLOOP_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AAKSplineEmitter_CLOSEDLOOP_C::ReceiveTick(float DeltaSeconds)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+
+	Params::AKSplineEmitter_CLOSEDLOOP_C_ReceiveTick Parms{};
+
+	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.AKSE_Player_Spawned
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.Set AK State
 // (BlueprintCallable, BlueprintEvent)
 
-void AAKSplineEmitter_CLOSEDLOOP_C::AKSE_Player_Spawned()
+void AAKSplineEmitter_CLOSEDLOOP_C::Set_AK_State()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AKSE_Player_Spawned", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set AK State", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.Update Emitter Slowly
+// (BlueprintCallable, BlueprintEvent)
+
+void AAKSplineEmitter_CLOSEDLOOP_C::Update_Emitter_Slowly()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Emitter Slowly", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.UpdateEmitterLocationProxy
+// (BlueprintCallable, BlueprintEvent)
+
+void AAKSplineEmitter_CLOSEDLOOP_C::UpdateEmitterLocationProxy()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateEmitterLocationProxy", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function AKSplineEmitter_CLOSEDLOOP.AKSplineEmitter_CLOSEDLOOP_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AAKSplineEmitter_CLOSEDLOOP_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

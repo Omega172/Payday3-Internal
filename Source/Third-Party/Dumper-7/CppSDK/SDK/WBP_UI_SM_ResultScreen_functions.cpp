@@ -21,8 +21,9 @@ SDK_NAMESPACE_START
 // Parameters:
 // const TMap<class USBZInventoryBaseData*, class UWBP_AssetReward_C*>&RewardMap                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
 // class USBZInventoryBaseData*            Reward                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const class FText&                      InDescription                                          (BlueprintVisible, BlueprintReadOnly, Parm)
 
-void UWBP_UI_SM_ResultScreen_C::AddRewardToMap(const TMap<class USBZInventoryBaseData*, class UWBP_AssetReward_C*>& RewardMap, class USBZInventoryBaseData* Reward)
+void UWBP_UI_SM_ResultScreen_C::AddRewardToMap(const TMap<class USBZInventoryBaseData*, class UWBP_AssetReward_C*>& RewardMap, class USBZInventoryBaseData* Reward, const class FText& InDescription)
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddRewardToMap", FnName));
@@ -31,6 +32,7 @@ void UWBP_UI_SM_ResultScreen_C::AddRewardToMap(const TMap<class USBZInventoryBas
 
 	Parms.RewardMap = std::move(RewardMap);
 	Parms.Reward = Reward;
+	Parms.InDescription = std::move(InDescription);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -372,18 +374,6 @@ void UWBP_UI_SM_ResultScreen_C::FindRewardsFocus()
 }
 
 
-// Function WBP_UI_SM_ResultScreen.WBP_UI_SM_ResultScreen_C.GetChallengeRewards
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void UWBP_UI_SM_ResultScreen_C::GetChallengeRewards()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetChallengeRewards", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function WBP_UI_SM_ResultScreen.WBP_UI_SM_ResultScreen_C.GetNumWeaponBoxes
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -507,7 +497,7 @@ void UWBP_UI_SM_ResultScreen_C::NavigateTabs(bool IsGoToNext)
 
 
 // Function WBP_UI_SM_ResultScreen.WBP_UI_SM_ResultScreen_C.OnAddChallengeData
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FSBZChallengeData&         InChallengeData                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 

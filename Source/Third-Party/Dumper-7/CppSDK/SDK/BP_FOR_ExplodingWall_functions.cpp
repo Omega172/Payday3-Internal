@@ -16,33 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.spawnExplosionVFX
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.BP_OnExplosion
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// bool                                    doCosmetics_spawnExplosionVFX                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_FOR_ExplodingWall_C::spawnExplosionVFX(bool doCosmetics_spawnExplosionVFX)
+void ABP_FOR_ExplodingWall_C::BP_OnExplosion(bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"spawnExplosionVFX", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnExplosion", FnName));
 
-	Params::BP_FOR_ExplodingWall_C_spawnExplosionVFX Parms{};
+	Params::BP_FOR_ExplodingWall_C_BP_OnExplosion Parms{};
 
-	Parms.doCosmetics_spawnExplosionVFX = doCosmetics_spawnExplosionVFX;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_FOR_ExplodingWall_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -64,19 +52,31 @@ void ABP_FOR_ExplodingWall_C::ExecuteUbergraph_BP_FOR_ExplodingWall(int32 EntryP
 }
 
 
-// Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.BP_OnExplosion
+// Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.ReceiveBeginPlay
 // (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bDoCosmetics_BP_OnExplosion                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_FOR_ExplodingWall_C::BP_OnExplosion(bool bDoCosmetics_BP_OnExplosion)
+void ABP_FOR_ExplodingWall_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnExplosion", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_FOR_ExplodingWall_C_BP_OnExplosion Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.bDoCosmetics_BP_OnExplosion = bDoCosmetics_BP_OnExplosion;
+
+// Function BP_FOR_ExplodingWall.BP_FOR_ExplodingWall_C.spawnExplosionVFX
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    doCosmetics                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_FOR_ExplodingWall_C::spawnExplosionVFX(bool doCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"spawnExplosionVFX", FnName));
+
+	Params::BP_FOR_ExplodingWall_C_spawnExplosionVFX Parms{};
+
+	Parms.doCosmetics = doCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

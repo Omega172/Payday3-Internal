@@ -31,8 +31,8 @@ public:
 	TMulticastInlineDelegate<void()>              Actor_Destroyed;                                   // 0x0390(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void ExecuteUbergraph_BP_Spikes_Pickup(int32 EntryPoint);
 	void BndEvt__BP_ReplicatedBinaryActorVent_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void ExecuteUbergraph_BP_Spikes_Pickup(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

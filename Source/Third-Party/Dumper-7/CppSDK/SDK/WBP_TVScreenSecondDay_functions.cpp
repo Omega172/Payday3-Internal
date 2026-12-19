@@ -19,16 +19,16 @@ SDK_NAMESPACE_START
 // Function WBP_TVScreenSecondDay.WBP_TVScreenSecondDay_C.SetText
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const class FText&                      Text                                                   (BlueprintVisible, BlueprintReadOnly, Parm)
+// const class FText&                      Text_0                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
 
-void UWBP_TVScreenSecondDay_C::SetText(const class FText& Text)
+void UWBP_TVScreenSecondDay_C::SetText(const class FText& Text_0)
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetText", FnName));
 
 	Params::WBP_TVScreenSecondDay_C_SetText Parms{};
 
-	Parms.Text = std::move(Text);
+	Parms.Text_0 = std::move(Text_0);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

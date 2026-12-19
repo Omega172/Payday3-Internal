@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_LootContainer_CardboardBox_01_C.BP_LootContainer_CardboardBox_01_C_C.ExecuteUbergraph_BP_LootContainer_CardboardBox_01_C
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LootContainer_CardboardBox_01_C_C::ExecuteUbergraph_BP_LootContainer_CardboardBox_01_C(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_LootContainer_CardboardBox_01_C_C", "ExecuteUbergraph_BP_LootContainer_CardboardBox_01_C", FuncInfo);
-
-	Params::BP_LootContainer_CardboardBox_01_C_C_ExecuteUbergraph_BP_LootContainer_CardboardBox_01_C Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_LootContainer_CardboardBox_01_C.BP_LootContainer_CardboardBox_01_C_C.BndEvt__BP_LootContainer_CardboardBox_01_C_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -53,6 +35,24 @@ void ABP_LootContainer_CardboardBox_01_C_C::BndEvt__BP_LootContainer_CardboardBo
 	Parms.Hits = Hits;
 	Parms.bDoCosmetics = bDoCosmetics;
 	Parms.DamageContext = std::move(DamageContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LootContainer_CardboardBox_01_C.BP_LootContainer_CardboardBox_01_C_C.ExecuteUbergraph_BP_LootContainer_CardboardBox_01_C
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LootContainer_CardboardBox_01_C_C::ExecuteUbergraph_BP_LootContainer_CardboardBox_01_C(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_LootContainer_CardboardBox_01_C_C", "ExecuteUbergraph_BP_LootContainer_CardboardBox_01_C", FuncInfo);
+
+	Params::BP_LootContainer_CardboardBox_01_C_C_ExecuteUbergraph_BP_LootContainer_CardboardBox_01_C Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

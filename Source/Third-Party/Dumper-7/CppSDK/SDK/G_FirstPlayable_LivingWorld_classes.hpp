@@ -43,8 +43,8 @@ public:
 	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_8_ExecuteUbergraph_G_FirstPlayable_LivingWorld_RefProperty; // 0x0468(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_G_FirstPlayable_LivingWorld(int32 EntryPoint);
 	void BlackScreenStarted();
+	void ExecuteUbergraph_G_FirstPlayable_LivingWorld(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

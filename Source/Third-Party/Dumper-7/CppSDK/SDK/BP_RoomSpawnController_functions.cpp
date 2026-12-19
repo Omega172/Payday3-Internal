@@ -16,45 +16,37 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_RoomSpawnController.BP_RoomSpawnController_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_RoomSpawnController_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_RoomSpawnController.BP_RoomSpawnController_C.SpawnRedCardInRoom
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_RoomSpawnController_C::SpawnRedCardInRoom()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnRedCardInRoom", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_RoomSpawnController.BP_RoomSpawnController_C.OnCardPickupEvent
+// Function BP_RoomSpawnController.BP_RoomSpawnController_C.BindRedCardEvent
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class ABP_RedKeycard_C*                 CardRef                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void ABP_RoomSpawnController_C::OnCardPickupEvent(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void ABP_RoomSpawnController_C::BindRedCardEvent(class ABP_RedKeycard_C* CardRef)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCardPickupEvent", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BindRedCardEvent", FnName));
 
-	Params::BP_RoomSpawnController_C_OnCardPickupEvent Parms{};
+	Params::BP_RoomSpawnController_C_BindRedCardEvent Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.CardRef = CardRef;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_RoomSpawnController.BP_RoomSpawnController_C.ExecuteUbergraph_BP_RoomSpawnController
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_RoomSpawnController_C::ExecuteUbergraph_BP_RoomSpawnController(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_RoomSpawnController_C", "ExecuteUbergraph_BP_RoomSpawnController", FuncInfo);
+
+	Params::BP_RoomSpawnController_C_ExecuteUbergraph_BP_RoomSpawnController Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -82,39 +74,47 @@ void ABP_RoomSpawnController_C::NewFunction_0(TArray<class AActor*>& Array, clas
 }
 
 
-// Function BP_RoomSpawnController.BP_RoomSpawnController_C.ExecuteUbergraph_BP_RoomSpawnController
-// (Final, UbergraphFunction)
+// Function BP_RoomSpawnController.BP_RoomSpawnController_C.OnCardPickupEvent
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void ABP_RoomSpawnController_C::ExecuteUbergraph_BP_RoomSpawnController(int32 EntryPoint)
+void ABP_RoomSpawnController_C::OnCardPickupEvent(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_RoomSpawnController_C", "ExecuteUbergraph_BP_RoomSpawnController", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCardPickupEvent", FnName));
 
-	Params::BP_RoomSpawnController_C_ExecuteUbergraph_BP_RoomSpawnController Parms{};
+	Params::BP_RoomSpawnController_C_OnCardPickupEvent Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_RoomSpawnController.BP_RoomSpawnController_C.BindRedCardEvent
+// Function BP_RoomSpawnController.BP_RoomSpawnController_C.SpawnRedCardInRoom
 // (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ABP_RedKeycard_C*                 CardRef                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void ABP_RoomSpawnController_C::BindRedCardEvent(class ABP_RedKeycard_C* CardRef)
+void ABP_RoomSpawnController_C::SpawnRedCardInRoom()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BindRedCardEvent", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnRedCardInRoom", FnName));
 
-	Params::BP_RoomSpawnController_C_BindRedCardEvent Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.CardRef = CardRef;
 
-	UObject::ProcessEvent(Func, &Parms);
+// Function BP_RoomSpawnController.BP_RoomSpawnController_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_RoomSpawnController_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

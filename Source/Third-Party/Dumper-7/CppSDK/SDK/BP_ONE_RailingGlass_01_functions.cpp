@@ -19,7 +19,7 @@ SDK_NAMESPACE_START
 // Function BP_ONE_RailingGlass_01.BP_ONE_RailingGlass_01_C.GetTraversalDestructibleMeshComponent
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class UStaticMeshComponent*             ReturnValue_GetTraversalDestructibleMeshComponent      (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class UStaticMeshComponent*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
 class UStaticMeshComponent* ABP_ONE_RailingGlass_01_C::GetTraversalDestructibleMeshComponent()
 {

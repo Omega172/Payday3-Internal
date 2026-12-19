@@ -18,7 +18,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass WBP_AssetReward.WBP_AssetReward_C
-// 0x00B0 (0x03A0 - 0x02F0)
+// 0x00E0 (0x03D0 - 0x02F0)
 class UWBP_AssetReward_C final : public UUserWidget
 {
 public:
@@ -38,6 +38,7 @@ public:
 	int32                                         Amount;                                            // 0x0368(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_36C[0x4];                                      // 0x036C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TSoftObjectPtr<class UPaperSprite>            Icon;                                              // 0x0370(0x0030)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
+	TSoftObjectPtr<class UObject>                 IconResource;                                      // 0x03A0(0x0030)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
 
 public:
 	void AddToAssetCount(int32 AddAmount);

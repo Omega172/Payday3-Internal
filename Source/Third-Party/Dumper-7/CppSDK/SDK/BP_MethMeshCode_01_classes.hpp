@@ -24,8 +24,8 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_BP_MethMeshCode_01_C;               // 0x0368(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void onAllMeshesAdded();
 	void ExecuteUbergraph_BP_MethMeshCode_01(int32 EntryPoint);
+	void onAllMeshesAdded();
 
 public:
 	static class UClass* StaticClass()

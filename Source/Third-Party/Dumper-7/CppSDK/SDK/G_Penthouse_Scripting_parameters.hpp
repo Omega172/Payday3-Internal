@@ -11,144 +11,968 @@
 #include "Basic.hpp"
 
 #include "Starbreeze_structs.hpp"
+#include "LowEntryExtendedStandardLibrary_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "AkAudio_structs.hpp"
-#include "LowEntryExtendedStandardLibrary_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.StartHack
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint10_K2Node_ActorBoundEvent_143_SBZActorOnInteraction__DelegateSignature
 // 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_StartHack final
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint10_K2Node_ActorBoundEvent_143_SBZActorOnInteraction__DelegateSignature final
 {
 public:
 	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_StartHack;
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint10_K2Node_ActorBoundEvent_143_SBZActorOnInteraction__DelegateSignature;
 
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnTakenDamage
-// 0x00F8 (0x00F8 - 0x0000)
-struct G_Penthouse_Scripting_C_OnTakenDamage final
-{
-public:
-	struct FSBZDamageEvent                        DamageEventData;                                   // 0x0000(0x00F8)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnTakenDamage;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnPreplanningAssetsTagsApplied
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_OnPreplanningAssetsTagsApplied final
-{
-public:
-	struct FGameplayTagContainer                  PreplanningTagContainer_OnPreplanningAssetsTagsApplied; // 0x0000(0x0020)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnPreplanningAssetsTagsApplied;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnPlayersCarryBagChanged
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint11_K2Node_ActorBoundEvent_144_SBZActorOnInteraction__DelegateSignature
 // 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_OnPlayersCarryBagChanged final
-{
-public:
-	struct FSBZPlayersCarryBagChangedEvent        Data_OnPlayersCarryBagChanged;                     // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnPlayersCarryBagChanged;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnPlayerPickedUpBag
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_OnPlayerPickedUpBag final
-{
-public:
-	struct FSBZBagHandle                          BagHandle_OnPlayerPickedUpBag;                     // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnPlayerPickedUpBag;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnPickupFakeID
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_OnPickupFakeID final
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint11_K2Node_ActorBoundEvent_144_SBZActorOnInteraction__DelegateSignature final
 {
 public:
 	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnPickupFakeID;
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint11_K2Node_ActorBoundEvent_144_SBZActorOnInteraction__DelegateSignature;
 
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnHumanShieldManager
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint2_K2Node_ActorBoundEvent_135_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint2_K2Node_ActorBoundEvent_135_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint2_K2Node_ActorBoundEvent_135_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint3_K2Node_ActorBoundEvent_136_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint3_K2Node_ActorBoundEvent_136_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint3_K2Node_ActorBoundEvent_136_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint4_K2Node_ActorBoundEvent_137_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint4_K2Node_ActorBoundEvent_137_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint4_K2Node_ActorBoundEvent_137_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint5_K2Node_ActorBoundEvent_138_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint5_K2Node_ActorBoundEvent_138_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint5_K2Node_ActorBoundEvent_138_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint6_K2Node_ActorBoundEvent_139_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint6_K2Node_ActorBoundEvent_139_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint6_K2Node_ActorBoundEvent_139_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint7_K2Node_ActorBoundEvent_140_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint7_K2Node_ActorBoundEvent_140_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint7_K2Node_ActorBoundEvent_140_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint8_K2Node_ActorBoundEvent_141_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint8_K2Node_ActorBoundEvent_141_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint8_K2Node_ActorBoundEvent_141_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint9_K2Node_ActorBoundEvent_142_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint9_K2Node_ActorBoundEvent_142_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint9_K2Node_ActorBoundEvent_142_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint_4_K2Node_ActorBoundEvent_134_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint_4_K2Node_ActorBoundEvent_134_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint_4_K2Node_ActorBoundEvent_134_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader2_K2Node_ActorBoundEvent_86_SBZModuleActorStateChangedDelegate__DelegateSignature
+// 0x0001 (0x0001 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader2_K2Node_ActorBoundEvent_86_SBZModuleActorStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZModuleActorState                          NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader2_K2Node_ActorBoundEvent_86_SBZModuleActorStateChangedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_29_SBZModuleActorStateChangedDelegate__DelegateSignature
+// 0x0001 (0x0001 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_29_SBZModuleActorStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZModuleActorState                          NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_29_SBZModuleActorStateChangedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_GenericHackableComputer_2_K2Node_ActorBoundEvent_98_SBZHackableActorInterruptedDelegate__DelegateSignature
+// 0x0001 (0x0001 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_GenericHackableComputer_2_K2Node_ActorBoundEvent_98_SBZHackableActorInterruptedDelegate__DelegateSignature final
+{
+public:
+	ESBZHackableActorInterruptReason              Reason;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_GenericHackableComputer_2_K2Node_ActorBoundEvent_98_SBZHackableActorInterruptedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_HiddenDeskButton_3_K2Node_ActorBoundEvent_69_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_HiddenDeskButton_3_K2Node_ActorBoundEvent_69_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_HiddenDeskButton_3_K2Node_ActorBoundEvent_69_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_Int_Door_01_SmallVault_2_K2Node_ActorBoundEvent_105_SBZGateStateChangedDelegate__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_Int_Door_01_SmallVault_2_K2Node_ActorBoundEvent_105_SBZGateStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_Int_Door_01_SmallVault_2_K2Node_ActorBoundEvent_105_SBZGateStateChangedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan2_K2Node_ActorBoundEvent_88_ActionCompleted__DelegateSignature
 // 0x0018 (0x0018 - 0x0000)
-struct G_Penthouse_Scripting_C_OnHumanShieldManager final
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan2_K2Node_ActorBoundEvent_88_ActionCompleted__DelegateSignature final
 {
 public:
-	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCharacter*                          Instigator;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bHumanShield;                                      // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZLifeActionStopReason                      Result;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZCharacter*                          Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnHumanShieldManager;
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan2_K2Node_ActorBoundEvent_88_ActionCompleted__DelegateSignature;
 
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnHogTiedChangedDelegate_Event_0
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan_K2Node_ActorBoundEvent_43_ActionCompleted__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan_K2Node_ActorBoundEvent_43_ActionCompleted__DelegateSignature final
+{
+public:
+	ESBZLifeActionStopReason                      Result;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZCharacter*                          Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan_K2Node_ActorBoundEvent_43_ActionCompleted__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TL_K2Node_ActorBoundEvent_36_ActionCompleted__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TL_K2Node_ActorBoundEvent_36_ActionCompleted__DelegateSignature final
+{
+public:
+	ESBZLifeActionStopReason                      Result;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZCharacter*                          Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TL_K2Node_ActorBoundEvent_36_ActionCompleted__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_PickUpBottle_1_K2Node_ActorBoundEvent_61_ActionCompleted__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_PickUpBottle_1_K2Node_ActorBoundEvent_61_ActionCompleted__DelegateSignature final
+{
+public:
+	ESBZLifeActionStopReason                      Result;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZCharacter*                          Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_PickUpBottle_1_K2Node_ActorBoundEvent_61_ActionCompleted__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Rant2_K2Node_ActorBoundEvent_92_ActorEndPlaySignature__DelegateSignature
 // 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_OnHogTiedChangedDelegate_Event_0 final
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Rant2_K2Node_ActorBoundEvent_92_ActorEndPlaySignature__DelegateSignature final
+{
+public:
+	class AActor*                                 Actor;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	EEndPlayReason                                EndPlayReason;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Rant2_K2Node_ActorBoundEvent_92_ActorEndPlaySignature__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Scripted_Eyescan2_K2Node_ActorBoundEvent_32_ActionCompleted__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Scripted_Eyescan2_K2Node_ActorBoundEvent_32_ActionCompleted__DelegateSignature final
+{
+public:
+	ESBZLifeActionStopReason                      Result;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZCharacter*                          Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Scripted_Eyescan2_K2Node_ActorBoundEvent_32_ActionCompleted__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_40_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_40_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_40_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_50_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_50_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_50_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader2_K2Node_ActorBoundEvent_12_SBZModuleActorStateChangedDelegate__DelegateSignature
+// 0x0001 (0x0001 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader2_K2Node_ActorBoundEvent_12_SBZModuleActorStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZModuleActorState                          NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader2_K2Node_ActorBoundEvent_12_SBZModuleActorStateChangedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader3_K2Node_ActorBoundEvent_13_SBZModuleActorStateChangedDelegate__DelegateSignature
+// 0x0001 (0x0001 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader3_K2Node_ActorBoundEvent_13_SBZModuleActorStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZModuleActorState                          NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader3_K2Node_ActorBoundEvent_13_SBZModuleActorStateChangedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_SSDFinished_2_K2Node_ActorBoundEvent_51_SSDTaken__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_SSDFinished_2_K2Node_ActorBoundEvent_51_SSDTaken__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_SSDFinished_2_K2Node_ActorBoundEvent_51_SSDTaken__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_WhiskeyBottle_K2Node_ActorBoundEvent_68_SBZActorOnInteraction__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_WhiskeyBottle_K2Node_ActorBoundEvent_68_SBZActorOnInteraction__DelegateSignature final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_WhiskeyBottle_K2Node_ActorBoundEvent_68_SBZActorOnInteraction__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_25_ActorBeginOverlapSignature__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_25_ActorBeginOverlapSignature__DelegateSignature final
+{
+public:
+	class AActor*                                 OverlappedActor;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 OtherActor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_25_ActorBeginOverlapSignature__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_27_ActorEndOverlapSignature__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_27_ActorEndOverlapSignature__DelegateSignature final
+{
+public:
+	class AActor*                                 OverlappedActor;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 OtherActor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_27_ActorEndOverlapSignature__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_Eye_Scanner_VO_Killbox_K2Node_ActorBoundEvent_28_ActorBeginOverlapSignature__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_VO_Killbox_K2Node_ActorBoundEvent_28_ActorBeginOverlapSignature__DelegateSignature final
+{
+public:
+	class AActor*                                 OverlappedActor;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 OtherActor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_VO_Killbox_K2Node_ActorBoundEvent_28_ActorBeginOverlapSignature__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Balcony_K2Node_ActorBoundEvent_44_SBZBagEnteredDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Balcony_K2Node_ActorBoundEvent_44_SBZBagEnteredDelegate__DelegateSignature final
+{
+public:
+	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Balcony_K2Node_ActorBoundEvent_44_SBZBagEnteredDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_hh_K2Node_ActorBoundEvent_54_SBZBagEnteredDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_hh_K2Node_ActorBoundEvent_54_SBZBagEnteredDelegate__DelegateSignature final
+{
+public:
+	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_hh_K2Node_ActorBoundEvent_54_SBZBagEnteredDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Platform_0_K2Node_ActorBoundEvent_47_SBZBagEnteredDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Platform_0_K2Node_ActorBoundEvent_47_SBZBagEnteredDelegate__DelegateSignature final
+{
+public:
+	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Platform_0_K2Node_ActorBoundEvent_47_SBZBagEnteredDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_ZiplineWater2_K2Node_ActorBoundEvent_104_SBZBagEnteredDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_ZiplineWater2_K2Node_ActorBoundEvent_104_SBZBagEnteredDelegate__DelegateSignature final
+{
+public:
+	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_ZiplineWater2_K2Node_ActorBoundEvent_104_SBZBagEnteredDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeLaundry_K2Node_ActorBoundEvent_89_SBZBagEnteredDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeLaundry_K2Node_ActorBoundEvent_89_SBZBagEnteredDelegate__DelegateSignature final
+{
+public:
+	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeLaundry_K2Node_ActorBoundEvent_89_SBZBagEnteredDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeOVK_K2Node_ActorBoundEvent_109_SBZBagEnteredDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeOVK_K2Node_ActorBoundEvent_109_SBZBagEnteredDelegate__DelegateSignature final
+{
+public:
+	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeOVK_K2Node_ActorBoundEvent_109_SBZBagEnteredDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_BottleBearerGrabBottle_K2Node_ActorBoundEvent_111_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_BottleBearerGrabBottle_K2Node_ActorBoundEvent_111_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_BottleBearerGrabBottle_K2Node_ActorBoundEvent_111_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor2_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor2_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor2_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor3_2_K2Node_ActorBoundEvent_15_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor3_2_K2Node_ActorBoundEvent_15_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor3_2_K2Node_ActorBoundEvent_15_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor_K2Node_ActorBoundEvent_18_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor_K2Node_ActorBoundEvent_18_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor_K2Node_ActorBoundEvent_18_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle2_K2Node_ActorBoundEvent_14_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle2_K2Node_ActorBoundEvent_14_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle2_K2Node_ActorBoundEvent_14_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle4_K2Node_ActorBoundEvent_77_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle4_K2Node_ActorBoundEvent_77_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle4_K2Node_ActorBoundEvent_77_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy2_K2Node_ActorBoundEvent_65_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy2_K2Node_ActorBoundEvent_65_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy2_K2Node_ActorBoundEvent_65_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy_K2Node_ActorBoundEvent_57_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy_K2Node_ActorBoundEvent_57_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy_K2Node_ActorBoundEvent_57_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_37_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_37_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_37_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_38_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_38_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_38_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager3_K2Node_ActorBoundEvent_34_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager3_K2Node_ActorBoundEvent_34_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager3_K2Node_ActorBoundEvent_34_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager4_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager4_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager4_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager5_K2Node_ActorBoundEvent_56_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager5_K2Node_ActorBoundEvent_56_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager5_K2Node_ActorBoundEvent_56_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager6_K2Node_ActorBoundEvent_36_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager6_K2Node_ActorBoundEvent_36_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager6_K2Node_ActorBoundEvent_36_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager7_K2Node_ActorBoundEvent_76_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager7_K2Node_ActorBoundEvent_76_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager7_K2Node_ActorBoundEvent_76_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager_K2Node_ActorBoundEvent_0_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager_K2Node_ActorBoundEvent_0_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager_K2Node_ActorBoundEvent_0_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_MoveVIPtoPanicRoom_K2Node_ActorBoundEvent_90_SBZFilterActorDynamicDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_MoveVIPtoPanicRoom_K2Node_ActorBoundEvent_90_SBZFilterActorDynamicDelegate__DelegateSignature final
+{
+public:
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_MoveVIPtoPanicRoom_K2Node_ActorBoundEvent_90_SBZFilterActorDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_60_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_60_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_60_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_67_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_67_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_67_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_53_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_53_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_53_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_94_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_94_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_94_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_26_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_26_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_26_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_62_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_62_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_62_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_64_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_64_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_64_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard6_K2Node_ActorBoundEvent_31_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard6_K2Node_ActorBoundEvent_31_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard6_K2Node_ActorBoundEvent_31_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_63_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_63_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_63_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_24_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_24_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_24_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_23_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_23_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_23_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead1_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead1_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead1_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead2_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead2_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead2_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume3_K2Node_ActorBoundEvent_20_SBZBooleanStateDynamicDelegate__DelegateSignature
+// 0x0001 (0x0001 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume3_K2Node_ActorBoundEvent_20_SBZBooleanStateDynamicDelegate__DelegateSignature final
+{
+public:
+	bool                                          State;                                             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume3_K2Node_ActorBoundEvent_20_SBZBooleanStateDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume4_1_K2Node_ActorBoundEvent_21_SBZBooleanStateDynamicDelegate__DelegateSignature
+// 0x0001 (0x0001 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume4_1_K2Node_ActorBoundEvent_21_SBZBooleanStateDynamicDelegate__DelegateSignature final
+{
+public:
+	bool                                          State;                                             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume4_1_K2Node_ActorBoundEvent_21_SBZBooleanStateDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume5_K2Node_ActorBoundEvent_4_SBZBooleanStateDynamicDelegate__DelegateSignature
+// 0x0001 (0x0001 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume5_K2Node_ActorBoundEvent_4_SBZBooleanStateDynamicDelegate__DelegateSignature final
+{
+public:
+	bool                                          State;                                             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume5_K2Node_ActorBoundEvent_4_SBZBooleanStateDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggeredVoiceVolumeStairs_K2Node_ActorBoundEvent_106_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggeredVoiceVolumeStairs_K2Node_ActorBoundEvent_106_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggeredVoiceVolumeStairs_K2Node_ActorBoundEvent_106_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_49_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_49_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_49_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_79_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_79_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_79_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume5_2_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume5_2_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume5_2_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume6_3_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume6_3_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume6_3_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume8_K2Node_ActorBoundEvent_99_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume8_K2Node_ActorBoundEvent_99_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume8_K2Node_ActorBoundEvent_99_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_BedroomLocated_K2Node_ActorBoundEvent_42_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_BedroomLocated_K2Node_ActorBoundEvent_42_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_BedroomLocated_K2Node_ActorBoundEvent_42_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_101_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_101_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_101_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_107_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_107_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_107_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_80_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_80_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_80_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_82_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_82_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_82_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeLocated_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeLocated_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeLocated_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_TempSkipComputer2_K2Node_ActorBoundEvent_55_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_TempSkipComputer2_K2Node_ActorBoundEvent_55_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_TempSkipComputer2_K2Node_ActorBoundEvent_55_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeBedroomKeypad_K2Node_ActorBoundEvent_93_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeBedroomKeypad_K2Node_ActorBoundEvent_93_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeBedroomKeypad_K2Node_ActorBoundEvent_93_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeMasonVO_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeMasonVO_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeMasonVO_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_TeleportTrigger_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_TeleportTrigger_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_TeleportTrigger_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_Volume_PlayerInside2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Volume_PlayerInside2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Volume_PlayerInside2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.CheckForBag
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_CheckForBag final
+{
+public:
+	class USBZBagType*                            BagType;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_CheckForBag;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.DoormanBound
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_DoormanBound final
 {
 public:
 	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	bool                                          bHogTied;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnHogTiedChangedDelegate_Event_0;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnEyescanStarted
-// 0x0018 (0x0018 - 0x0000)
-struct G_Penthouse_Scripting_C_OnEyescanStarted final
-{
-public:
-	class ASBZCharacter*                          Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZLifeActionInstance*                 ActionInstance;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnEyescanStarted;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnEyeScanComplete
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_OnEyeScanComplete final
-{
-public:
-	class ASBZCharacter*                          Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZLifeActionInstance*                 ActionInstance;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	ESBZLifeActionStopReason                      Result;                                            // 0x0018(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnEyeScanComplete;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnEnabledAsObjectiveDelegate_VIP
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_OnEnabledAsObjectiveDelegate_VIP final
-{
-public:
-	class ASBZCharacter*                          FoundBy;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnEnabledAsObjectiveDelegate_VIP;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnComplete
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_OnComplete final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnComplete;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.HeistStateChanged
-// 0x0002 (0x0002 - 0x0000)
-struct G_Penthouse_Scripting_C_HeistStateChanged final
-{
-public:
-	EPD3HeistState                                OldHeistState_HeistStateChanged;                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CurrentHeistState_HeistStateChanged;               // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_HeistStateChanged;
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_DoormanBound;
 
 // Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.ExecuteUbergraph_G_Penthouse_Scripting
 // 0x3620 (0x3620 - 0x0000)
@@ -1839,958 +2663,134 @@ public:
 };
 DUMPER7_ASSERTS_G_Penthouse_Scripting_C_ExecuteUbergraph_G_Penthouse_Scripting;
 
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.DoormanBound
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.HeistStateChanged
+// 0x0002 (0x0002 - 0x0000)
+struct G_Penthouse_Scripting_C_HeistStateChanged final
+{
+public:
+	EPD3HeistState                                OldHeistState;                                     // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CurrentHeistState;                                 // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_HeistStateChanged;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnComplete
 // 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_DoormanBound final
+struct G_Penthouse_Scripting_C_OnComplete final
+{
+public:
+	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnComplete;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnEnabledAsObjectiveDelegate_VIP
+// 0x0008 (0x0008 - 0x0000)
+struct G_Penthouse_Scripting_C_OnEnabledAsObjectiveDelegate_VIP final
+{
+public:
+	class ASBZCharacter*                          FoundBy;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnEnabledAsObjectiveDelegate_VIP;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnEyeScanComplete
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_OnEyeScanComplete final
+{
+public:
+	class ASBZCharacter*                          Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZLifeActionInstance*                 ActionInstance;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	ESBZLifeActionStopReason                      Result;                                            // 0x0018(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnEyeScanComplete;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnEyescanStarted
+// 0x0018 (0x0018 - 0x0000)
+struct G_Penthouse_Scripting_C_OnEyescanStarted final
+{
+public:
+	class ASBZCharacter*                          Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZLifeActionInstance*                 ActionInstance;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnEyescanStarted;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnHogTiedChangedDelegate_Event_0
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_OnHogTiedChangedDelegate_Event_0 final
 {
 public:
 	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	bool                                          bHogTied;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_DoormanBound;
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnHogTiedChangedDelegate_Event_0;
 
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.CheckForBag
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_CheckForBag final
-{
-public:
-	class USBZBagType*                            BagType;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_CheckForBag;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_Volume_PlayerInside2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Volume_PlayerInside2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Volume_PlayerInside2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_TeleportTrigger_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_TeleportTrigger_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_TeleportTrigger_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeMasonVO_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeMasonVO_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeMasonVO_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeBedroomKeypad_K2Node_ActorBoundEvent_93_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeBedroomKeypad_K2Node_ActorBoundEvent_93_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolumeBedroomKeypad_K2Node_ActorBoundEvent_93_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_TempSkipComputer2_K2Node_ActorBoundEvent_55_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_TempSkipComputer2_K2Node_ActorBoundEvent_55_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_TempSkipComputer2_K2Node_ActorBoundEvent_55_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeLocated_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeLocated_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeLocated_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_82_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_82_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_82_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_80_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_80_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_OfficeDoorDenial_K2Node_ActorBoundEvent_80_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_107_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_107_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_107_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_101_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_101_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_MainEntrance_K2Node_ActorBoundEvent_101_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_BedroomLocated_K2Node_ActorBoundEvent_42_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_BedroomLocated_K2Node_ActorBoundEvent_42_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_BedroomLocated_K2Node_ActorBoundEvent_42_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume8_K2Node_ActorBoundEvent_99_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume8_K2Node_ActorBoundEvent_99_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume8_K2Node_ActorBoundEvent_99_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume6_3_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume6_3_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume6_3_K2Node_ActorBoundEvent_6_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume5_2_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume5_2_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerVolume5_2_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_79_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_79_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_79_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_49_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_49_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggerOfficeDenial_K2Node_ActorBoundEvent_49_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerTriggeredVoiceVolumeStairs_K2Node_ActorBoundEvent_106_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggeredVoiceVolumeStairs_K2Node_ActorBoundEvent_106_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerTriggeredVoiceVolumeStairs_K2Node_ActorBoundEvent_106_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume5_K2Node_ActorBoundEvent_4_SBZBooleanStateDynamicDelegate__DelegateSignature
-// 0x0001 (0x0001 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume5_K2Node_ActorBoundEvent_4_SBZBooleanStateDynamicDelegate__DelegateSignature final
-{
-public:
-	bool                                          State;                                             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume5_K2Node_ActorBoundEvent_4_SBZBooleanStateDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume4_1_K2Node_ActorBoundEvent_21_SBZBooleanStateDynamicDelegate__DelegateSignature
-// 0x0001 (0x0001 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume4_1_K2Node_ActorBoundEvent_21_SBZBooleanStateDynamicDelegate__DelegateSignature final
-{
-public:
-	bool                                          State;                                             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume4_1_K2Node_ActorBoundEvent_21_SBZBooleanStateDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume3_K2Node_ActorBoundEvent_20_SBZBooleanStateDynamicDelegate__DelegateSignature
-// 0x0001 (0x0001 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume3_K2Node_ActorBoundEvent_20_SBZBooleanStateDynamicDelegate__DelegateSignature final
-{
-public:
-	bool                                          State;                                             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPlayerEscapeVolume3_K2Node_ActorBoundEvent_20_SBZBooleanStateDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead2_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead2_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead2_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead1_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead1_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS_Lead1_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_23_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_23_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS2_K2Node_ActorBoundEvent_23_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_24_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_24_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_HOS1_K2Node_ActorBoundEvent_24_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_63_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_63_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_63_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard6_K2Node_ActorBoundEvent_31_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard6_K2Node_ActorBoundEvent_31_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard6_K2Node_ActorBoundEvent_31_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_64_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_64_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_64_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_62_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_62_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Guard10_K2Node_ActorBoundEvent_62_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_26_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_26_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_26_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian6_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_94_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_94_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_94_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_53_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_53_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian5_1_K2Node_ActorBoundEvent_53_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_67_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_67_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_67_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_60_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_60_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZPawnSpawnPredefined_Civilian10_K2Node_ActorBoundEvent_60_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_MoveVIPtoPanicRoom_K2Node_ActorBoundEvent_90_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_MoveVIPtoPanicRoom_K2Node_ActorBoundEvent_90_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_MoveVIPtoPanicRoom_K2Node_ActorBoundEvent_90_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager_K2Node_ActorBoundEvent_0_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager_K2Node_ActorBoundEvent_0_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager_K2Node_ActorBoundEvent_0_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager7_K2Node_ActorBoundEvent_76_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager7_K2Node_ActorBoundEvent_76_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager7_K2Node_ActorBoundEvent_76_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager6_K2Node_ActorBoundEvent_36_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager6_K2Node_ActorBoundEvent_36_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager6_K2Node_ActorBoundEvent_36_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager5_K2Node_ActorBoundEvent_56_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager5_K2Node_ActorBoundEvent_56_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager5_K2Node_ActorBoundEvent_56_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager4_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager4_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager4_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager3_K2Node_ActorBoundEvent_34_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager3_K2Node_ActorBoundEvent_34_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager3_K2Node_ActorBoundEvent_34_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_38_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_38_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_38_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_37_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_37_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabManager2_K2Node_ActorBoundEvent_37_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy_K2Node_ActorBoundEvent_57_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy_K2Node_ActorBoundEvent_57_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy_K2Node_ActorBoundEvent_57_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy2_K2Node_ActorBoundEvent_65_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy2_K2Node_ActorBoundEvent_65_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabDeliveryBoy2_K2Node_ActorBoundEvent_65_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle4_K2Node_ActorBoundEvent_77_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle4_K2Node_ActorBoundEvent_77_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle4_K2Node_ActorBoundEvent_77_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle2_K2Node_ActorBoundEvent_14_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle2_K2Node_ActorBoundEvent_14_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_GrabBottle2_K2Node_ActorBoundEvent_14_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor_K2Node_ActorBoundEvent_18_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor_K2Node_ActorBoundEvent_18_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor_K2Node_ActorBoundEvent_18_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor3_2_K2Node_ActorBoundEvent_15_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor3_2_K2Node_ActorBoundEvent_15_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor3_2_K2Node_ActorBoundEvent_15_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor2_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor2_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_DeliveryboyAtDoor2_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_BottleBearerGrabBottle_K2Node_ActorBoundEvent_111_SBZFilterActorDynamicDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_BottleBearerGrabBottle_K2Node_ActorBoundEvent_111_SBZFilterActorDynamicDelegate__DelegateSignature final
-{
-public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZFilteredTriggerVolume_BottleBearerGrabBottle_K2Node_ActorBoundEvent_111_SBZFilterActorDynamicDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeOVK_K2Node_ActorBoundEvent_109_SBZBagEnteredDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeOVK_K2Node_ActorBoundEvent_109_SBZBagEnteredDelegate__DelegateSignature final
-{
-public:
-	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeOVK_K2Node_ActorBoundEvent_109_SBZBagEnteredDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeLaundry_K2Node_ActorBoundEvent_89_SBZBagEnteredDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeLaundry_K2Node_ActorBoundEvent_89_SBZBagEnteredDelegate__DelegateSignature final
-{
-public:
-	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolumeLaundry_K2Node_ActorBoundEvent_89_SBZBagEnteredDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_ZiplineWater2_K2Node_ActorBoundEvent_104_SBZBagEnteredDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_ZiplineWater2_K2Node_ActorBoundEvent_104_SBZBagEnteredDelegate__DelegateSignature final
-{
-public:
-	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_ZiplineWater2_K2Node_ActorBoundEvent_104_SBZBagEnteredDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Platform_0_K2Node_ActorBoundEvent_47_SBZBagEnteredDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Platform_0_K2Node_ActorBoundEvent_47_SBZBagEnteredDelegate__DelegateSignature final
-{
-public:
-	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Platform_0_K2Node_ActorBoundEvent_47_SBZBagEnteredDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_hh_K2Node_ActorBoundEvent_54_SBZBagEnteredDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_hh_K2Node_ActorBoundEvent_54_SBZBagEnteredDelegate__DelegateSignature final
-{
-public:
-	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_hh_K2Node_ActorBoundEvent_54_SBZBagEnteredDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Balcony_K2Node_ActorBoundEvent_44_SBZBagEnteredDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Balcony_K2Node_ActorBoundEvent_44_SBZBagEnteredDelegate__DelegateSignature final
-{
-public:
-	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_SBZBagTriggerVolume_Balcony_K2Node_ActorBoundEvent_44_SBZBagEnteredDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_Eye_Scanner_VO_Killbox_K2Node_ActorBoundEvent_28_ActorBeginOverlapSignature__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_VO_Killbox_K2Node_ActorBoundEvent_28_ActorBeginOverlapSignature__DelegateSignature final
-{
-public:
-	class AActor*                                 OverlappedActor;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 OtherActor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_VO_Killbox_K2Node_ActorBoundEvent_28_ActorBeginOverlapSignature__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_27_ActorEndOverlapSignature__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_27_ActorEndOverlapSignature__DelegateSignature final
-{
-public:
-	class AActor*                                 OverlappedActor;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 OtherActor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_27_ActorEndOverlapSignature__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_25_ActorBeginOverlapSignature__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_25_ActorBeginOverlapSignature__DelegateSignature final
-{
-public:
-	class AActor*                                 OverlappedActor;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 OtherActor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_Eye_Scanner_Denied_VO_Trigger_K2Node_ActorBoundEvent_25_ActorBeginOverlapSignature__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_WhiskeyBottle_K2Node_ActorBoundEvent_68_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_WhiskeyBottle_K2Node_ActorBoundEvent_68_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_WhiskeyBottle_K2Node_ActorBoundEvent_68_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_SSDFinished_2_K2Node_ActorBoundEvent_51_SSDTaken__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_SSDFinished_2_K2Node_ActorBoundEvent_51_SSDTaken__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_SSDFinished_2_K2Node_ActorBoundEvent_51_SSDTaken__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader3_K2Node_ActorBoundEvent_13_SBZModuleActorStateChangedDelegate__DelegateSignature
-// 0x0001 (0x0001 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader3_K2Node_ActorBoundEvent_13_SBZModuleActorStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZModuleActorState                          NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader3_K2Node_ActorBoundEvent_13_SBZModuleActorStateChangedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader2_K2Node_ActorBoundEvent_12_SBZModuleActorStateChangedDelegate__DelegateSignature
-// 0x0001 (0x0001 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader2_K2Node_ActorBoundEvent_12_SBZModuleActorStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZModuleActorState                          NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_RedKeycardReader2_K2Node_ActorBoundEvent_12_SBZModuleActorStateChangedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_50_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_50_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_50_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_40_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_40_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_PawnSpawn_DoorGuardLA_2_K2Node_ActorBoundEvent_40_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Scripted_Eyescan2_K2Node_ActorBoundEvent_32_ActionCompleted__DelegateSignature
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnHumanShieldManager
 // 0x0018 (0x0018 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Scripted_Eyescan2_K2Node_ActorBoundEvent_32_ActionCompleted__DelegateSignature final
+struct G_Penthouse_Scripting_C_OnHumanShieldManager final
 {
 public:
-	ESBZLifeActionStopReason                      Result;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZCharacter*                          Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCharacter*                          Instigator_0;                                      // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bHumanShield;                                      // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Scripted_Eyescan2_K2Node_ActorBoundEvent_32_ActionCompleted__DelegateSignature;
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnHumanShieldManager;
 
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Rant2_K2Node_ActorBoundEvent_92_ActorEndPlaySignature__DelegateSignature
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnPickupFakeID
 // 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Rant2_K2Node_ActorBoundEvent_92_ActorEndPlaySignature__DelegateSignature final
-{
-public:
-	class AActor*                                 Actor;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	EEndPlayReason                                EndPlayReason;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_VIP_Rant2_K2Node_ActorBoundEvent_92_ActorEndPlaySignature__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_PickUpBottle_1_K2Node_ActorBoundEvent_61_ActionCompleted__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_PickUpBottle_1_K2Node_ActorBoundEvent_61_ActionCompleted__DelegateSignature final
-{
-public:
-	ESBZLifeActionStopReason                      Result;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZCharacter*                          Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_PickUpBottle_1_K2Node_ActorBoundEvent_61_ActionCompleted__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TL_K2Node_ActorBoundEvent_36_ActionCompleted__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TL_K2Node_ActorBoundEvent_36_ActionCompleted__DelegateSignature final
-{
-public:
-	ESBZLifeActionStopReason                      Result;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZCharacter*                          Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TL_K2Node_ActorBoundEvent_36_ActionCompleted__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan_K2Node_ActorBoundEvent_43_ActionCompleted__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan_K2Node_ActorBoundEvent_43_ActionCompleted__DelegateSignature final
-{
-public:
-	ESBZLifeActionStopReason                      Result;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZCharacter*                          Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan_K2Node_ActorBoundEvent_43_ActionCompleted__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan2_K2Node_ActorBoundEvent_88_ActionCompleted__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan2_K2Node_ActorBoundEvent_88_ActionCompleted__DelegateSignature final
-{
-public:
-	ESBZLifeActionStopReason                      Result;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZCharacter*                          Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZLifeActionSlot*                     ActionSlot;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_LA_Eyescan2_K2Node_ActorBoundEvent_88_ActionCompleted__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_Int_Door_01_SmallVault_2_K2Node_ActorBoundEvent_105_SBZGateStateChangedDelegate__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_Int_Door_01_SmallVault_2_K2Node_ActorBoundEvent_105_SBZGateStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_Int_Door_01_SmallVault_2_K2Node_ActorBoundEvent_105_SBZGateStateChangedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_HiddenDeskButton_3_K2Node_ActorBoundEvent_69_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_HiddenDeskButton_3_K2Node_ActorBoundEvent_69_SBZActorOnInteraction__DelegateSignature final
+struct G_Penthouse_Scripting_C_OnPickupFakeID final
 {
 public:
 	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_HiddenDeskButton_3_K2Node_ActorBoundEvent_69_SBZActorOnInteraction__DelegateSignature;
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnPickupFakeID;
 
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_GenericHackableComputer_2_K2Node_ActorBoundEvent_98_SBZHackableActorInterruptedDelegate__DelegateSignature
-// 0x0001 (0x0001 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_GenericHackableComputer_2_K2Node_ActorBoundEvent_98_SBZHackableActorInterruptedDelegate__DelegateSignature final
-{
-public:
-	ESBZHackableActorInterruptReason              Reason;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_GenericHackableComputer_2_K2Node_ActorBoundEvent_98_SBZHackableActorInterruptedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_29_SBZModuleActorStateChangedDelegate__DelegateSignature
-// 0x0001 (0x0001 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_29_SBZModuleActorStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZModuleActorState                          NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_29_SBZModuleActorStateChangedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader2_K2Node_ActorBoundEvent_86_SBZModuleActorStateChangedDelegate__DelegateSignature
-// 0x0001 (0x0001 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader2_K2Node_ActorBoundEvent_86_SBZModuleActorStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZModuleActorState                          NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_BlueKeycardReader2_K2Node_ActorBoundEvent_86_SBZModuleActorStateChangedDelegate__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint_4_K2Node_ActorBoundEvent_134_SBZActorOnInteraction__DelegateSignature
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnPlayerPickedUpBag
 // 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint_4_K2Node_ActorBoundEvent_134_SBZActorOnInteraction__DelegateSignature final
+struct G_Penthouse_Scripting_C_OnPlayerPickedUpBag final
+{
+public:
+	struct FSBZBagHandle                          BagHandle;                                         // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnPlayerPickedUpBag;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnPlayersCarryBagChanged
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_OnPlayersCarryBagChanged final
+{
+public:
+	struct FSBZPlayersCarryBagChangedEvent        Data;                                              // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnPlayersCarryBagChanged;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnPreplanningAssetsTagsApplied
+// 0x0020 (0x0020 - 0x0000)
+struct G_Penthouse_Scripting_C_OnPreplanningAssetsTagsApplied final
+{
+public:
+	struct FGameplayTagContainer                  PreplanningTagContainer;                           // 0x0000(0x0020)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnPreplanningAssetsTagsApplied;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.OnTakenDamage
+// 0x00F8 (0x00F8 - 0x0000)
+struct G_Penthouse_Scripting_C_OnTakenDamage final
+{
+public:
+	struct FSBZDamageEvent                        DamageEventData;                                   // 0x0000(0x00F8)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+};
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_OnTakenDamage;
+
+// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.StartHack
+// 0x0010 (0x0010 - 0x0000)
+struct G_Penthouse_Scripting_C_StartHack final
 {
 public:
 	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint_4_K2Node_ActorBoundEvent_134_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint9_K2Node_ActorBoundEvent_142_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint9_K2Node_ActorBoundEvent_142_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint9_K2Node_ActorBoundEvent_142_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint8_K2Node_ActorBoundEvent_141_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint8_K2Node_ActorBoundEvent_141_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint8_K2Node_ActorBoundEvent_141_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint7_K2Node_ActorBoundEvent_140_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint7_K2Node_ActorBoundEvent_140_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint7_K2Node_ActorBoundEvent_140_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint6_K2Node_ActorBoundEvent_139_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint6_K2Node_ActorBoundEvent_139_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint6_K2Node_ActorBoundEvent_139_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint5_K2Node_ActorBoundEvent_138_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint5_K2Node_ActorBoundEvent_138_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint5_K2Node_ActorBoundEvent_138_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint4_K2Node_ActorBoundEvent_137_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint4_K2Node_ActorBoundEvent_137_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint4_K2Node_ActorBoundEvent_137_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint3_K2Node_ActorBoundEvent_136_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint3_K2Node_ActorBoundEvent_136_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint3_K2Node_ActorBoundEvent_136_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint2_K2Node_ActorBoundEvent_135_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint2_K2Node_ActorBoundEvent_135_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint2_K2Node_ActorBoundEvent_135_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint11_K2Node_ActorBoundEvent_144_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint11_K2Node_ActorBoundEvent_144_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint11_K2Node_ActorBoundEvent_144_SBZActorOnInteraction__DelegateSignature;
-
-// Function G_Penthouse_Scripting.G_Penthouse_Scripting_C.BndEvt__G_Penthouse_Scripting_BP_AccessPoint10_K2Node_ActorBoundEvent_143_SBZActorOnInteraction__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint10_K2Node_ActorBoundEvent_143_SBZActorOnInteraction__DelegateSignature final
-{
-public:
-	class ASBZInteractionActor*                   Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Penthouse_Scripting_C_BndEvt__G_Penthouse_Scripting_BP_AccessPoint10_K2Node_ActorBoundEvent_143_SBZActorOnInteraction__DelegateSignature;
+DUMPER7_ASSERTS_G_Penthouse_Scripting_C_StartHack;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

@@ -20,9 +20,9 @@ SDK_NAMESPACE_START
 class ABP_VIPInvitation_Blank_C final : public ABP_KeycardBase_C
 {
 public:
-	void UserConstructionScript();
-	class USBZOutlineComponent* GetSensorOutlineComponent();
 	class USBZSensorComponent* GetSensorComponent();
+	class USBZOutlineComponent* GetSensorOutlineComponent();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

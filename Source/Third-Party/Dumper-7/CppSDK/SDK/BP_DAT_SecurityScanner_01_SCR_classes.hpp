@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -36,16 +36,16 @@ public:
 	TMulticastInlineDelegate<void()>              onAlarmTimedOut;                                   // 0x03B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void UserConstructionScript();
-	void TrippedAlarm();
-	void setStateFunction(bool enabled);
-	void setAlarmTimedOut();
-	void ReceiveBeginPlay();
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void onAlarmTimedOut_Event();
-	void ExecuteUbergraph_BP_DAT_SecurityScanner_01_SCR(int32 EntryPoint);
-	void deactivateAlarm();
 	void BndEvt__BP_DAT_SecurityScanner_01_SCR_Box_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult);
+	void deactivateAlarm();
+	void ExecuteUbergraph_BP_DAT_SecurityScanner_01_SCR(int32 EntryPoint);
+	void onAlarmTimedOut_Event();
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void ReceiveBeginPlay();
+	void setAlarmTimedOut();
+	void setStateFunction(bool enabled);
+	void TrippedAlarm();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

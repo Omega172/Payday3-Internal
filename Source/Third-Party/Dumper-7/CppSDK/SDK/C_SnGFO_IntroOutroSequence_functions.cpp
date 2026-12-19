@@ -16,36 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function C_SnGFO_IntroOutroSequence.C_SnGFO_IntroOutroSequence_C.OnIntroFinished
-// (BlueprintCallable, BlueprintEvent)
-
-void AC_SnGFO_IntroOutroSequence_C::OnIntroFinished()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnIntroFinished", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function C_SnGFO_IntroOutroSequence.C_SnGFO_IntroOutroSequence_C.IntroSequenceChanged
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// bool                                    bIsStarted_IntroSequenceChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AC_SnGFO_IntroOutroSequence_C::IntroSequenceChanged(bool bIsStarted_IntroSequenceChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IntroSequenceChanged", FnName));
-
-	Params::C_SnGFO_IntroOutroSequence_C_IntroSequenceChanged Parms{};
-
-	Parms.bIsStarted_IntroSequenceChanged = bIsStarted_IntroSequenceChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function C_SnGFO_IntroOutroSequence.C_SnGFO_IntroOutroSequence_C.ExecuteUbergraph_C_SnGFO_IntroOutroSequence
 // (Final, UbergraphFunction)
 // Parameters:
@@ -61,6 +31,36 @@ void AC_SnGFO_IntroOutroSequence_C::ExecuteUbergraph_C_SnGFO_IntroOutroSequence(
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function C_SnGFO_IntroOutroSequence.C_SnGFO_IntroOutroSequence_C.IntroSequenceChanged
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// bool                                    bIsStarted                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AC_SnGFO_IntroOutroSequence_C::IntroSequenceChanged(bool bIsStarted)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IntroSequenceChanged", FnName));
+
+	Params::C_SnGFO_IntroOutroSequence_C_IntroSequenceChanged Parms{};
+
+	Parms.bIsStarted = bIsStarted;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function C_SnGFO_IntroOutroSequence.C_SnGFO_IntroOutroSequence_C.OnIntroFinished
+// (BlueprintCallable, BlueprintEvent)
+
+void AC_SnGFO_IntroOutroSequence_C::OnIntroFinished()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnIntroFinished", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

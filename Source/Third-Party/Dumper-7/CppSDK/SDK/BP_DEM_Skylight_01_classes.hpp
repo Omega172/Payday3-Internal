@@ -24,8 +24,8 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_BP_DEM_Skylight_01_C;               // 0x0438(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void ExecuteUbergraph_BP_DEM_Skylight_01(int32 EntryPoint);
 	void BndEvt__BP_BUS_Skylight_01_PropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
+	void ExecuteUbergraph_BP_DEM_Skylight_01(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

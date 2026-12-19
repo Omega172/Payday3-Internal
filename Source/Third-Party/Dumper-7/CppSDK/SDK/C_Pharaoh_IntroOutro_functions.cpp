@@ -16,61 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.OutroSequenceStarted
-// (Event, Public, BlueprintEvent)
+// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// const int32                             OutroVariation_OutroSequenceStarted                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AC_Pharaoh_IntroOutro_C::OutroSequenceStarted(const int32 OutroVariation_OutroSequenceStarted)
+void AC_Pharaoh_IntroOutro_C::BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OutroSequenceStarted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::C_Pharaoh_IntroOutro_C_OutroSequenceStarted Parms{};
+	Params::C_Pharaoh_IntroOutro_C_BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.OutroVariation_OutroSequenceStarted = OutroVariation_OutroSequenceStarted;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.OnOutroFinished
-// (BlueprintCallable, BlueprintEvent)
-
-void AC_Pharaoh_IntroOutro_C::OnOutroFinished()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOutroFinished", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.OnIntroFinished
-// (BlueprintCallable, BlueprintEvent)
-
-void AC_Pharaoh_IntroOutro_C::OnIntroFinished()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnIntroFinished", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.IntroSequenceChanged
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// bool                                    bIsStarted_IntroSequenceChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AC_Pharaoh_IntroOutro_C::IntroSequenceChanged(bool bIsStarted_IntroSequenceChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IntroSequenceChanged", FnName));
-
-	Params::C_Pharaoh_IntroOutro_C_IntroSequenceChanged Parms{};
-
-	Parms.bIsStarted_IntroSequenceChanged = bIsStarted_IntroSequenceChanged;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -94,19 +52,61 @@ void AC_Pharaoh_IntroOutro_C::ExecuteUbergraph_C_Pharaoh_IntroOutro(int32 EntryP
 }
 
 
-// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
+// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.IntroSequenceChanged
+// (Event, Public, BlueprintEvent)
 // Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsStarted                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AC_Pharaoh_IntroOutro_C::BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+void AC_Pharaoh_IntroOutro_C::IntroSequenceChanged(bool bIsStarted)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IntroSequenceChanged", FnName));
 
-	Params::C_Pharaoh_IntroOutro_C_BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+	Params::C_Pharaoh_IntroOutro_C_IntroSequenceChanged Parms{};
 
-	Parms.Pawn = Pawn;
+	Parms.bIsStarted = bIsStarted;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.OnIntroFinished
+// (BlueprintCallable, BlueprintEvent)
+
+void AC_Pharaoh_IntroOutro_C::OnIntroFinished()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnIntroFinished", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.OnOutroFinished
+// (BlueprintCallable, BlueprintEvent)
+
+void AC_Pharaoh_IntroOutro_C::OnOutroFinished()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOutroFinished", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.OutroSequenceStarted
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// const int32                             OutroVariation                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AC_Pharaoh_IntroOutro_C::OutroSequenceStarted(const int32 OutroVariation)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OutroSequenceStarted", FnName));
+
+	Params::C_Pharaoh_IntroOutro_C_OutroSequenceStarted Parms{};
+
+	Parms.OutroVariation = OutroVariation;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

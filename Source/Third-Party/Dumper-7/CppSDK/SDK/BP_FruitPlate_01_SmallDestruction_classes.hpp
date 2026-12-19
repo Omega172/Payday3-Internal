@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -40,9 +40,9 @@ public:
 	class ACharacter*                             DamageInstigator;                                  // 0x03C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnActivated();
-	void ExecuteUbergraph_BP_FruitPlate_01_SmallDestruction(int32 EntryPoint);
 	void BndEvt__BP_FruitPlate_01_SmallDestruction_SBZPropDamage_K2Node_ComponentBoundEvent_2_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
+	void ExecuteUbergraph_BP_FruitPlate_01_SmallDestruction(int32 EntryPoint);
+	void OnActivated();
 
 public:
 	static class UClass* StaticClass()

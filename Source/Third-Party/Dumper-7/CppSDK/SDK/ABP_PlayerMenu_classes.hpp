@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "AnimGraphRuntime_structs.hpp"
-#include "ABP_PlayerMenu_structs.hpp"
 #include "Engine_structs.hpp"
+#include "ABP_PlayerMenu_structs.hpp"
+#include "AnimGraphRuntime_structs.hpp"
 #include "Starbreeze_classes.hpp"
 
 

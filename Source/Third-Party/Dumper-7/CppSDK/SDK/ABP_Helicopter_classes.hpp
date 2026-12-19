@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
+#include "AnimGraphRuntime_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
 
@@ -38,11 +38,11 @@ public:
 	double                                        Tail_Rotor_Speed;                                  // 0x1040(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UpdateRotorYaw(double Current_Yaw, double Speed, double Delta_Time, double* New_Yaw);
-	void SetDoorState(ESBZAerialVehicleDoor Door, bool bIsOpen);
+	void AnimGraph(struct FPoseLink* AnimGraph_0);
+	void BlueprintUpdateAnimation(float DeltaTimeX);
 	void ExecuteUbergraph_ABP_Helicopter(int32 EntryPoint);
-	void BlueprintUpdateAnimation(float DeltaTimeX_BlueprintUpdateAnimation);
-	void AnimGraph(struct FPoseLink* AnimGraph);
+	void SetDoorState(ESBZAerialVehicleDoor Door, bool bIsOpen);
+	void UpdateRotorYaw(double Current_Yaw, double Speed, double Delta_Time, double* New_Yaw);
 
 public:
 	static class UClass* StaticClass()

@@ -14,15 +14,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function C_Bebe_IntroOutroSequence.C_Bebe_IntroOutroSequence_C.IntroSequenceChanged
-// 0x0001 (0x0001 - 0x0000)
-struct C_Bebe_IntroOutroSequence_C_IntroSequenceChanged final
-{
-public:
-	bool                                          bIsStarted_IntroSequenceChanged;                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_C_Bebe_IntroOutroSequence_C_IntroSequenceChanged;
-
 // Function C_Bebe_IntroOutroSequence.C_Bebe_IntroOutroSequence_C.ExecuteUbergraph_C_Bebe_IntroOutroSequence
 // 0x0028 (0x0028 - 0x0000)
 struct C_Bebe_IntroOutroSequence_C_ExecuteUbergraph_C_Bebe_IntroOutroSequence final
@@ -36,6 +27,15 @@ public:
 	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate;              // 0x0014(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_C_Bebe_IntroOutroSequence_C_ExecuteUbergraph_C_Bebe_IntroOutroSequence;
+
+// Function C_Bebe_IntroOutroSequence.C_Bebe_IntroOutroSequence_C.IntroSequenceChanged
+// 0x0001 (0x0001 - 0x0000)
+struct C_Bebe_IntroOutroSequence_C_IntroSequenceChanged final
+{
+public:
+	bool                                          bIsStarted;                                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_C_Bebe_IntroOutroSequence_C_IntroSequenceChanged;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

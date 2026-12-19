@@ -17,32 +17,23 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.SetEntryState
-// 0x0001 (0x0001 - 0x0000)
-struct WBP_CampaignContent_Act_OutroCampaignEnd_C_SetEntryState final
+// Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct WBP_CampaignContent_Act_OutroCampaignEnd_C_BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature final
 {
 public:
-	ESBZCampaignEntryState                        NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USBZMenuButton*                         Button;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_SetEntryState;
+DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature;
 
-// Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.SetCampaignData
+// Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.CustomEvent
 // 0x0008 (0x0008 - 0x0000)
-struct WBP_CampaignContent_Act_OutroCampaignEnd_C_SetCampaignData final
+struct WBP_CampaignContent_Act_OutroCampaignEnd_C_CustomEvent final
 {
 public:
 	const class USBZCampaignBaseEntryData*        Entry;                                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_SetCampaignData;
-
-// Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.GetEntryState
-// 0x0001 (0x0001 - 0x0000)
-struct WBP_CampaignContent_Act_OutroCampaignEnd_C_GetEntryState final
-{
-public:
-	ESBZCampaignEntryState                        ReturnValue;                                       // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_GetEntryState;
+DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_CustomEvent;
 
 // Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.ExecuteUbergraph_WBP_CampaignContent_Act_OutroCampaignEnd
 // 0x0138 (0x0138 - 0x0000)
@@ -74,23 +65,32 @@ public:
 };
 DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_ExecuteUbergraph_WBP_CampaignContent_Act_OutroCampaignEnd;
 
-// Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.CustomEvent
+// Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.GetEntryState
+// 0x0001 (0x0001 - 0x0000)
+struct WBP_CampaignContent_Act_OutroCampaignEnd_C_GetEntryState final
+{
+public:
+	ESBZCampaignEntryState                        ReturnValue;                                       // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_GetEntryState;
+
+// Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.SetCampaignData
 // 0x0008 (0x0008 - 0x0000)
-struct WBP_CampaignContent_Act_OutroCampaignEnd_C_CustomEvent final
+struct WBP_CampaignContent_Act_OutroCampaignEnd_C_SetCampaignData final
 {
 public:
 	const class USBZCampaignBaseEntryData*        Entry;                                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_CustomEvent;
+DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_SetCampaignData;
 
-// Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct WBP_CampaignContent_Act_OutroCampaignEnd_C_BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature final
+// Function WBP_CampaignContent_Act_OutroCampaignEnd.WBP_CampaignContent_Act_OutroCampaignEnd_C.SetEntryState
+// 0x0001 (0x0001 - 0x0000)
+struct WBP_CampaignContent_Act_OutroCampaignEnd_C_SetEntryState final
 {
 public:
-	class USBZMenuButton*                         Button;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	ESBZCampaignEntryState                        NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature;
+DUMPER7_ASSERTS_WBP_CampaignContent_Act_OutroCampaignEnd_C_SetEntryState;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

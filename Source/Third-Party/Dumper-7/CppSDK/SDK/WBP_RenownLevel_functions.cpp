@@ -58,50 +58,6 @@ void UWBP_RenownLevel_C::ExecuteUbergraph_WBP_RenownLevel(int32 EntryPoint)
 }
 
 
-// Function WBP_RenownLevel.WBP_RenownLevel_C.GetIcon
-// (Private, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// int32                                   InRenownLevel                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UPaperSprite**                    OutSprite                                              (Parm, OutParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_RenownLevel_C::GetIcon(int32 InRenownLevel, class UPaperSprite** OutSprite)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIcon", FnName));
-
-	Params::WBP_RenownLevel_C_GetIcon Parms{};
-
-	Parms.InRenownLevel = InRenownLevel;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (OutSprite != nullptr)
-		*OutSprite = Parms.OutSprite;
-}
-
-
-// Function WBP_RenownLevel.WBP_RenownLevel_C.GetTierColor
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// int32                                   InRenownLevel                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// struct FSlateColor*                     OutColor                                               (Parm, OutParm)
-
-void UWBP_RenownLevel_C::GetTierColor(int32 InRenownLevel, struct FSlateColor* OutColor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTierColor", FnName));
-
-	Params::WBP_RenownLevel_C_GetTierColor Parms{};
-
-	Parms.InRenownLevel = InRenownLevel;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (OutColor != nullptr)
-		*OutColor = std::move(Parms.OutColor);
-}
-
-
 // Function WBP_RenownLevel.WBP_RenownLevel_C.OnRenownChanged
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -140,24 +96,6 @@ void UWBP_RenownLevel_C::PreConstruct(bool IsDesignTime)
 }
 
 
-// Function WBP_RenownLevel.WBP_RenownLevel_C.SetIconAndLevel
-// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   InLevel                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_RenownLevel_C::SetIconAndLevel(int32 InLevel)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIconAndLevel", FnName));
-
-	Params::WBP_RenownLevel_C_SetIconAndLevel Parms{};
-
-	Parms.InLevel = InLevel;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_RenownLevel.WBP_RenownLevel_C.SetRenown
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -189,7 +127,7 @@ void UWBP_RenownLevel_C::UpdateRenown()
 
 
 // Function WBP_RenownLevel.WBP_RenownLevel_C.UpdateVisuals
-// (Private, BlueprintCallable, BlueprintEvent)
+// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32                                   InLevel                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

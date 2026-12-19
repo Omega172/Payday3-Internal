@@ -16,25 +16,31 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.ExecuteUbergraph_BP_SearchLightHelicopter
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_SearchLightHelicopter_C::UserConstructionScript()
+void ABP_SearchLightHelicopter_C::ExecuteUbergraph_BP_SearchLightHelicopter(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_SearchLightHelicopter_C", "ExecuteUbergraph_BP_SearchLightHelicopter", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_SearchLightHelicopter_C_ExecuteUbergraph_BP_SearchLightHelicopter Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.SearchLight__UpdateFunc
-// (BlueprintEvent)
+// Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_SearchLightHelicopter_C::SearchLight__UpdateFunc()
+void ABP_SearchLightHelicopter_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SearchLight__UpdateFunc", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -52,33 +58,27 @@ void ABP_SearchLightHelicopter_C::SearchLight__FinishedFunc()
 }
 
 
-// Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.SearchLight__UpdateFunc
+// (BlueprintEvent)
 
-void ABP_SearchLightHelicopter_C::ReceiveBeginPlay()
+void ABP_SearchLightHelicopter_C::SearchLight__UpdateFunc()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SearchLight__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.ExecuteUbergraph_BP_SearchLightHelicopter
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_SearchLightHelicopter_C::ExecuteUbergraph_BP_SearchLightHelicopter(int32 EntryPoint)
+void ABP_SearchLightHelicopter_C::UserConstructionScript()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_SearchLightHelicopter_C", "ExecuteUbergraph_BP_SearchLightHelicopter", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	Params::BP_SearchLightHelicopter_C_ExecuteUbergraph_BP_SearchLightHelicopter Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

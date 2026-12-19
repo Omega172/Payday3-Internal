@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function E_FirstPlayable_Int_F2_Prop_optimisation_test.E_FirstPlayable_Int_F2_Prop_optimisation_test_C.ActionPhaseStarted
+// (Event, Public, BlueprintEvent)
+
+void AE_FirstPlayable_Int_F2_Prop_optimisation_test_C::ActionPhaseStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function E_FirstPlayable_Int_F2_Prop_optimisation_test.E_FirstPlayable_Int_F2_Prop_optimisation_test_C.ExecuteUbergraph_E_FirstPlayable_Int_F2_Prop_optimisation_test
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void AE_FirstPlayable_Int_F2_Prop_optimisation_test_C::ExecuteUbergraph_E_FirstP
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function E_FirstPlayable_Int_F2_Prop_optimisation_test.E_FirstPlayable_Int_F2_Prop_optimisation_test_C.ActionPhaseStarted
-// (Event, Public, BlueprintEvent)
-
-void AE_FirstPlayable_Int_F2_Prop_optimisation_test_C::ActionPhaseStarted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

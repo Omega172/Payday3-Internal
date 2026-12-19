@@ -32,8 +32,8 @@ public:
 	class UOverlay*                               Overlay_Border_1;                                  // 0x0330(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_WBP_PoliceComputerNonActive(int32 EntryPoint);
 	void Construct();
+	void ExecuteUbergraph_WBP_PoliceComputerNonActive(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

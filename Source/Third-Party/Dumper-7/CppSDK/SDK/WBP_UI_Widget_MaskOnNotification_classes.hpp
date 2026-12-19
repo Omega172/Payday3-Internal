@@ -30,6 +30,7 @@ public:
 public:
 	void ExecuteUbergraph_WBP_UI_Widget_MaskOnNotification(int32 EntryPoint);
 	void MaskOnChanged(bool bInIsPuttingOnMask);
+	void OnInitialized();
 	void OnProgressChanged(float InProgress);
 
 public:

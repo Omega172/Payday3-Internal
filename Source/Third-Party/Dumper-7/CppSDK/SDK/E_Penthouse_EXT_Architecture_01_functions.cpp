@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function E_Penthouse_EXT_Architecture_01.E_Penthouse_EXT_Architecture_01_C.BreakBedroomWindow
+// (BlueprintCallable, BlueprintEvent)
+
+void AE_Penthouse_EXT_Architecture_01_C::BreakBedroomWindow()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BreakBedroomWindow", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function E_Penthouse_EXT_Architecture_01.E_Penthouse_EXT_Architecture_01_C.ExecuteUbergraph_E_Penthouse_EXT_Architecture_01
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void AE_Penthouse_EXT_Architecture_01_C::ExecuteUbergraph_E_Penthouse_EXT_Archit
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function E_Penthouse_EXT_Architecture_01.E_Penthouse_EXT_Architecture_01_C.BreakBedroomWindow
-// (BlueprintCallable, BlueprintEvent)
-
-void AE_Penthouse_EXT_Architecture_01_C::BreakBedroomWindow()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BreakBedroomWindow", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

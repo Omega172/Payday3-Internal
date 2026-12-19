@@ -24,8 +24,8 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void ExecuteUbergraph_G_Bust_Navlinks(int32 EntryPoint);
 	void CrackHouseEntered();
+	void ExecuteUbergraph_G_Bust_Navlinks(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

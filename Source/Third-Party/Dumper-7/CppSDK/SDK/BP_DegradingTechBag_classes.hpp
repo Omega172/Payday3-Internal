@@ -10,25 +10,25 @@
 
 #include "Basic.hpp"
 
-#include "BP_BaseValuableBag_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_BaseValuableBag_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_DegradingTechBag.BP_DegradingTechBag_C
-// 0x0028 (0x0470 - 0x0448)
+// 0x0028 (0x0480 - 0x0458)
 class ABP_DegradingTechBag_C final : public ABP_BaseValuableBag_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BP_DegradingTechBag_C;              // 0x0448(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class USBZOutlineComponent*                   SBZOutline;                                        // 0x0450(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UStaticMeshComponent*                   StaticMesh;                                        // 0x0458(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	TArray<class UMaterialInstance*>              Materials;                                         // 0x0460(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BP_DegradingTechBag_C;              // 0x0458(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class USBZOutlineComponent*                   SBZOutline;                                        // 0x0460(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UStaticMeshComponent*                   StaticMesh;                                        // 0x0468(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	TArray<class UMaterialInstance*>              Materials;                                         // 0x0470(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 
 public:
+	void BP_OnDegradationChanged(const int32 DegredationLevel);
 	void ExecuteUbergraph_BP_DegradingTechBag(int32 EntryPoint);
-	void BP_OnDegradationChanged(const int32 DegredationLevel_BP_OnDegradationChanged);
 
 public:
 	static class UClass* StaticClass()

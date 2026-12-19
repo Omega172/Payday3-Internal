@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_AG_AtriumWall_Dest_01_Chunk_01.BP_AG_AtriumWall_Dest_01_Chunk_01_C.ExecuteUbergraph_BP_AG_AtriumWall_Dest_01_Chunk_01
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_AG_AtriumWall_Dest_01_Chunk_01_C::ExecuteUbergraph_BP_AG_AtriumWall_Dest_01_Chunk_01(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_AG_AtriumWall_Dest_01_Chunk_01_C", "ExecuteUbergraph_BP_AG_AtriumWall_Dest_01_Chunk_01", FuncInfo);
-
-	Params::BP_AG_AtriumWall_Dest_01_Chunk_01_C_ExecuteUbergraph_BP_AG_AtriumWall_Dest_01_Chunk_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_AG_AtriumWall_Dest_01_Chunk_01.BP_AG_AtriumWall_Dest_01_Chunk_01_C.BndEvt__BP_NeoClassical_Pillar_Destructible_Chunk_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_AG_AtriumWall_Dest_01_Chunk_01_C::BndEvt__BP_NeoClassical_Pillar_Destru
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_AG_AtriumWall_Dest_01_Chunk_01.BP_AG_AtriumWall_Dest_01_Chunk_01_C.ExecuteUbergraph_BP_AG_AtriumWall_Dest_01_Chunk_01
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_AG_AtriumWall_Dest_01_Chunk_01_C::ExecuteUbergraph_BP_AG_AtriumWall_Dest_01_Chunk_01(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_AG_AtriumWall_Dest_01_Chunk_01_C", "ExecuteUbergraph_BP_AG_AtriumWall_Dest_01_Chunk_01", FuncInfo);
+
+	Params::BP_AG_AtriumWall_Dest_01_Chunk_01_C_ExecuteUbergraph_BP_AG_AtriumWall_Dest_01_Chunk_01 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

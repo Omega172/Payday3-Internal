@@ -10,17 +10,17 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "S_EmailStructure_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass G_NightClub_Scripting.G_NightClub_Scripting_C
-// 0x1060 (0x1430 - 0x03D0)
+// 0x10D0 (0x14A0 - 0x03D0)
 class AG_NightClub_Scripting_C final : public ASBZLevelScriptActor
 {
 public:
@@ -66,7 +66,7 @@ public:
 	TArray<class ASBZRandomizedRoom*>             RandRooms;                                         // 0x05D8(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
 	TArray<TSoftObjectPtr<class UWorld>>          Level;                                             // 0x05E8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 	class ASBZAICharacter*                        ClubOwner;                                         // 0x05F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
-	class ASBZAICharacter*                        Accountant;                                        // 0x0600(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        AccountantCharacter;                               // 0x0600(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 	bool                                          FoundServerRoom;                                   // 0x0608(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_609[0x7];                                      // 0x0609(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ASBZAICharacter*                        UpperPartGuard;                                    // 0x0610(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
@@ -164,615 +164,799 @@ public:
 	class ASBZAICharacter*                        VIPEntranceGuard2;                                 // 0x0880(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 	bool                                          MusicReset;                                        // 0x0888(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          AllLootBagsSecured;                                // 0x0889(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_88A[0x6];                                      // 0x088A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZWaypoint*                           SBZWaypointAccountant3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0890(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AAkAmbientSound*                        AkAmbientSound_Alarm1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0898(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AAkAmbientSound*                        AkAmbientSound_Alarm2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_EscapeArea_700_550_Stealth_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_EscapeVan_C*                        BP_EscapeVan_0_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_EscapeVan_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZTrafficSpline*                      SBZTrafficSpline_EscapeStart_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Escape1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Loud_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Secure1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_DoubleDoor_Reinforced_Industrial_01_C* BP_Mkp_VIPDoor_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZModifiableTimer*                    SBZModifiableTimer_CryptoWalletWipeDelay_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_VIPentranceOutside_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_InteractableStaticMeshDoorExtAccess_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_InteractableStaticMeshDoorElFac_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0900(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_EnterNC_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0908(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_MeetInsider_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0910(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_GetToVIPAreas_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0918(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_FindServerRoom_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0920(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LootTheVault_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0928(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_OpenVaultDoor_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0930(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_EmptyTheClub_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0938(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_Scripted_Examine_BL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0940(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_Scripted_Examine_TR_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0948(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_OpenStorageUnit_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0950(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_SecureCryptoWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0958(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_Escape_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0960(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LookDJBooth_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0968(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MovingBeerCart_C*                   BP_ReplicatedBinaryActor_MovableBoxes_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0970(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_StealCryptoWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0978(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_GetTheCryptoWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0980(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_StealCash_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0988(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZModifiableTimer*                    SBZModifiableTimer_EscapeVanDelay_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0990(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_SecureCryptoWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0998(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_CageStore_Money_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Van_BTCWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PocketDrill_C*                      BP_PocketDrill2_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Keypad_C*                           BP_KeypadVaultTR_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Keypad_C*                           BP_KeypadVaultTL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Keypad_C*                           BP_KeypadVaultBL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_ElevatorButton_C* BP_ReplicatedBinaryActor_ElevatorButton_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ElevatorDoor_C*                     BP_ElevatorDoor_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ElevatorDoor_C*                     BP_ElevatorDoor2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LOUD_VIPEntrance_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LookVIPEntranceHint_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_TamperWithSpeakers_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_FindOwnerOffice_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_DJ_PC_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_EscapeArea_700_550_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_DJKeyboard_C* BP_ReplicatedBinaryActor_DJKeyboard_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AAkAmbientSound*                        AkAmbientSound_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_DistractGuard_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Accountant1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_0_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_5_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_BL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_TL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_TR_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_OpenStorageUnit_CutThePower_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_OpenStorageUnit_FindAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_OpenStorageUnit_OverrideEyeScanner_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_ComputerAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_InteractableComputer_C*             BP_InteractableComputer_Accountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxA400_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxB300_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxC250_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxD175_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxE670_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxF430_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxG310_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxH200_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxL115_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxJ700_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_VIPPrinter_C* BP_ReplicatedBinaryActor_VIPPrinter_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_SmallArtDisplayCase_C*              BP_SmallArtDisplayCase_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_OwnerDisplayCase_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_HackOwnerPhone_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_UnlockDisplayCase_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_OwnerDisplayCaseInteract_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_ForgeVIPInvitation_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_ShowVIPInvitationBouncer_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_HelicopterCage_1_C* BP_ReplicatedBinaryActor_HelicopterCage_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_EscapeArea_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_HeliCage_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_AssembleCage_withAmount_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZModifiableTimer*                    SBZModifiableTimer_ChopperDelay_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_Escape_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZTrafficSpline*                      SBZTrafficSpline_4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_EscapeHelicopter_C*                 BP_EscapeHelicopter_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_Skylight_C*   BP_ReplicatedBinaryActor_Skylight_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_DestroySkylight_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_BreakSkylight_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_VIPPrinter_C* BP_ReplicatedBinaryActor_VIPPrinter2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_VIPPrinter_C* BP_ReplicatedBinaryActor_VIPPrinter3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_VIPLaptop1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_VIPLaptop2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_VIPLaptop3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy5_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy6_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy9_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy10_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_SecureCash_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_CageSecure_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_SurviveUntilHelicopter_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy12_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy11_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_HackableNetworkBox_NoActiveWaypoint_C* BP_HackableNetworkBox_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_HackableNetworkBox_NoActiveWaypoint_C* BP_HackableNetworkBox_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomTR_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomBL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomTL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Ext_DoubleDoor_Glass_01_C*          BP_Mkp_Int_Door_01_Double_double_hinge3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_DoubleDoor_Reinforced_Industrial_02_C* BP_Int_DoubleDoor_NightClub_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_ReenableKeypad_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_FindVaultCode_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_CageStore_Painting_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_FindVault_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Confirm1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Confirm2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_LurePhone_C*  BP_ReplicatedBinaryActor_LurePhone_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_LurePhone_C*  BP_ReplicatedBinaryActor_LurePhone2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Accountant2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Accountant3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_OpenStorageUnit_LureAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_AccountantPhone2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_AccountantPhone1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_AccountantPhone2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_AccountantPhone_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroupAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroupAccountant2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroupAccountant3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_FlipSwitch_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypointAccountant1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypointAccountant2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_OpenStorageUnit_GrabCryptoWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy13_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_SabotagePoint_C*                    BP_SabotagePoint_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_SabotagePoint_C*                    BP_SabotagePoint2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_InteractablePainting_LowValue_C*    BP_InteractablePainting_LowValue_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_VIPInvitation_Blank_C*              BP_VIPInvitation_Template_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_TemplateVIPInvitation_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundInsider_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_OwnerOffice_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers_4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_AmmoBag_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_ArmorBag_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_Medicbag_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_VaultCodePP_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundDJBooth_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_DigitalPickpocketing_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZModifiableTimer*                    SBZModifiableTimer_DigitalPickpocket_timer_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ANW_NC_Sparks_C*                        Sparks2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ANW_NC_Sparks_C*                        Sparks3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AAkAmbientSound*                        Lazer_sender_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ANiagaraActor*                          FX_NightClub_LaserCone_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_6_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_5_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_money_gambling_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_money_gambling_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_money_gambling_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZAgilityNavLink*                     SBZAgilityNavLink119_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZAgilityNavLink*                     SBZAgilityNavLink120_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZAgilityNavLink*                     SBZAgilityNavLink121_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZAgilityNavLink*                     SBZAgilityNavLink122_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZAgilityNavLink*                     SBZAgilityNavLink123_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_Accountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_laptop_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_laptop_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_laptop_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Find1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Find2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_EscortPoints_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Scripted_DoorGuard_Loop_C*       BP_LA_Scripted_DoorGuard_Loop_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Scripted_DoorGuard_Loop_C*       BP_LA_Scripted_DoorGuard_Loop2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Guard_Entrance_Right_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Scripted_DoorGuard_Loop_C*       BP_LA_Scripted_DoorGuard_Loop3_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Scripted_Patrol_C*               BP_LA_Scripted_Patrol_LeadGuard_02_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Civ_Scripted_VIP_PlaceCard_C*    BP_LA_Civ_Scripted_VIP_PlaceCard_insider_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_Scripted_Examine_TL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0ED0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_ScriptedLookAt_TL_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0ED8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_ScriptedLookAt_TR_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_ScriptedLookAt_BL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_LeadGuard_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZTrafficSpline*                      SBZTrafficSpline_HelicopterOvkWeapon1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagSpawner*                         SBZBagSpawner_OVKBag1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_EquipmentHelicopter_C*              BP_EquipmentHelicopter_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_OverkillWeapon_Drop1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_FindAlternativeWayIn_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_AssembleCage_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_UpperClubGuard_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_UpperClubGuard_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_UpperClubGuard_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_UpperClubGuard_4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Civ_Cosmetic_Idle_WaitPatiently_Loop_C* BP_LA_Civ_Cosmetic_Idle_WaitPatiently_Loop_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Civ_Cosmetic_SitRelaxSmoke_Loop_C* BP_LA_Outside_Guard_Right_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Civ_Scripted_VIP_PlaceCard_C*    BP_LA_Civ_Scripted_VIP_PlaceCardAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Talk_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Phone_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Phone2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Talk2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Talk3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Phone3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Civ_Scripted_VIP_PlaceCard_C*    BP_LA_Civ_Scripted_VIP_PlaceCardAccountant3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Civ_Scripted_VIP_PlaceCard_C*    BP_LA_Civ_Scripted_VIP_PlaceCardAccountant2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Scripted_Patrol_C*               BP_LA_Scripted_Patrol_Accountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_CheerLootCage_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Owner_index1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Owner_index2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Owner_index0_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Civ_Cosmetic_DanceSubtle_C*      BP_LA_Civ_Cosmetic_DanceSubtle_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineBag_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Zipline_BasesOnly_C*                BP_Zipline_BasesOnly_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AStaticMeshActor*                       Int_SHE_SupplyElevator_01_Cable_01_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_NightClub_02_C*      BP_InteractableStaticMeshDoor17_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AAKSplineEmitter_CLOSEDLOOP_C*          AKSplineEmitter_CLOSEDLOOP_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_ToiletStall_01_C*    BP_Int_SingleDoor_ToiletStall_11_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_VentBagBlocker_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1000(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Scripted_Idle_C*                 BP_LA_VIPBouncer_IdlePostAuth_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1008(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Drone18_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1010(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Drone17_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1018(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Drone16_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Drone15_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1028(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_zipline_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1030(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_zipline_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1038(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_zipline_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1040(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZOverkillWeaponDropPoint*            SBZOverkillWeaponDropPoint_9_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1048(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Respawn_Left_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x1050(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_RespawnRightREAL_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x1058(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Right_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x1060(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Left_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x1068(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LootSubwayLeft_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x1070(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Left_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x1078(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LootSubwayRight_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x1080(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Right_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x1088(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_SubwayGuard_TL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1090(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_SubwayGuard_BL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1098(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_SubwayGuard_TR_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x10A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorServerRoomTR_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x10A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorServerRoomTL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x10B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorServerRoomBL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x10B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_ServerRoomGuard_BL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x10C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_ServerRoomGuard_TL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x10C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_ServerRoomGuard_TR_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x10D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomTR_SetRandRoom_Vault_MERGED_RefProperty; // 0x10D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomTL_SetRandRoom_Vault_MERGED_RefProperty; // 0x10E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomBL_SetRandRoom_Vault_MERGED_RefProperty; // 0x10E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroupVaultBL_SetRandRoom_Vault_MERGED_RefProperty; // 0x10F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroupVaultTR_SetRandRoom_Vault_MERGED_RefProperty; // 0x10F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroupVaultTL_SetRandRoom_Vault_MERGED_RefProperty; // 0x1100(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorSecRoomTL_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1108(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorSecRoomBL_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1110(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorSecRoomTR_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1118(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroupSecRoomGuard_TR_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1120(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroupSecRoomGuard_TL_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1128(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroupSecRoomGuard_BL_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1130(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_InteractableComputer_C*             BP_InteractableComputer_Owner_SetupOwnerPC_MERGED_RefProperty; // 0x1138(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_InteractableComputer_C*             BP_InteractableComputer_Accountant_SetupAccountantPC_MERGED_RefProperty; // 0x1140(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_Accountant_SetupAccountantPC_MERGED_RefProperty; // 0x1148(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Right_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x1150(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Left_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x1158(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LootSubwayLeft_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x1160(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Left_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x1168(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LootSubwayRight_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x1170(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Right_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x1178(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Stealth_ActivateSubwayEscapeZone_MERGED_RefProperty; // 0x1180(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_EscapeZipline_ActivateSubwayEscapeZone_MERGED_RefProperty; // 0x1188(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_EscapeArea_700_550_ActivateSubwayEscapeZone_MERGED_RefProperty; // 0x1190(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Loud_ActivateAlleyEscapeZone_MERGED_RefProperty; // 0x1198(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Escape1_ActivateAlleyEscapeZone_MERGED_RefProperty; // 0x11A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_EscapeArea_700_550_Stealth_ActivateAlleyEscapeZone_MERGED_RefProperty; // 0x11A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_CageStore_Painting_ActivateAlleySecureZone_MERGED_RefProperty; // 0x11B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_CageStore_Money_ActivateAlleySecureZone_MERGED_RefProperty; // 0x11B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Van_BTCWallet_ActivateAlleySecureZone_MERGED_RefProperty; // 0x11C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Secure1_ActivateAlleySecureZone_MERGED_RefProperty; // 0x11C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Stealth_DeactivateSubwayEscapeZone_MERGED_RefProperty; // 0x11D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_EscapeZipline_DeactivateSubwayEscapeZone_MERGED_RefProperty; // 0x11D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_EscapeArea_700_550_DeactivateSubwayEscapeZone_MERGED_RefProperty; // 0x11E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_DigitalKeyReader_C*                 BP_DigitalKeyReader_2_DeactivateStealthStuff_MERGED_RefProperty; // 0x11E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_BlueKeycardReader_C*                BP_BlueKeycardReader_2_DeactivateStealthStuff_MERGED_RefProperty; // 0x11F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_LurePhone_C*  BP_ReplicatedBinaryActor_LurePhone2_DeactivateStealthStuff_MERGED_RefProperty; // 0x11F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_LurePhone_C*  BP_ReplicatedBinaryActor_LurePhone_2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1200(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_FlipSwitch_DeactivateStealthStuff_MERGED_RefProperty; // 0x1208(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_DJ_PC_DeactivateStealthStuff_MERGED_RefProperty; // 0x1210(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_Accountant_DeactivateStealthStuff_MERGED_RefProperty; // 0x1218(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_OwnerOffice_DeactivateStealthStuff_MERGED_RefProperty; // 0x1220(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant3_DeactivateStealthStuff_MERGED_RefProperty; // 0x1228(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1230(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant_DeactivateStealthStuff_MERGED_RefProperty; // 0x1238(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Respawn_Left_DeactivateStealthStuff_MERGED_RefProperty; // 0x1240(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_RespawnRightREAL_DeactivateStealthStuff_MERGED_RefProperty; // 0x1248(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypointAccountant3_DeactivateStealthStuff_MERGED_RefProperty; // 0x1250(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypointAccountant2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1258(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypointAccountant1_DeactivateStealthStuff_MERGED_RefProperty; // 0x1260(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_AccountantPhone1_DeactivateStealthStuff_MERGED_RefProperty; // 0x1268(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_AccountantPhone2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1270(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint3_DeactivateStealthStuff_MERGED_RefProperty; // 0x1278(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1280(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint1_DeactivateStealthStuff_MERGED_RefProperty; // 0x1288(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop3_DeactivateStealthStuff_MERGED_RefProperty; // 0x1290(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1298(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop1_DeactivateStealthStuff_MERGED_RefProperty; // 0x12A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_OwnerDisplayCaseInteract_DeactivateStealthStuff_MERGED_RefProperty; // 0x12A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_ComputerAccountant_DeactivateStealthStuff_MERGED_RefProperty; // 0x12B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxL115_DeactivateStealthStuff_MERGED_RefProperty; // 0x12B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxJ700_DeactivateStealthStuff_MERGED_RefProperty; // 0x12C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxH200_DeactivateStealthStuff_MERGED_RefProperty; // 0x12C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxG310_DeactivateStealthStuff_MERGED_RefProperty; // 0x12D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxF430_DeactivateStealthStuff_MERGED_RefProperty; // 0x12D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxE670_DeactivateStealthStuff_MERGED_RefProperty; // 0x12E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxD175_DeactivateStealthStuff_MERGED_RefProperty; // 0x12E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxC250_DeactivateStealthStuff_MERGED_RefProperty; // 0x12F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxB300_DeactivateStealthStuff_MERGED_RefProperty; // 0x12F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxA400_DeactivateStealthStuff_MERGED_RefProperty; // 0x1300(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_InteractableComputer_C*             BP_InteractableComputer_Accountant_DeactivateStealthStuff_MERGED_RefProperty; // 0x1308(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_RedKeycardReader_C*                 BP_RedKeycardReader_2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1310(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_DJKeyboard_C* BP_ReplicatedBinaryActor_DJKeyboard_2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1318(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1320(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers3_DeactivateStealthStuff_MERGED_RefProperty; // 0x1328(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers4_DeactivateStealthStuff_MERGED_RefProperty; // 0x1330(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers_4_DeactivateStealthStuff_MERGED_RefProperty; // 0x1338(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_OwnerOffice_DeactivateStealthStuff_MERGED_RefProperty; // 0x1340(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LookVIPEntranceHint_DeactivateStealthStuff_MERGED_RefProperty; // 0x1348(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundInsider_DeactivateStealthStuff_MERGED_RefProperty; // 0x1350(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_VIPentranceOutside_DeactivateStealthStuff_MERGED_RefProperty; // 0x1358(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_MainEntranceOutside_DeactivateStealthStuff_MERGED_RefProperty; // 0x1360(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundDJBooth_DeactivateStealthStuff_MERGED_RefProperty; // 0x1368(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_DeactivateStealthStuff_MERGED_RefProperty; // 0x1370(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_VaultHack_Wire2_RandomizeVaultHack_MERGED_RefProperty; // 0x1378(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_VaultHack_Wire1_RandomizeVaultHack_MERGED_RefProperty; // 0x1380(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagSpawner*                         SBZBagSpawner1_Enable_Heli_Cage_MERGED_RefProperty; // 0x1388(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_EscapeArea_2_Enable_Heli_Cage_MERGED_RefProperty; // 0x1390(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_HeliCage_Enable_Heli_Cage_MERGED_RefProperty; // 0x1398(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Insider_SpawnInsider_MERGED_RefProperty; // 0x13A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundInsider_SpawnInsider_MERGED_RefProperty; // 0x13A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Loot_Vent_ActivateVentSecureZone_MERGED_RefProperty; // 0x13B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Vent_ActivateVentSecureZone_MERGED_RefProperty; // 0x13B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_vent_ActivateVentSecureZone_MERGED_RefProperty; // 0x13C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Loot_Vent_DeactivateVentSecureZone_MERGED_RefProperty; // 0x13C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Vent_DeactivateVentSecureZone_MERGED_RefProperty; // 0x13D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_vent_DeactivateVentSecureZone_MERGED_RefProperty; // 0x13D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LOUD_AssembleCageAndStealMore_CheckAmountBagsSecured_MERGED_RefProperty; // 0x13E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_EmptyTheClub_CheckAmountBagsSecured_MERGED_RefProperty; // 0x13E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_zipline_SetZiplineAreaEnabled_MERGED_RefProperty; // 0x13F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Zipline_BasesOnly_C*                BP_Zipline_BasesOnly_2_SetZiplineAreaEnabled_MERGED_RefProperty; // 0x13F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_zipline_SetZiplineAreaEnabled_MERGED_RefProperty; // 0x1400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_zipline_SetZiplineAreaEnabled_MERGED_RefProperty; // 0x1408(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Ext_DoubleDoor_Glass_01_C*          BP_Mkp_Int_Door_01_Double_double_hinge3_HandleNPCsDuringDJDistraction_MERGED_RefProperty; // 0x1410(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Scripted_Idle_C*                 BP_LA_VIPBouncer_Investigate_HandleNPCsDuringDJDistraction_MERGED_RefProperty; // 0x1418(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Scripted_Patrol_C*               BP_LA_Scripted_Patrol_Outside_HandleNPCsDuringDJDistraction_MERGED_RefProperty; // 0x1420(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_LA_Civ_Scripted_VIP_PlaceBottle_C*  BP_LA_Civ_Scripted_Bartender_01_HandleNPCsDuringDJDistraction_MERGED_RefProperty; // 0x1428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_88A[0x2];                                      // 0x088A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CacheAccountantRandomLocation;                     // 0x088C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AAkAmbientSound*                        AkAmbientSound_Alarm1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0890(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AAkAmbientSound*                        AkAmbientSound_Alarm2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0898(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_EscapeArea_700_550_Stealth_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_EscapeVan_C*                        BP_EscapeVan_0_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_EscapeVan_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZTrafficSpline*                      SBZTrafficSpline_EscapeStart_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Escape1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Loud_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Secure1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_DoubleDoor_Reinforced_Industrial_01_C* BP_Mkp_VIPDoor_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZModifiableTimer*                    SBZModifiableTimer_CryptoWalletWipeDelay_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_VIPentranceOutside_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_InteractableStaticMeshDoorExtAccess_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_InteractableStaticMeshDoorElFac_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x08F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_EnterNC_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0900(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_MeetInsider_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0908(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_GetToVIPAreas_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0910(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_FindServerRoom_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0918(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LootTheVault_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0920(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_OpenVaultDoor_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0928(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_EmptyTheClub_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0930(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_Scripted_Examine_BL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0938(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_Scripted_Examine_TR_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0940(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_OpenStorageUnit_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0948(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_SecureCryptoWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0950(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_Escape_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0958(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LookDJBooth_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0960(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MovingBeerCart_C*                   BP_ReplicatedBinaryActor_MovableBoxes_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0968(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_StealCryptoWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0970(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_GetTheCryptoWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0978(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_StealCash_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0980(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_SecureCryptoWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0988(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_CageStore_Money_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0990(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Van_BTCWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0998(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PocketDrill_C*                      BP_PocketDrill2_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Keypad_C*                           BP_KeypadVaultTR_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Keypad_C*                           BP_KeypadVaultTL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Keypad_C*                           BP_KeypadVaultBL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LOUD_VIPEntrance_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LookVIPEntranceHint_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_TamperWithSpeakers_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_FindOwnerOffice_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_DJ_PC_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_EscapeArea_700_550_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_DJKeyboard_C* BP_ReplicatedBinaryActor_DJKeyboard_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AAkAmbientSound*                        AkAmbientSound_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x09F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_DistractGuard_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Accountant1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_0_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_5_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_BL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_TL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_BodyGuard_Scripted_C*         BP_LA_NC_Accountant_BG_TR_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_OpenStorageUnit_CutThePower_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_OpenStorageUnit_FindAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_ComputerAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_OpenStorageUnit_OverrideEyeScanner_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxA400_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxB300_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxC250_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxD175_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxE670_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0A98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxF430_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxG310_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxH200_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxL115_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxJ700_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_VIPPrinter_C* BP_ReplicatedBinaryActor_VIPPrinter_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_SmallArtDisplayCase_C*              BP_SmallArtDisplayCase_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_OwnerDisplayCase_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_HackOwnerPhone_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_UnlockDisplayCase_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_OwnerDisplayCaseInteract_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0AF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_ForgeVIPInvitation_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_ShowVIPInvitationBouncer_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_HelicopterCage_1_C* BP_ReplicatedBinaryActor_HelicopterCage_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_EscapeArea_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_HeliCage_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_AssembleCage_withAmount_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_Escape_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZTrafficSpline*                      SBZTrafficSpline_4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_EscapeHelicopter_C*                 BP_EscapeHelicopter_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_Skylight_C*   BP_ReplicatedBinaryActor_Skylight_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_DestroySkylight_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_BreakSkylight_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_VIPPrinter_C* BP_ReplicatedBinaryActor_VIPPrinter2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_VIPPrinter_C* BP_ReplicatedBinaryActor_VIPPrinter3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy5_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0B98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy6_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy9_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy10_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_SecureCash_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_CageSecure_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_SurviveUntilHelicopter_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy12_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy11_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_HackableNetworkBox_NoActiveWaypoint_C* BP_HackableNetworkBox_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_HackableNetworkBox_NoActiveWaypoint_C* BP_HackableNetworkBox_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZModifiableTimer*                    SBZModifiableTimer_EscapeVanDelay_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZModifiableTimer*                    SBZModifiableTimer_ChopperDelay_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0BF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomTR_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomTL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomBL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Ext_DoubleDoor_Glass_01_C*          BP_Mkp_Int_Door_01_Double_double_hinge3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_DoubleDoor_Reinforced_Industrial_02_C* BP_Int_DoubleDoor_NightClub_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_ReenableKeypad_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_FindVaultCode_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_CageStore_Painting_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_FindVault_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Confirm1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Confirm2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_LurePhone_C*  BP_ReplicatedBinaryActor_LurePhone_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_LurePhone_C*  BP_ReplicatedBinaryActor_LurePhone2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Accountant2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Accountant3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_OpenStorageUnit_LureAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_AccountantPhone2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0C98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_AccountantPhone1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_AccountantPhone2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_AccountantPhone_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroupAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroupAccountant2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroupAccountant3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_FlipSwitch_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypointAccountant3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypointAccountant1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypointAccountant2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_OpenStorageUnit_GrabCryptoWallet_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_InteractableComputer_C*             BP_InteractableComputer_Accountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0CF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemy13_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_SabotagePoint_C*                    BP_SabotagePoint_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_SabotagePoint_C*                    BP_SabotagePoint2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_ElevatorButton_C* BP_ReplicatedBinaryActor_ElevatorButton_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_InteractablePainting_LowValue_C*    BP_InteractablePainting_LowValue_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_VIPInvitation_Blank_C*              BP_VIPInvitation_Template_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_TemplateVIPInvitation_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundInsider_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ElevatorDoor_C*                     BP_ElevatorDoor_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ElevatorDoor_C*                     BP_ElevatorDoor2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_OwnerOffice_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers_4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_AmmoBag_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_ArmorBag_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_Medicbag_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0D98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_VaultCodePP_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundDJBooth_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_DigitalPickpocketing_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZModifiableTimer*                    SBZModifiableTimer_DigitalPickpocket_timer_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ANW_NC_Sparks_C*                        Sparks2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ANW_NC_Sparks_C*                        Sparks3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AAkAmbientSound*                        Lazer_sender_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ANiagaraActor*                          FX_NightClub_LaserCone_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_6_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_5_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_money_gambling_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_money_gambling_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0DF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_money_gambling_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnCivilian_VIP_Gambling_4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAgilityNavLink*                     SBZAgilityNavLink119_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAgilityNavLink*                     SBZAgilityNavLink120_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAgilityNavLink*                     SBZAgilityNavLink121_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAgilityNavLink*                     SBZAgilityNavLink122_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAgilityNavLink*                     SBZAgilityNavLink123_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_Accountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_laptop_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_laptop_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_laptop_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Find1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Find2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_EscortPoints_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Scripted_DoorGuard_Loop_C*       BP_LA_Scripted_DoorGuard_Loop_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Scripted_DoorGuard_Loop_C*       BP_LA_Scripted_DoorGuard_Loop2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Guard_Entrance_Right_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0E98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Scripted_DoorGuard_Loop_C*       BP_LA_Scripted_DoorGuard_Loop3_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Scripted_Patrol_C*               BP_LA_Scripted_Patrol_LeadGuard_02_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Civ_Scripted_VIP_PlaceCard_C*    BP_LA_Civ_Scripted_VIP_PlaceCard_insider_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_Scripted_Examine_TL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_ScriptedLookAt_TL_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_ScriptedLookAt_TR_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_NC_Accountant_Scripted_Examine_C* BP_LA_NC_Accountant_ScriptedLookAt_BL_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0ED0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_LeadGuard_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0ED8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZTrafficSpline*                      SBZTrafficSpline_HelicopterOvkWeapon1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagSpawner*                         SBZBagSpawner_OVKBag1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_EquipmentHelicopter_C*              BP_EquipmentHelicopter_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_OverkillWeapon_Drop1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0EF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_FindAlternativeWayIn_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_AssembleCage_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_UpperClubGuard_1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_UpperClubGuard_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_UpperClubGuard_3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_UpperClubGuard_4_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Civ_Cosmetic_Idle_WaitPatiently_Loop_C* BP_LA_Civ_Cosmetic_Idle_WaitPatiently_Loop_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Civ_Cosmetic_SitRelaxSmoke_Loop_C* BP_LA_Outside_Guard_Right_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Civ_Scripted_VIP_PlaceCard_C*    BP_LA_Civ_Scripted_VIP_PlaceCardAccountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Talk_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Phone_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Phone2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Talk2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Talk3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_DanceLoopScripted_C*             BP_LA_Accountant_Phone3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Civ_Scripted_VIP_PlaceCard_C*    BP_LA_Civ_Scripted_VIP_PlaceCardAccountant3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Civ_Scripted_VIP_PlaceCard_C*    BP_LA_Civ_Scripted_VIP_PlaceCardAccountant2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Scripted_Patrol_C*               BP_LA_Scripted_Patrol_Accountant_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_CheerLootCage_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Owner_index1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0F98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Owner_index2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawn_Owner_index0_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Civ_Cosmetic_DanceSubtle_C*      BP_LA_Civ_Cosmetic_DanceSubtle_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineBag_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Zipline_BasesOnly_C*                BP_Zipline_BasesOnly_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AStaticMeshActor*                       Int_SHE_SupplyElevator_01_Cable_01_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_NightClub_02_C*      BP_InteractableStaticMeshDoor17_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AAKSplineEmitter_CLOSEDLOOP_C*          AKSplineEmitter_CLOSEDLOOP_2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_ToiletStall_01_C*    BP_Int_SingleDoor_ToiletStall_11_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_VentBagBlocker_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Vent_01_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Vent_02_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x0FF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Vent_03_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1000(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Vent_03_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1008(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Vent_01_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1010(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_vent_02_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1018(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedCollision_C*              BP_ReplicatedCollision_Vent_01_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedCollision_C*              BP_ReplicatedCollision_Vent_02_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1028(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedCollision_C*              BP_ReplicatedCollision_Vent_03_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1030(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedCollision_C*              BP_ReplicatedCollision_Vent_04_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1038(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedCollision_C*              BP_ReplicatedCollision_Vent_05_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1040(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedCollision_C*              BP_ReplicatedCollision_Vent_06_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1048(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Scripted_Idle_C*                 BP_LA_VIPBouncer_IdlePostAuth_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1050(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Drone18_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1058(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Drone17_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1060(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Drone16_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1068(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Drone15_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1070(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_zipline_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1078(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_zipline_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1080(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_zipline_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1088(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZOverkillWeaponDropPoint*            SBZOverkillWeaponDropPoint_9_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1090(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_VIPLaptop3_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x1098(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_VIPLaptop2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x10A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_VIPLaptop1_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x10A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Guard_Entrance_VIP_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x10B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Guard_Entrance_VIP2_ExecuteUbergraph_G_NightClub_Scripting_RefProperty; // 0x10B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Respawn_Left_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x10C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_RespawnRightREAL_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x10C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Right_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x10D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Left_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x10D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LootSubwayLeft_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x10E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Left_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x10E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LootSubwayRight_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x10F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Right_ActivateSubwaySecureZones_MERGED_RefProperty; // 0x10F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_SubwayGuard_TL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1100(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_SubwayGuard_BL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1108(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_SubwayGuard_TR_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1110(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorServerRoomTR_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1118(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorServerRoomTL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1120(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorServerRoomBL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1128(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_ServerRoomGuard_BL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1130(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_ServerRoomGuard_TL_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1138(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_ServerRoomGuard_TR_SetRandRoom_ServerRoom_MERGED_RefProperty; // 0x1140(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomTR_SetRandRoom_Vault_MERGED_RefProperty; // 0x1148(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomTL_SetRandRoom_Vault_MERGED_RefProperty; // 0x1150(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_01_C* BP_DoorRoomBL_SetRandRoom_Vault_MERGED_RefProperty; // 0x1158(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroupVaultBL_SetRandRoom_Vault_MERGED_RefProperty; // 0x1160(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroupVaultTR_SetRandRoom_Vault_MERGED_RefProperty; // 0x1168(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroupVaultTL_SetRandRoom_Vault_MERGED_RefProperty; // 0x1170(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorSecRoomTL_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1178(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorSecRoomBL_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1180(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DoorSecRoomTR_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1188(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroupSecRoomGuard_TR_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1190(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroupSecRoomGuard_TL_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x1198(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroupSecRoomGuard_BL_SetRandRoom_SecurityRoom_MERGED_RefProperty; // 0x11A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_InteractableComputer_C*             BP_InteractableComputer_Owner_SetupOwnerPC_MERGED_RefProperty; // 0x11A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_InteractableComputer_C*             BP_InteractableComputer_Accountant_SetupAccountantPC_MERGED_RefProperty; // 0x11B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_Accountant_SetupAccountantPC_MERGED_RefProperty; // 0x11B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Right_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x11C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Left_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x11C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LootSubwayLeft_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x11D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Left_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x11D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LootSubwayRight_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x11E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Right_DeactivateSubwaySecureZones_MERGED_RefProperty; // 0x11E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Stealth_ActivateSubwayEscapeZone_MERGED_RefProperty; // 0x11F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_EscapeZipline_ActivateSubwayEscapeZone_MERGED_RefProperty; // 0x11F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_EscapeArea_700_550_ActivateSubwayEscapeZone_MERGED_RefProperty; // 0x1200(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Loud_ActivateAlleyEscapeZone_MERGED_RefProperty; // 0x1208(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Escape1_ActivateAlleyEscapeZone_MERGED_RefProperty; // 0x1210(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_EscapeArea_700_550_Stealth_ActivateAlleyEscapeZone_MERGED_RefProperty; // 0x1218(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_CageStore_Painting_ActivateAlleySecureZone_MERGED_RefProperty; // 0x1220(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_CageStore_Money_ActivateAlleySecureZone_MERGED_RefProperty; // 0x1228(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Van_BTCWallet_ActivateAlleySecureZone_MERGED_RefProperty; // 0x1230(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Secure1_ActivateAlleySecureZone_MERGED_RefProperty; // 0x1238(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Stealth_DeactivateSubwayEscapeZone_MERGED_RefProperty; // 0x1240(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_EscapeZipline_DeactivateSubwayEscapeZone_MERGED_RefProperty; // 0x1248(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_EscapeArea_700_550_DeactivateSubwayEscapeZone_MERGED_RefProperty; // 0x1250(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_DigitalKeyReader_C*                 BP_DigitalKeyReader_2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1258(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_BlueKeycardReader_C*                BP_BlueKeycardReader_2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1260(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_LurePhone_C*  BP_ReplicatedBinaryActor_LurePhone2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1268(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_LurePhone_C*  BP_ReplicatedBinaryActor_LurePhone_2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1270(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_FlipSwitch_DeactivateStealthStuff_MERGED_RefProperty; // 0x1278(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_DJ_PC_DeactivateStealthStuff_MERGED_RefProperty; // 0x1280(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_GenericHackableComputer_Accountant_DeactivateStealthStuff_MERGED_RefProperty; // 0x1288(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_OwnerOffice_DeactivateStealthStuff_MERGED_RefProperty; // 0x1290(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant3_DeactivateStealthStuff_MERGED_RefProperty; // 0x1298(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant2_DeactivateStealthStuff_MERGED_RefProperty; // 0x12A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerTalkAccountant_DeactivateStealthStuff_MERGED_RefProperty; // 0x12A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Respawn_Left_DeactivateStealthStuff_MERGED_RefProperty; // 0x12B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_RespawnRightREAL_DeactivateStealthStuff_MERGED_RefProperty; // 0x12B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypointAccountant3_DeactivateStealthStuff_MERGED_RefProperty; // 0x12C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypointAccountant2_DeactivateStealthStuff_MERGED_RefProperty; // 0x12C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypointAccountant1_DeactivateStealthStuff_MERGED_RefProperty; // 0x12D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_AccountantPhone1_DeactivateStealthStuff_MERGED_RefProperty; // 0x12D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_AccountantPhone2_DeactivateStealthStuff_MERGED_RefProperty; // 0x12E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint3_DeactivateStealthStuff_MERGED_RefProperty; // 0x12E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint2_DeactivateStealthStuff_MERGED_RefProperty; // 0x12F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_VIPLaptopHint1_DeactivateStealthStuff_MERGED_RefProperty; // 0x12F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop3_DeactivateStealthStuff_MERGED_RefProperty; // 0x1300(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1308(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_PrinterLaptop1_DeactivateStealthStuff_MERGED_RefProperty; // 0x1310(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_OwnerDisplayCaseInteract_DeactivateStealthStuff_MERGED_RefProperty; // 0x1318(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_ComputerAccountant_DeactivateStealthStuff_MERGED_RefProperty; // 0x1320(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxL115_DeactivateStealthStuff_MERGED_RefProperty; // 0x1328(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxJ700_DeactivateStealthStuff_MERGED_RefProperty; // 0x1330(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxH200_DeactivateStealthStuff_MERGED_RefProperty; // 0x1338(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxG310_DeactivateStealthStuff_MERGED_RefProperty; // 0x1340(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxF430_DeactivateStealthStuff_MERGED_RefProperty; // 0x1348(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxE670_DeactivateStealthStuff_MERGED_RefProperty; // 0x1350(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxD175_DeactivateStealthStuff_MERGED_RefProperty; // 0x1358(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxC250_DeactivateStealthStuff_MERGED_RefProperty; // 0x1360(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxB300_DeactivateStealthStuff_MERGED_RefProperty; // 0x1368(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ConnectedCableBox_C*                BP_ConnectedCableBoxA400_DeactivateStealthStuff_MERGED_RefProperty; // 0x1370(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_InteractableComputer_C*             BP_InteractableComputer_Accountant_DeactivateStealthStuff_MERGED_RefProperty; // 0x1378(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_RedKeycardReader_C*                 BP_RedKeycardReader_2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1380(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_DJKeyboard_C* BP_ReplicatedBinaryActor_DJKeyboard_2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1388(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers2_DeactivateStealthStuff_MERGED_RefProperty; // 0x1390(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers3_DeactivateStealthStuff_MERGED_RefProperty; // 0x1398(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers4_DeactivateStealthStuff_MERGED_RefProperty; // 0x13A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ReplicatedBinaryActor_DJSpeakers_C* BP_ReplicatedBinaryActor_DJSpeakers_4_DeactivateStealthStuff_MERGED_RefProperty; // 0x13A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_OwnerOffice_DeactivateStealthStuff_MERGED_RefProperty; // 0x13B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LookVIPEntranceHint_DeactivateStealthStuff_MERGED_RefProperty; // 0x13B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundInsider_DeactivateStealthStuff_MERGED_RefProperty; // 0x13C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_VIPentranceOutside_DeactivateStealthStuff_MERGED_RefProperty; // 0x13C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_MainEntranceOutside_DeactivateStealthStuff_MERGED_RefProperty; // 0x13D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundDJBooth_DeactivateStealthStuff_MERGED_RefProperty; // 0x13D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_DeactivateStealthStuff_MERGED_RefProperty; // 0x13E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_VaultHack_Wire2_RandomizeVaultHack_MERGED_RefProperty; // 0x13E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_VaultHack_Wire1_RandomizeVaultHack_MERGED_RefProperty; // 0x13F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagSpawner*                         SBZBagSpawner1_Enable_Heli_Cage_MERGED_RefProperty; // 0x13F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_EscapeArea_2_Enable_Heli_Cage_MERGED_RefProperty; // 0x1400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_HeliCage_Enable_Heli_Cage_MERGED_RefProperty; // 0x1408(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Insider_SpawnInsider_MERGED_RefProperty; // 0x1410(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerFoundInsider_SpawnInsider_MERGED_RefProperty; // 0x1418(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Loot_Vent_ActivateVentSecureZone_MERGED_RefProperty; // 0x1420(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Vent_ActivateVentSecureZone_MERGED_RefProperty; // 0x1428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_vent_ActivateVentSecureZone_MERGED_RefProperty; // 0x1430(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Loot_Vent_DeactivateVentSecureZone_MERGED_RefProperty; // 0x1438(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_BTCWallet_Vent_DeactivateVentSecureZone_MERGED_RefProperty; // 0x1440(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_vent_DeactivateVentSecureZone_MERGED_RefProperty; // 0x1448(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LOUD_AssembleCageAndStealMore_CheckAmountBagsSecured_MERGED_RefProperty; // 0x1450(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_EmptyTheClub_CheckAmountBagsSecured_MERGED_RefProperty; // 0x1458(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_zipline_SetZiplineAreaEnabled_MERGED_RefProperty; // 0x1460(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Zipline_BasesOnly_C*                BP_Zipline_BasesOnly_2_SetZiplineAreaEnabled_MERGED_RefProperty; // 0x1468(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_zipline_SetZiplineAreaEnabled_MERGED_RefProperty; // 0x1470(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_zipline_SetZiplineAreaEnabled_MERGED_RefProperty; // 0x1478(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Ext_DoubleDoor_Glass_01_C*          BP_Mkp_Int_Door_01_Double_double_hinge3_HandleNPCsDuringDJDistraction_MERGED_RefProperty; // 0x1480(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Scripted_Idle_C*                 BP_LA_VIPBouncer_Investigate_HandleNPCsDuringDJDistraction_MERGED_RefProperty; // 0x1488(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Scripted_Patrol_C*               BP_LA_Scripted_Patrol_Outside_HandleNPCsDuringDJDistraction_MERGED_RefProperty; // 0x1490(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_LA_Civ_Scripted_VIP_PlaceBottle_C*  BP_LA_Civ_Scripted_Bartender_01_HandleNPCsDuringDJDistraction_MERGED_RefProperty; // 0x1498(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void VaultEmpty();
-	void TriggeredAlarm();
-	void SpawnVIPAndBodyguards();
-	void SpawnInsider();
-	void SPARKS_CALL(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo);
-	void SkylightDestroyed_Event_0();
-	void SetZiplineAreaEnabled(bool IsEnabled);
-	void SetupOwnerPC();
-	void SetupEscapeVan();
-	void SetupAccountantPC();
-	void SetRandRoom_Vault(const class FString& RoomName);
-	void SetRandRoom_ServerRoom(const class FString& RoomName);
-	void SetRandRoom_SecurityRoom(const class FString& RoomName);
-	void SetRandomRooms();
-	void ServerRoomBoxL115(const int32& Integer);
-	void ServerRoomBoxJ700(const int32& Integer);
-	void ServerRoomBoxH200(const int32& Integer);
-	void ServerRoomBoxG310(const int32& Integer);
-	void ServerRoomBoxF430(const int32& Integer);
-	void ServerRoomBoxE670(const int32& Integer);
-	void ServerRoomBoxD175(const int32& Integer);
-	void ServerRoomBoxC250(const int32& Integer);
-	void ServerRoomBoxB300(const int32& Integer);
-	void ServerRoomBoxA400(const int32& Integer);
-	void ServerDoorUnlocked();
-	void ServerDoorLocked();
-	void ReceiveBeginPlay();
-	void RandomizeVIPLaptop();
-	void RandomizeVaultHack();
-	void RandomizeSubwayRooms();
-	void RandomizePrivateEvent();
-	void RandomizeAccountantPhone();
-	void RandomizeAccountantLocation();
-	void PlayHeisterVO(const class USBZVoiceCommentDataAsset* CommentDataAsset, const class AActor* Actor);
-	void PlayerFoundVaultRoom();
-	void PlayerFoundServerRoom();
-	void PlayerEnteredTrigger(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult);
-	void OwnerLeftCurrentSlot(int32 NextSlot);
-	void OwnerEvent();
-	void OnServerCompleteInteraction(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
-	void OnRandomPlacementStarted();
-	void OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer_OnPreplanningAssetsTagsApplied);
-	void OnPlayersCarryBagChanged(const struct FSBZPlayersCarryBagChangedEvent& Data_OnPlayersCarryBagChanged);
-	void OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle_OnPlayerPickedUpBag);
-	void OnOverkillWeaponRequested();
-	void OnLevelModifiersApplied(ESBZDifficulty InDifficulty_OnLevelModifiersApplied, const TArray<ESBZSecurityCompany>& InCompanies_OnLevelModifiersApplied);
-	void OnComplete_Event();
-	void OnCanceled_event();
-	void LureGuards();
-	void LAZER_CALL(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo);
-	void HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged);
-	void HandleNPCsDuringDJDistraction();
-	void Give_VIP_access_challenge();
-	void FirstVaultBagPicked();
-	void ExecuteUbergraph_G_NightClub_Scripting(int32 EntryPoint);
-	void EventClubOwnerFound(class ASBZCharacter* FoundBy);
-	void Enable_Heli_Cage();
-	void DriveAwayStealthGetaway();
-	void DeactivateVentSecureZone();
-	void DeactivateSubwaySecureZones();
-	void DeactivateSubwayEscapeZone();
-	void DeactivateStealthStuff();
-	void CheckAmountBagsSecured();
-	void CardPickedUp();
-	void CablesCut();
-	void BTCWalletPickedUp();
-	void BndEvt__SBZTrafficSpline_FirstResponders2_K2Node_ActorBoundEvent_43_SBZSplineOnEnter__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
-	void BndEvt__G_NightClub_Scripting_SBZTrafficSpline_4_K2Node_ActorBoundEvent_51_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolumeInsider_1_K2Node_ActorBoundEvent_81_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_VIPentrance_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_03_K2Node_ActorBoundEvent_155_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_02_K2Node_ActorBoundEvent_154_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_01_K2Node_ActorBoundEvent_153_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant_K2Node_ActorBoundEvent_119_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant3_K2Node_ActorBoundEvent_134_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant2_K2Node_ActorBoundEvent_135_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundDJBooth_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OwnerOffice_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ3_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ13_K2Node_ActorBoundEvent_4_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ12_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ11_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_MainENtrance_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume_1_K2Node_ActorBoundEvent_145_SBZEscapeTimerDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_126_SBZEscapeTimerDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Insider1_K2Node_ActorBoundEvent_82_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_VIP2_K2Node_ActorBoundEvent_152_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Right_K2Node_ActorBoundEvent_121_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Left_K2Node_ActorBoundEvent_120_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard5_K2Node_ActorBoundEvent_143_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_131_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard13_K2Node_ActorBoundEvent_29_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard12_K2Node_ActorBoundEvent_30_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard10_K2Node_ActorBoundEvent_28_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_AccountantBodyguard_K2Node_ActorBoundEvent_74_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_1_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnEmployee_DJ8_K2Node_ActorBoundEvent_125_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_K2Node_ActorBoundEvent_25_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index2_K2Node_ActorBoundEvent_148_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index1_K2Node_ActorBoundEvent_147_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index0_K2Node_ActorBoundEvent_0_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant_K2Node_ActorBoundEvent_65_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_48_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_132_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_9_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_133_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_StealCash_K2Node_ActorBoundEvent_41_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_SecureCash_K2Node_ActorBoundEvent_93_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_BreakSkylight_K2Node_ActorBoundEvent_94_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_AssembleCage_K2Node_ActorBoundEvent_45_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_19_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached);
-	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_15_SBZTimerDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_53_SBZTimerDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_27_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached);
-	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_16_SBZTimerDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_AlarmSounded_K2Node_ActorBoundEvent_33_SBZTimerDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuardDJBooth_K2Node_ActorBoundEvent_40_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_6_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_10_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_66_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_64_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_zipline_K2Node_ActorBoundEvent_150_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_vent_K2Node_ActorBoundEvent_140_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Van_BTCWallet_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Right_K2Node_ActorBoundEvent_26_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Left_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_47_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_11_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Money_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_K2Node_ActorBoundEvent_92_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageSecure_K2Node_ActorBoundEvent_56_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Vent_K2Node_ActorBoundEvent_71_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Right_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Left_K2Node_ActorBoundEvent_62_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_1_K2Node_ActorBoundEvent_37_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_NightClub_Scripting_BP_ZiplineBag_2_K2Node_ActorBoundEvent_149_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
-	void BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
-	void BndEvt__G_NightClub_Scripting_BP_SmallArtDisplayCase_2_K2Node_ActorBoundEvent_49_SBZDisplayCaseStateChangedEvent__DelegateSignature(ESBZDisplayCaseState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_Safe_01_2_K2Node_ActorBoundEvent_59_SBZOnMinigameDoneDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_SabotagePoint_2_K2Node_ActorBoundEvent_136_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_NightClub_Scripting_BP_SabotagePoint2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter_2_K2Node_ActorBoundEvent_32_TemplateInside__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter3_K2Node_ActorBoundEvent_8_TemplateInside__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter2_K2Node_ActorBoundEvent_7_TemplateInside__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone_2_K2Node_ActorBoundEvent_123_PhoneUsed__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone2_K2Node_ActorBoundEvent_130_PhoneUsed__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_ElevatorButton_2_K2Node_ActorBoundEvent_17_ButtonUsed__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers_4_K2Node_ActorBoundEvent_36_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState);
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers4_K2Node_ActorBoundEvent_118_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState);
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers3_K2Node_ActorBoundEvent_105_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState);
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers2_K2Node_ActorBoundEvent_103_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState);
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_68_MusicReset__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_67_DJKeyboardUsed__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_RedKeycardReader_2_K2Node_ActorBoundEvent_52_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_55_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_44_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_23_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_Mkp_Int_Door_01_Double_double_hinge_2_K2Node_ActorBoundEvent_46_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TR_K2Node_ActorBoundEvent_146_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
-	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TL_1_K2Node_ActorBoundEvent_124_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
-	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_BL_K2Node_ActorBoundEvent_144_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
-	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TR_K2Node_ActorBoundEvent_128_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
-	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TL_K2Node_ActorBoundEvent_127_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
-	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_BL_K2Node_ActorBoundEvent_129_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
-	void BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2Node_ActorBoundEvent_79_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2Node_ActorBoundEvent_80_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_Keypad2_2_K2Node_ActorBoundEvent_78_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTR_K2Node_ActorBoundEvent_66_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTL_K2Node_ActorBoundEvent_64_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerBL_K2Node_ActorBoundEvent_47_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTR_K2Node_ActorBoundEvent_112_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTL_K2Node_ActorBoundEvent_111_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomBL_K2Node_ActorBoundEvent_107_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue_2_K2Node_ActorBoundEvent_99_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue5_K2Node_ActorBoundEvent_141_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue4_K2Node_ActorBoundEvent_142_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue3_K2Node_ActorBoundEvent_97_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue2_K2Node_ActorBoundEvent_98_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_60_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue8_K2Node_ActorBoundEvent_156_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue7_0_K2Node_ActorBoundEvent_1_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue4_8_K2Node_ActorBoundEvent_63_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue3_5_K2Node_ActorBoundEvent_61_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Owner_K2Node_ActorBoundEvent_38_OnMenuOnePressed__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Accountant_K2Node_ActorBoundEvent_137_OnButtonPress__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue_5_K2Node_ActorBoundEvent_69_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue6_K2Node_ActorBoundEvent_117_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue5_K2Node_ActorBoundEvent_116_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue4_K2Node_ActorBoundEvent_115_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue3_K2Node_ActorBoundEvent_114_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue2_K2Node_ActorBoundEvent_113_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_21_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_122_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
-	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_109_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_101_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_75_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
-	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_20_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_110_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_108_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_NC_2_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_3_K2Node_ActorBoundEvent_106_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_2_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_1_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_NightClub_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_151_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxL115_K2Node_ActorBoundEvent_90_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
-	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxJ700_K2Node_ActorBoundEvent_91_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
-	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxH200_K2Node_ActorBoundEvent_89_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
-	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxG310_K2Node_ActorBoundEvent_88_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
-	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxF430_K2Node_ActorBoundEvent_87_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
-	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxE670_K2Node_ActorBoundEvent_86_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
-	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxD175_K2Node_ActorBoundEvent_85_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
-	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxC250_K2Node_ActorBoundEvent_84_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
-	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxB300_K2Node_ActorBoundEvent_83_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
-	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxA400_K2Node_ActorBoundEvent_77_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
-	void BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_50_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader4_4_K2Node_ActorBoundEvent_42_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader3_2_K2Node_ActorBoundEvent_70_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BlackScreenStarted();
-	void AllLootSecured();
-	void ActivateVentSecureZone();
-	void ActivateSubwaySecureZones();
-	void ActivateSubwayEscapeZone();
-	void ActivatePedestrians();
-	void ActivateHelicopterEscape();
-	void ActivateFirstObjective();
-	void ActivateAlleySecureZone();
-	void ActivateAlleyEscapeZone();
-	void ActionPhaseStarted();
 	void Accountant_found(class ASBZCharacter* FoundBy);
+	void AccountantEyeScanAndStorageRoomUnlock(ESBZLifeActionStopReason Result, int32 Variant);
+	void AccountantFound_Process();
+	void AccountantResumePatrol(ESBZLifeActionStopReason Result);
+	void ActionPhaseStarted();
+	void ActionPhaseStarted_EnvironmentChanges();
+	void ActionPhaseStarted_EnvironmentChanges_AssignSkylightDestroyed();
+	void ActionPhaseStarted_ForceSpawnBouncers();
+	void ActionPhaseStarted_LockdownAndLeadGuard();
+	void ActionPhaseStarted_MainObjectiveHandling();
+	void ActionPhaseStarted_SpawnGuards();
+	void ActionPhaseStarted_SpecialCharacters();
+	void ActivateAlleyEscapeZone();
+	void ActivateAlleySecureZone();
+	void ActivateFirstObjective();
+	void ActivateHelicopterEscape();
+	void ActivateObjective_GetToVIPAreas();
+	void ActivateObjective_GetToVIPAreas_ActivateGetToVIPAreas();
+	void ActivateObjective_GetToVIPAreas_ActivateMeetInsiderObjective();
+	void ActivateObjective_GetToVIPAreas_AddHintLookVIPEntrance();
+	void ActivateSecureZones_BagPickup();
+	void ActivateSubwayEscapeZone();
+	void ActivateSubwaySecureZones();
+	void ActivateVentSecureZone();
+	void AddLaptopHintMarkers();
+	void AddStationaryGuardTag(class APawn* SpawnedPawn);
+	void Alarm_PlayAlarmSounds();
+	void Alarm_UpdateLockedDoors();
+	void Alarm_UpdateObjectives_DetermineNewObjectives();
+	void Alarm_UpdateObjectives_FailOutstandingObjectives();
+	void Alarm_UpdateObjectives_StartAssembleCage();
+	void Alarm_UpdateObjectives_StartAssembleCage_StartLoudStealCash();
+	void Alarm_UpdateObjectives_StartEscape();
+	void Alarm_UpdateObjectives_StartLoudGetTheCryptoWallet();
+	void AllLootSecured();
+	void BlackScreenStarted();
+	void BlackscreenStarted_SpawnPedestrians();
+	void BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader3_2_K2Node_ActorBoundEvent_70_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader4_4_K2Node_ActorBoundEvent_42_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_BlueKeycardReader_2_K2Node_ActorBoundEvent_50_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxA400_K2Node_ActorBoundEvent_77_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
+	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxB300_K2Node_ActorBoundEvent_83_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
+	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxC250_K2Node_ActorBoundEvent_84_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
+	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxD175_K2Node_ActorBoundEvent_85_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
+	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxE670_K2Node_ActorBoundEvent_86_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
+	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxF430_K2Node_ActorBoundEvent_87_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
+	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxG310_K2Node_ActorBoundEvent_88_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
+	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxH200_K2Node_ActorBoundEvent_89_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
+	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxJ700_K2Node_ActorBoundEvent_91_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
+	void BndEvt__G_NightClub_Scripting_BP_ConnectedCableBoxL115_K2Node_ActorBoundEvent_90_SBZOnCompleteDelegate__DelegateSignature(bool bWasSuccess);
+	void BndEvt__G_NightClub_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_151_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_Accountant_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_1_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_2_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_laptop_3_K2Node_ActorBoundEvent_106_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_GenericHackableComputer_NC_2_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_108_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_110_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_20_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_1_K2Node_ActorBoundEvent_75_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
+	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_101_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_109_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_122_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
+	void BndEvt__G_NightClub_Scripting_BP_HackableNetworkBox_2_K2Node_ActorBoundEvent_21_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue2_K2Node_ActorBoundEvent_113_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue3_K2Node_ActorBoundEvent_114_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue4_K2Node_ActorBoundEvent_115_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue5_K2Node_ActorBoundEvent_116_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue6_K2Node_ActorBoundEvent_117_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableCocaine_LowValue_5_K2Node_ActorBoundEvent_69_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Accountant_K2Node_ActorBoundEvent_137_OnButtonPress__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableComputer_Owner_K2Node_ActorBoundEvent_38_OnMenuOnePressed__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue3_5_K2Node_ActorBoundEvent_61_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue4_8_K2Node_ActorBoundEvent_63_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue7_0_K2Node_ActorBoundEvent_1_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue8_K2Node_ActorBoundEvent_156_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractableMoneyPile_LowValue_2_K2Node_ActorBoundEvent_60_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue2_K2Node_ActorBoundEvent_98_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue3_K2Node_ActorBoundEvent_97_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue4_K2Node_ActorBoundEvent_142_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue5_K2Node_ActorBoundEvent_141_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_InteractablePainting_LowValue_2_K2Node_ActorBoundEvent_99_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomBL_K2Node_ActorBoundEvent_107_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTL_K2Node_ActorBoundEvent_111_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_SecRoomTR_K2Node_ActorBoundEvent_112_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerBL_K2Node_ActorBoundEvent_47_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTL_K2Node_ActorBoundEvent_64_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_KeycardReader_ServerTR_K2Node_ActorBoundEvent_66_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_Keypad2_2_K2Node_ActorBoundEvent_78_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_KeypadVaultBL_K2Node_ActorBoundEvent_80_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_KeypadVaultTL_K2Node_ActorBoundEvent_79_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_BL_K2Node_ActorBoundEvent_129_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
+	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TL_K2Node_ActorBoundEvent_127_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
+	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_Scripted_Examine_TR_K2Node_ActorBoundEvent_128_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
+	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_BL_K2Node_ActorBoundEvent_144_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
+	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TL_1_K2Node_ActorBoundEvent_124_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
+	void BndEvt__G_NightClub_Scripting_BP_LA_NC_Accountant_ScriptedLookAt_TR_K2Node_ActorBoundEvent_146_ActionCompleted__DelegateSignature(ESBZLifeActionStopReason Result, class ASBZCharacter* Character, class USBZLifeActionSlot* ActionSlot);
+	void BndEvt__G_NightClub_Scripting_BP_Mkp_Int_Door_01_Double_double_hinge_2_K2Node_ActorBoundEvent_46_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_23_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_44_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_PocketDrill2_2_K2Node_ActorBoundEvent_55_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_RedKeycardReader_2_K2Node_ActorBoundEvent_52_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_67_DJKeyboardUsed__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJKeyboard_2_K2Node_ActorBoundEvent_68_MusicReset__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers2_K2Node_ActorBoundEvent_103_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState);
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers3_K2Node_ActorBoundEvent_105_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState);
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers4_K2Node_ActorBoundEvent_118_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState);
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_DJSpeakers_4_K2Node_ActorBoundEvent_36_SBZOnInteractionBinaryStateDelegate__DelegateSignature(bool BNewState);
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_ElevatorButton_2_K2Node_ActorBoundEvent_17_ButtonUsed__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone2_K2Node_ActorBoundEvent_130_PhoneUsed__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_LurePhone_2_K2Node_ActorBoundEvent_123_PhoneUsed__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter2_K2Node_ActorBoundEvent_7_TemplateInside__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter3_K2Node_ActorBoundEvent_8_TemplateInside__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_ReplicatedBinaryActor_VIPPrinter_2_K2Node_ActorBoundEvent_32_TemplateInside__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_SabotagePoint2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_NightClub_Scripting_BP_SabotagePoint_2_K2Node_ActorBoundEvent_136_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_NightClub_Scripting_BP_Safe_01_2_K2Node_ActorBoundEvent_59_SBZOnMinigameDoneDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_BP_SmallArtDisplayCase_2_K2Node_ActorBoundEvent_49_SBZDisplayCaseStateChangedEvent__DelegateSignature(ESBZDisplayCaseState NewState);
+	void BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
+	void BndEvt__G_NightClub_Scripting_BP_VIPInvitation_Template_2_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
+	void BndEvt__G_NightClub_Scripting_BP_ZiplineBag_2_K2Node_ActorBoundEvent_149_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_1_K2Node_ActorBoundEvent_37_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Left_K2Node_ActorBoundEvent_62_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Right_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_BTCWallet_Vent_K2Node_ActorBoundEvent_71_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageSecure_K2Node_ActorBoundEvent_56_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_K2Node_ActorBoundEvent_92_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Money_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_11_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_CageStore_Painting_K2Node_ActorBoundEvent_47_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Left_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Right_K2Node_ActorBoundEvent_26_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_Van_BTCWallet_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_vent_K2Node_ActorBoundEvent_140_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZBagTriggerVolume_zipline_K2Node_ActorBoundEvent_150_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_64_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard2_K2Node_ActorBoundEvent_66_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_10_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuard_K2Node_ActorBoundEvent_6_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_NightClub_Scripting_SBZFilteredTriggerVolumeVIPGuardDJBooth_K2Node_ActorBoundEvent_40_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_AlarmSounded_K2Node_ActorBoundEvent_33_SBZTimerDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_16_SBZTimerDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_27_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached);
+	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_ChopperDelay_K2Node_ActorBoundEvent_53_SBZTimerDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_15_SBZTimerDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZModifiableTimer_EscapeVanDelay_K2Node_ActorBoundEvent_19_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached);
+	void BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_AssembleCage_K2Node_ActorBoundEvent_45_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_BreakSkylight_K2Node_ActorBoundEvent_94_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_SecureCash_K2Node_ActorBoundEvent_93_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZObjective_LOUD_StealCash_K2Node_ActorBoundEvent_41_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_133_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant2_K2Node_ActorBoundEvent_9_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_132_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant3_K2Node_ActorBoundEvent_48_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Accountant_K2Node_ActorBoundEvent_65_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index0_K2Node_ActorBoundEvent_0_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index1_K2Node_ActorBoundEvent_147_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_index2_K2Node_ActorBoundEvent_148_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawn_Owner_K2Node_ActorBoundEvent_25_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnEmployee_DJ8_K2Node_ActorBoundEvent_125_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_1_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_AccountantBodyguard_K2Node_ActorBoundEvent_74_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard10_K2Node_ActorBoundEvent_28_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard12_K2Node_ActorBoundEvent_30_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard13_K2Node_ActorBoundEvent_29_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_131_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard4_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_ForceSpawn_Guard5_K2Node_ActorBoundEvent_143_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Left_K2Node_ActorBoundEvent_120_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_Right_K2Node_ActorBoundEvent_121_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Guard_Entrance_VIP2_K2Node_ActorBoundEvent_152_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPawnSpawnPredefined_Insider1_K2Node_ActorBoundEvent_82_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_126_SBZEscapeTimerDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZPlayerEscapeVolume_1_K2Node_ActorBoundEvent_145_SBZEscapeTimerDelegate__DelegateSignature();
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_MainENtrance_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ11_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ12_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ13_K2Node_ActorBoundEvent_4_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OBJ3_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_OwnerOffice_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundDJBooth_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerFoundVIPEntrance_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant2_K2Node_ActorBoundEvent_135_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant3_K2Node_ActorBoundEvent_134_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_PlayerTalkAccountant_K2Node_ActorBoundEvent_119_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_01_K2Node_ActorBoundEvent_153_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_02_K2Node_ActorBoundEvent_154_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_Vent_03_K2Node_ActorBoundEvent_155_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolume_VIPentrance_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZPlayerTriggerVolumeInsider_1_K2Node_ActorBoundEvent_81_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_NightClub_Scripting_SBZTrafficSpline_4_K2Node_ActorBoundEvent_51_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
+	void BndEvt__SBZTrafficSpline_FirstResponders2_K2Node_ActorBoundEvent_43_SBZSplineOnEnter__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
+	void BribeGuard_EvaluateOnProximity();
+	void BribeGuard_OpenDoor();
+	void BribeGuard_Refused();
+	void BTCWalletPickedUp();
+	void BTCWalletPickedUp_StartLoudSecure();
+	void BTCWalletPickedUp_StartStealthSecure();
+	void BuildingEntered_CompatibleWIthInsider();
+	void BuildingEntered_GeneralHandling();
+	void BuildingEntered_UpdateLevelInteracts();
+	void BuildingEntered_UpdateObjectives();
+	void CableBoxInput_CablesCut();
+	void CableBoxInput_Dispatch_Alarm_Arm();
+	void CableBoxInput_Dispatch_Alarm_Execute();
+	void CableBoxInput_Dispatch_Evaluate();
+	void CableBoxInput_Dispatch_Search();
+	void CableBoxInput_Evaluation(bool WasSuccess, class ABP_ConnectedCableBox_C* ReportingCableBox);
+	void CableBoxInput_ReenableCorrectBox();
+	void CableBoxInput_RemoveAccountantRemoveMarkers();
+	void CablesCut();
+	void CageAssemblyCompleted();
+	void CageAssemblyCompleted_StartObjectiveSecureCryptoWallet();
+	void CageAssemblyCompleted_StartObjectiveStealCash();
+	void CageAssemblyCompleted_StartObjectiveStealCash_AdditionalSetup();
+	void CardPickedUp();
+	void CheckAmountBagsSecured();
+	void CheckBagsSecured_CageOnly();
+	void ChopperDelay_Setup();
+	void ChopperEvent_PlayHeisterVO();
+	void CompleteObjective_SecureTheCryptoWallet();
+	void CompleteVIPEntranceStartOwnerOffice();
+	void CompleteVIPEntranceStartOwnerOffice_HintAtOwnerOffice();
+	void CompleteVIPEntranceStartOwnerOffice_UpdateObjectives();
+	void CryptoWalletWiped_PrepareEscape();
+	void CryptoWalletWiped_UpdateObjectives();
+	void DeactivateStealthStuff();
+	void DeactivateSubwayEscapeZone();
+	void DeactivateSubwaySecureZones();
+	void DeactivateVentSecureZone();
+	void DisableClubownerObjectiveAndMarker();
+	void DisableDistractGuardVIP();
+	void DisableObjectiveMeetInsider();
+	void DisableZiplineArea();
+	void DistractVIPEntranceGuard();
+	void DriveAwayStealthGetaway();
+	void Enable_Heli_Cage();
+	void EnableAssaultVentVolumes();
+	void EnableObjectiveTamperWithSpeakers();
+	void EnablePaintingAndInvitationOnCondition();
+	void EndMission_FinalCountDown();
+	void EndMission_Loud();
+	void EndMission_Stealth();
+	void EntranceGuard1_AddLoot();
+	void EntranceGuard1_SetCharacter(class UObject* SpawnedPawn);
+	void EntranceGuard2_SetCharacter(class UObject* SpawnedPawn);
+	void EventClubOwnerFound(class ASBZCharacter* FoundBy);
+	void ExecuteUbergraph_G_NightClub_Scripting(int32 EntryPoint);
+	void FailObjective_AccountantFindLure();
+	void FirstVaultBagPicked();
+	void ForgeVIPInvitation_CompleteObjective_StartNewObjectiveShowToBouncer();
+	void ForgeVIPInvitation_SetVIPGuardAnimation();
+	void ForgeVIPInvitation_StartPrint();
+	void Give_VIP_access_challenge();
+	void HackRifkinsPhone_ObjectiveHandling();
+	void HackRifkinsPhone_ResolveOwnersOffice();
+	void HackRifkinsPhone_SpawnRifkin();
+	void HackRifkinsPhone_Start();
+	void HackRifkinsPhone_Success();
+	void HackRifkinsPhone_Success_CompleteObjectiveHackOwnerPhone();
+	void HackRifkinsPhone_Success_StartObjectiveUnlockDisplayCase();
+	void HackRifkinsPhone_ToggleObjectiveDigitalPickpocketing();
+	void HackRifkinsPhone_ToggleObjectiveHackOwnerPhone();
+	void HandleNPCsDuringDJDistraction();
+	void HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState);
+	void HelicageUpdate_BagProgress();
+	void HelicageUpdate_BagProgress_UpdateHelicageInteracts();
+	void InsideVIP_Authority_Stealth_UpdateObjectives();
+	void InsideVIP_Authority_UpdateProgressAndObjectives();
+	void InsideVIP_EnableForAssault();
+	void InsideVIP_OpenDoors();
+	void InsideVIP_SendEventShowServerRoomWP();
+	void InsideVIP_SendLeadGuardDown();
+	void InsideVIP_StealthUpdates();
+	void InsideVIP_UpdateInteractables();
+	void LAZER_CALL(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo);
+	void LazerCall_ForwardA(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo);
+	void LazerCall_ForwardB(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo);
+	void LootProgress_EvaluateValue_Loud(const struct FSBZBagHandle& SBZBagHandle);
+	void LootProgress_EvaluateValue_Stealth(const struct FSBZBagHandle& SBZBagHandle);
+	void LootProgress_UpdateLoud(int32 Progress);
+	void LootProgress_UpdateStealth(int32 Progress);
+	void LureAccountant_DetermineVariant();
+	void LureAccountant_MoveAccountant(int32 Variant);
+	void LureAccountant_Start();
+	void LureGuards();
+	void MeetInsider_Sequence1();
+	void MeetInsider_Sequence2();
+	void MeetInsider_Sequence3();
+	void MeetInsider_SpawnKeyCard();
+	void MeetInsider_UpdateObjectives();
+	void MusicalDistraction_MusicAndVFX();
+	void NetworkBoxHacked_PlayDialogue();
+	void NetworkBoxHacked_PlayHeisterVO();
+	void NetworkBoxHacked_UpdateInteractions();
+	void NetworkBoxHacked_UpdateObjectives();
+	void NotifyPlayerToScanTemplateVIP();
+	void OnCanceled_event();
+	void OnComplete_Event();
+	void OnEscapeVanCompleted();
+	void OnEscapeVanCompleted_UpdateEscapeVan();
+	void OnEscapeVanCompleted_UpdateObjectives();
+	void OnLevelModifiersApplied(ESBZDifficulty InDifficulty, const TArray<ESBZSecurityCompany>& InCompanies);
+	void OnOverkillWeaponRequested();
+	void OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle);
+	void OnPlayersCarryBagChanged(const struct FSBZPlayersCarryBagChangedEvent& Data);
+	void OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer);
+	void OnRandomPlacementStarted();
+	void OnServerCompleteInteraction(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
+	void OverrideVaultDoors_Evaluate(ESBZModuleActorState NewState);
+	void OverrideVaultDoors_Execute();
+	void OverrideVaultDoors_UpdateObjectives_Loud();
+	void OverrideVaultDoors_UpdateObjectives_Stealth();
+	void OwnerLeftCurrentSlot(int32 NextSlot);
+	void PlayerEnteredTrigger(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult);
+	void PlayerFoundServerRoom();
+	void PlayerFoundServerRoom_PlayConditionalDialogue();
+	void PlayerFoundServerRoom_UpdateMarkers();
+	void PlayerFoundServerRoom_UpdateObjectives();
+	void PlayerFoundVaultRoom();
+	void PlayHeisterVO(const class USBZVoiceCommentDataAsset* CommentDataAsset, const class AActor* Actor);
+	void RandomizeAccountantLocation();
+	void RandomizeAccountantLocation_DestroyUnused();
+	void RandomizeAccountantLocation_SpawnVIP();
+	void RandomizeAccountantPhone();
+	void RandomizePrivateEvent();
+	void RandomizeSubwayRooms();
+	void RandomizeVaultHack();
+	void RandomizeVIPLaptop();
+	void ReadyHelicopter_ActivateEscape();
+	void ReadyHelicopter_EvaluateConditions();
+	void ReadyHelicopter_ObtainMoreCash();
+	void ReceiveBeginPlay();
+	void RemoveVIPInvitation();
+	void SabotagePointInteraction(bool Sabotaged);
+	void SabotagePointInteraction_DisableHackableNetworkBoxes();
+	void SabotagePointInteraction_EnableHackingAndSabotage();
+	void ServerDoorAccess_CompleteOverrideEyeScanner();
+	void ServerDoorAccess_StartOverrideEyeScanner();
+	void ServerDoorLocked();
+	void ServerDoorLocked_StartCutThePower();
+	void ServerDoorUnlocked();
+	void ServerRoomBoxA400(const int32& Integer);
+	void ServerRoomBoxB300(const int32& Integer);
+	void ServerRoomBoxC250(const int32& Integer);
+	void ServerRoomBoxD175(const int32& Integer);
+	void ServerRoomBoxE670(const int32& Integer);
+	void ServerRoomBoxF430(const int32& Integer);
+	void ServerRoomBoxG310(const int32& Integer);
+	void ServerRoomBoxH200(const int32& Integer);
+	void ServerRoomBoxJ700(const int32& Integer);
+	void ServerRoomBoxL115(const int32& Integer);
+	void SetAccountant(class UObject* SpawnedPawn, class ASBZPlayerTriggerVolume* VolumeToEnable);
+	void SetAccountantBodyguardAndAssignPatrols(class UObject* SpawnedPawn);
+	void SetDisplayCaseLockdownDisabled();
+	void SetGuardInPlace();
+	void SetGuardInPlace_CheckDisableAsObjective();
+	void SetPrivateEvent_Disable();
+	void SetPrivateEvent_Enable();
+	void SetRandomRooms();
+	void SetRandRoom_SecurityRoom(const class FString& RoomName);
+	void SetRandRoom_ServerRoom(const class FString& RoomName);
+	void SetRandRoom_Vault(const class FString& RoomName);
+	void SetRifkinsSpawner(int32 SelectedSetup);
+	void SetRoomDoorOnInteractedState(ESBZModuleActorState NewState, class ASBZGate* DoorToUpdate);
+	void SetupAccountantForObjective();
+	void SetupAccountantPC();
+	void SetUpClubOwner(class APawn* Object);
+	void SetUpClubOwnerLootPhone();
+	void SetUpCorrectCableBox1(const int32 InCorrectColorIndex, class ABP_ConnectedCableBox_C* CorrectCableBox);
+	void SetupEscapeVan();
+	void SetupOwnerPC();
+	void SetupPrinterLaptopForUse();
+	void SetZiplineAreaEnabled(bool IsEnabled);
+	void SetZiplineBagState(bool NewState);
+	void SkylightDestroyed_Event_0();
+	void SPARKS_CALL(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo);
+	void SparksCall_ForwardA(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo);
+	void SparksCall_FowardB(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo);
+	void SpawnInsider();
+	void SpawnVIPAndBodyguards();
+	void SpeakersInteraction_EnableKeyboardForDistraction();
+	void SpeakersInteraction_IncrementUses(bool NewState);
+	void StartObjective_EscapeMission();
+	void StartTimerChopperDelay();
+	void StartTimerVanDelay();
+	void TalkToAccountant_AndPerformAnimatedResponses(int32 Variant);
+	void TalkToAccountant_AssignEventVisitCardPickUp();
+	void TalkToAccountant_DisableSetup();
+	void TalkToVIPGuard_Accepted_HandleObjectiveAndDialogue();
+	void TalkToVIPGuard_Refused();
+	void TalkToVIPGuard_Start();
+	void TriggeredAlarm();
+	void TriggeredAlarm_DisableSecureZones();
+	void TriggeredAlarm_SealVIPAreas();
+	void TriggeredAlarm_SetVaultAccessToHackable();
+	void UpdateIsVIPGuardInPlace(int32 FilteredTotalActorsInVolume);
+	void UpdateObjectiveUnlockDisplayCase();
+	void VaultEmpty();
+	void VaultHackStarted_EnableSabotagePoints();
+	void VaultHackStarted_Event();
+	void WaypointHackableNetworkBoxAndDisableSabotage();
 
 public:
 	static class UClass* StaticClass()

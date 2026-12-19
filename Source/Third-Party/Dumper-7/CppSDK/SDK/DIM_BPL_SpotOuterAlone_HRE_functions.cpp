@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function DIM_BPL_SpotOuterAlone_HRE.DIM_BPL_SpotOuterAlone_HRE_C.ExecuteUbergraph_DIM_BPL_SpotOuterAlone_HRE
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ADIM_BPL_SpotOuterAlone_HRE_C::ExecuteUbergraph_DIM_BPL_SpotOuterAlone_HRE(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "DIM_BPL_SpotOuterAlone_HRE_C", "ExecuteUbergraph_DIM_BPL_SpotOuterAlone_HRE", FuncInfo);
-
-	Params::DIM_BPL_SpotOuterAlone_HRE_C_ExecuteUbergraph_DIM_BPL_SpotOuterAlone_HRE Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function DIM_BPL_SpotOuterAlone_HRE.DIM_BPL_SpotOuterAlone_HRE_C.BndEvt__BPL_SpotOuterAlone_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ADIM_BPL_SpotOuterAlone_HRE_C::BndEvt__BPL_SpotOuterAlone_SBZCosmeticDestru
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function DIM_BPL_SpotOuterAlone_HRE.DIM_BPL_SpotOuterAlone_HRE_C.ExecuteUbergraph_DIM_BPL_SpotOuterAlone_HRE
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ADIM_BPL_SpotOuterAlone_HRE_C::ExecuteUbergraph_DIM_BPL_SpotOuterAlone_HRE(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "DIM_BPL_SpotOuterAlone_HRE_C", "ExecuteUbergraph_DIM_BPL_SpotOuterAlone_HRE", FuncInfo);
+
+	Params::DIM_BPL_SpotOuterAlone_HRE_C_ExecuteUbergraph_DIM_BPL_SpotOuterAlone_HRE Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

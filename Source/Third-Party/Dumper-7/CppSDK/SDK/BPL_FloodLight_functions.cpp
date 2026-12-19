@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_FloodLight.BPL_FloodLight_C.ExecuteUbergraph_BPL_FloodLight
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPL_FloodLight_C::ExecuteUbergraph_BPL_FloodLight(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_FloodLight_C", "ExecuteUbergraph_BPL_FloodLight", FuncInfo);
-
-	Params::BPL_FloodLight_C_ExecuteUbergraph_BPL_FloodLight Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_FloodLight.BPL_FloodLight_C.BndEvt__BPL_FloodLight_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPL_FloodLight_C::BndEvt__BPL_FloodLight_SBZCosmeticDestruction_K2Node_Com
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_FloodLight.BPL_FloodLight_C.ExecuteUbergraph_BPL_FloodLight
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPL_FloodLight_C::ExecuteUbergraph_BPL_FloodLight(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_FloodLight_C", "ExecuteUbergraph_BPL_FloodLight", FuncInfo);
+
+	Params::BPL_FloodLight_C_ExecuteUbergraph_BPL_FloodLight Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

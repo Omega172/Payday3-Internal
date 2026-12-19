@@ -16,31 +16,39 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ArmoredTransport_WheeledVehicle.BP_ArmoredTransport_WheeledVehicle_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ArmoredTransport_WheeledVehicle.BP_ArmoredTransport_WheeledVehicle_C.BndEvt__BP_ArmoredTransport_WheeledVehicle_engineSound_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// bool                                    bState                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ArmoredTransport_WheeledVehicle_C::UserConstructionScript()
+void ABP_ArmoredTransport_WheeledVehicle_C::BndEvt__BP_ArmoredTransport_WheeledVehicle_engineSound_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_ArmoredTransport_WheeledVehicle_engineSound_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_ArmoredTransport_WheeledVehicle_C_BndEvt__BP_ArmoredTransport_WheeledVehicle_engineSound_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature Parms{};
+
+	Parms.bState = bState;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ArmoredTransport_WheeledVehicle.BP_ArmoredTransport_WheeledVehicle_C.setEngineSound
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_ArmoredTransport_WheeledVehicle.BP_ArmoredTransport_WheeledVehicle_C.ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle
+// (Final, UbergraphFunction)
 // Parameters:
-// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ArmoredTransport_WheeledVehicle_C::setEngineSound(bool enabled)
+void ABP_ArmoredTransport_WheeledVehicle_C::ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setEngineSound", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ArmoredTransport_WheeledVehicle_C", "ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle", FuncInfo);
 
-	Params::BP_ArmoredTransport_WheeledVehicle_C_setEngineSound Parms{};
+	Params::BP_ArmoredTransport_WheeledVehicle_C_ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle Parms{};
 
-	Parms.enabled = enabled;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -66,41 +74,33 @@ void ABP_ArmoredTransport_WheeledVehicle_C::setBackDoors(ESBZVehicleDoorState do
 }
 
 
-// Function BP_ArmoredTransport_WheeledVehicle.BP_ArmoredTransport_WheeledVehicle_C.ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle
-// (Final, UbergraphFunction)
+// Function BP_ArmoredTransport_WheeledVehicle.BP_ArmoredTransport_WheeledVehicle_C.setEngineSound
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ArmoredTransport_WheeledVehicle_C::ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle(int32 EntryPoint)
+void ABP_ArmoredTransport_WheeledVehicle_C::setEngineSound(bool enabled)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ArmoredTransport_WheeledVehicle_C", "ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setEngineSound", FnName));
 
-	Params::BP_ArmoredTransport_WheeledVehicle_C_ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle Parms{};
+	Params::BP_ArmoredTransport_WheeledVehicle_C_setEngineSound Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.enabled = enabled;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ArmoredTransport_WheeledVehicle.BP_ArmoredTransport_WheeledVehicle_C.BndEvt__BP_ArmoredTransport_WheeledVehicle_engineSound_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// bool                                    bState                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_ArmoredTransport_WheeledVehicle.BP_ArmoredTransport_WheeledVehicle_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_ArmoredTransport_WheeledVehicle_C::BndEvt__BP_ArmoredTransport_WheeledVehicle_engineSound_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState, bool bDoCosmetics)
+void ABP_ArmoredTransport_WheeledVehicle_C::UserConstructionScript()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_ArmoredTransport_WheeledVehicle_engineSound_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	Params::BP_ArmoredTransport_WheeledVehicle_C_BndEvt__BP_ArmoredTransport_WheeledVehicle_engineSound_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature Parms{};
-
-	Parms.bState = bState;
-	Parms.bDoCosmetics = bDoCosmetics;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

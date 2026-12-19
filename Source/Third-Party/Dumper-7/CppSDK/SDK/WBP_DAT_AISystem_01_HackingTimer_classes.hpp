@@ -33,8 +33,8 @@ public:
 	class UImage*                                 Logo;                                              // 0x0338(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void setProgress(int32 InputPin);
 	void ExecuteUbergraph_WBP_DAT_AISystem_01_HackingTimer(int32 EntryPoint);
+	void setProgress(int32 InputPin);
 
 public:
 	static class UClass* StaticClass()

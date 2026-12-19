@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "BP_STO_ConstructionCrane_01_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -28,9 +28,9 @@ public:
 	class UDecalComponent*                        Decal_1;                                           // 0x0538(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void setContainerVisibility(bool enabled);
-	void ExecuteUbergraph_BP_SHI_ConstructionCrane_01(int32 EntryPoint);
 	void BndEvt__BP_SHI_ConstructionCrane_01_containerVisibility_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState, bool bDoCosmetics);
+	void ExecuteUbergraph_BP_SHI_ConstructionCrane_01(int32 EntryPoint);
+	void setContainerVisibility(bool enabled);
 
 public:
 	static class UClass* StaticClass()

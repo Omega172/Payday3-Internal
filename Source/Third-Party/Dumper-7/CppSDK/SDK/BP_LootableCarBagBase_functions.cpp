@@ -16,61 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_LootableCarBagBase.BP_LootableCarBagBase_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_LootableCarBagBase_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LootableCarBagBase.BP_LootableCarBagBase_C.setLootVisibility
-// (Private, BlueprintCallable, BlueprintEvent)
+// Function BP_LootableCarBagBase.BP_LootableCarBagBase_C.BndEvt__BP_LootableCarBagBase_Interactable_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const class USBZBaseInteractableComponent*InteractableComponent                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bInNewState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LootableCarBagBase_C::setLootVisibility(bool visible)
+void ABP_LootableCarBagBase_C::BndEvt__BP_LootableCarBagBase_Interactable_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setLootVisibility", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LootableCarBagBase_Interactable_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::BP_LootableCarBagBase_C_setLootVisibility Parms{};
+	Params::BP_LootableCarBagBase_C_BndEvt__BP_LootableCarBagBase_Interactable_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.visible = visible;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LootableCarBagBase.BP_LootableCarBagBase_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_LootableCarBagBase_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LootableCarBagBase.BP_LootableCarBagBase_C.ExecuteUbergraph_BP_LootableCarBagBase
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LootableCarBagBase_C::ExecuteUbergraph_BP_LootableCarBagBase(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_LootableCarBagBase_C", "ExecuteUbergraph_BP_LootableCarBagBase", FuncInfo);
-
-	Params::BP_LootableCarBagBase_C_ExecuteUbergraph_BP_LootableCarBagBase Parms{};
-
-	Parms.EntryPoint = EntryPoint;
+	Parms.InteractableComponent = InteractableComponent;
+	Parms.bInNewState = bInNewState;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -94,23 +54,63 @@ void ABP_LootableCarBagBase_C::BP_OnChangedToSecondaryType(bool bDoCosmetics)
 }
 
 
-// Function BP_LootableCarBagBase.BP_LootableCarBagBase_C.BndEvt__BP_LootableCarBagBase_Interactable_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
+// Function BP_LootableCarBagBase.BP_LootableCarBagBase_C.ExecuteUbergraph_BP_LootableCarBagBase
+// (Final, UbergraphFunction)
 // Parameters:
-// const class USBZBaseInteractableComponent*InteractableComponent                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bInNewState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LootableCarBagBase_C::BndEvt__BP_LootableCarBagBase_Interactable_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState)
+void ABP_LootableCarBagBase_C::ExecuteUbergraph_BP_LootableCarBagBase(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LootableCarBagBase_Interactable_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_LootableCarBagBase_C", "ExecuteUbergraph_BP_LootableCarBagBase", FuncInfo);
 
-	Params::BP_LootableCarBagBase_C_BndEvt__BP_LootableCarBagBase_Interactable_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature Parms{};
+	Params::BP_LootableCarBagBase_C_ExecuteUbergraph_BP_LootableCarBagBase Parms{};
 
-	Parms.InteractableComponent = InteractableComponent;
-	Parms.bInNewState = bInNewState;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LootableCarBagBase.BP_LootableCarBagBase_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_LootableCarBagBase_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_LootableCarBagBase.BP_LootableCarBagBase_C.setLootVisibility
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LootableCarBagBase_C::setLootVisibility(bool visible)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setLootVisibility", FnName));
+
+	Params::BP_LootableCarBagBase_C_setLootVisibility Parms{};
+
+	Parms.visible = visible;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LootableCarBagBase.BP_LootableCarBagBase_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_LootableCarBagBase_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

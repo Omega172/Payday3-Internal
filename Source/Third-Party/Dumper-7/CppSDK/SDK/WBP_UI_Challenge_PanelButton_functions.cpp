@@ -28,26 +28,6 @@ void UWBP_UI_Challenge_PanelButton_C::Construct()
 }
 
 
-// Function WBP_UI_Challenge_PanelButton.WBP_UI_Challenge_PanelButton_C.ConvertProgressMinMaxToMeters
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   InMaxValueToUse                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   InMinValueToUse                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Challenge_PanelButton_C::ConvertProgressMinMaxToMeters(int32 InMaxValueToUse, int32 InMinValueToUse)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConvertProgressMinMaxToMeters", FnName));
-
-	Params::WBP_UI_Challenge_PanelButton_C_ConvertProgressMinMaxToMeters Parms{};
-
-	Parms.InMaxValueToUse = InMaxValueToUse;
-	Parms.InMinValueToUse = InMinValueToUse;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_UI_Challenge_PanelButton.WBP_UI_Challenge_PanelButton_C.ExecuteUbergraph_WBP_UI_Challenge_PanelButton
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -117,6 +97,24 @@ void UWBP_UI_Challenge_PanelButton_C::OnLoaded_575B882949292613E393E8B9DEA74294(
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_575B882949292613E393E8B9DEA74294", FnName));
 
 	Params::WBP_UI_Challenge_PanelButton_C_OnLoaded_575B882949292613E393E8B9DEA74294 Parms{};
+
+	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_UI_Challenge_PanelButton.WBP_UI_Challenge_PanelButton_C.OnLoaded_6ABB2C33495649B25E0D59AD80C9C546
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_UI_Challenge_PanelButton_C::OnLoaded_6ABB2C33495649B25E0D59AD80C9C546(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_6ABB2C33495649B25E0D59AD80C9C546", FnName));
+
+	Params::WBP_UI_Challenge_PanelButton_C_OnLoaded_6ABB2C33495649B25E0D59AD80C9C546 Parms{};
 
 	Parms.Loaded = Loaded;
 
@@ -214,6 +212,24 @@ void UWBP_UI_Challenge_PanelButton_C::SetGoldRewardInfo(int32 InQuantity)
 }
 
 
+// Function WBP_UI_Challenge_PanelButton.WBP_UI_Challenge_PanelButton_C.SetGotoHighlight
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// bool                                    bIsGotoHighlightActive                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_UI_Challenge_PanelButton_C::SetGotoHighlight(bool bIsGotoHighlightActive)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGotoHighlight", FnName));
+
+	Params::WBP_UI_Challenge_PanelButton_C_SetGotoHighlight Parms{};
+
+	Parms.bIsGotoHighlightActive = bIsGotoHighlightActive;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_UI_Challenge_PanelButton.WBP_UI_Challenge_PanelButton_C.SetInfamyRewardInfo
 // (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -237,8 +253,9 @@ void UWBP_UI_Challenge_PanelButton_C::SetInfamyRewardInfo(int32 InInfamyRewardPo
 // Parameters:
 // class UPaperSprite*                     InIconSprite                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // int32                                   InItemQuantity                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UObject*                          ResourceObject                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_UI_Challenge_PanelButton_C::SetItemRewardInfo(class UPaperSprite* InIconSprite, int32 InItemQuantity)
+void UWBP_UI_Challenge_PanelButton_C::SetItemRewardInfo(class UPaperSprite* InIconSprite, int32 InItemQuantity, class UObject* ResourceObject)
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetItemRewardInfo", FnName));
@@ -247,6 +264,7 @@ void UWBP_UI_Challenge_PanelButton_C::SetItemRewardInfo(class UPaperSprite* InIc
 
 	Parms.InIconSprite = InIconSprite;
 	Parms.InItemQuantity = InItemQuantity;
+	Parms.ResourceObject = ResourceObject;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -305,11 +323,12 @@ void UWBP_UI_Challenge_PanelButton_C::SetProgressText()
 
 
 // Function WBP_UI_Challenge_PanelButton.WBP_UI_Challenge_PanelButton_C.SetRewardIcon
-// (Public, BlueprintCallable, BlueprintEvent)
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UPaperSprite*                     InIconSprite                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class UObject*                          ResourceObject                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_UI_Challenge_PanelButton_C::SetRewardIcon(class UPaperSprite* InIconSprite)
+void UWBP_UI_Challenge_PanelButton_C::SetRewardIcon(class UPaperSprite* InIconSprite, class UObject* ResourceObject)
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRewardIcon", FnName));
@@ -317,6 +336,7 @@ void UWBP_UI_Challenge_PanelButton_C::SetRewardIcon(class UPaperSprite* InIconSp
 	Params::WBP_UI_Challenge_PanelButton_C_SetRewardIcon Parms{};
 
 	Parms.InIconSprite = InIconSprite;
+	Parms.ResourceObject = ResourceObject;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -349,24 +369,6 @@ void UWBP_UI_Challenge_PanelButton_C::SetWidgetSize()
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWidgetSize", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_UI_Challenge_PanelButton.WBP_UI_Challenge_PanelButton_C.UpdateRewardIconDimensions
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UPaperSprite*                     Sprite                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_Challenge_PanelButton_C::UpdateRewardIconDimensions(class UPaperSprite* Sprite)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateRewardIconDimensions", FnName));
-
-	Params::WBP_UI_Challenge_PanelButton_C_UpdateRewardIconDimensions Parms{};
-
-	Parms.Sprite = Sprite;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 

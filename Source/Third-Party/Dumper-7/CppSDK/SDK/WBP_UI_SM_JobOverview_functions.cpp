@@ -91,16 +91,16 @@ void UWBP_UI_SM_JobOverview_C::BP_OnIntroSequenceChanged(bool bIsStarted)
 // Function WBP_UI_SM_JobOverview.WBP_UI_SM_JobOverview_C.BP_OnPlayerStateCountChanged
 // (Event, Protected, BlueprintEvent)
 // Parameters:
-// class ASBZPlayerState*                  PlayerState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPlayerState*                  InPlayerState                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_UI_SM_JobOverview_C::BP_OnPlayerStateCountChanged(class ASBZPlayerState* PlayerState)
+void UWBP_UI_SM_JobOverview_C::BP_OnPlayerStateCountChanged(class ASBZPlayerState* InPlayerState)
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPlayerStateCountChanged", FnName));
 
 	Params::WBP_UI_SM_JobOverview_C_BP_OnPlayerStateCountChanged Parms{};
 
-	Parms.PlayerState = PlayerState;
+	Parms.InPlayerState = InPlayerState;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -109,16 +109,16 @@ void UWBP_UI_SM_JobOverview_C::BP_OnPlayerStateCountChanged(class ASBZPlayerStat
 // Function WBP_UI_SM_JobOverview.WBP_UI_SM_JobOverview_C.BP_OnPlayerStateSkipIntroSequenceChanged
 // (Event, Protected, BlueprintEvent)
 // Parameters:
-// class ASBZPlayerState*                  PlayerState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPlayerState*                  InPlayerState                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_UI_SM_JobOverview_C::BP_OnPlayerStateSkipIntroSequenceChanged(class ASBZPlayerState* PlayerState)
+void UWBP_UI_SM_JobOverview_C::BP_OnPlayerStateSkipIntroSequenceChanged(class ASBZPlayerState* InPlayerState)
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPlayerStateSkipIntroSequenceChanged", FnName));
 
 	Params::WBP_UI_SM_JobOverview_C_BP_OnPlayerStateSkipIntroSequenceChanged Parms{};
 
-	Parms.PlayerState = PlayerState;
+	Parms.InPlayerState = InPlayerState;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

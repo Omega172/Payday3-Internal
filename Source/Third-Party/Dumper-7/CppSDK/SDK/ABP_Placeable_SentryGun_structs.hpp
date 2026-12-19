@@ -15,13 +15,6 @@
 
 SDK_NAMESPACE_START
 
-// ScriptStruct ABP_Placeable_SentryGun.ABP_Placeable_SentryGun_C.AnimBlueprintGeneratedMutableData
-// 0x0000 (0x0001 - 0x0001)
-struct ABP_Placeable_SentryGun::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
-{
-};
-DUMPER7_ASSERTS_ABP_Placeable_SentryGun__FAnimBlueprintGeneratedMutableData;
-
 // ScriptStruct ABP_Placeable_SentryGun.ABP_Placeable_SentryGun_C.AnimBlueprintGeneratedConstantData
 // 0x01BF (0x01C0 - 0x0001)
 struct ABP_Placeable_SentryGun::FAnimBlueprintGeneratedConstantData final : public FAnimBlueprintConstantData
@@ -47,5 +40,12 @@ public:
 	struct FAnimNodeExposedValueHandler_PropertyAccess AnimGraphNode_Slot;                           // 0x0188(0x0038)()
 };
 DUMPER7_ASSERTS_ABP_Placeable_SentryGun__FAnimBlueprintGeneratedConstantData;
+
+// ScriptStruct ABP_Placeable_SentryGun.ABP_Placeable_SentryGun_C.AnimBlueprintGeneratedMutableData
+// 0x0000 (0x0001 - 0x0001)
+struct ABP_Placeable_SentryGun::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
+{
+};
+DUMPER7_ASSERTS_ABP_Placeable_SentryGun__FAnimBlueprintGeneratedMutableData;
 
 SDK_NAMESPACE_END

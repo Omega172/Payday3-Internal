@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_CloakerAttributeSet.BP_CloakerAttributeSet_C
-// 0x0000 (0x0280 - 0x0280)
+// 0x0000 (0x02D8 - 0x02D8)
 class UBP_CloakerAttributeSet_C final : public USBZAICharacterAttributeSet
 {
 public:

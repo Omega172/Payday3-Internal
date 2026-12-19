@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_VFX_Nighclub_Trigger.BP_VFX_Nighclub_Trigger_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_VFX_Nighclub_Trigger_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_VFX_Nighclub_Trigger.BP_VFX_Nighclub_Trigger_C.ExecuteUbergraph_BP_VFX_Nighclub_Trigger
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void ABP_VFX_Nighclub_Trigger_C::ExecuteUbergraph_BP_VFX_Nighclub_Trigger(int32 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_VFX_Nighclub_Trigger.BP_VFX_Nighclub_Trigger_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_VFX_Nighclub_Trigger_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

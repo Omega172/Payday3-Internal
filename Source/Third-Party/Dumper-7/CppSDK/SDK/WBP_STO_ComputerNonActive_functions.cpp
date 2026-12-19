@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function WBP_STO_ComputerNonActive.WBP_STO_ComputerNonActive_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_STO_ComputerNonActive_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_STO_ComputerNonActive.WBP_STO_ComputerNonActive_C.ExecuteUbergraph_WBP_STO_ComputerNonActive
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void UWBP_STO_ComputerNonActive_C::ExecuteUbergraph_WBP_STO_ComputerNonActive(in
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_STO_ComputerNonActive.WBP_STO_ComputerNonActive_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_STO_ComputerNonActive_C::Construct()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

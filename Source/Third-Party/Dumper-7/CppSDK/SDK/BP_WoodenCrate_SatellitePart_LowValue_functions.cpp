@@ -16,27 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_WoodenCrate_SatellitePart_LowValue.BP_WoodenCrate_SatellitePart_LowValue_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_WoodenCrate_SatellitePart_LowValue.BP_WoodenCrate_SatellitePart_LowValue_C.autoAddObjects
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// double                                  OverlapMultiplier                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_WoodenCrate_SatellitePart_LowValue_C::UserConstructionScript()
+void ABP_WoodenCrate_SatellitePart_LowValue_C::autoAddObjects(double OverlapMultiplier)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"autoAddObjects", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
-}
+	Params::BP_WoodenCrate_SatellitePart_LowValue_C_autoAddObjects Parms{};
 
+	Parms.OverlapMultiplier = OverlapMultiplier;
 
-// Function BP_WoodenCrate_SatellitePart_LowValue.BP_WoodenCrate_SatellitePart_LowValue_C.ReceiveDestroyed
-// (Event, Public, BlueprintEvent)
-
-void ABP_WoodenCrate_SatellitePart_LowValue_C::ReceiveDestroyed()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -58,21 +52,27 @@ void ABP_WoodenCrate_SatellitePart_LowValue_C::ExecuteUbergraph_BP_WoodenCrate_S
 }
 
 
-// Function BP_WoodenCrate_SatellitePart_LowValue.BP_WoodenCrate_SatellitePart_LowValue_C.autoAddObjects
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// double                                  OverlapMultiplier                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_WoodenCrate_SatellitePart_LowValue.BP_WoodenCrate_SatellitePart_LowValue_C.ReceiveDestroyed
+// (Event, Public, BlueprintEvent)
 
-void ABP_WoodenCrate_SatellitePart_LowValue_C::autoAddObjects(double OverlapMultiplier)
+void ABP_WoodenCrate_SatellitePart_LowValue_C::ReceiveDestroyed()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"autoAddObjects", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
-	Params::BP_WoodenCrate_SatellitePart_LowValue_C_autoAddObjects Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.OverlapMultiplier = OverlapMultiplier;
 
-	UObject::ProcessEvent(Func, &Parms);
+// Function BP_WoodenCrate_SatellitePart_LowValue.BP_WoodenCrate_SatellitePart_LowValue_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_WoodenCrate_SatellitePart_LowValue_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

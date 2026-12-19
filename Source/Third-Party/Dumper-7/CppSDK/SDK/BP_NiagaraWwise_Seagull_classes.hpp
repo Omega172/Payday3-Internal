@@ -24,10 +24,10 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0378(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void ReceiveEndPlay(EEndPlayReason EndPlayReason_ReceiveEndPlay);
-	void ReceiveDestroyed();
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_NiagaraWwise_Seagull(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void ReceiveDestroyed();
+	void ReceiveEndPlay(EEndPlayReason EndPlayReason);
 
 public:
 	static class UClass* StaticClass()

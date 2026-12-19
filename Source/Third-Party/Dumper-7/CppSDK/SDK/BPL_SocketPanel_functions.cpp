@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_SocketPanel.BPL_SocketPanel_C.ExecuteUbergraph_BPL_SocketPanel
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void BPL_SocketPanel::ABPL_SocketPanel_C::ExecuteUbergraph_BPL_SocketPanel(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_SocketPanel_C", "ExecuteUbergraph_BPL_SocketPanel", FuncInfo);
-
-	Params::BPL_SocketPanel_C_ExecuteUbergraph_BPL_SocketPanel Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_SocketPanel.BPL_SocketPanel_C.BndEvt__BPL_SocketPanel_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void BPL_SocketPanel::ABPL_SocketPanel_C::BndEvt__BPL_SocketPanel_SBZCosmeticDes
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_SocketPanel.BPL_SocketPanel_C.ExecuteUbergraph_BPL_SocketPanel
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void BPL_SocketPanel::ABPL_SocketPanel_C::ExecuteUbergraph_BPL_SocketPanel(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_SocketPanel_C", "ExecuteUbergraph_BPL_SocketPanel", FuncInfo);
+
+	Params::BPL_SocketPanel_C_ExecuteUbergraph_BPL_SocketPanel Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

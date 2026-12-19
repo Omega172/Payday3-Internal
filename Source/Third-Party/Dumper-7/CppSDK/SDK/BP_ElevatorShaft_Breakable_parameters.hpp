@@ -18,84 +18,24 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.UserConstructionScript
-// 0x0070 (0x0070 - 0x0000)
-struct BP_ElevatorShaft_Breakable_C_UserConstructionScript final
-{
-public:
-	struct FTransform                             CallFunc_GetTransform_ReturnValue;                 // 0x0000(0x0060)(ConstParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_Divide_DoubleDouble_ReturnValue;          // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_SetPlayRate_NewRate_ImplicitCast;         // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_UserConstructionScript;
-
-// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.spawnExplosionVFX
-// 0x0001 (0x0001 - 0x0000)
-struct BP_ElevatorShaft_Breakable_C_spawnExplosionVFX final
-{
-public:
-	bool                                          doCosmetics;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_spawnExplosionVFX;
-
-// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.ReactToCloset
+// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.BP_EnabledChanged
 // 0x0002 (0x0002 - 0x0000)
-struct BP_ElevatorShaft_Breakable_C_ReactToCloset final
+struct BP_ElevatorShaft_Breakable_C_BP_EnabledChanged final
 {
 public:
-	bool                                          bActorsInCloset;                                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bEnabled;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_ReactToCloset;
+DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_BP_EnabledChanged;
 
-// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.perlinRemap
-// 0x00F8 (0x00F8 - 0x0000)
-struct BP_ElevatorShaft_Breakable_C_perlinRemap final
+// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.BP_OnExplosion
+// 0x0001 (0x0001 - 0x0000)
+struct BP_ElevatorShaft_Breakable_C_BP_OnExplosion final
 {
 public:
-	double                                        amplitude;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        frequency;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                ReturnValue;                                       // 0x0010(0x0018)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_Multiply_DoubleDouble_ReturnValue;        // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_BreakTransform_Location;                  // 0x0030(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               CallFunc_BreakTransform_Rotation;                  // 0x0048(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	struct FVector                                CallFunc_BreakTransform_Scale;                     // 0x0060(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_GetGameTimeInSeconds_ReturnValue;         // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_Multiply_DoubleDouble_ReturnValue_1;      // 0x0080(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_Add_VectorFloat_ReturnValue;              // 0x0088(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_BreakVector_X;                            // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_BreakVector_Y;                            // 0x00A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_BreakVector_Z;                            // 0x00B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_K2_MakePerlinNoiseVectorAndRemap_ReturnValue; // 0x00B8(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMaxX_ImplicitCast; // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMaxY_ImplicitCast; // 0x00D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMaxZ_ImplicitCast; // 0x00D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMinX_ImplicitCast; // 0x00DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMinY_ImplicitCast; // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMinZ_ImplicitCast; // 0x00E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_X_ImplicitCast; // 0x00E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_Y_ImplicitCast; // 0x00EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_Z_ImplicitCast; // 0x00F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_perlinRemap;
-
-// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.onServerOnChargesChanged
-// 0x0004 (0x0004 - 0x0000)
-struct BP_ElevatorShaft_Breakable_C_onServerOnChargesChanged final
-{
-public:
-	int32                                         NewCount;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_onServerOnChargesChanged;
-
-// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.onChargeChanged
-// 0x0004 (0x0004 - 0x0000)
-struct BP_ElevatorShaft_Breakable_C_onChargeChanged final
-{
-public:
-	int32                                         newCount;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_onChargeChanged;
+DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_BP_OnExplosion;
 
 // Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.ExecuteUbergraph_BP_ElevatorShaft_Breakable
 // 0x08D0 (0x08D0 - 0x0000)
@@ -189,24 +129,84 @@ public:
 };
 DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_ExecuteUbergraph_BP_ElevatorShaft_Breakable;
 
-// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.BP_OnExplosion
-// 0x0001 (0x0001 - 0x0000)
-struct BP_ElevatorShaft_Breakable_C_BP_OnExplosion final
+// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.onChargeChanged
+// 0x0004 (0x0004 - 0x0000)
+struct BP_ElevatorShaft_Breakable_C_onChargeChanged final
 {
 public:
-	bool                                          bDoCosmetics_BP_OnExplosion;                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         newCount;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_BP_OnExplosion;
+DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_onChargeChanged;
 
-// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.BP_EnabledChanged
-// 0x0002 (0x0002 - 0x0000)
-struct BP_ElevatorShaft_Breakable_C_BP_EnabledChanged final
+// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.onServerOnChargesChanged
+// 0x0004 (0x0004 - 0x0000)
+struct BP_ElevatorShaft_Breakable_C_onServerOnChargesChanged final
 {
 public:
-	bool                                          bEnabled_BP_EnabledChanged;                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics_BP_EnabledChanged;                    // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         NewCount;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_BP_EnabledChanged;
+DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_onServerOnChargesChanged;
+
+// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.perlinRemap
+// 0x00F8 (0x00F8 - 0x0000)
+struct BP_ElevatorShaft_Breakable_C_perlinRemap final
+{
+public:
+	double                                        amplitude;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        frequency;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                ReturnValue;                                       // 0x0010(0x0018)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_Multiply_DoubleDouble_ReturnValue;        // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_BreakTransform_Location;                  // 0x0030(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               CallFunc_BreakTransform_Rotation;                  // 0x0048(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FVector                                CallFunc_BreakTransform_Scale;                     // 0x0060(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_GetGameTimeInSeconds_ReturnValue;         // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_Multiply_DoubleDouble_ReturnValue_1;      // 0x0080(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_Add_VectorFloat_ReturnValue;              // 0x0088(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_BreakVector_X;                            // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_BreakVector_Y;                            // 0x00A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_BreakVector_Z;                            // 0x00B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_K2_MakePerlinNoiseVectorAndRemap_ReturnValue; // 0x00B8(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMaxX_ImplicitCast; // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMaxY_ImplicitCast; // 0x00D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMaxZ_ImplicitCast; // 0x00D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMinX_ImplicitCast; // 0x00DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMinY_ImplicitCast; // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_RangeOutMinZ_ImplicitCast; // 0x00E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_X_ImplicitCast; // 0x00E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_Y_ImplicitCast; // 0x00EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_K2_MakePerlinNoiseVectorAndRemap_Z_ImplicitCast; // 0x00F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_perlinRemap;
+
+// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.ReactToCloset
+// 0x0002 (0x0002 - 0x0000)
+struct BP_ElevatorShaft_Breakable_C_ReactToCloset final
+{
+public:
+	bool                                          bActorsInCloset;                                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_ReactToCloset;
+
+// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.spawnExplosionVFX
+// 0x0001 (0x0001 - 0x0000)
+struct BP_ElevatorShaft_Breakable_C_spawnExplosionVFX final
+{
+public:
+	bool                                          doCosmetics;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_spawnExplosionVFX;
+
+// Function BP_ElevatorShaft_Breakable.BP_ElevatorShaft_Breakable_C.UserConstructionScript
+// 0x0070 (0x0070 - 0x0000)
+struct BP_ElevatorShaft_Breakable_C_UserConstructionScript final
+{
+public:
+	struct FTransform                             CallFunc_GetTransform_ReturnValue;                 // 0x0000(0x0060)(ConstParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_Divide_DoubleDouble_ReturnValue;          // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_SetPlayRate_NewRate_ImplicitCast;         // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_ElevatorShaft_Breakable_C_UserConstructionScript;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

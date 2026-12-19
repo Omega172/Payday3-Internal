@@ -16,13 +16,25 @@
 
 SDK_NAMESPACE_START
 
-// Function R_ArtGallery_ServerRoom.R_ArtGallery_ServerRoom_C.OnRandomSublevelPlaced
-// (Event, Public, BlueprintEvent)
+// Function R_ArtGallery_ServerRoom.R_ArtGallery_ServerRoom_C.BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard2_K2Node_ActorBoundEvent_1_OnInteractedComplete__DelegateSignature
+// (BlueprintEvent)
 
-void AR_ArtGallery_ServerRoom_C::OnRandomSublevelPlaced()
+void AR_ArtGallery_ServerRoom_C::BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard2_K2Node_ActorBoundEvent_1_OnInteractedComplete__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomSublevelPlaced", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard2_K2Node_ActorBoundEvent_1_OnInteractedComplete__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_ArtGallery_ServerRoom.R_ArtGallery_ServerRoom_C.BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard_2_K2Node_ActorBoundEvent_0_OnInteractedComplete__DelegateSignature
+// (BlueprintEvent)
+
+void AR_ArtGallery_ServerRoom_C::BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard_2_K2Node_ActorBoundEvent_0_OnInteractedComplete__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard_2_K2Node_ActorBoundEvent_0_OnInteractedComplete__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -46,25 +58,13 @@ void AR_ArtGallery_ServerRoom_C::ExecuteUbergraph_R_ArtGallery_ServerRoom(int32 
 }
 
 
-// Function R_ArtGallery_ServerRoom.R_ArtGallery_ServerRoom_C.BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard_2_K2Node_ActorBoundEvent_0_OnInteractedComplete__DelegateSignature
-// (BlueprintEvent)
+// Function R_ArtGallery_ServerRoom.R_ArtGallery_ServerRoom_C.OnRandomSublevelPlaced
+// (Event, Public, BlueprintEvent)
 
-void AR_ArtGallery_ServerRoom_C::BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard_2_K2Node_ActorBoundEvent_0_OnInteractedComplete__DelegateSignature()
+void AR_ArtGallery_ServerRoom_C::OnRandomSublevelPlaced()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard_2_K2Node_ActorBoundEvent_0_OnInteractedComplete__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_ArtGallery_ServerRoom.R_ArtGallery_ServerRoom_C.BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard2_K2Node_ActorBoundEvent_1_OnInteractedComplete__DelegateSignature
-// (BlueprintEvent)
-
-void AR_ArtGallery_ServerRoom_C::BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard2_K2Node_ActorBoundEvent_1_OnInteractedComplete__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_ArtGallery_ServerRoom_BP_GreenKeycard2_K2Node_ActorBoundEvent_1_OnInteractedComplete__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomSublevelPlaced", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

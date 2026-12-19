@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_SmallDestruction_GlassBottle_01_E.BP_SmallDestruction_GlassBottle_01_E_C.ExecuteUbergraph_BP_SmallDestruction_GlassBottle_01_E
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_SmallDestruction_GlassBottle_01_E_C::ExecuteUbergraph_BP_SmallDestruction_GlassBottle_01_E(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_SmallDestruction_GlassBottle_01_E_C", "ExecuteUbergraph_BP_SmallDestruction_GlassBottle_01_E", FuncInfo);
-
-	Params::BP_SmallDestruction_GlassBottle_01_E_C_ExecuteUbergraph_BP_SmallDestruction_GlassBottle_01_E Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_SmallDestruction_GlassBottle_01_E.BP_SmallDestruction_GlassBottle_01_E_C.BndEvt__BP_GlassBottle_SmallDestruction_GlassBottle_01_E_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_SmallDestruction_GlassBottle_01_E_C::BndEvt__BP_GlassBottle_SmallDestru
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_SmallDestruction_GlassBottle_01_E.BP_SmallDestruction_GlassBottle_01_E_C.ExecuteUbergraph_BP_SmallDestruction_GlassBottle_01_E
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_SmallDestruction_GlassBottle_01_E_C::ExecuteUbergraph_BP_SmallDestruction_GlassBottle_01_E(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_SmallDestruction_GlassBottle_01_E_C", "ExecuteUbergraph_BP_SmallDestruction_GlassBottle_01_E", FuncInfo);
+
+	Params::BP_SmallDestruction_GlassBottle_01_E_C_ExecuteUbergraph_BP_SmallDestruction_GlassBottle_01_E Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function L_Fort_Static.L_Fort_Static_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void AL_Fort_Static_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function L_Fort_Static.L_Fort_Static_C.onWallExplosion
-// (BlueprintCallable, BlueprintEvent)
-
-void AL_Fort_Static_C::onWallExplosion()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onWallExplosion", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function L_Fort_Static.L_Fort_Static_C.ExecuteUbergraph_L_Fort_Static
 // (Final, UbergraphFunction)
 // Parameters:
@@ -55,6 +31,30 @@ void AL_Fort_Static_C::ExecuteUbergraph_L_Fort_Static(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function L_Fort_Static.L_Fort_Static_C.onWallExplosion
+// (BlueprintCallable, BlueprintEvent)
+
+void AL_Fort_Static_C::onWallExplosion()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onWallExplosion", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function L_Fort_Static.L_Fort_Static_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void AL_Fort_Static_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

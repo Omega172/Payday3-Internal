@@ -37,6 +37,11 @@
 #define SDK_PARAM_NAMESPACE_END }
 
 
+#define DUMPER_7_UE_VERSION_MAJOR 5
+#define DUMPER_7_UE_VERSION_MINOR 5
+#define DUMPER_7_UE_VERSION_STRING "5.5.4-0+UE5"
+#define DUMPER_7_GAME_NAME "PAYDAY3"
+
 #include <string>
 #include <functional>
 #include <type_traits>
@@ -61,13 +66,13 @@ using namespace UC;
 */
 namespace Offsets
 {
-	constexpr int32 GObjects             = 0x091B8020;
-	constexpr int32 AppendString         = 0x010E8B10;
-	constexpr int32 GNames               = 0x090E4A80;
-	constexpr int32 GWorld               = 0x0934C538;
-	constexpr int32 ProcessEvent         = 0x012CB3B4;
+	constexpr int32 GObjects             = 0x09400060;
+	constexpr int32 AppendString         = 0x010F0820;
+	constexpr int32 GNames               = 0x0932CAC0;
+	constexpr int32 GWorld               = 0x095947B8;
+	constexpr int32 ProcessEvent         = 0x012D2EE4;
 	constexpr int32 ProcessEventIdx      = 0x00000050;
-	constexpr int32 FindFunctionChecked  = 0x012C3E84;
+	constexpr int32 FindFunctionChecked  = 0x012CB9B4;
 }
 
 // Forward declarations because in-line forward declarations make the compiler think 'GetStaticClass()' is a class template

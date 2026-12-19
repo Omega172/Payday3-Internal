@@ -36,11 +36,11 @@ public:
 	double                                        DelayBeforeFXStart;                                // 0x0420(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void Timeline__UpdateFunc();
-	void Timeline__FinishedFunc();
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_DaLl_mask(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void Timeline__FinishedFunc();
+	void Timeline__UpdateFunc();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

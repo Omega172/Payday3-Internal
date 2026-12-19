@@ -16,6 +16,24 @@
 
 SDK_NAMESPACE_START
 
+// Function BP_BackItem_DegradingTech.BP_BackItem_DegradingTech_C.BP_OnDegradationChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// const int32                             DegredationLevel                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_BackItem_DegradingTech_C::BP_OnDegradationChanged(const int32 DegredationLevel)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnDegradationChanged", FnName));
+
+	Params::BP_BackItem_DegradingTech_C_BP_OnDegradationChanged Parms{};
+
+	Parms.DegredationLevel = DegredationLevel;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function BP_BackItem_DegradingTech.BP_BackItem_DegradingTech_C.ExecuteUbergraph_BP_BackItem_DegradingTech
 // (Final, UbergraphFunction)
 // Parameters:
@@ -29,24 +47,6 @@ void ABP_BackItem_DegradingTech_C::ExecuteUbergraph_BP_BackItem_DegradingTech(in
 	Params::BP_BackItem_DegradingTech_C_ExecuteUbergraph_BP_BackItem_DegradingTech Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_BackItem_DegradingTech.BP_BackItem_DegradingTech_C.BP_OnDegradationChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// const int32                             DegredationLevel_BP_OnDegradationChanged               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_BackItem_DegradingTech_C::BP_OnDegradationChanged(const int32 DegredationLevel_BP_OnDegradationChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnDegradationChanged", FnName));
-
-	Params::BP_BackItem_DegradingTech_C_BP_OnDegradationChanged Parms{};
-
-	Parms.DegredationLevel_BP_OnDegradationChanged = DegredationLevel_BP_OnDegradationChanged;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

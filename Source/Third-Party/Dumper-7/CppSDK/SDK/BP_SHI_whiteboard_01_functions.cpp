@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_SHI_whiteboard_01.BP_SHI_whiteboard_01_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_SHI_whiteboard_01_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_SHI_whiteboard_01.BP_SHI_whiteboard_01_C.setPostIts
 // (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -61,6 +49,18 @@ void ABP_SHI_whiteboard_01_C::setPostIts(bool DepotIn01, bool DepotIn02, bool Ar
 	Parms.Yard02 = Yard02;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_SHI_whiteboard_01.BP_SHI_whiteboard_01_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_SHI_whiteboard_01_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -19,7 +19,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass G_SnGFO_Scripting.G_SnGFO_Scripting_C
-// 0x0498 (0x0868 - 0x03D0)
+// 0x0490 (0x0860 - 0x03D0)
 class AG_SnGFO_Scripting_C final : public ASBZLevelScriptActor
 {
 public:
@@ -90,67 +90,67 @@ public:
 	bool                                          PickedUpCocain_OutsideCar;                         // 0x051B(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ShadeIsTalking;                                    // 0x051C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_51D[0x3];                                      // 0x051D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class AAkAmbientSound*                        AkAmbientSound_Alarm1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0520(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_EscapeVan_C*                        BP_EscapeVan_Gate_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0528(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZRandomizedRoom*                     SBZRandomizedOffice_1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0530(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZRandomizedRoom*                     SBZRandomizedOffice_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0538(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_RedDoor_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0540(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_RedDoor_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0548(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_AmmoLeft_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0550(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_AmmoRight_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0558(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_DoctorBag_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0560(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_ArmorBag_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0568(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_AmmoBag_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0570(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_EscapeVanRedDoor_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0578(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_SecureAllOpt_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0580(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_EquipmentHelicopter_C*              BP_EquipmentHelicopter_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0588(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZTrafficSpline*                      SBZTrafficSpline_HelicopterOverkillWeapon1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0590(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagSpawner*                         SBZBagSpawner_OverkillBag1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0598(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_OverkillWeapon_Drop1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZTrafficSpline*                      SBZTrafficSpline_HelicopterOverkillWeapon2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagSpawner*                         SBZBagSpawner_OverkillBag2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_OverkillWeapon_Drop2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZTrafficSpline*                      SBZTrafficSpline_HelicopterOverkillWeapon3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagSpawner*                         SBZBagSpawner_OverkillBag3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_OverkillWeapon_Drop3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZRandomizedRoom*                     SBZRandomizedOffice_3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZRandomizedRoom*                     SBZRandomizedSmall_1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZRandomizedRoom*                     SBZRandomizedSmall_3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZRandomizedRoom*                     SBZRandomizedSmall_4_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZRandomizedRoom*                     SBZRandomizedSmall_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_StealthSewer_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0600(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_StealthSewerReal_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0608(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_PlayerNearStealthSewer_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0610(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_FOR_CorridorShutter_01_C*           BP_FOR_CorridorShutter_01_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0618(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_SecureTheLoot_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0620(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_Escape_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0628(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_StartGenerator_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0630(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_DefendWinch_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0638(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_ReStartGenerator_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0640(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_BollardControl_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0648(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_BollardControll_C*                  BP_StaticInteraction_GateBox1_3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0650(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_BollardControlBox2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0658(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_BollardControlBox1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0660(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_DefendGenerator1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0668(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_FireExit_01_C* BP_Int_SingleDoor_Reinforced_FireExit_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0670(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_DefendGenerator2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0678(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_DefendGenerator3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0680(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_PlaceCables_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0688(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_GetPowerGenerator_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0690(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_Generator2_Car_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0698(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_Generator3_Shelves_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_Generator1_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_Generator2_3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_Generator3_4_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AAkAmbientSound*                        AkAmbientSound_Alarm2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_EscapeVan_C*                        BP_EscapeVan_Sewer_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_FOR_CableCarPark_01_RolledCable_C*  BP_FOR_CableCarPark_01_RolledCable2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_FOR_CableCarPark_01_RolledCable_C*  BP_FOR_CableCarPark_01_RolledCable3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_FOR_CableCarPark_01_RolledCable_C*  BP_FOR_CableCarPark_01_RolledCable1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_CableGeneratorSabotage_C*           BP_CableGeneratorSabotage2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_CableGeneratorSabotage_C*           BP_CableGeneratorSabotage1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_CableGeneratorSabotage_C*           BP_CableGeneratorSabotage3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZOverkillWeaponDropPoint*            SBZOverkillWeaponDropPoint_Garage_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0700(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_StealthSideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0520(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AAkAmbientSound*                        AkAmbientSound_Alarm1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0528(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_EscapeVan_C*                        BP_EscapeVan_Gate_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0530(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZRandomizedRoom*                     SBZRandomizedOffice_1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0538(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZRandomizedRoom*                     SBZRandomizedOffice_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0540(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_RedDoor_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0548(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_RedDoor_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0550(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_AmmoLeft_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0558(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_AmmoRight_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0560(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_DoctorBag_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0568(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_ArmorBag_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0570(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_AmmoBag_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0578(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_EscapeVanRedDoor_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0580(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_SecureAllOpt_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0588(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_EquipmentHelicopter_C*              BP_EquipmentHelicopter_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0590(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZTrafficSpline*                      SBZTrafficSpline_HelicopterOverkillWeapon1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0598(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagSpawner*                         SBZBagSpawner_OverkillBag1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_OverkillWeapon_Drop1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZTrafficSpline*                      SBZTrafficSpline_HelicopterOverkillWeapon2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagSpawner*                         SBZBagSpawner_OverkillBag2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_OverkillWeapon_Drop2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZTrafficSpline*                      SBZTrafficSpline_HelicopterOverkillWeapon3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagSpawner*                         SBZBagSpawner_OverkillBag3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_OverkillWeapon_Drop3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZRandomizedRoom*                     SBZRandomizedOffice_3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZRandomizedRoom*                     SBZRandomizedSmall_1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZRandomizedRoom*                     SBZRandomizedSmall_3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZRandomizedRoom*                     SBZRandomizedSmall_4_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x05F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZRandomizedRoom*                     SBZRandomizedSmall_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0600(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_StealthSewer_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0608(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_StealthSewerReal_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0610(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_PlayerNearStealthSewer_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0618(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_FOR_CorridorShutter_01_C*           BP_FOR_CorridorShutter_01_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0620(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_SecureTheLoot_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0628(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_Escape_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0630(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_StartGenerator_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0638(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_DefendWinch_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0640(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_ReStartGenerator_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0648(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_BollardControl_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0650(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_BollardControll_C*                  BP_StaticInteraction_GateBox1_3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0658(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_BollardControlBox2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0660(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_BollardControlBox1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0668(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_DefendGenerator1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0670(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_FireExit_01_C* BP_Int_SingleDoor_Reinforced_FireExit_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0678(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_DefendGenerator2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0680(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_DefendGenerator3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0688(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_PlaceCables_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0690(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_GetPowerGenerator_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0698(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_Generator2_Car_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_Generator3_Shelves_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_Generator1_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_Generator2_3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_Generator3_4_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AAkAmbientSound*                        AkAmbientSound_Alarm2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_EscapeVan_C*                        BP_EscapeVan_Sewer_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_FOR_CableCarPark_01_RolledCable_C*  BP_FOR_CableCarPark_01_RolledCable2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_FOR_CableCarPark_01_RolledCable_C*  BP_FOR_CableCarPark_01_RolledCable3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_FOR_CableCarPark_01_RolledCable_C*  BP_FOR_CableCarPark_01_RolledCable1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_CableGeneratorSabotage_C*           BP_CableGeneratorSabotage2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_CableGeneratorSabotage_C*           BP_CableGeneratorSabotage1_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x06F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_CableGeneratorSabotage_C*           BP_CableGeneratorSabotage3_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0700(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ASBZObjective*                          SBZObjective_EnterTheGarage_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0708(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ASBZObjective*                          SBZObjective_SearchTheCars_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0710(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ASBZObjective*                          SBZObjective_StealSecureCocaine_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0718(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
@@ -185,188 +185,187 @@ public:
 	class ABP_MarkerZone_C*                       BP_MarkerZone_Escape_StealthSideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0800(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ASBZWaypoint*                           SBZWaypoint_Escape_StealthSideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0808(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_StealthSideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0810(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_StealthSideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0818(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_SideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0820(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_EscapeVanSideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0828(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_EscapeVan_C*                        BP_EscapeVan_SideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0830(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerStartGroup*                   SBZPlayerStartGroup_GarageRoof_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0838(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_FindCars_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0840(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZTrafficSpline*                      SBZTrafficSpline_StealthEscape_DriveOutSideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0848(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ToggleableBagCollision_C*           BP_ToggleableBagCollision_SideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0850(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_EnterGarage_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0858(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ToggleableBagCollision_C*           BP_ToggableBagCollision_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0860(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_SideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0818(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_EscapeVanSideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0820(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_EscapeVan_C*                        BP_EscapeVan_SideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0828(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerStartGroup*                   SBZPlayerStartGroup_GarageRoof_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0830(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_FindCars_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0838(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZTrafficSpline*                      SBZTrafficSpline_StealthEscape_DriveOutSideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0840(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ToggleableBagCollision_C*           BP_ToggleableBagCollision_SideEntrance_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0848(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_EnterGarage_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0850(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ToggleableBagCollision_C*           BP_ToggableBagCollision_2_ExecuteUbergraph_G_SnGFO_Scripting_RefProperty; // 0x0858(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void StartTimerForLiftUpHint();
-	void StartTimerForLiftDownHint();
-	void StartLevelProgerssionTimer();
-	void StartCountdownForEscapeVanDriveIn();
-	void ShowWaypointOnCars();
-	void SetVanWaitTime();
-	void SetStealthEscapeVan();
-	void SetSecureLootZone(bool bEnabled, class ASBZWaypoint* Waypoint, class ASBZBagTriggerVolume* BagTriggerVolume, class ASBZPlayerTriggerVolume* VoiceVolume);
-	void SetSearchedPart(class ABP_LootableCar_01_C* Car, bool fullySearched, bool removeLoot, bool* lootSuccessfullyRemoved);
-	void SetLootInCars();
-	void SetLookAtTriggerForSearchedCar();
-	void SetIfCarsOnlyInGarage();
-	void SetForVehiclesWithLootScenario();
-	void SetForSecurityTruckScenario();
-	void SetEscapeZone(bool bEnabled, class ASBZWaypoint* Waypoint, class ASBZReplicatedBinaryStateActor* MarkerZone, class ASBZPlayerTriggerVolume* EscapeVolume);
-	void SearchTheCarReminderCountdown();
-	void RemoveLeftoverCars();
-	void ReminderToSearchTheCar();
-	void ReminderIfPlayerDidntFindCar();
-	void RandomizeTruck();
-	void RandomizeSmallRooms();
-	void RandomizePoliceOffice();
-	void RandomizeLootCars();
-	void RandomizeLiftStates();
-	void RandomizeGeneratorLocation();
-	void RandomizeGateEscapeLoud();
-	void RandomizeGarageDoors();
-	void RandomizeCarSearchState();
-	void RandomizeBollardControl();
-	void RandomizeAmmo();
-	void PreplanningGenericItems();
-	void PlayLiftUpVoiceLine();
-	void PlayLiftDownVoiceLine();
-	void PlayerLookedAtSearchedCar(class APawn* Pawn);
-	void PlayerLookedAtLootCarOutside(class APawn* Pawn);
-	void PlayerLookedAtLootCarInGarageLowered(class APawn* Pawn);
-	void PlayerLookedAtLootCarInGarage(class APawn* Pawn);
-	void PlayCarFoundVoiceLine();
-	void PickLootCars();
-	void PickCarForSearch();
-	void OpenSideEntranceVanDoors();
-	void OpenSewerVanDoors();
-	void OpenMainGate();
-	void OpenGateVanDoors();
-	void OnRandomPlacementStarted();
-	void OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer_OnPreplanningAssetsTagsApplied);
-	void OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle_OnPlayerPickedUpBag);
-	void OnPlayerInstantLootTaken(class ASBZInstantLoot* InstantLoot_OnPlayerInstantLootTaken, class ASBZPlayerCharacter* TakenByPlayer_OnPlayerInstantLootTaken);
-	void OnOverkillWeaponRequested();
-	void OnLevelModifiersApplied(ESBZDifficulty InDifficulty_OnLevelModifiersApplied, const TArray<ESBZSecurityCompany>& InCompanies_OnLevelModifiersApplied);
-	void OnAllRandomizedRoomsPlaced();
-	void Negotiation();
-	void LootValueFilter(class USBZBagType* BagType);
-	void LootBagHandle(class USBZSecuredBagVisualizeComponent* Target, const struct FSBZBagHandle& BagHandle);
-	void LiftHintCountdown();
-	void LevelProgressionTimerCountdown();
-	void HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged);
-	void GetRandomPart(E_LootableCarPart* Part);
-	void GetCarLootSocktets();
-	void FoundStashedLoot();
-	void FindCarReminderCountdown();
-	void ExecuteUbergraph_G_SnGFO_Scripting(int32 EntryPoint);
-	void EnableOutlineCaptain();
-	void DriveInLoudGetaway();
-	void DriveAwayStealthGetaway();
-	void DisableOutlineCaptain();
-	void DisableCarUpLookAtTriggers();
-	void DisableCarOutsideLookAtTriggers();
-	void DisableCarDownLookAtTriggers();
-	void DestroyOutsideLoot();
-	void DeactivateStreetSecure();
-	void DeactivateStreetEscape();
-	void DeactivateSideEntranceSecureLoot();
-	void DeactivateSideEntranceEscape();
-	void DeactivateSewerSecureLoot();
-	void DeactivateSewerEscape();
-	void DeactivateRedDoorSecure();
-	void DeactivateRedDoorEscape();
-	void CountPickedUpCarLoot();
-	void CountMaxLoot();
-	void CompletedCablePlacement();
-	void CloseSideEntranceVanDoors();
-	void CloseSewerVanDoors();
-	void CarLootPickedUp();
-	void CarLiftInteracted();
-	void CarHiddenAreaUncovered();
-	void CarFirstInteraction();
-	void BreachedEvidenceDoor();
-	void BndEvt__G_SnGFO_Scripting_SBZTrafficSpline_Escape_DriveInStreet_K2Node_ActorBoundEvent_42_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
-	void BndEvt__G_SnGFO_Scripting_SBZPlayerTriggerVolume_PlayerOnStreet_K2Node_ActorBoundEvent_26_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_SnGFO_Scripting_SBZPlayerTriggerVolume_GetToSecurityTruck_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_SnGFO_Scripting_SBZPlayerTriggerVolume_EnteredGarage_K2Node_ActorBoundEvent_222_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_SnGFO_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthSideEntrance_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_SnGFO_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthGate2_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_SnGFO_Scripting_SBZPlayerEscapeVolume_Street_K2Node_ActorBoundEvent_31_SBZEscapeTimerDelegate__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_SBZPlayerEscapeVolume_StealthSideEntrance_K2Node_ActorBoundEvent_10_SBZEscapeTimerDelegate__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_SBZObjective_StealSecureMoney2_K2Node_ActorBoundEvent_77_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_SBZObjective_StealInstantLoot_K2Node_ActorBoundEvent_37_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_SBZObjective_SearchTheCars_K2Node_ActorBoundEvent_75_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_SBZObjective_OpenTheTruck_K2Node_ActorBoundEvent_36_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_SBZObjective_LookIntoGarage_K2Node_ActorBoundEvent_224_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_SBZObjective_Hold_Position_LoudDuringSecure2_K2Node_ActorBoundEvent_76_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_SBZObjective_GetToTheSecurityTruck_K2Node_ActorBoundEvent_7_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_SBZObjective_FindCars_K2Node_ActorBoundEvent_6_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_SBZBagTriggerVolume_Street_K2Node_ActorBoundEvent_30_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_SnGFO_Scripting_SBZBagTriggerVolume_SideEntrance_K2Node_ActorBoundEvent_12_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_SnGFO_Scripting_BP_InteractableCocaine_LowValue_5_K2Node_ActorBoundEvent_0_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_BP_InteractableCocaine_LowValue5_17_K2Node_ActorBoundEvent_14_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_BP_InteractableCocaine_LowValue4_14_K2Node_ActorBoundEvent_13_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_BP_InteractableCocaine_LowValue3_11_K2Node_ActorBoundEvent_11_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_SnGFO_Scripting_BP_InteractableCocaine_LowValue2_8_K2Node_ActorBoundEvent_5_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature();
-	void BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Fort_Scripting_SBZTrafficSpline_StealthEscape_DriveIn1_K2Node_ActorBoundEvent_47_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
-	void BndEvt__G_Fort_Scripting_SBZPlayerTriggerVolume_PlayerInsideGarage_K2Node_ActorBoundEvent_132_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Fort_Scripting_SBZPlayerTriggerVolume_EnteredDepot_K2Node_ActorBoundEvent_43_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Fort_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_146_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Fort_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthSewer_K2Node_ActorBoundEvent_49_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Fort_Scripting_SBZPlayerStartGroup4_K2Node_ActorBoundEvent_57_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Fort_Scripting_SBZPlayerStartGroup2_5_K2Node_ActorBoundEvent_7_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Fort_Scripting_SBZPlayerStartGroup1_K2Node_ActorBoundEvent_6_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Fort_Scripting_SBZPlayerEscapeVolume_Escape_StealthGate_K2Node_ActorBoundEvent_80_SBZEscapeTimerDelegate__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_SBZObjective_ReStartGenerator_K2Node_ActorBoundEvent_124_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_SBZBagTriggerVolume_Stealth2_2_K2Node_ActorBoundEvent_46_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Fort_Scripting_BP_SabotagePoint_Generator_K2Node_ActorBoundEvent_119_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Fort_Scripting_BP_SabotagePoint_Generator3_K2Node_ActorBoundEvent_138_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Fort_Scripting_BP_SabotagePoint_Generator2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police_2_K2Node_ActorBoundEvent_88_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police4_K2Node_ActorBoundEvent_197_onOpened__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police4_K2Node_ActorBoundEvent_157_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police3_K2Node_ActorBoundEvent_156_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police3_K2Node_ActorBoundEvent_129_onOpened__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police2_K2Node_ActorBoundEvent_155_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police2_K2Node_ActorBoundEvent_128_onOpened__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police1_K2Node_ActorBoundEvent_70_onOpened__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_BP_Int_SingleDoor_Reinforced_Garage2_K2Node_ActorBoundEvent_113_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Fort_Scripting_BP_FOR_CableCarPark_01_RolledCable3_K2Node_ActorBoundEvent_184_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_BP_FOR_CableCarPark_01_RolledCable2_K2Node_ActorBoundEvent_183_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_BP_FOR_CableCarPark_01_RolledCable1_K2Node_ActorBoundEvent_182_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_BP_FlipSwitch_SabotagePoint2_K2Node_ActorBoundEvent_131_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Fort_Scripting_BP_FlipSwitch_SabotagePoint1_K2Node_ActorBoundEvent_104_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Fort_Scripting_BP_CableGeneratorSabotage3_K2Node_ActorBoundEvent_4_onGeneratorStarted__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_BP_CableGeneratorSabotage2_K2Node_ActorBoundEvent_3_onGeneratorStarted__DelegateSignature();
-	void BndEvt__G_Fort_Scripting_BP_CableGeneratorSabotage1_K2Node_ActorBoundEvent_1_onGeneratorStarted__DelegateSignature();
-	void BlackScreenStarted();
-	void BindLootCars();
-	void BindCarLifts();
-	void Assault();
-	void Alarm();
-	void ActivateWaitForEscapeVan();
-	void ActivateStreetSecureLoot();
-	void ActivateStreetEscape();
-	void ActivateStealthEscape();
-	void ActivateSideEntranceSecureLoot();
-	void ActivateSideEntranceEscape();
-	void ActivateSewerSecureLoot();
-	void ActivateSewerEscape();
-	void ActivateSecureLoot();
-	void ActivateRedDoorSecureLoot();
-	void ActivateRedDoorEscape();
-	void ActivateMilestone3();
-	void ActivateMilestone2();
-	void ActivateLoudSecure();
-	void ActivateLoudGameplayElements();
-	void ActivateLoudEscape();
-	void ActivateGetToTheTruck();
-	void ActivateFirstObjective();
-	void ActivateEndlessAssault();
 	void ActionPhaseStarted();
+	void ActivateEndlessAssault();
+	void ActivateFirstObjective();
+	void ActivateGetToTheTruck();
+	void ActivateLoudEscape();
+	void ActivateLoudGameplayElements();
+	void ActivateLoudSecure();
+	void ActivateMilestone2();
+	void ActivateMilestone3();
+	void ActivateRedDoorEscape();
+	void ActivateRedDoorSecureLoot();
+	void ActivateSecureLoot();
+	void ActivateSewerEscape();
+	void ActivateSewerSecureLoot();
+	void ActivateSideEntranceEscape();
+	void ActivateSideEntranceSecureLoot();
+	void ActivateStealthEscape();
+	void ActivateStreetEscape();
+	void ActivateStreetSecureLoot();
+	void ActivateWaitForEscapeVan();
+	void Alarm();
+	void Assault();
+	void BindCarLifts();
+	void BindLootCars();
+	void BlackScreenStarted();
+	void BndEvt__G_Fort_Scripting_BP_CableGeneratorSabotage1_K2Node_ActorBoundEvent_1_onGeneratorStarted__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_BP_CableGeneratorSabotage2_K2Node_ActorBoundEvent_3_onGeneratorStarted__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_BP_CableGeneratorSabotage3_K2Node_ActorBoundEvent_4_onGeneratorStarted__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_BP_FlipSwitch_SabotagePoint1_K2Node_ActorBoundEvent_104_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Fort_Scripting_BP_FlipSwitch_SabotagePoint2_K2Node_ActorBoundEvent_131_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Fort_Scripting_BP_FOR_CableCarPark_01_RolledCable1_K2Node_ActorBoundEvent_182_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_BP_FOR_CableCarPark_01_RolledCable2_K2Node_ActorBoundEvent_183_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_BP_FOR_CableCarPark_01_RolledCable3_K2Node_ActorBoundEvent_184_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_BP_Int_SingleDoor_Reinforced_Garage2_K2Node_ActorBoundEvent_113_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police1_K2Node_ActorBoundEvent_70_onOpened__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police2_K2Node_ActorBoundEvent_128_onOpened__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police2_K2Node_ActorBoundEvent_155_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police3_K2Node_ActorBoundEvent_129_onOpened__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police3_K2Node_ActorBoundEvent_156_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police4_K2Node_ActorBoundEvent_157_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police4_K2Node_ActorBoundEvent_197_onOpened__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_BP_openable_Van_Police_2_K2Node_ActorBoundEvent_88_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Fort_Scripting_BP_SabotagePoint_Generator2_K2Node_ActorBoundEvent_137_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Fort_Scripting_BP_SabotagePoint_Generator3_K2Node_ActorBoundEvent_138_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Fort_Scripting_BP_SabotagePoint_Generator_K2Node_ActorBoundEvent_119_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Fort_Scripting_SBZBagTriggerVolume_Stealth2_2_K2Node_ActorBoundEvent_46_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Fort_Scripting_SBZObjective_ReStartGenerator_K2Node_ActorBoundEvent_124_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_SBZPlayerEscapeVolume_Escape_StealthGate_K2Node_ActorBoundEvent_80_SBZEscapeTimerDelegate__DelegateSignature();
+	void BndEvt__G_Fort_Scripting_SBZPlayerStartGroup1_K2Node_ActorBoundEvent_6_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Fort_Scripting_SBZPlayerStartGroup2_5_K2Node_ActorBoundEvent_7_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Fort_Scripting_SBZPlayerStartGroup4_K2Node_ActorBoundEvent_57_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Fort_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthSewer_K2Node_ActorBoundEvent_49_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Fort_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_146_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Fort_Scripting_SBZPlayerTriggerVolume_EnteredDepot_K2Node_ActorBoundEvent_43_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Fort_Scripting_SBZPlayerTriggerVolume_PlayerInsideGarage_K2Node_ActorBoundEvent_132_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Fort_Scripting_SBZTrafficSpline_StealthEscape_DriveIn1_K2Node_ActorBoundEvent_47_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
+	void BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature();
+	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_SnGFO_Scripting_BP_InteractableCocaine_LowValue2_8_K2Node_ActorBoundEvent_5_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_BP_InteractableCocaine_LowValue3_11_K2Node_ActorBoundEvent_11_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_BP_InteractableCocaine_LowValue4_14_K2Node_ActorBoundEvent_13_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_BP_InteractableCocaine_LowValue5_17_K2Node_ActorBoundEvent_14_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_BP_InteractableCocaine_LowValue_5_K2Node_ActorBoundEvent_0_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZBagTriggerVolume_SideEntrance_K2Node_ActorBoundEvent_12_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_SnGFO_Scripting_SBZBagTriggerVolume_Street_K2Node_ActorBoundEvent_30_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_SnGFO_Scripting_SBZObjective_FindCars_K2Node_ActorBoundEvent_6_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZObjective_GetToTheSecurityTruck_K2Node_ActorBoundEvent_7_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZObjective_Hold_Position_LoudDuringSecure2_K2Node_ActorBoundEvent_76_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZObjective_LookIntoGarage_K2Node_ActorBoundEvent_224_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZObjective_OpenTheTruck_K2Node_ActorBoundEvent_36_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZObjective_SearchTheCars_K2Node_ActorBoundEvent_75_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZObjective_StealInstantLoot_K2Node_ActorBoundEvent_37_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZObjective_StealSecureMoney2_K2Node_ActorBoundEvent_77_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZPlayerEscapeVolume_StealthSideEntrance_K2Node_ActorBoundEvent_10_SBZEscapeTimerDelegate__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZPlayerEscapeVolume_Street_K2Node_ActorBoundEvent_31_SBZEscapeTimerDelegate__DelegateSignature();
+	void BndEvt__G_SnGFO_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthGate2_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_SnGFO_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthSideEntrance_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_SnGFO_Scripting_SBZPlayerTriggerVolume_EnteredGarage_K2Node_ActorBoundEvent_222_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_SnGFO_Scripting_SBZPlayerTriggerVolume_GetToSecurityTruck_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_SnGFO_Scripting_SBZPlayerTriggerVolume_PlayerOnStreet_K2Node_ActorBoundEvent_26_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_SnGFO_Scripting_SBZTrafficSpline_Escape_DriveInStreet_K2Node_ActorBoundEvent_42_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
+	void BreachedEvidenceDoor();
+	void CarFirstInteraction();
+	void CarHiddenAreaUncovered();
+	void CarLiftInteracted();
+	void CarLootPickedUp();
+	void CloseSewerVanDoors();
+	void CloseSideEntranceVanDoors();
+	void CompletedCablePlacement();
+	void CountMaxLoot();
+	void CountPickedUpCarLoot();
+	void DeactivateRedDoorEscape();
+	void DeactivateRedDoorSecure();
+	void DeactivateSewerEscape();
+	void DeactivateSewerSecureLoot();
+	void DeactivateSideEntranceEscape();
+	void DeactivateSideEntranceSecureLoot();
+	void DeactivateStreetEscape();
+	void DeactivateStreetSecure();
+	void DestroyOutsideLoot();
+	void DisableCarDownLookAtTriggers();
+	void DisableCarOutsideLookAtTriggers();
+	void DisableCarUpLookAtTriggers();
+	void DisableOutlineCaptain();
+	void DriveAwayStealthGetaway();
+	void DriveInLoudGetaway();
+	void EnableOutlineCaptain();
+	void ExecuteUbergraph_G_SnGFO_Scripting(int32 EntryPoint);
+	void FindCarReminderCountdown();
+	void FoundStashedLoot();
+	void GetCarLootSocktets();
+	void GetRandomPart(E_LootableCarPart* Part);
+	void HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState_0);
+	void LevelProgressionTimerCountdown();
+	void LiftHintCountdown();
+	void LootBagHandle(class USBZSecuredBagVisualizeComponent* Target, const struct FSBZBagHandle& BagHandle);
+	void LootValueFilter(class USBZBagType* BagType);
+	void Negotiation();
+	void OnAllRandomizedRoomsPlaced();
+	void OnLevelModifiersApplied(ESBZDifficulty InDifficulty, const TArray<ESBZSecurityCompany>& InCompanies);
+	void OnOverkillWeaponRequested();
+	void OnPlayerInstantLootTaken(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer);
+	void OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle);
+	void OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer);
+	void OnRandomPlacementStarted();
+	void OpenGateVanDoors();
+	void OpenMainGate();
+	void OpenSewerVanDoors();
+	void OpenSideEntranceVanDoors();
+	void PickCarForSearch();
+	void PickLootCars();
+	void PlayCarFoundVoiceLine();
+	void PlayerLookedAtLootCarInGarage(class APawn* Pawn);
+	void PlayerLookedAtLootCarInGarageLowered(class APawn* Pawn);
+	void PlayerLookedAtLootCarOutside(class APawn* Pawn);
+	void PlayerLookedAtSearchedCar(class APawn* Pawn);
+	void PlayLiftDownVoiceLine();
+	void PlayLiftUpVoiceLine();
+	void PreplanningGenericItems();
+	void RandomizeAmmo();
+	void RandomizeBollardControl();
+	void RandomizeCarSearchState();
+	void RandomizeGarageDoors();
+	void RandomizeGateEscapeLoud();
+	void RandomizeGeneratorLocation();
+	void RandomizeLiftStates();
+	void RandomizeLootCars();
+	void RandomizePoliceOffice();
+	void RandomizeSmallRooms();
+	void RandomizeTruck();
+	void ReminderIfPlayerDidntFindCar();
+	void ReminderToSearchTheCar();
+	void RemoveLeftoverCars();
+	void SearchTheCarReminderCountdown();
+	void SetEscapeZone(bool bEnabled, class ASBZWaypoint* Waypoint, class ASBZReplicatedBinaryStateActor* MarkerZone, class ASBZPlayerTriggerVolume* EscapeVolume);
+	void SetForSecurityTruckScenario();
+	void SetForVehiclesWithLootScenario();
+	void SetIfCarsOnlyInGarage();
+	void SetLookAtTriggerForSearchedCar();
+	void SetLootInCars();
+	void SetSearchedPart(class ABP_LootableCar_01_C* Car, bool fullySearched, bool removeLoot, bool* lootSuccessfullyRemoved);
+	void SetSecureLootZone(bool bEnabled, class ASBZWaypoint* Waypoint, class ASBZBagTriggerVolume* BagTriggerVolume, class ASBZPlayerTriggerVolume* VoiceVolume);
+	void SetStealthEscapeVan();
+	void SetVanWaitTime();
+	void ShowWaypointOnCars();
+	void StartCountdownForEscapeVanDriveIn();
+	void StartLevelProgerssionTimer();
+	void StartTimerForLiftDownHint();
+	void StartTimerForLiftUpHint();
 
 public:
 	static class UClass* StaticClass()

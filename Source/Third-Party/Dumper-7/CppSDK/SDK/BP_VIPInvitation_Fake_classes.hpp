@@ -26,11 +26,11 @@ public:
 	int32                                         MarkerID;                                          // 0x03A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveEndPlay(EEndPlayReason EndPlayReason_ReceiveEndPlay);
-	void ReceiveBeginPlay();
-	class USBZOutlineComponent* GetSensorOutlineComponent();
-	class USBZSensorComponent* GetSensorComponent();
 	void ExecuteUbergraph_BP_VIPInvitation_Fake(int32 EntryPoint);
+	class USBZSensorComponent* GetSensorComponent();
+	class USBZOutlineComponent* GetSensorOutlineComponent();
+	void ReceiveBeginPlay();
+	void ReceiveEndPlay(EEndPlayReason EndPlayReason);
 
 public:
 	static class UClass* StaticClass()

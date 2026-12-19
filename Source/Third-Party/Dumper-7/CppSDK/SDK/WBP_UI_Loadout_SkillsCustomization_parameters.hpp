@@ -17,11 +17,11 @@ SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function WBP_UI_Loadout_SkillsCustomization.WBP_UI_Loadout_SkillsCustomization_C.DisplaySkillsScreen
-// 0x00A8 (0x00A8 - 0x0000)
+// 0x00B0 (0x00B0 - 0x0000)
 struct WBP_UI_Loadout_SkillsCustomization_C_DisplaySkillsScreen final
 {
 public:
-	struct FSBZPlayerLoadoutConfig                NewParam;                                          // 0x0000(0x00A8)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	struct FSBZPlayerLoadoutConfig                NewParam;                                          // 0x0000(0x00B0)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 };
 DUMPER7_ASSERTS_WBP_UI_Loadout_SkillsCustomization_C_DisplaySkillsScreen;
 

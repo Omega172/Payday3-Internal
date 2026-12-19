@@ -30,8 +30,8 @@ public:
 	class APrefabHSMIActor*                       HSMI_Erode_01_Platform_04_10_ExecuteUbergraph_E_ArtGallery_Int_F1_E3_Prop_RefProperty; // 0x0400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_E_ArtGallery_Int_F1_E3_Prop(int32 EntryPoint);
 	void DisableFloorVisualsE3();
+	void ExecuteUbergraph_E_ArtGallery_Int_F1_E3_Prop(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

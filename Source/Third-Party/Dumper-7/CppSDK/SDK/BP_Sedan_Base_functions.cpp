@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Sedan_Base.BP_Sedan_Base_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_Sedan_Base_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_Sedan_Base.BP_Sedan_Base_C.ExecuteUbergraph_BP_Sedan_Base
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void ABP_Sedan_Base_C::ExecuteUbergraph_BP_Sedan_Base(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Sedan_Base.BP_Sedan_Base_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_Sedan_Base_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

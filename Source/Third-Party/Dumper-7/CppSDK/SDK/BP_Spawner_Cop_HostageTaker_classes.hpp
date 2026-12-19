@@ -26,9 +26,9 @@ public:
 	struct FGameplayTagContainer                  GrantedTags;                                       // 0x0400(0x0020)(Edit, BlueprintVisible, DisableEditOnInstance)
 
 public:
-	void ReceiveBeginPlay();
-	void ExecuteUbergraph_BP_Spawner_Cop_HostageTaker(int32 EntryPoint);
 	void CustomEvent_0(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void ExecuteUbergraph_BP_Spawner_Cop_HostageTaker(int32 EntryPoint);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

@@ -25,8 +25,8 @@ public:
 	class USBZNiagaraWwiseComponent*              SBZNiagaraWwise;                                   // 0x0370(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_SBZNiagaraWwise_TrashbinRollout_01_Opened(int32 EntryPoint);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

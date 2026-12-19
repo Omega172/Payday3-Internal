@@ -33,7 +33,9 @@ public:
 public:
 	void ExecuteUbergraph_WBP_ConfirmationPopup_InventoryItemDisplay(int32 EntryPoint);
 	void InitializeItem(const class USBZInventoryBaseData* InventoryItem, int64 Cost, ESBZCurrencyCode Currency, int64 DiscountedPrice, int32 DiscountedAmount, int32 DiscountedPercentage);
+	void InitializeWithStoreItemData(const struct FSBZStoreItemUIData& StoreItem);
 	void SetPrice(int64 Price, ESBZCurrencyCode Currency, int64 DiscountedPrice, int32 DiscountedAmount, int32 DiscountedPercentage);
+	void SetPriceWithStoreItemData(const struct FSBZStoreItemUIData& StoreItemData);
 
 public:
 	static class UClass* StaticClass()

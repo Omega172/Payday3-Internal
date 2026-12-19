@@ -18,6 +18,16 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
+// Function CH_SecurityGuard_LongerOutline.CH_SecurityGuard_LongerOutline_C.BP_OnHeistStateChanged
+// 0x0002 (0x0002 - 0x0000)
+struct CH_SecurityGuard_LongerOutline_C_BP_OnHeistStateChanged final
+{
+public:
+	EPD3HeistState                                OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                NewState;                                          // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_CH_SecurityGuard_LongerOutline_C_BP_OnHeistStateChanged;
+
 // Function CH_SecurityGuard_LongerOutline.CH_SecurityGuard_LongerOutline_C.ExecuteUbergraph_CH_SecurityGuard_LongerOutline
 // 0x0080 (0x0080 - 0x0000)
 struct CH_SecurityGuard_LongerOutline_C_ExecuteUbergraph_CH_SecurityGuard_LongerOutline final
@@ -54,16 +64,6 @@ public:
 	bool                                          CallFunc_IsDedicatedServer_ReturnValue_1;          // 0x007C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_CH_SecurityGuard_LongerOutline_C_ExecuteUbergraph_CH_SecurityGuard_LongerOutline;
-
-// Function CH_SecurityGuard_LongerOutline.CH_SecurityGuard_LongerOutline_C.BP_OnHeistStateChanged
-// 0x0002 (0x0002 - 0x0000)
-struct CH_SecurityGuard_LongerOutline_C_BP_OnHeistStateChanged final
-{
-public:
-	EPD3HeistState                                OldState_BP_OnHeistStateChanged;                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                NewState_BP_OnHeistStateChanged;                   // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_CH_SecurityGuard_LongerOutline_C_BP_OnHeistStateChanged;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

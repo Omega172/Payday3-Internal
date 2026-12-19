@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -26,8 +26,8 @@ public:
 	class UBoxComponent*                          Interactable_Collision;                            // 0x0778(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnActivated();
 	void ExecuteUbergraph_BP_PlaceableTripMine(int32 EntryPoint);
+	void OnActivated();
 
 public:
 	static class UClass* StaticClass()

@@ -33,7 +33,7 @@ public:
 	struct FAnimNode_WheelController              AnimGraphNode_WheelController;                     // 0x0D40(0x0100)()
 
 public:
-	void AnimGraph(struct FPoseLink* AnimGraph);
+	void AnimGraph(struct FPoseLink* AnimGraph_0);
 
 public:
 	static class UClass* StaticClass()

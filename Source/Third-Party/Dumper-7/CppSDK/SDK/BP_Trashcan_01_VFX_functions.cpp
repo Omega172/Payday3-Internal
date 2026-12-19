@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Trashcan_01_VFX.BP_Trashcan_01_VFX_C.ExecuteUbergraph_BP_Trashcan_01_VFX
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Trashcan_01_VFX_C::ExecuteUbergraph_BP_Trashcan_01_VFX(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Trashcan_01_VFX_C", "ExecuteUbergraph_BP_Trashcan_01_VFX", FuncInfo);
-
-	Params::BP_Trashcan_01_VFX_C_ExecuteUbergraph_BP_Trashcan_01_VFX Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_Trashcan_01_VFX.BP_Trashcan_01_VFX_C.BndEvt__BP_Trashcan_01_VFX_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_Trashcan_01_VFX_C::BndEvt__BP_Trashcan_01_VFX_SBZCosmeticDestruction_K2
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Trashcan_01_VFX.BP_Trashcan_01_VFX_C.ExecuteUbergraph_BP_Trashcan_01_VFX
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Trashcan_01_VFX_C::ExecuteUbergraph_BP_Trashcan_01_VFX(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Trashcan_01_VFX_C", "ExecuteUbergraph_BP_Trashcan_01_VFX", FuncInfo);
+
+	Params::BP_Trashcan_01_VFX_C_ExecuteUbergraph_BP_Trashcan_01_VFX Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

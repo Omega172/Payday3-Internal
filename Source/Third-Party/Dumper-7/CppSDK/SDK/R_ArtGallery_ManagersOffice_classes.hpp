@@ -19,7 +19,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass R_ArtGallery_ManagersOffice.R_ArtGallery_ManagersOffice_C
-// 0x0098 (0x0468 - 0x03D0)
+// 0x00D8 (0x04A8 - 0x03D0)
 class AR_ArtGallery_ManagersOffice_C final : public ASBZLevelScriptActor
 {
 public:
@@ -29,44 +29,47 @@ public:
 	bool                                          UmaActive;                                         // 0x03DD(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_3DE[0x2];                                      // 0x03DE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<int32>                                 StatIntArray;                                      // 0x03E0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
-	class ABP_One_Step_Animated_Button_C*         BP_One_Step_Animated_Button_2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x03F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypointUSB_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x03F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypointSearch_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypointSAfe_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0408(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_HiddenHatch_C*                      BP_HiddenHatch_2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0410(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_USBDrive_C*                         BP_USBDrive_2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0418(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AStaticMeshActor*                       Enigma2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0420(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AStaticMeshActor*                       Enigma1_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AStaticMeshActor*                       Enigma3_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0430(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AStaticMeshActor*                       Enigma5_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0438(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AStaticMeshActor*                       Enigma7_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0440(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AStaticMeshActor*                       Enigma6_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0448(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AStaticMeshActor*                       Enigma4_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0450(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_HiddenPainting_C*                   BP_HiddenPainting_2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0458(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Safe_01_C*                          BP_Safe_2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0460(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FText                                   PedroText1;                                        // 0x03F0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
+	class FText                                   PedroText2;                                        // 0x0400(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
+	class FString                                 PedroExhibitString2;                               // 0x0410(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
+	class FString                                 PedroExhibitString1;                               // 0x0420(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
+	class ABP_One_Step_Animated_Button_C*         BP_One_Step_Animated_Button_2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0430(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypointUSB_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0438(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypointSearch_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0440(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypointSAfe_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0448(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_HiddenHatch_C*                      BP_HiddenHatch_2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0450(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_USBDrive_C*                         BP_USBDrive_2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0458(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AStaticMeshActor*                       Enigma2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0460(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AStaticMeshActor*                       Enigma1_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0468(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AStaticMeshActor*                       Enigma3_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0470(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AStaticMeshActor*                       Enigma5_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0478(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AStaticMeshActor*                       Enigma7_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0480(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AStaticMeshActor*                       Enigma6_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0488(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AStaticMeshActor*                       Enigma4_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0490(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_HiddenPainting_C*                   BP_HiddenPainting_2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x0498(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Safe_01_C*                          BP_Safe_2_ExecuteUbergraph_R_ArtGallery_ManagersOffice_RefProperty; // 0x04A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void SetUmaObjectiveActive();
-	void RobberVoUSB();
-	void RemoteDestroy();
-	void RemoteDeploy();
-	void RemoteAlarm();
-	void ReceiveBeginPlay();
-	void Loop();
-	void Int(int32 Int);
-	void Find_USB();
-	void ExecuteUbergraph_R_ArtGallery_ManagersOffice(int32 EntryPoint);
-	void BndEvt__R_ArtGallery_ManagersOffice_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_0_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
-	void BndEvt__R_ArtGallery_ManagersOffice_BP_USBDrive_2_K2Node_ActorBoundEvent_2_USB_Taken__DelegateSignature();
-	void BndEvt__R_ArtGallery_ManagersOffice_BP_Safe_2_K2Node_ActorBoundEvent_1_SBZOnMinigameDoneDelegate__DelegateSignature();
-	void BndEvt__R_ArtGallery_ManagersOffice_BP_QRPhone_2_K2Node_ActorBoundEvent_4_OnInteractedComplete__DelegateSignature();
-	void BndEvt__R_ArtGallery_ManagersOffice_BP_One_Step_Animated_Button_2_K2Node_ActorBoundEvent_5_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
-	void BndEvt__R_ArtGallery_ManagersOffice_BP_InstantLoot_Money_5_K2Node_ActorBoundEvent_9_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer);
-	void BndEvt__R_ArtGallery_ManagersOffice_BP_InstantLoot_Money_04_2_K2Node_ActorBoundEvent_11_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer);
-	void BndEvt__R_ArtGallery_ManagersOffice_BP_InstantLoot_Money_03_2_K2Node_ActorBoundEvent_8_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer);
-	void BndEvt__R_ArtGallery_ManagersOffice_BP_InstantLoot_Money_02_2_K2Node_ActorBoundEvent_10_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer);
-	void BndEvt__R_ArtGallery_ManagersOffice_BP_HiddenPainting_2_K2Node_ActorBoundEvent_6_PaintingMoved__DelegateSignature();
 	void BndEvt__R_ArtGallery_ManagersOffice_BP_HiddenHatch_2_K2Node_ActorBoundEvent_3_HatchOpened__DelegateSignature();
+	void BndEvt__R_ArtGallery_ManagersOffice_BP_HiddenPainting_2_K2Node_ActorBoundEvent_6_PaintingMoved__DelegateSignature();
+	void BndEvt__R_ArtGallery_ManagersOffice_BP_InstantLoot_Money_02_2_K2Node_ActorBoundEvent_10_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer);
+	void BndEvt__R_ArtGallery_ManagersOffice_BP_InstantLoot_Money_03_2_K2Node_ActorBoundEvent_8_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer);
+	void BndEvt__R_ArtGallery_ManagersOffice_BP_InstantLoot_Money_04_2_K2Node_ActorBoundEvent_11_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer);
+	void BndEvt__R_ArtGallery_ManagersOffice_BP_InstantLoot_Money_5_K2Node_ActorBoundEvent_9_SBZLootedSignature__DelegateSignature(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer);
+	void BndEvt__R_ArtGallery_ManagersOffice_BP_One_Step_Animated_Button_2_K2Node_ActorBoundEvent_5_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
+	void BndEvt__R_ArtGallery_ManagersOffice_BP_QRPhone_2_K2Node_ActorBoundEvent_4_OnInteractedComplete__DelegateSignature();
+	void BndEvt__R_ArtGallery_ManagersOffice_BP_Safe_2_K2Node_ActorBoundEvent_1_SBZOnMinigameDoneDelegate__DelegateSignature();
+	void BndEvt__R_ArtGallery_ManagersOffice_BP_USBDrive_2_K2Node_ActorBoundEvent_2_USB_Taken__DelegateSignature();
+	void ExecuteUbergraph_R_ArtGallery_ManagersOffice(int32 EntryPoint);
+	void Find_USB();
+	void Int(int32 Int_0);
+	void Loop();
+	void ReceiveBeginPlay();
+	void RemoteAlarm();
+	void RemoteDeploy();
+	void RemoteDestroy();
+	void RobberVoUSB();
+	void SetUmaObjectiveActive();
 
 public:
 	static class UClass* StaticClass()

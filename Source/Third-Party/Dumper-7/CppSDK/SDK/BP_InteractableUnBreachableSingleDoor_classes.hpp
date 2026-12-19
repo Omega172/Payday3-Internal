@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "BP_interactableDoor_Base_classes.hpp"
 #include "Starbreeze_structs.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -42,12 +42,12 @@ public:
 	bool                                          useFrame;                                          // 0x0760(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_InteractableUnBreachableSingleDoor(int32 EntryPoint);
-	void onOpenAnimStarted();
-	void onOpenAnimUpdateTick(double alpha);
-	void onDoorBreached(ESBZGateState oldState, ESBZGateState newState);
-	void UserConstructionScript();
 	void setBreachedMeshVisibility(bool breached_0);
+	void UserConstructionScript();
+	void onDoorBreached(ESBZGateState oldState, ESBZGateState newState);
+	void onOpenAnimUpdateTick(double alpha);
+	void onOpenAnimStarted();
+	void ExecuteUbergraph_BP_InteractableUnBreachableSingleDoor(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

@@ -14,15 +14,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function C_JewelryStore_IntroOutro.C_JewelryStore_IntroOutro_C.IntroSequenceChanged
-// 0x0001 (0x0001 - 0x0000)
-struct C_JewelryStore_IntroOutro_C_IntroSequenceChanged final
-{
-public:
-	bool                                          bIsStarted_IntroSequenceChanged;                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_C_JewelryStore_IntroOutro_C_IntroSequenceChanged;
-
 // Function C_JewelryStore_IntroOutro.C_JewelryStore_IntroOutro_C.ExecuteUbergraph_C_JewelryStore_IntroOutro
 // 0x0028 (0x0028 - 0x0000)
 struct C_JewelryStore_IntroOutro_C_ExecuteUbergraph_C_JewelryStore_IntroOutro final
@@ -34,6 +25,15 @@ public:
 	bool                                          K2Node_Event_bIsStarted;                           // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_C_JewelryStore_IntroOutro_C_ExecuteUbergraph_C_JewelryStore_IntroOutro;
+
+// Function C_JewelryStore_IntroOutro.C_JewelryStore_IntroOutro_C.IntroSequenceChanged
+// 0x0001 (0x0001 - 0x0000)
+struct C_JewelryStore_IntroOutro_C_IntroSequenceChanged final
+{
+public:
+	bool                                          bIsStarted;                                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_C_JewelryStore_IntroOutro_C_IntroSequenceChanged;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

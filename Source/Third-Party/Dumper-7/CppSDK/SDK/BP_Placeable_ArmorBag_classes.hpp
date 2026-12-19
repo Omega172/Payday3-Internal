@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -40,13 +40,13 @@ public:
 	bool                                          HasBeenMarked;                                     // 0x070C(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UpdateCharges(double NewChargeCount);
-	void Timeline_0__UpdateFunc();
-	void Timeline_0__FinishedFunc();
-	void OnChargesChanged(float ChargesChangeTo, bool bDoCosmetics);
-	void ExecuteUbergraph_BP_Placeable_ArmorBag(int32 EntryPoint);
-	void BndEvt__SBZShoutTarget_K2Node_ComponentBoundEvent_2_SBZShoutedAtDelegate__DelegateSignature(class USBZShoutTargetComponent* ShoutTarget, class APawn* Shouter);
 	void BndEvt__BP_Placeable_ArmorBag_ProjectileMovementComponent_K2Node_ComponentBoundEvent_1_ActorComponentActivatedSignature__DelegateSignature(class UActorComponent* Component, bool bReset);
+	void BndEvt__SBZShoutTarget_K2Node_ComponentBoundEvent_2_SBZShoutedAtDelegate__DelegateSignature(class USBZShoutTargetComponent* ShoutTarget, class APawn* Shouter);
+	void ExecuteUbergraph_BP_Placeable_ArmorBag(int32 EntryPoint);
+	void OnChargesChanged(float ChargesChangeTo, bool bDoCosmetics);
+	void Timeline_0__FinishedFunc();
+	void Timeline_0__UpdateFunc();
+	void UpdateCharges(double NewChargeCount);
 
 public:
 	static class UClass* StaticClass()

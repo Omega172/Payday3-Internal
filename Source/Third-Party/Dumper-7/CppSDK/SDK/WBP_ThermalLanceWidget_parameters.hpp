@@ -17,14 +17,63 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetNeedsFuel
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.BP_OnRefuelingNeeded
 // 0x0001 (0x0001 - 0x0000)
-struct WBP_ThermalLanceWidget_C_SetNeedsFuel final
+struct WBP_ThermalLanceWidget_C_BP_OnRefuelingNeeded final
 {
 public:
-	bool                                          bNeedsFuel;                                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsFuelingNeeded;                                  // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_SetNeedsFuel;
+DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_BP_OnRefuelingNeeded;
+
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.BP_OnStateChanged
+// 0x0001 (0x0001 - 0x0000)
+struct WBP_ThermalLanceWidget_C_BP_OnStateChanged final
+{
+public:
+	ESBZBreachingEquipmentState                   NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_BP_OnStateChanged;
+
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.ExecuteUbergraph_WBP_ThermalLanceWidget
+// 0x0008 (0x0008 - 0x0000)
+struct WBP_ThermalLanceWidget_C_ExecuteUbergraph_WBP_ThermalLanceWidget final
+{
+public:
+	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZBreachingEquipmentState                   K2Node_Event_NewState;                             // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0005(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_Event_IsDesignTime;                         // 0x0006(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_Event_bIsFuelingNeeded;                     // 0x0007(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_ExecuteUbergraph_WBP_ThermalLanceWidget;
+
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.PreConstruct
+// 0x0001 (0x0001 - 0x0000)
+struct WBP_ThermalLanceWidget_C_PreConstruct final
+{
+public:
+	bool                                          IsDesignTime;                                      // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_PreConstruct;
+
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillActive
+// 0x0001 (0x0001 - 0x0000)
+struct WBP_ThermalLanceWidget_C_SetDrillActive final
+{
+public:
+	bool                                          bIsActive;                                         // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_SetDrillActive;
+
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillingHalted
+// 0x0001 (0x0001 - 0x0000)
+struct WBP_ThermalLanceWidget_C_SetDrillingHalted final
+{
+public:
+	bool                                          bIsHalted;                                         // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_SetDrillingHalted;
 
 // Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillPercentage
 // 0x0038 (0x0038 - 0x0000)
@@ -40,63 +89,14 @@ public:
 };
 DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_SetDrillPercentage;
 
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillingHalted
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetNeedsFuel
 // 0x0001 (0x0001 - 0x0000)
-struct WBP_ThermalLanceWidget_C_SetDrillingHalted final
+struct WBP_ThermalLanceWidget_C_SetNeedsFuel final
 {
 public:
-	bool                                          bIsHalted;                                         // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bNeedsFuel;                                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_SetDrillingHalted;
-
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillActive
-// 0x0001 (0x0001 - 0x0000)
-struct WBP_ThermalLanceWidget_C_SetDrillActive final
-{
-public:
-	bool                                          bIsActive;                                         // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_SetDrillActive;
-
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.PreConstruct
-// 0x0001 (0x0001 - 0x0000)
-struct WBP_ThermalLanceWidget_C_PreConstruct final
-{
-public:
-	bool                                          IsDesignTime_PreConstruct;                         // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_PreConstruct;
-
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.ExecuteUbergraph_WBP_ThermalLanceWidget
-// 0x0008 (0x0008 - 0x0000)
-struct WBP_ThermalLanceWidget_C_ExecuteUbergraph_WBP_ThermalLanceWidget final
-{
-public:
-	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZBreachingEquipmentState                   K2Node_Event_NewState;                             // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0005(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_Event_IsDesignTime;                         // 0x0006(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_Event_bIsFuelingNeeded;                     // 0x0007(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_ExecuteUbergraph_WBP_ThermalLanceWidget;
-
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.BP_OnStateChanged
-// 0x0001 (0x0001 - 0x0000)
-struct WBP_ThermalLanceWidget_C_BP_OnStateChanged final
-{
-public:
-	ESBZBreachingEquipmentState                   NewState_BP_OnStateChanged;                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_BP_OnStateChanged;
-
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.BP_OnRefuelingNeeded
-// 0x0001 (0x0001 - 0x0000)
-struct WBP_ThermalLanceWidget_C_BP_OnRefuelingNeeded final
-{
-public:
-	bool                                          bIsFuelingNeeded_BP_OnRefuelingNeeded;             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_BP_OnRefuelingNeeded;
+DUMPER7_ASSERTS_WBP_ThermalLanceWidget_C_SetNeedsFuel;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

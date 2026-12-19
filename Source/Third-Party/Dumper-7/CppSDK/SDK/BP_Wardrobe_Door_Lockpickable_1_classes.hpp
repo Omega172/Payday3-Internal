@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Starbreeze_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "Starbreeze_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -36,14 +36,14 @@ public:
 	TMap<class USceneComponent*, struct FTransform> SpawnComponentTransformMap;                      // 0x03D0(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
 
 public:
-	void UserConstructionScript();
-	void Timeline_0__UpdateFunc();
-	void Timeline_0__FinishedFunc();
-	void PopulateSpawnInformationMap(TMap<class USceneComponent*, struct FTransform>* InOutSpawnDataMap);
-	void OnActorSpawned(class AActor* SpawnedActor, class USceneComponent* AttachParent);
-	void ExecuteUbergraph_BP_Wardrobe_Door_Lockpickable_1(int32 EntryPoint);
-	void BP_OnMiniGameSuccess(bool bDoCosmetics_BP_OnMiniGameSuccess);
 	void BndEvt__BP_Wardrobe_Door_Lockpickable_1_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
+	void BP_OnMiniGameSuccess(bool bDoCosmetics);
+	void ExecuteUbergraph_BP_Wardrobe_Door_Lockpickable_1(int32 EntryPoint);
+	void OnActorSpawned(class AActor* SpawnedActor, class USceneComponent* AttachParent);
+	void PopulateSpawnInformationMap(TMap<class USceneComponent*, struct FTransform>* InOutSpawnDataMap);
+	void Timeline_0__FinishedFunc();
+	void Timeline_0__UpdateFunc();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -16,15 +16,23 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_LGT_WallLampIndustrial_01.BP_LGT_WallLampIndustrial_01_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_LGT_WallLampIndustrial_01.BP_LGT_WallLampIndustrial_01_C.BndEvt__BP_LGT_WallLampIndustrial_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
+// (HasOutParams, BlueprintEvent)
+// Parameters:
+// ESBZCosmeticDestructionType             Type                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZCosmeticDestructionContext&HitContext                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
 
-void ABP_LGT_WallLampIndustrial_01_C::ReceiveBeginPlay()
+void ABP_LGT_WallLampIndustrial_01_C::BndEvt__BP_LGT_WallLampIndustrial_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LGT_WallLampIndustrial_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_LGT_WallLampIndustrial_01_C_BndEvt__BP_LGT_WallLampIndustrial_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature Parms{};
+
+	Parms.Type = Type;
+	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -46,23 +54,15 @@ void ABP_LGT_WallLampIndustrial_01_C::ExecuteUbergraph_BP_LGT_WallLampIndustrial
 }
 
 
-// Function BP_LGT_WallLampIndustrial_01.BP_LGT_WallLampIndustrial_01_C.BndEvt__BP_LGT_WallLampIndustrial_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
-// (HasOutParams, BlueprintEvent)
-// Parameters:
-// ESBZCosmeticDestructionType             Type                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZCosmeticDestructionContext&HitContext                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+// Function BP_LGT_WallLampIndustrial_01.BP_LGT_WallLampIndustrial_01_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_LGT_WallLampIndustrial_01_C::BndEvt__BP_LGT_WallLampIndustrial_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext)
+void ABP_LGT_WallLampIndustrial_01_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LGT_WallLampIndustrial_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_LGT_WallLampIndustrial_01_C_BndEvt__BP_LGT_WallLampIndustrial_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature Parms{};
-
-	Parms.Type = Type;
-	Parms.HitContext = std::move(HitContext);
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

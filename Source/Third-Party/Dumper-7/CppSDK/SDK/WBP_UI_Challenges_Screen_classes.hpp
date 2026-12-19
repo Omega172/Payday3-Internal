@@ -55,6 +55,7 @@ public:
 	void GetCurrentStatusFilter(EChallengeStatusEnum* NewParam);
 	class UWidget* NavLeft(EUINavigation Navigation_0);
 	class UWidget* NavRight(EUINavigation Navigation_0);
+	void OnFilterCategoryChanged();
 	void OnInitialized();
 	void OnPagesChanged();
 	void OnTabBackwardPressed();

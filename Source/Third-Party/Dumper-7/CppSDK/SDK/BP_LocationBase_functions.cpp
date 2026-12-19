@@ -16,203 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_LocationBase.BP_LocationBase_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_LocationBase_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.setStateInteractable
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// Enum_LocationBase_DefaultState          state                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LocationBase_C::setStateInteractable(Enum_LocationBase_DefaultState state)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setStateInteractable", FnName));
-
-	Params::BP_LocationBase_C_setStateInteractable Parms{};
-
-	Parms.state = state;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.setObjectVisible
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_LocationBase_C::setObjectVisible()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setObjectVisible", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.setObjectRemovable
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    addMarker_0                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LocationBase_C::setObjectRemovable(bool addMarker_0)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setObjectRemovable", FnName));
-
-	Params::BP_LocationBase_C_setObjectRemovable Parms{};
-
-	Parms.addMarker_0 = addMarker_0;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.setMeshVisibility
+// Function BP_LocationBase.BP_LocationBase_C.addMarker
 // (Private, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    ghost                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const class USBZMarkerDataAsset*        MarkerDataAsset                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LocationBase_C::setMeshVisibility(bool visible, bool ghost)
+void ABP_LocationBase_C::addMarker(const class USBZMarkerDataAsset* MarkerDataAsset)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setMeshVisibility", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"addMarker", FnName));
 
-	Params::BP_LocationBase_C_setMeshVisibility Parms{};
+	Params::BP_LocationBase_C_addMarker Parms{};
 
-	Parms.visible = visible;
-	Parms.ghost = ghost;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.setInvisible
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_LocationBase_C::setInvisible()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setInvisible", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.setGhostVisible
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    addMarker_0                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LocationBase_C::setGhostVisible(bool addMarker_0)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setGhostVisible", FnName));
-
-	Params::BP_LocationBase_C_setGhostVisible Parms{};
-
-	Parms.addMarker_0 = addMarker_0;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_LocationBase_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LocationBase_C::OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
-
-	Params::BP_LocationBase_C_OnStateChanged Parms{};
-
-	Parms.OldState = OldState;
-	Parms.NewState = NewState;
-	Parms.bDoCosmetics = bDoCosmetics;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.GetMarkerText
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
-
-class FText ABP_LocationBase_C::GetMarkerText()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerText", FnName));
-
-	Params::BP_LocationBase_C_GetMarkerText Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.ExecuteUbergraph_BP_LocationBase
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LocationBase_C::ExecuteUbergraph_BP_LocationBase(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_LocationBase_C", "ExecuteUbergraph_BP_LocationBase", FuncInfo);
-
-	Params::BP_LocationBase_C_ExecuteUbergraph_BP_LocationBase Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LocationBase.BP_LocationBase_C.BndEvt__BP_LocationBase_SBZInteractableObject_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LocationBase_C::BndEvt__BP_LocationBase_SBZInteractableObject_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LocationBase_SBZInteractableObject_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature", FnName));
-
-	Params::BP_LocationBase_C_BndEvt__BP_LocationBase_SBZInteractableObject_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature Parms{};
-
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
+	Parms.MarkerDataAsset = MarkerDataAsset;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -240,21 +56,205 @@ void ABP_LocationBase_C::BndEvt__BP_LocationBase_SBZInteractableGhost_K2Node_Com
 }
 
 
-// Function BP_LocationBase.BP_LocationBase_C.addMarker
-// (Private, BlueprintCallable, BlueprintEvent)
+// Function BP_LocationBase.BP_LocationBase_C.BndEvt__BP_LocationBase_SBZInteractableObject_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// const class USBZMarkerDataAsset*        MarkerDataAsset                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LocationBase_C::addMarker(const class USBZMarkerDataAsset* MarkerDataAsset)
+void ABP_LocationBase_C::BndEvt__BP_LocationBase_SBZInteractableObject_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"addMarker", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LocationBase_SBZInteractableObject_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature", FnName));
 
-	Params::BP_LocationBase_C_addMarker Parms{};
+	Params::BP_LocationBase_C_BndEvt__BP_LocationBase_SBZInteractableObject_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature Parms{};
 
-	Parms.MarkerDataAsset = MarkerDataAsset;
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.ExecuteUbergraph_BP_LocationBase
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LocationBase_C::ExecuteUbergraph_BP_LocationBase(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_LocationBase_C", "ExecuteUbergraph_BP_LocationBase", FuncInfo);
+
+	Params::BP_LocationBase_C_ExecuteUbergraph_BP_LocationBase Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.GetMarkerText
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
+
+class FText ABP_LocationBase_C::GetMarkerText()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerText", FnName));
+
+	Params::BP_LocationBase_C_GetMarkerText Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LocationBase_C::OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+
+	Params::BP_LocationBase_C_OnStateChanged Parms{};
+
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_LocationBase_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.setGhostVisible
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    addMarker_0                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LocationBase_C::setGhostVisible(bool addMarker_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setGhostVisible", FnName));
+
+	Params::BP_LocationBase_C_setGhostVisible Parms{};
+
+	Parms.addMarker_0 = addMarker_0;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.setInvisible
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_LocationBase_C::setInvisible()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setInvisible", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.setMeshVisibility
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    ghost                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LocationBase_C::setMeshVisibility(bool visible, bool ghost)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setMeshVisibility", FnName));
+
+	Params::BP_LocationBase_C_setMeshVisibility Parms{};
+
+	Parms.visible = visible;
+	Parms.ghost = ghost;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.setObjectRemovable
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    addMarker_0                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LocationBase_C::setObjectRemovable(bool addMarker_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setObjectRemovable", FnName));
+
+	Params::BP_LocationBase_C_setObjectRemovable Parms{};
+
+	Parms.addMarker_0 = addMarker_0;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.setObjectVisible
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_LocationBase_C::setObjectVisible()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setObjectVisible", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.setStateInteractable
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// Enum_LocationBase_DefaultState          state                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LocationBase_C::setStateInteractable(Enum_LocationBase_DefaultState state)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setStateInteractable", FnName));
+
+	Params::BP_LocationBase_C_setStateInteractable Parms{};
+
+	Parms.state = state;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LocationBase.BP_LocationBase_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_LocationBase_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

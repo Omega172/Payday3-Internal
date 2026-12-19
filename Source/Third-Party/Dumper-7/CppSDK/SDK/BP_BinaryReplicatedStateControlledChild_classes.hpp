@@ -25,8 +25,8 @@ public:
 	class USceneComponent*                        DefaultSceneRoot;                                  // 0x0330(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void onStateChanged(bool state, bool doCosmetics);
 	void ExecuteUbergraph_BP_BinaryReplicatedStateControlledChild(int32 EntryPoint);
+	void onStateChanged(bool state, bool doCosmetics);
 
 public:
 	static class UClass* StaticClass()

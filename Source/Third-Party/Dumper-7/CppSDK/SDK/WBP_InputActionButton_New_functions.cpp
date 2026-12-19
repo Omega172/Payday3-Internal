@@ -52,30 +52,6 @@ void UWBP_InputActionButton_New_C::ButtonHoveredChanged(bool bInIsHovered)
 }
 
 
-// Function WBP_InputActionButton_New.WBP_InputActionButton_New_C.ButtonSelected
-// (Event, Protected, BlueprintEvent)
-
-void UWBP_InputActionButton_New_C::ButtonSelected()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ButtonSelected", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_InputActionButton_New.WBP_InputActionButton_New_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_InputActionButton_New_C::Construct()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function WBP_InputActionButton_New.WBP_InputActionButton_New_C.ExecuteUbergraph_WBP_InputActionButton_New
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -157,6 +133,36 @@ void UWBP_InputActionButton_New_C::SetActionEnabled(bool bIsEnabled_0)
 	Parms.bIsEnabled_0 = bIsEnabled_0;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_InputActionButton_New.WBP_InputActionButton_New_C.SetSelected
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bInIsSelected                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_InputActionButton_New_C::SetSelected(bool bInIsSelected)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSelected", FnName));
+
+	Params::WBP_InputActionButton_New_C_SetSelected Parms{};
+
+	Parms.bInIsSelected = bInIsSelected;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_InputActionButton_New.WBP_InputActionButton_New_C.UpdateVisualState
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void UWBP_InputActionButton_New_C::UpdateVisualState()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateVisualState", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

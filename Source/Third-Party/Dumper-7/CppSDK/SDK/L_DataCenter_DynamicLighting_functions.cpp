@@ -16,61 +16,31 @@
 
 SDK_NAMESPACE_START
 
-// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.WallExplodedTrigger
-// (BlueprintCallable, BlueprintEvent)
+// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.ExecuteUbergraph_L_DataCenter_DynamicLighting
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AL_DataCenter_DynamicLighting_C::WallExplodedTrigger()
+void AL_DataCenter_DynamicLighting_C::ExecuteUbergraph_L_DataCenter_DynamicLighting(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WallExplodedTrigger", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "L_DataCenter_DynamicLighting_C", "ExecuteUbergraph_L_DataCenter_DynamicLighting", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::L_DataCenter_DynamicLighting_C_ExecuteUbergraph_L_DataCenter_DynamicLighting Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.RoomECleared
-// (BlueprintCallable, BlueprintEvent)
+// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void AL_DataCenter_DynamicLighting_C::RoomECleared()
+void AL_DataCenter_DynamicLighting_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RoomECleared", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.RoomDCleared
-// (BlueprintCallable, BlueprintEvent)
-
-void AL_DataCenter_DynamicLighting_C::RoomDCleared()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RoomDCleared", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.RoomCCleared
-// (BlueprintCallable, BlueprintEvent)
-
-void AL_DataCenter_DynamicLighting_C::RoomCCleared()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RoomCCleared", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.RoomBCleared
-// (BlueprintCallable, BlueprintEvent)
-
-void AL_DataCenter_DynamicLighting_C::RoomBCleared()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RoomBCleared", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -88,33 +58,63 @@ void AL_DataCenter_DynamicLighting_C::RoomACleared()
 }
 
 
-// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.RoomBCleared
+// (BlueprintCallable, BlueprintEvent)
 
-void AL_DataCenter_DynamicLighting_C::ReceiveBeginPlay()
+void AL_DataCenter_DynamicLighting_C::RoomBCleared()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RoomBCleared", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.ExecuteUbergraph_L_DataCenter_DynamicLighting
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.RoomCCleared
+// (BlueprintCallable, BlueprintEvent)
 
-void AL_DataCenter_DynamicLighting_C::ExecuteUbergraph_L_DataCenter_DynamicLighting(int32 EntryPoint)
+void AL_DataCenter_DynamicLighting_C::RoomCCleared()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "L_DataCenter_DynamicLighting_C", "ExecuteUbergraph_L_DataCenter_DynamicLighting", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RoomCCleared", FnName));
 
-	Params::L_DataCenter_DynamicLighting_C_ExecuteUbergraph_L_DataCenter_DynamicLighting Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.RoomDCleared
+// (BlueprintCallable, BlueprintEvent)
+
+void AL_DataCenter_DynamicLighting_C::RoomDCleared()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RoomDCleared", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.RoomECleared
+// (BlueprintCallable, BlueprintEvent)
+
+void AL_DataCenter_DynamicLighting_C::RoomECleared()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RoomECleared", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function L_DataCenter_DynamicLighting.L_DataCenter_DynamicLighting_C.WallExplodedTrigger
+// (BlueprintCallable, BlueprintEvent)
+
+void AL_DataCenter_DynamicLighting_C::WallExplodedTrigger()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WallExplodedTrigger", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

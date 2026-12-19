@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -34,13 +34,13 @@ public:
 	int32                                         LightTriggerCounter;                               // 0x0378(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void Thunder();
-	void ReceiveBeginPlay();
-	void GetControlledPawnLocation(class APawn** ControlledPawnReference, struct FVector* ControlledPawnLocation);
-	void ExecuteUbergraph_BP_Thunder(int32 EntryPoint);
-	void EndOverlap(class APawn* Pawn);
 	void BeginOverlap(class APawn* Pawn);
+	void EndOverlap(class APawn* Pawn);
+	void ExecuteUbergraph_BP_Thunder(int32 EntryPoint);
+	void GetControlledPawnLocation(class APawn** ControlledPawnReference, struct FVector* ControlledPawnLocation);
+	void ReceiveBeginPlay();
+	void Thunder();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

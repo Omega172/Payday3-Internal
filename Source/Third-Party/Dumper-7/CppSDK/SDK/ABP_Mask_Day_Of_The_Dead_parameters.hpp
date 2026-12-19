@@ -16,6 +16,24 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
+// Function ABP_Mask_Day_Of_The_Dead.ABP_Mask_Day_Of_The_Dead_C.AnimGraph
+// 0x0010 (0x0010 - 0x0000)
+struct ABP_Mask_Day_Of_The_Dead_C_AnimGraph final
+{
+public:
+	struct FPoseLink                              AnimGraph_0;                                       // 0x0000(0x0010)(Parm, OutParm, NoDestructor)
+};
+DUMPER7_ASSERTS_ABP_Mask_Day_Of_The_Dead_C_AnimGraph;
+
+// Function ABP_Mask_Day_Of_The_Dead.ABP_Mask_Day_Of_The_Dead_C.BlueprintUpdateAnimation
+// 0x0004 (0x0004 - 0x0000)
+struct ABP_Mask_Day_Of_The_Dead_C_BlueprintUpdateAnimation final
+{
+public:
+	float                                         DeltaTimeX;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_ABP_Mask_Day_Of_The_Dead_C_BlueprintUpdateAnimation;
+
 // Function ABP_Mask_Day_Of_The_Dead.ABP_Mask_Day_Of_The_Dead_C.ExecuteUbergraph_ABP_Mask_Day_Of_The_Dead
 // 0x0008 (0x0008 - 0x0000)
 struct ABP_Mask_Day_Of_The_Dead_C_ExecuteUbergraph_ABP_Mask_Day_Of_The_Dead final
@@ -25,24 +43,6 @@ public:
 	float                                         K2Node_Event_DeltaTimeX;                           // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_ABP_Mask_Day_Of_The_Dead_C_ExecuteUbergraph_ABP_Mask_Day_Of_The_Dead;
-
-// Function ABP_Mask_Day_Of_The_Dead.ABP_Mask_Day_Of_The_Dead_C.BlueprintUpdateAnimation
-// 0x0004 (0x0004 - 0x0000)
-struct ABP_Mask_Day_Of_The_Dead_C_BlueprintUpdateAnimation final
-{
-public:
-	float                                         DeltaTimeX_BlueprintUpdateAnimation;               // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_ABP_Mask_Day_Of_The_Dead_C_BlueprintUpdateAnimation;
-
-// Function ABP_Mask_Day_Of_The_Dead.ABP_Mask_Day_Of_The_Dead_C.AnimGraph
-// 0x0010 (0x0010 - 0x0000)
-struct ABP_Mask_Day_Of_The_Dead_C_AnimGraph final
-{
-public:
-	struct FPoseLink                              AnimGraph;                                         // 0x0000(0x0010)(Parm, OutParm, NoDestructor)
-};
-DUMPER7_ASSERTS_ABP_Mask_Day_Of_The_Dead_C_AnimGraph;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

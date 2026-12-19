@@ -18,14 +18,27 @@ SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.ExecuteUbergraph_WBP_UI_Widget_ActionInput_Hold
-// 0x0008 (0x0008 - 0x0000)
+// 0x0018 (0x0018 - 0x0000)
 struct WBP_UI_Widget_ActionInput_Hold_C_ExecuteUbergraph_WBP_UI_Widget_ActionInput_Hold final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_Event_IsDesignTime;                         // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5[0x3];                                        // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class UMaterialInstanceDynamic*               CallFunc_GetDynamicMaterial_ReturnValue;           // 0x0008(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_1;        // 0x0011(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_UI_Widget_ActionInput_Hold_C_ExecuteUbergraph_WBP_UI_Widget_ActionInput_Hold;
+
+// Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.OnCompleted
+// 0x0008 (0x0008 - 0x0000)
+struct WBP_UI_Widget_ActionInput_Hold_C_OnCompleted final
+{
+public:
+	class UUMGSequencePlayer*                     CallFunc_PlayAnimationForward_ReturnValue;         // 0x0000(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_UI_Widget_ActionInput_Hold_C_OnCompleted;
 
 // Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.PreConstruct
 // 0x0001 (0x0001 - 0x0000)
@@ -45,6 +58,19 @@ public:
 };
 DUMPER7_ASSERTS_WBP_UI_Widget_ActionInput_Hold_C_SetColourOnPress;
 
+// Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.SetIsHoldAction
+// 0x0005 (0x0005 - 0x0000)
+struct WBP_UI_Widget_ActionInput_Hold_C_SetIsHoldAction final
+{
+public:
+	bool                                          IsHoldAction;                                      // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Variable;                                // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESlateVisibility                              Temp_byte_Variable;                                // 0x0002(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESlateVisibility                              Temp_byte_Variable_1;                              // 0x0003(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESlateVisibility                              K2Node_Select_Default;                             // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_UI_Widget_ActionInput_Hold_C_SetIsHoldAction;
+
 // Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.SetProgressBarVisiblity
 // 0x0005 (0x0005 - 0x0000)
 struct WBP_UI_Widget_ActionInput_Hold_C_SetProgressBarVisiblity final
@@ -59,12 +85,15 @@ public:
 DUMPER7_ASSERTS_WBP_UI_Widget_ActionInput_Hold_C_SetProgressBarVisiblity;
 
 // Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.UpdateProgress
-// 0x0010 (0x0010 - 0x0000)
+// 0x0018 (0x0018 - 0x0000)
 struct WBP_UI_Widget_ActionInput_Hold_C_UpdateProgress final
 {
 public:
 	double                                        Progress;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_SetPercent_InPercent_ImplicitCast;        // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_9[0x3];                                        // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_SetPercent_InPercent_ImplicitCast;        // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_SetScalarParameterValue_Value_ImplicitCast; // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_UI_Widget_ActionInput_Hold_C_UpdateProgress;
 

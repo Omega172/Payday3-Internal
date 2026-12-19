@@ -16,6 +16,18 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
+// Function BP_Balaclava_Mask.BP_Balaclava_Mask_C.BP_MaskOn
+// 0x0014 (0x0014 - 0x0000)
+struct BP_Balaclava_Mask_C_BP_MaskOn final
+{
+public:
+	float                                         AnimationDuration;                                 // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZMaskType                                  MaskType;                                          // 0x0004(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5[0x3];                                        // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   MorphTargetName;                                   // 0x0008(0x000C)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_Balaclava_Mask_C_BP_MaskOn;
+
 // Function BP_Balaclava_Mask.BP_Balaclava_Mask_C.ExecuteUbergraph_BP_Balaclava_Mask
 // 0x0058 (0x0058 - 0x0000)
 struct BP_Balaclava_Mask_C_ExecuteUbergraph_BP_Balaclava_Mask final
@@ -39,18 +51,6 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess_2;                     // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_Balaclava_Mask_C_ExecuteUbergraph_BP_Balaclava_Mask;
-
-// Function BP_Balaclava_Mask.BP_Balaclava_Mask_C.BP_MaskOn
-// 0x0014 (0x0014 - 0x0000)
-struct BP_Balaclava_Mask_C_BP_MaskOn final
-{
-public:
-	float                                         AnimationDuration_BP_MaskOn;                       // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZMaskType                                  MaskType_BP_MaskOn;                                // 0x0004(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_5[0x3];                                        // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   MorphTargetName_BP_MaskOn;                         // 0x0008(0x000C)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_Balaclava_Mask_C_BP_MaskOn;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

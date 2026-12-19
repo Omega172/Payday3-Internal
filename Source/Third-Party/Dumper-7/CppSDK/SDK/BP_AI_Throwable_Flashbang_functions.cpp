@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_AI_Throwable_Flashbang.BP_AI_Throwable_Flashbang_C.ReceiveDestroyed
-// (Event, Public, BlueprintEvent)
-
-void ABP_AI_Throwable_Flashbang_C::ReceiveDestroyed()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_AI_Throwable_Flashbang.BP_AI_Throwable_Flashbang_C.OnThrow
-// (Event, Protected, BlueprintEvent)
-
-void ABP_AI_Throwable_Flashbang_C::OnThrow()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnThrow", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_AI_Throwable_Flashbang.BP_AI_Throwable_Flashbang_C.ExecuteUbergraph_BP_AI_Throwable_Flashbang
 // (Final, UbergraphFunction)
 // Parameters:
@@ -55,6 +31,30 @@ void ABP_AI_Throwable_Flashbang_C::ExecuteUbergraph_BP_AI_Throwable_Flashbang(in
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_AI_Throwable_Flashbang.BP_AI_Throwable_Flashbang_C.OnThrow
+// (Event, Protected, BlueprintEvent)
+
+void ABP_AI_Throwable_Flashbang_C::OnThrow()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnThrow", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_AI_Throwable_Flashbang.BP_AI_Throwable_Flashbang_C.ReceiveDestroyed
+// (Event, Public, BlueprintEvent)
+
+void ABP_AI_Throwable_Flashbang_C::ReceiveDestroyed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

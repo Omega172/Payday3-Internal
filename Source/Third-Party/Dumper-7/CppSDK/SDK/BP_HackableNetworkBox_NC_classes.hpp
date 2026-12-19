@@ -10,16 +10,16 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_HackableNetworkBox_NC.BP_HackableNetworkBox_NC_C
-// 0x0050 (0x0618 - 0x05C8)
+// 0x0068 (0x0630 - 0x05C8)
 class ABP_HackableNetworkBox_NC_C final : public ASBZHackableActor
 {
 public:
@@ -35,22 +35,24 @@ public:
 	ETimelineDirection                            Timeline_0__Direction_77F01C9345D79B3389A0F9A519457FD6; // 0x060C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_60D[0x3];                                      // 0x060D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UTimelineComponent*                     Timeline_0;                                        // 0x0610(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         binaryReactors;                                    // 0x0618(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate)
+	bool                                          binaryReactorState;                                // 0x0628(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void Timeline_0__UpdateFunc();
-	void Timeline_0__FinishedFunc();
-	void ReceiveBeginPlay();
-	void ExecuteUbergraph_BP_HackableNetworkBox_NC(int32 EntryPoint);
-	void BP_UpdateProgressBar(int32 ProgressDone_BP_UpdateProgressBar);
-	void BP_OnStateChanged(ESBZHackableActorState OldState_BP_OnStateChanged, ESBZHackableActorState NewState_BP_OnStateChanged);
-	void BP_OnHackingStarted(const class FText& ProcessText_BP_OnHackingStarted);
-	void BP_OnHackingInfoDone_1();
-	void BP_GainedAccess();
-	void BndEvt__BP_HackableNetworkBox_NC_InteractableComponent_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
-	void BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
 	void BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BndEvt__BP_HackableNetworkBox_NC_InteractableComponent_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BP_GainedAccess();
+	void BP_OnHackingInfoDone_1();
+	void BP_OnHackingStarted(const class FText& ProcessText);
+	void BP_OnStateChanged(ESBZHackableActorState OldState, ESBZHackableActorState NewState);
+	void BP_UpdateProgressBar(int32 ProgressDone);
+	void ExecuteUbergraph_BP_HackableNetworkBox_NC(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void Timeline_0__FinishedFunc();
+	void Timeline_0__UpdateFunc();
 
-	bool VisionPredicate(const class AActor* Viewer_VisionPredicate) const;
+	bool VisionPredicate(const class AActor* Viewer) const;
 
 public:
 	static class UClass* StaticClass()

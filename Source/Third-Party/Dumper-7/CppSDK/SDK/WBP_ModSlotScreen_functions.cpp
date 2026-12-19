@@ -39,42 +39,6 @@ class UWBP_ItemButton_C* UWBP_ModSlotScreen_C::AddButtonFromDeco(class USBZSlotI
 }
 
 
-// Function WBP_ModSlotScreen.WBP_ModSlotScreen_C.BndEvt__WBP_ModSlotScreen_Button_Goto_K2Node_ComponentBoundEvent_1_OnMenuButtonSelected__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ModSlotScreen_C::BndEvt__WBP_ModSlotScreen_Button_Goto_K2Node_ComponentBoundEvent_1_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ModSlotScreen_Button_Goto_K2Node_ComponentBoundEvent_1_OnMenuButtonSelected__DelegateSignature", FnName));
-
-	Params::WBP_ModSlotScreen_C_BndEvt__WBP_ModSlotScreen_Button_Goto_K2Node_ComponentBoundEvent_1_OnMenuButtonSelected__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ModSlotScreen.WBP_ModSlotScreen_C.BndEvt__WBP_ModSlotScreen_Button_Paint_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ModSlotScreen_C::BndEvt__WBP_ModSlotScreen_Button_Paint_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ModSlotScreen_Button_Paint_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature", FnName));
-
-	Params::WBP_ModSlotScreen_C_BndEvt__WBP_ModSlotScreen_Button_Paint_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_ModSlotScreen.WBP_ModSlotScreen_C.BndEvt__WBP_ModSlotScreen_TileView_Mods_K2Node_ComponentBoundEvent_3_SimpleListItemEventDynamic__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
@@ -108,6 +72,24 @@ void UWBP_ModSlotScreen_C::BndEvt__WBP_ModSlotScreen_TileView_Mods_K2Node_Compon
 
 	Parms.Item = Item;
 	Parms.bIsSelected = bIsSelected;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ModSlotScreen.WBP_ModSlotScreen_C.BndEvt__WBP_ModSlotScreen_WBP_Infopanel_K2Node_ComponentBoundEvent_20_SBZActionDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZItemAction                          Action                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ModSlotScreen_C::BndEvt__WBP_ModSlotScreen_WBP_Infopanel_K2Node_ComponentBoundEvent_20_SBZActionDelegate__DelegateSignature(ESBZItemAction Action)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ModSlotScreen_WBP_Infopanel_K2Node_ComponentBoundEvent_20_SBZActionDelegate__DelegateSignature", FnName));
+
+	Params::WBP_ModSlotScreen_C_BndEvt__WBP_ModSlotScreen_WBP_Infopanel_K2Node_ComponentBoundEvent_20_SBZActionDelegate__DelegateSignature Parms{};
+
+	Parms.Action = Action;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -188,6 +170,18 @@ void UWBP_ModSlotScreen_C::FindButtonChild(class UPanelWidget* Widget, class USB
 
 	if (AsSBZMenu_Button != nullptr)
 		*AsSBZMenu_Button = Parms.AsSBZMenu_Button;
+}
+
+
+// Function WBP_ModSlotScreen.WBP_ModSlotScreen_C.GoToSelectedSource
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_ModSlotScreen_C::GoToSelectedSource()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GoToSelectedSource", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -329,6 +323,18 @@ void UWBP_ModSlotScreen_C::OnSlotButtonSelected_Event(class USBZMenuButton* Butt
 	Parms.Button = Button;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ModSlotScreen.WBP_ModSlotScreen_C.OpenCosmetics
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_ModSlotScreen_C::OpenCosmetics()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenCosmetics", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -478,21 +484,15 @@ void UWBP_ModSlotScreen_C::ShowSlots()
 }
 
 
-// Function WBP_ModSlotScreen.WBP_ModSlotScreen_C.UpdateModInfo
+// Function WBP_ModSlotScreen.WBP_ModSlotScreen_C.UpdateControls
 // (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZInventoryBaseData*            ItemData                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ModSlotScreen_C::UpdateModInfo(class USBZInventoryBaseData* ItemData)
+void UWBP_ModSlotScreen_C::UpdateControls()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateModInfo", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateControls", FnName));
 
-	Params::WBP_ModSlotScreen_C_UpdateModInfo Parms{};
-
-	Parms.ItemData = ItemData;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

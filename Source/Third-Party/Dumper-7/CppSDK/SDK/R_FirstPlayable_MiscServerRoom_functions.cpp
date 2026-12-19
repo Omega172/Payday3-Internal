@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function R_FirstPlayable_MiscServerRoom.R_FirstPlayable_MiscServerRoom_C.OnRandomSublevelPlaced
-// (Event, Public, BlueprintEvent)
-
-void AR_FirstPlayable_MiscServerRoom_C::OnRandomSublevelPlaced()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomSublevelPlaced", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function R_FirstPlayable_MiscServerRoom.R_FirstPlayable_MiscServerRoom_C.ExecuteUbergraph_R_FirstPlayable_MiscServerRoom
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void AR_FirstPlayable_MiscServerRoom_C::ExecuteUbergraph_R_FirstPlayable_MiscSer
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_FirstPlayable_MiscServerRoom.R_FirstPlayable_MiscServerRoom_C.OnRandomSublevelPlaced
+// (Event, Public, BlueprintEvent)
+
+void AR_FirstPlayable_MiscServerRoom_C::OnRandomSublevelPlaced()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomSublevelPlaced", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

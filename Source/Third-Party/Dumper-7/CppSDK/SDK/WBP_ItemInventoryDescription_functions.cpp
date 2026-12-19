@@ -148,6 +148,24 @@ void UWBP_ItemInventoryDescription_C::TryInitArmorData(class USBZInventoryItemDe
 }
 
 
+// Function WBP_ItemInventoryDescription.WBP_ItemInventoryDescription_C.TryInitRoleCard
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZInventoryItemDecorator*       ItemDeco                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ItemInventoryDescription_C::TryInitRoleCard(class USBZInventoryItemDecorator* ItemDeco)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryInitRoleCard", FnName));
+
+	Params::WBP_ItemInventoryDescription_C_TryInitRoleCard Parms{};
+
+	Parms.ItemDeco = ItemDeco;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_ItemInventoryDescription.WBP_ItemInventoryDescription_C.TryInitWeaponData
 // (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:

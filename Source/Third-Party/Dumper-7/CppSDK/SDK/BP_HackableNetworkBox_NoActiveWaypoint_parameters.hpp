@@ -12,12 +12,73 @@
 
 #include "CoreUObject_structs.hpp"
 #include "Starbreeze_structs.hpp"
-#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
+#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
+
+// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature;
+
+// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature;
+
+// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BndEvt__BP_HackableNetworkBox_NC_InteractableComponent_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableNetworkBox_NC_InteractableComponent_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature final
+{
+public:
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableNetworkBox_NC_InteractableComponent_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature;
+
+// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BP_OnHackingStarted
+// 0x0010 (0x0010 - 0x0000)
+struct BP_HackableNetworkBox_NoActiveWaypoint_C_BP_OnHackingStarted final
+{
+public:
+	class FText                                   ProcessText;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+};
+DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BP_OnHackingStarted;
+
+// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BP_OnStateChanged
+// 0x0002 (0x0002 - 0x0000)
+struct BP_HackableNetworkBox_NoActiveWaypoint_C_BP_OnStateChanged final
+{
+public:
+	ESBZHackableActorState                        OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZHackableActorState                        NewState;                                          // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BP_OnStateChanged;
+
+// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BP_UpdateProgressBar
+// 0x0004 (0x0004 - 0x0000)
+struct BP_HackableNetworkBox_NoActiveWaypoint_C_BP_UpdateProgressBar final
+{
+public:
+	int32                                         ProgressDone;                                      // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BP_UpdateProgressBar;
 
 // Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.ExecuteUbergraph_BP_HackableNetworkBox_NoActiveWaypoint
 // 0x0770 (0x0770 - 0x0000)
@@ -116,74 +177,13 @@ public:
 };
 DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_ExecuteUbergraph_BP_HackableNetworkBox_NoActiveWaypoint;
 
-// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BP_UpdateProgressBar
-// 0x0004 (0x0004 - 0x0000)
-struct BP_HackableNetworkBox_NoActiveWaypoint_C_BP_UpdateProgressBar final
-{
-public:
-	int32                                         ProgressDone_BP_UpdateProgressBar;                 // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BP_UpdateProgressBar;
-
-// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BP_OnStateChanged
-// 0x0002 (0x0002 - 0x0000)
-struct BP_HackableNetworkBox_NoActiveWaypoint_C_BP_OnStateChanged final
-{
-public:
-	ESBZHackableActorState                        OldState_BP_OnStateChanged;                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZHackableActorState                        NewState_BP_OnStateChanged;                        // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BP_OnStateChanged;
-
-// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BP_OnHackingStarted
-// 0x0010 (0x0010 - 0x0000)
-struct BP_HackableNetworkBox_NoActiveWaypoint_C_BP_OnHackingStarted final
-{
-public:
-	class FText                                   ProcessText_BP_OnHackingStarted;                   // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-};
-DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BP_OnHackingStarted;
-
-// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BndEvt__BP_HackableNetworkBox_NC_InteractableComponent_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableNetworkBox_NC_InteractableComponent_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableNetworkBox_NC_InteractableComponent_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature;
-
-// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature;
-
-// Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature final
-{
-public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_HackableNetworkBox_NoActiveWaypoint_C_BndEvt__BP_HackableInfoComputer_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature;
-
 // Function BP_HackableNetworkBox_NoActiveWaypoint.BP_HackableNetworkBox_NoActiveWaypoint_C.VisionPredicate
 // 0x0050 (0x0050 - 0x0000)
 struct BP_HackableNetworkBox_NoActiveWaypoint_C_VisionPredicate final
 {
 public:
-	const class AActor*                           Viewer_VisionPredicate;                            // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          ReturnValue_VisionPredicate;                       // 0x0008(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	const class AActor*                           Viewer;                                            // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          ReturnValue;                                       // 0x0008(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_9[0x7];                                        // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                CallFunc_GetActorForwardVector_ReturnValue;        // 0x0010(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_GetActorForwardVector_ReturnValue_1;      // 0x0028(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

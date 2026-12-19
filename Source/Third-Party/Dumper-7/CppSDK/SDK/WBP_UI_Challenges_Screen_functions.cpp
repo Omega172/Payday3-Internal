@@ -273,6 +273,18 @@ class UWidget* UWBP_UI_Challenges_Screen_C::NavRight(EUINavigation Navigation_0)
 }
 
 
+// Function WBP_UI_Challenges_Screen.WBP_UI_Challenges_Screen_C.OnFilterCategoryChanged
+// (Event, Protected, BlueprintEvent)
+
+void UWBP_UI_Challenges_Screen_C::OnFilterCategoryChanged()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFilterCategoryChanged", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_UI_Challenges_Screen.WBP_UI_Challenges_Screen_C.OnInitialized
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 

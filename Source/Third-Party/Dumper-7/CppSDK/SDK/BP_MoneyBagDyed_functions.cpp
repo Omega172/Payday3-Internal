@@ -16,15 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_MoneyBagDyed.BP_MoneyBagDyed_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_MoneyBagDyed.BP_MoneyBagDyed_C.ExecuteUbergraph_BP_MoneyBagDyed
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_MoneyBagDyed_C::ReceiveBeginPlay()
+void ABP_MoneyBagDyed_C::ExecuteUbergraph_BP_MoneyBagDyed(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_MoneyBagDyed_C", "ExecuteUbergraph_BP_MoneyBagDyed", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_MoneyBagDyed_C_ExecuteUbergraph_BP_MoneyBagDyed Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -52,21 +58,15 @@ void ABP_MoneyBagDyed_C::OnActorHit_Event(class AActor* SelfActor, class AActor*
 }
 
 
-// Function BP_MoneyBagDyed.BP_MoneyBagDyed_C.ExecuteUbergraph_BP_MoneyBagDyed
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_MoneyBagDyed.BP_MoneyBagDyed_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_MoneyBagDyed_C::ExecuteUbergraph_BP_MoneyBagDyed(int32 EntryPoint)
+void ABP_MoneyBagDyed_C::ReceiveBeginPlay()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_MoneyBagDyed_C", "ExecuteUbergraph_BP_MoneyBagDyed", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_MoneyBagDyed_C_ExecuteUbergraph_BP_MoneyBagDyed Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

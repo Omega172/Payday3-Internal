@@ -35,8 +35,8 @@ public:
 	class UTextBlock*                             CodeText;                                          // 0x0348(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void SetCodeText(const class FText& InText);
 	void SetBackgroundColor(ESBZModuleActorState CurrentState);
+	void SetCodeText(const class FText& InText);
 
 public:
 	static class UClass* StaticClass()

@@ -10,24 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
-
-// Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.UserConstructionScript
-// 0x0008 (0x0008 - 0x0000)
-struct BP_SearchLightHelicopter_C_UserConstructionScript final
-{
-public:
-	bool                                          CallFunc_IsDedicatedServer_ReturnValue;            // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_ApplyVariationToSkeletal_ReturnValue;     // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2[0x2];                                        // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_SetAttenuationRadius_NewRadius_ImplicitCast; // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_SearchLightHelicopter_C_UserConstructionScript;
 
 // Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.ExecuteUbergraph_BP_SearchLightHelicopter
 // 0x0168 (0x0168 - 0x0000)
@@ -50,6 +38,18 @@ public:
 	float                                         CallFunc_MakeRotator_Yaw_ImplicitCast;             // 0x0160(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_SearchLightHelicopter_C_ExecuteUbergraph_BP_SearchLightHelicopter;
+
+// Function BP_SearchLightHelicopter.BP_SearchLightHelicopter_C.UserConstructionScript
+// 0x0008 (0x0008 - 0x0000)
+struct BP_SearchLightHelicopter_C_UserConstructionScript final
+{
+public:
+	bool                                          CallFunc_IsDedicatedServer_ReturnValue;            // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_ApplyVariationToSkeletal_ReturnValue;     // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2[0x2];                                        // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_SetAttenuationRadius_NewRadius_ImplicitCast; // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_SearchLightHelicopter_C_UserConstructionScript;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

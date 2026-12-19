@@ -29,8 +29,8 @@ public:
 	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility53_ExecuteUbergraph_G_Sky_Navlinks_RefProperty; // 0x03F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void SetNavlinksEnabled(bool Enabled);
 	void ExecuteUbergraph_G_Sky_Navlinks(int32 EntryPoint);
+	void SetNavlinksEnabled(bool Enabled);
 
 public:
 	static class UClass* StaticClass()

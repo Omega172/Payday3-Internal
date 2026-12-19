@@ -17,17 +17,17 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_Throwable_FragGrenade_Cluster.BP_Throwable_FragGrenade_Cluster_C
-// 0x0010 (0x07A0 - 0x0790)
+// 0x0010 (0x07C0 - 0x07B0)
 class ABP_Throwable_FragGrenade_Cluster_C final : public ASBZFragGrenadeCluster
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0790(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UNiagaraComponent*                      FX_GrenadeTrail;                                   // 0x0798(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x07B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UNiagaraComponent*                      FX_GrenadeTrail;                                   // 0x07B8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnThrow();
-	void ExecuteUbergraph_BP_Throwable_FragGrenade_Cluster(int32 EntryPoint);
 	void BndEvt__BP_Throwable_FragGrenade_Cluster_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature(const struct FHitResult& ImpactResult, const struct FVector& ImpactVelocity);
+	void ExecuteUbergraph_BP_Throwable_FragGrenade_Cluster(int32 EntryPoint);
+	void OnThrow();
 
 public:
 	static class UClass* StaticClass()

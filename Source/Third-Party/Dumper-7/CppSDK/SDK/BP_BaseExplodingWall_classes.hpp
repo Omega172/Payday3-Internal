@@ -10,15 +10,15 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_BaseExplodingWall.BP_BaseExplodingWall_C
-// 0x00D0 (0x05C0 - 0x04F0)
+// 0x00D8 (0x05C8 - 0x04F0)
 class ABP_BaseExplodingWall_C : public ASBZExplosiveChargesLevelProp
 {
 public:
@@ -48,27 +48,29 @@ public:
 	bool                                          ExplInteractible3Complete;                         // 0x05B1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5B2[0x6];                                      // 0x05B2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTimerHandle                           toggleTimer;                                       // 0x05B8(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
+	int32                                         markerID;                                          // 0x05C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void toggleLight();
-	void spawnExplosionVFX(bool doCosmetics);
-	void setExplosivesVisibility(bool visible);
-	void setDebrisVisibility(bool visible);
-	void ReceiveBeginPlay();
-	void onServerOnChargesChanged(int32 NewCount);
-	void onExplosivePlaced(class UActorComponent* interactor);
-	void onAllChargesPlaced();
-	void HandleInteractionStateChanged(bool bNewState, class UStaticMeshComponent* StaticMesh);
-	void ExecuteUbergraph_BP_BaseExplodingWall(int32 EntryPoint);
-	void BP_OnExplosion(bool bDoCosmetics);
-	void BP_EnabledChanged(bool bEnabled, bool bDoCosmetics);
-	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable3_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
-	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable3_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
-	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable2_K2Node_ComponentBoundEvent_5_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
-	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable2_K2Node_ComponentBoundEvent_1_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
-	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable1_K2Node_ComponentBoundEvent_4_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
 	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable1_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
+	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable1_K2Node_ComponentBoundEvent_4_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable2_K2Node_ComponentBoundEvent_1_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
+	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable2_K2Node_ComponentBoundEvent_5_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable3_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
+	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable3_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BP_EnabledChanged(bool bEnabled, bool bDoCosmetics);
+	void BP_OnExplosion(bool bDoCosmetics);
+	void ExecuteUbergraph_BP_BaseExplodingWall(int32 EntryPoint);
+	void HandleInteractionStateChanged(bool bNewState, class UStaticMeshComponent* StaticMesh);
+	void onAllChargesPlaced();
+	void onExplosivePlaced(class UActorComponent* interactor);
+	void onServerOnChargesChanged(int32 NewCount);
+	void ReceiveBeginPlay();
+	void setDebrisVisibility(bool visible);
+	void setExplosivesVisibility(bool visible);
+	void setMarker(const class USBZMarkerDataAsset* MarkerDataAsset);
+	void spawnExplosionVFX(bool doCosmetics);
+	void toggleLight();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

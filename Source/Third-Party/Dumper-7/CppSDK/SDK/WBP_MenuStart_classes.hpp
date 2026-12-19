@@ -54,10 +54,10 @@ public:
 	struct FLinearColor                           Hover;                                             // 0x03E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void SetMenuText(const class FText& Menu1, const class FText& Menu2, const class FText& Menu3);
-	void SetFocusOn(int32 Selection, bool NewParam);
-	void ExecuteUbergraph_WBP_MenuStart(int32 EntryPoint);
 	void Construct();
+	void ExecuteUbergraph_WBP_MenuStart(int32 EntryPoint);
+	void SetFocusOn(int32 Selection, bool NewParam);
+	void SetMenuText(const class FText& Menu1, const class FText& Menu2, const class FText& Menu3);
 
 public:
 	static class UClass* StaticClass()

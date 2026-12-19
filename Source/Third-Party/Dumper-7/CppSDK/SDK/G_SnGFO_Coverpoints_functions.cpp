@@ -16,25 +16,31 @@
 
 SDK_NAMESPACE_START
 
-// Function G_SnGFO_Coverpoints.G_SnGFO_Coverpoints_C.SetRandomRoom4Secure
-// (BlueprintCallable, BlueprintEvent)
+// Function G_SnGFO_Coverpoints.G_SnGFO_Coverpoints_C.ExecuteUbergraph_G_SnGFO_Coverpoints
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_SnGFO_Coverpoints_C::SetRandomRoom4Secure()
+void AG_SnGFO_Coverpoints_C::ExecuteUbergraph_G_SnGFO_Coverpoints(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandomRoom4Secure", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "G_SnGFO_Coverpoints_C", "ExecuteUbergraph_G_SnGFO_Coverpoints", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::G_SnGFO_Coverpoints_C_ExecuteUbergraph_G_SnGFO_Coverpoints Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_SnGFO_Coverpoints.G_SnGFO_Coverpoints_C.SetRandomRoom3Secure
+// Function G_SnGFO_Coverpoints.G_SnGFO_Coverpoints_C.SetRandomRoom1Secure
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_SnGFO_Coverpoints_C::SetRandomRoom3Secure()
+void AG_SnGFO_Coverpoints_C::SetRandomRoom1Secure()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandomRoom3Secure", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandomRoom1Secure", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -52,33 +58,27 @@ void AG_SnGFO_Coverpoints_C::SetRandomRoom2Secure()
 }
 
 
-// Function G_SnGFO_Coverpoints.G_SnGFO_Coverpoints_C.SetRandomRoom1Secure
+// Function G_SnGFO_Coverpoints.G_SnGFO_Coverpoints_C.SetRandomRoom3Secure
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_SnGFO_Coverpoints_C::SetRandomRoom1Secure()
+void AG_SnGFO_Coverpoints_C::SetRandomRoom3Secure()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandomRoom1Secure", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandomRoom3Secure", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_SnGFO_Coverpoints.G_SnGFO_Coverpoints_C.ExecuteUbergraph_G_SnGFO_Coverpoints
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_SnGFO_Coverpoints.G_SnGFO_Coverpoints_C.SetRandomRoom4Secure
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_SnGFO_Coverpoints_C::ExecuteUbergraph_G_SnGFO_Coverpoints(int32 EntryPoint)
+void AG_SnGFO_Coverpoints_C::SetRandomRoom4Secure()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "G_SnGFO_Coverpoints_C", "ExecuteUbergraph_G_SnGFO_Coverpoints", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRandomRoom4Secure", FnName));
 
-	Params::G_SnGFO_Coverpoints_C_ExecuteUbergraph_G_SnGFO_Coverpoints Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

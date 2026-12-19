@@ -15,13 +15,6 @@
 
 SDK_NAMESPACE_START
 
-// ScriptStruct ABP_Mask_Gunslinger_TPP.ABP_Mask_Gunslinger_TPP_C.AnimBlueprintGeneratedMutableData
-// 0x0000 (0x0001 - 0x0001)
-struct ABP_Mask_Gunslinger_TPP::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
-{
-};
-DUMPER7_ASSERTS_ABP_Mask_Gunslinger_TPP__FAnimBlueprintGeneratedMutableData;
-
 // ScriptStruct ABP_Mask_Gunslinger_TPP.ABP_Mask_Gunslinger_TPP_C.AnimBlueprintGeneratedConstantData
 // 0x014F (0x0150 - 0x0001)
 struct ABP_Mask_Gunslinger_TPP::FAnimBlueprintGeneratedConstantData final : public FAnimBlueprintConstantData
@@ -38,5 +31,12 @@ public:
 	struct FAnimNodeExposedValueHandler_PropertyAccess AnimGraphNode_CopyPoseFromMesh;               // 0x0118(0x0038)()
 };
 DUMPER7_ASSERTS_ABP_Mask_Gunslinger_TPP__FAnimBlueprintGeneratedConstantData;
+
+// ScriptStruct ABP_Mask_Gunslinger_TPP.ABP_Mask_Gunslinger_TPP_C.AnimBlueprintGeneratedMutableData
+// 0x0000 (0x0001 - 0x0001)
+struct ABP_Mask_Gunslinger_TPP::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
+{
+};
+DUMPER7_ASSERTS_ABP_Mask_Gunslinger_TPP__FAnimBlueprintGeneratedMutableData;
 
 SDK_NAMESPACE_END

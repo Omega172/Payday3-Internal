@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_PlaceableSensorTool.BP_PlaceableSensorTool_C.OnSensorAmmoDepleted_Event_0
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_PlaceableSensorTool_C::OnSensorAmmoDepleted_Event_0()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSensorAmmoDepleted_Event_0", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_PlaceableSensorTool.BP_PlaceableSensorTool_C.OnActivated
-// (Event, Protected, BlueprintEvent)
-
-void ABP_PlaceableSensorTool_C::OnActivated()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivated", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_PlaceableSensorTool.BP_PlaceableSensorTool_C.ExecuteUbergraph_BP_PlaceableSensorTool
 // (Final, UbergraphFunction)
 // Parameters:
@@ -55,6 +31,30 @@ void ABP_PlaceableSensorTool_C::ExecuteUbergraph_BP_PlaceableSensorTool(int32 En
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_PlaceableSensorTool.BP_PlaceableSensorTool_C.OnActivated
+// (Event, Protected, BlueprintEvent)
+
+void ABP_PlaceableSensorTool_C::OnActivated()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivated", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_PlaceableSensorTool.BP_PlaceableSensorTool_C.OnSensorAmmoDepleted_Event_0
+// (BlueprintCallable, BlueprintEvent)
+
+void ABP_PlaceableSensorTool_C::OnSensorAmmoDepleted_Event_0()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSensorAmmoDepleted_Event_0", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -30,10 +30,10 @@ public:
 	class AAkAmbientSound*                        FirstResponder_MGA_VO_ExecuteUbergraph_A_SharkNight_RefProperty; // 0x03E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveBeginPlay();
-	void HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged);
-	void ExecuteUbergraph_A_SharkNight(int32 EntryPoint);
 	void AUDIO_Alarms_Triggered();
+	void ExecuteUbergraph_A_SharkNight(int32 EntryPoint);
+	void HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

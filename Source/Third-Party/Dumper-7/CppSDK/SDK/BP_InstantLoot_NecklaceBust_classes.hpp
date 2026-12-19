@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "BP_InstantLoot_Base_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_InstantLoot_Base_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -27,8 +27,8 @@ public:
 	class UStaticMeshComponent*                   Bust;                                              // 0x0388(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnLooted(bool bDoCosmetics_OnLooted);
 	void ExecuteUbergraph_BP_InstantLoot_NecklaceBust(int32 EntryPoint);
+	void OnLooted(bool bDoCosmetics);
 
 public:
 	static class UClass* StaticClass()

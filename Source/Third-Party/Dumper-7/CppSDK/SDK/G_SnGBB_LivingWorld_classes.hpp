@@ -68,12 +68,12 @@ public:
 	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Walker2_1_ExecuteUbergraph_G_SnGBB_LivingWorld_RefProperty; // 0x0528(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void SpawnWalkersStreet();
-	void SpawnParkingLifeActions();
-	void SpawnLifeActionsStreet();
-	void ExecuteUbergraph_G_SnGBB_LivingWorld(int32 EntryPoint);
-	void BlackScreenStarted();
 	void BankLobbySpawns();
+	void BlackScreenStarted();
+	void ExecuteUbergraph_G_SnGBB_LivingWorld(int32 EntryPoint);
+	void SpawnLifeActionsStreet();
+	void SpawnParkingLifeActions();
+	void SpawnWalkersStreet();
 
 public:
 	static class UClass* StaticClass()

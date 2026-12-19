@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_RangedWeapon_Taser_AI.BP_RangedWeapon_Taser_AI_C
-// 0x0010 (0x0830 - 0x0820)
+// 0x0010 (0x0840 - 0x0830)
 class ABP_RangedWeapon_Taser_AI_C final : public ASBZAITaserWeapon
 {
 public:
-	class USBZTelegraphAttackSoundComponent*      SBZTelegraphAttackSound;                           // 0x0820(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZTelegraphAttackSoundComponent*      SBZTelegraphAttackSound;                           // 0x0830(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

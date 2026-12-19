@@ -27,8 +27,8 @@ public:
 	float                                         lifeTime;                                          // 0x0308(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_HUD_Prototype_Target_Dot(int32 EntryPoint);
 	void Construct();
+	void ExecuteUbergraph_HUD_Prototype_Target_Dot(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

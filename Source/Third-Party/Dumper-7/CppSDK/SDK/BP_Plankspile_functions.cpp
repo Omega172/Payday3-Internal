@@ -16,51 +16,25 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Plankspile.BP_Plankspile_C.Set Visibility ON
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_Plankspile.BP_Plankspile_C.BndEvt__BP_Plankspile_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class USBZBaseInteractableComponent*    Interactable_0                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Plankspile_C::Set_Visibility_ON()
+void ABP_Plankspile_C::BndEvt__BP_Plankspile_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable_0, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Visibility ON", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_Plankspile_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
-}
+	Params::BP_Plankspile_C_BndEvt__BP_Plankspile_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature Parms{};
 
+	Parms.Interactable_0 = Interactable_0;
+	Parms.Interactor = Interactor;
+	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
 
-// Function BP_Plankspile.BP_Plankspile_C.Set Visibility OFF
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_Plankspile_C::Set_Visibility_OFF()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Visibility OFF", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Plankspile.BP_Plankspile_C.Set Interaction ON
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_Plankspile_C::Set_Interaction_ON()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Interaction ON", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Plankspile.BP_Plankspile_C.Set Interaction OFF
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_Plankspile_C::Set_Interaction_OFF()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Interaction OFF", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -82,25 +56,51 @@ void ABP_Plankspile_C::ExecuteUbergraph_BP_Plankspile(int32 EntryPoint)
 }
 
 
-// Function BP_Plankspile.BP_Plankspile_C.BndEvt__BP_Plankspile_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_Plankspile.BP_Plankspile_C.Set Interaction OFF
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_Plankspile_C::BndEvt__BP_Plankspile_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
+void ABP_Plankspile_C::Set_Interaction_OFF()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_Plankspile_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Interaction OFF", FnName));
 
-	Params::BP_Plankspile_C_BndEvt__BP_Plankspile_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
 
-	UObject::ProcessEvent(Func, &Parms);
+// Function BP_Plankspile.BP_Plankspile_C.Set Interaction ON
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Plankspile_C::Set_Interaction_ON()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Interaction ON", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Plankspile.BP_Plankspile_C.Set Visibility OFF
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Plankspile_C::Set_Visibility_OFF()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Visibility OFF", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Plankspile.BP_Plankspile_C.Set Visibility ON
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Plankspile_C::Set_Visibility_ON()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Visibility ON", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

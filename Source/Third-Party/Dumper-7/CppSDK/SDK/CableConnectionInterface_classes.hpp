@@ -24,9 +24,9 @@ public:
 	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
 
 public:
-	void WhatCabinetIsConnected(const class FText& NewParam);
+	void CorrectColorToCut(ECableBox_Color_Enum CorrectColorToCut_0, class ABP_SingleCableBox_C* NewParam);
 	void FinishedCable(bool CurrentStateOfCableBox);
-	void CorrectColorToCut(ECableBox_Color_Enum CorrectColorToCut, class ABP_SingleCableBox_C* NewParam);
+	void WhatCabinetIsConnected(const class FText& NewParam);
 
 public:
 	static class UClass* StaticClass()

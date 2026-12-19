@@ -16,6 +16,46 @@
 
 SDK_NAMESPACE_START
 
+// Function BP_BackItemBagThermite.BP_BackItemBagThermite_C.BP_AdjustAttachment
+// (Event, Protected, HasOutParams, BlueprintEvent)
+// Parameters:
+// int32                                   Index_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewCount                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FTransform&                NewStrapTransformOffset                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_BackItemBagThermite_C::BP_AdjustAttachment(int32 Index_0, int32 NewCount, const struct FTransform& NewStrapTransformOffset)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_AdjustAttachment", FnName));
+
+	Params::BP_BackItemBagThermite_C_BP_AdjustAttachment Parms{};
+
+	Parms.Index_0 = Index_0;
+	Parms.NewCount = NewCount;
+	Parms.NewStrapTransformOffset = std::move(NewStrapTransformOffset);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_BackItemBagThermite.BP_BackItemBagThermite_C.BP_AttachmentComplete
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class USkeletalMeshComponent*           ParentSkeletalMeshComponent                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void ABP_BackItemBagThermite_C::BP_AttachmentComplete(class USkeletalMeshComponent* ParentSkeletalMeshComponent)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_AttachmentComplete", FnName));
+
+	Params::BP_BackItemBagThermite_C_BP_AttachmentComplete Parms{};
+
+	Parms.ParentSkeletalMeshComponent = ParentSkeletalMeshComponent;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function BP_BackItemBagThermite.BP_BackItemBagThermite_C.ExecuteUbergraph_BP_BackItemBagThermite
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -29,46 +69,6 @@ void ABP_BackItemBagThermite_C::ExecuteUbergraph_BP_BackItemBagThermite(int32 En
 	Params::BP_BackItemBagThermite_C_ExecuteUbergraph_BP_BackItemBagThermite Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_BackItemBagThermite.BP_BackItemBagThermite_C.BP_AttachmentComplete
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class USkeletalMeshComponent*           ParentSkeletalMeshComponent_BP_AttachmentComplete      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void ABP_BackItemBagThermite_C::BP_AttachmentComplete(class USkeletalMeshComponent* ParentSkeletalMeshComponent_BP_AttachmentComplete)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_AttachmentComplete", FnName));
-
-	Params::BP_BackItemBagThermite_C_BP_AttachmentComplete Parms{};
-
-	Parms.ParentSkeletalMeshComponent_BP_AttachmentComplete = ParentSkeletalMeshComponent_BP_AttachmentComplete;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_BackItemBagThermite.BP_BackItemBagThermite_C.BP_AdjustAttachment
-// (Event, Protected, HasOutParams, BlueprintEvent)
-// Parameters:
-// int32                                   Index_BP_AdjustAttachment                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewCount_BP_AdjustAttachment                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct FTransform&                NewStrapTransformOffset_BP_AdjustAttachment            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_BackItemBagThermite_C::BP_AdjustAttachment(int32 Index_BP_AdjustAttachment, int32 NewCount_BP_AdjustAttachment, const struct FTransform& NewStrapTransformOffset_BP_AdjustAttachment)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_AdjustAttachment", FnName));
-
-	Params::BP_BackItemBagThermite_C_BP_AdjustAttachment Parms{};
-
-	Parms.Index_BP_AdjustAttachment = Index_BP_AdjustAttachment;
-	Parms.NewCount_BP_AdjustAttachment = NewCount_BP_AdjustAttachment;
-	Parms.NewStrapTransformOffset_BP_AdjustAttachment = std::move(NewStrapTransformOffset_BP_AdjustAttachment);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

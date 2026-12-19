@@ -16,22 +16,28 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_CarriedRedKeycard.BP_CarriedRedKeycard_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_CarriedRedKeycard.BP_CarriedRedKeycard_C.GetSensorComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZSensorComponent*              ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void ABP_CarriedRedKeycard_C::UserConstructionScript()
+class USBZSensorComponent* ABP_CarriedRedKeycard_C::GetSensorComponent()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSensorComponent", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_CarriedRedKeycard_C_GetSensorComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 
 // Function BP_CarriedRedKeycard.BP_CarriedRedKeycard_C.GetSensorOutlineComponent
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class USBZOutlineComponent*             ReturnValue_GetSensorOutlineComponent                  (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZOutlineComponent*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
 class USBZOutlineComponent* ABP_CarriedRedKeycard_C::GetSensorOutlineComponent()
 {
@@ -46,21 +52,15 @@ class USBZOutlineComponent* ABP_CarriedRedKeycard_C::GetSensorOutlineComponent()
 }
 
 
-// Function BP_CarriedRedKeycard.BP_CarriedRedKeycard_C.GetSensorComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZSensorComponent*              ReturnValue_GetSensorComponent                         (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// Function BP_CarriedRedKeycard.BP_CarriedRedKeycard_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-class USBZSensorComponent* ABP_CarriedRedKeycard_C::GetSensorComponent()
+void ABP_CarriedRedKeycard_C::UserConstructionScript()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSensorComponent", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	Params::BP_CarriedRedKeycard_C_GetSensorComponent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

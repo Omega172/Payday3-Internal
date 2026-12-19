@@ -35,6 +35,8 @@ public:
 	void OnLoaded_544E70C143CD46C6006D9DA0806A0FCB(class UObject* Loaded);
 	void PreConstruct(bool IsDesignTime);
 
+	TSoftObjectPtr<class UPaperSprite> GetNoInitialChargesIcon() const;
+
 public:
 	static class UClass* StaticClass()
 	{

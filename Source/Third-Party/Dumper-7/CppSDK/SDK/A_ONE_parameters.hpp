@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "AkAudio_structs.hpp"
 #include "Starbreeze_structs.hpp"
+#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START

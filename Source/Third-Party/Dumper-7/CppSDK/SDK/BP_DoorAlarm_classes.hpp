@@ -31,10 +31,10 @@ public:
 	bool                                          Indicator_as_dynamic_light;                        // 0x035C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void SetIndicatorLightStateByInt(int32 _Disable);
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_DoorAlarm(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void SetIndicatorLightStateByInt(int32 _Disable);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

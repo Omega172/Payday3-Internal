@@ -16,6 +16,34 @@
 
 SDK_NAMESPACE_START
 
+// Function EnhancedInput.EnhancedInputPlatformData.GetContextRedirect
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UInputMappingContext*             InContext                                              (Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const class UInputMappingContext*       ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+const class UInputMappingContext* UEnhancedInputPlatformData::GetContextRedirect(class UInputMappingContext* InContext) const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputPlatformData", "GetContextRedirect");
+
+	Params::EnhancedInputPlatformData_GetContextRedirect Parms{};
+
+	Parms.InContext = InContext;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function EnhancedInput.EnhancedPlayerMappableKeyProfile.ResetMappingToDefault
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
@@ -347,509 +375,6 @@ class FString UEnhancedPlayerMappableKeyProfile::ToString() const
 		Func = Class->GetFunction("EnhancedPlayerMappableKeyProfile", "ToString");
 
 	Params::EnhancedPlayerMappableKeyProfile_ToString Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.ApplySettings
-// (Native, Public, BlueprintCallable)
-
-void UEnhancedInputUserSettings::ApplySettings()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "ApplySettings");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.AsyncSaveSettings
-// (Native, Public, BlueprintCallable)
-
-void UEnhancedInputUserSettings::AsyncSaveSettings()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "AsyncSaveSettings");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.CreateNewKeyProfile
-// (Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// const struct FPlayerMappableKeyProfileCreationArgs&InArgs                                                 (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// class UEnhancedPlayerMappableKeyProfile*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UEnhancedPlayerMappableKeyProfile* UEnhancedInputUserSettings::CreateNewKeyProfile(const struct FPlayerMappableKeyProfileCreationArgs& InArgs)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "CreateNewKeyProfile");
-
-	Params::EnhancedInputUserSettings_CreateNewKeyProfile Parms{};
-
-	Parms.InArgs = std::move(InArgs);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.MapPlayerKey
-// (Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// const struct FMapPlayerKeyArgs&         InArgs                                                 (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// struct FGameplayTagContainer*           FailureReason                                          (Parm, OutParm, NativeAccessSpecifierPublic)
-
-void UEnhancedInputUserSettings::MapPlayerKey(const struct FMapPlayerKeyArgs& InArgs, struct FGameplayTagContainer* FailureReason)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "MapPlayerKey");
-
-	Params::EnhancedInputUserSettings_MapPlayerKey Parms{};
-
-	Parms.InArgs = std::move(InArgs);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (FailureReason != nullptr)
-		*FailureReason = std::move(Parms.FailureReason);
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.RegisterInputMappingContext
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// const class UInputMappingContext*       IMC                                                    (ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UEnhancedInputUserSettings::RegisterInputMappingContext(const class UInputMappingContext* IMC)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "RegisterInputMappingContext");
-
-	Params::EnhancedInputUserSettings_RegisterInputMappingContext Parms{};
-
-	Parms.IMC = IMC;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.RegisterInputMappingContexts
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// const TSet<class UInputMappingContext*>&MappingContexts                                        (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UEnhancedInputUserSettings::RegisterInputMappingContexts(const TSet<class UInputMappingContext*>& MappingContexts)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "RegisterInputMappingContexts");
-
-	Params::EnhancedInputUserSettings_RegisterInputMappingContexts Parms{};
-
-	Parms.MappingContexts = std::move(MappingContexts);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.ResetAllPlayerKeysInRow
-// (Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// const struct FMapPlayerKeyArgs&         InArgs                                                 (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// struct FGameplayTagContainer*           FailureReason                                          (Parm, OutParm, NativeAccessSpecifierPublic)
-
-void UEnhancedInputUserSettings::ResetAllPlayerKeysInRow(const struct FMapPlayerKeyArgs& InArgs, struct FGameplayTagContainer* FailureReason)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "ResetAllPlayerKeysInRow");
-
-	Params::EnhancedInputUserSettings_ResetAllPlayerKeysInRow Parms{};
-
-	Parms.InArgs = std::move(InArgs);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (FailureReason != nullptr)
-		*FailureReason = std::move(Parms.FailureReason);
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.ResetKeyProfileToDefault
-// (Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// const struct FGameplayTag&              ProfileId                                              (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FGameplayTagContainer*           FailureReason                                          (Parm, OutParm, NativeAccessSpecifierPublic)
-
-void UEnhancedInputUserSettings::ResetKeyProfileToDefault(const struct FGameplayTag& ProfileId, struct FGameplayTagContainer* FailureReason)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "ResetKeyProfileToDefault");
-
-	Params::EnhancedInputUserSettings_ResetKeyProfileToDefault Parms{};
-
-	Parms.ProfileId = std::move(ProfileId);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (FailureReason != nullptr)
-		*FailureReason = std::move(Parms.FailureReason);
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.SaveSettings
-// (Native, Public, BlueprintCallable)
-
-void UEnhancedInputUserSettings::SaveSettings()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "SaveSettings");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.SetKeyProfile
-// (Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// const struct FGameplayTag&              InProfileId                                            (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UEnhancedInputUserSettings::SetKeyProfile(const struct FGameplayTag& InProfileId)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "SetKeyProfile");
-
-	Params::EnhancedInputUserSettings_SetKeyProfile Parms{};
-
-	Parms.InProfileId = std::move(InProfileId);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.UnMapPlayerKey
-// (Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// const struct FMapPlayerKeyArgs&         InArgs                                                 (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// struct FGameplayTagContainer*           FailureReason                                          (Parm, OutParm, NativeAccessSpecifierPublic)
-
-void UEnhancedInputUserSettings::UnMapPlayerKey(const struct FMapPlayerKeyArgs& InArgs, struct FGameplayTagContainer* FailureReason)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "UnMapPlayerKey");
-
-	Params::EnhancedInputUserSettings_UnMapPlayerKey Parms{};
-
-	Parms.InArgs = std::move(InArgs);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (FailureReason != nullptr)
-		*FailureReason = std::move(Parms.FailureReason);
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.UnregisterInputMappingContext
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// const class UInputMappingContext*       IMC                                                    (ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UEnhancedInputUserSettings::UnregisterInputMappingContext(const class UInputMappingContext* IMC)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "UnregisterInputMappingContext");
-
-	Params::EnhancedInputUserSettings_UnregisterInputMappingContext Parms{};
-
-	Parms.IMC = IMC;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.UnregisterInputMappingContexts
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// const TSet<class UInputMappingContext*>&MappingContexts                                        (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UEnhancedInputUserSettings::UnregisterInputMappingContexts(const TSet<class UInputMappingContext*>& MappingContexts)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "UnregisterInputMappingContexts");
-
-	Params::EnhancedInputUserSettings_UnregisterInputMappingContexts Parms{};
-
-	Parms.MappingContexts = std::move(MappingContexts);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.FindMappingsInRow
-// (Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// const class FName                       MappingName                                            (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TSet<struct FPlayerKeyMapping>    ReturnValue                                            (ConstParm, Parm, OutParm, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
-
-const TSet<struct FPlayerKeyMapping> UEnhancedInputUserSettings::FindMappingsInRow(const class FName MappingName) const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "FindMappingsInRow");
-
-	Params::EnhancedInputUserSettings_FindMappingsInRow Parms{};
-
-	Parms.MappingName = MappingName;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.GetCurrentKeyProfile
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class UEnhancedPlayerMappableKeyProfile*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UEnhancedPlayerMappableKeyProfile* UEnhancedInputUserSettings::GetCurrentKeyProfile() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "GetCurrentKeyProfile");
-
-	Params::EnhancedInputUserSettings_GetCurrentKeyProfile Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.GetCurrentKeyProfileIdentifier
-// (Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// const struct FGameplayTag               ReturnValue                                            (ConstParm, Parm, OutParm, ReturnParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-const struct FGameplayTag UEnhancedInputUserSettings::GetCurrentKeyProfileIdentifier() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "GetCurrentKeyProfileIdentifier");
-
-	Params::EnhancedInputUserSettings_GetCurrentKeyProfileIdentifier Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.GetKeyProfileWithIdentifier
-// (Native, Public, HasOutParams, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// const struct FGameplayTag&              ProfileId                                              (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class UEnhancedPlayerMappableKeyProfile*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UEnhancedPlayerMappableKeyProfile* UEnhancedInputUserSettings::GetKeyProfileWithIdentifier(const struct FGameplayTag& ProfileId) const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "GetKeyProfileWithIdentifier");
-
-	Params::EnhancedInputUserSettings_GetKeyProfileWithIdentifier Parms{};
-
-	Parms.ProfileId = std::move(ProfileId);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputUserSettings.IsMappingContextRegistered
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// const class UInputMappingContext*       IMC                                                    (ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UEnhancedInputUserSettings::IsMappingContextRegistered(const class UInputMappingContext* IMC) const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputUserSettings", "IsMappingContextRegistered");
-
-	Params::EnhancedInputUserSettings_IsMappingContextRegistered Parms{};
-
-	Parms.IMC = IMC;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.EnhancedInputComponent.GetBoundActionValue
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// const class UInputAction*               Action                                                 (ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FInputActionValue                ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FInputActionValue UEnhancedInputComponent::GetBoundActionValue(const class UInputAction* Action) const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputComponent", "GetBoundActionValue");
-
-	Params::EnhancedInputComponent_GetBoundActionValue Parms{};
-
-	Parms.Action = Action;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -1405,22 +930,555 @@ void UEnhancedInputLibrary::RequestRebuildControlMappingsUsingContext(const clas
 }
 
 
-// Function EnhancedInput.EnhancedInputPlatformData.GetContextRedirect
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class UInputMappingContext*             InContext                                              (Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const class UInputMappingContext*       ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// Function EnhancedInput.EnhancedInputUserSettings.ApplySettings
+// (Native, Public, BlueprintCallable)
 
-const class UInputMappingContext* UEnhancedInputPlatformData::GetContextRedirect(class UInputMappingContext* InContext) const
+void UEnhancedInputUserSettings::ApplySettings()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("EnhancedInputPlatformData", "GetContextRedirect");
+		Func = Class->GetFunction("EnhancedInputUserSettings", "ApplySettings");
 
-	Params::EnhancedInputPlatformData_GetContextRedirect Parms{};
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
 
-	Parms.InContext = InContext;
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.AsyncSaveSettings
+// (Native, Public, BlueprintCallable)
+
+void UEnhancedInputUserSettings::AsyncSaveSettings()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "AsyncSaveSettings");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.CreateNewKeyProfile
+// (Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// const struct FPlayerMappableKeyProfileCreationArgs&InArgs                                                 (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+// class UEnhancedPlayerMappableKeyProfile*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UEnhancedPlayerMappableKeyProfile* UEnhancedInputUserSettings::CreateNewKeyProfile(const struct FPlayerMappableKeyProfileCreationArgs& InArgs)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "CreateNewKeyProfile");
+
+	Params::EnhancedInputUserSettings_CreateNewKeyProfile Parms{};
+
+	Parms.InArgs = std::move(InArgs);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.MapPlayerKey
+// (Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// const struct FMapPlayerKeyArgs&         InArgs                                                 (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FGameplayTagContainer*           FailureReason                                          (Parm, OutParm, NativeAccessSpecifierPublic)
+
+void UEnhancedInputUserSettings::MapPlayerKey(const struct FMapPlayerKeyArgs& InArgs, struct FGameplayTagContainer* FailureReason)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "MapPlayerKey");
+
+	Params::EnhancedInputUserSettings_MapPlayerKey Parms{};
+
+	Parms.InArgs = std::move(InArgs);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (FailureReason != nullptr)
+		*FailureReason = std::move(Parms.FailureReason);
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.RegisterInputMappingContext
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// const class UInputMappingContext*       IMC                                                    (ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UEnhancedInputUserSettings::RegisterInputMappingContext(const class UInputMappingContext* IMC)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "RegisterInputMappingContext");
+
+	Params::EnhancedInputUserSettings_RegisterInputMappingContext Parms{};
+
+	Parms.IMC = IMC;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.RegisterInputMappingContexts
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// const TSet<class UInputMappingContext*>&MappingContexts                                        (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UEnhancedInputUserSettings::RegisterInputMappingContexts(const TSet<class UInputMappingContext*>& MappingContexts)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "RegisterInputMappingContexts");
+
+	Params::EnhancedInputUserSettings_RegisterInputMappingContexts Parms{};
+
+	Parms.MappingContexts = std::move(MappingContexts);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.ResetAllPlayerKeysInRow
+// (Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// const struct FMapPlayerKeyArgs&         InArgs                                                 (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FGameplayTagContainer*           FailureReason                                          (Parm, OutParm, NativeAccessSpecifierPublic)
+
+void UEnhancedInputUserSettings::ResetAllPlayerKeysInRow(const struct FMapPlayerKeyArgs& InArgs, struct FGameplayTagContainer* FailureReason)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "ResetAllPlayerKeysInRow");
+
+	Params::EnhancedInputUserSettings_ResetAllPlayerKeysInRow Parms{};
+
+	Parms.InArgs = std::move(InArgs);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (FailureReason != nullptr)
+		*FailureReason = std::move(Parms.FailureReason);
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.ResetKeyProfileToDefault
+// (Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// const struct FGameplayTag&              ProfileId                                              (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FGameplayTagContainer*           FailureReason                                          (Parm, OutParm, NativeAccessSpecifierPublic)
+
+void UEnhancedInputUserSettings::ResetKeyProfileToDefault(const struct FGameplayTag& ProfileId, struct FGameplayTagContainer* FailureReason)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "ResetKeyProfileToDefault");
+
+	Params::EnhancedInputUserSettings_ResetKeyProfileToDefault Parms{};
+
+	Parms.ProfileId = std::move(ProfileId);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (FailureReason != nullptr)
+		*FailureReason = std::move(Parms.FailureReason);
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.SaveSettings
+// (Native, Public, BlueprintCallable)
+
+void UEnhancedInputUserSettings::SaveSettings()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "SaveSettings");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.SetKeyProfile
+// (Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// const struct FGameplayTag&              InProfileId                                            (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UEnhancedInputUserSettings::SetKeyProfile(const struct FGameplayTag& InProfileId)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "SetKeyProfile");
+
+	Params::EnhancedInputUserSettings_SetKeyProfile Parms{};
+
+	Parms.InProfileId = std::move(InProfileId);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.UnMapPlayerKey
+// (Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// const struct FMapPlayerKeyArgs&         InArgs                                                 (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FGameplayTagContainer*           FailureReason                                          (Parm, OutParm, NativeAccessSpecifierPublic)
+
+void UEnhancedInputUserSettings::UnMapPlayerKey(const struct FMapPlayerKeyArgs& InArgs, struct FGameplayTagContainer* FailureReason)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "UnMapPlayerKey");
+
+	Params::EnhancedInputUserSettings_UnMapPlayerKey Parms{};
+
+	Parms.InArgs = std::move(InArgs);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (FailureReason != nullptr)
+		*FailureReason = std::move(Parms.FailureReason);
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.UnregisterInputMappingContext
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// const class UInputMappingContext*       IMC                                                    (ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UEnhancedInputUserSettings::UnregisterInputMappingContext(const class UInputMappingContext* IMC)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "UnregisterInputMappingContext");
+
+	Params::EnhancedInputUserSettings_UnregisterInputMappingContext Parms{};
+
+	Parms.IMC = IMC;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.UnregisterInputMappingContexts
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// const TSet<class UInputMappingContext*>&MappingContexts                                        (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UEnhancedInputUserSettings::UnregisterInputMappingContexts(const TSet<class UInputMappingContext*>& MappingContexts)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "UnregisterInputMappingContexts");
+
+	Params::EnhancedInputUserSettings_UnregisterInputMappingContexts Parms{};
+
+	Parms.MappingContexts = std::move(MappingContexts);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.FindMappingsInRow
+// (Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// const class FName                       MappingName                                            (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TSet<struct FPlayerKeyMapping>    ReturnValue                                            (ConstParm, Parm, OutParm, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
+
+const TSet<struct FPlayerKeyMapping> UEnhancedInputUserSettings::FindMappingsInRow(const class FName MappingName) const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "FindMappingsInRow");
+
+	Params::EnhancedInputUserSettings_FindMappingsInRow Parms{};
+
+	Parms.MappingName = MappingName;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.GetCurrentKeyProfile
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UEnhancedPlayerMappableKeyProfile*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UEnhancedPlayerMappableKeyProfile* UEnhancedInputUserSettings::GetCurrentKeyProfile() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "GetCurrentKeyProfile");
+
+	Params::EnhancedInputUserSettings_GetCurrentKeyProfile Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.GetCurrentKeyProfileIdentifier
+// (Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// const struct FGameplayTag               ReturnValue                                            (ConstParm, Parm, OutParm, ReturnParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+const struct FGameplayTag UEnhancedInputUserSettings::GetCurrentKeyProfileIdentifier() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "GetCurrentKeyProfileIdentifier");
+
+	Params::EnhancedInputUserSettings_GetCurrentKeyProfileIdentifier Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.GetKeyProfileWithIdentifier
+// (Native, Public, HasOutParams, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// const struct FGameplayTag&              ProfileId                                              (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UEnhancedPlayerMappableKeyProfile*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UEnhancedPlayerMappableKeyProfile* UEnhancedInputUserSettings::GetKeyProfileWithIdentifier(const struct FGameplayTag& ProfileId) const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "GetKeyProfileWithIdentifier");
+
+	Params::EnhancedInputUserSettings_GetKeyProfileWithIdentifier Parms{};
+
+	Parms.ProfileId = std::move(ProfileId);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputUserSettings.IsMappingContextRegistered
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// const class UInputMappingContext*       IMC                                                    (ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UEnhancedInputUserSettings::IsMappingContextRegistered(const class UInputMappingContext* IMC) const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputUserSettings", "IsMappingContextRegistered");
+
+	Params::EnhancedInputUserSettings_IsMappingContextRegistered Parms{};
+
+	Parms.IMC = IMC;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.InputModifier.GetVisualizationColor
+// (Native, Event, Public, HasDefaults, BlueprintEvent, Const)
+// Parameters:
+// const struct FInputActionValue&         SampleValue                                            (Parm, NoDestructor, NativeAccessSpecifierPublic)
+// const struct FInputActionValue&         FinalValue                                             (Parm, NoDestructor, NativeAccessSpecifierPublic)
+// struct FLinearColor                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FLinearColor UInputModifier::GetVisualizationColor(const struct FInputActionValue& SampleValue, const struct FInputActionValue& FinalValue) const
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVisualizationColor", FnName));
+
+	Params::InputModifier_GetVisualizationColor Parms{};
+
+	Parms.SampleValue = std::move(SampleValue);
+	Parms.FinalValue = std::move(FinalValue);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.InputModifier.ModifyRaw
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// Parameters:
+// const class UEnhancedPlayerInput*       PlayerInput                                            (ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const struct FInputActionValue&         CurrentValue                                           (Parm, NoDestructor, NativeAccessSpecifierPublic)
+// float                                   DeltaTime                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FInputActionValue                ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FInputActionValue UInputModifier::ModifyRaw(const class UEnhancedPlayerInput* PlayerInput, const struct FInputActionValue& CurrentValue, float DeltaTime) const
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyRaw", FnName));
+
+	Params::InputModifier_ModifyRaw Parms{};
+
+	Parms.PlayerInput = PlayerInput;
+	Parms.CurrentValue = std::move(CurrentValue);
+	Parms.DeltaTime = DeltaTime;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function EnhancedInput.EnhancedInputComponent.GetBoundActionValue
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// const class UInputAction*               Action                                                 (ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FInputActionValue                ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FInputActionValue UEnhancedInputComponent::GetBoundActionValue(const class UInputAction* Action) const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("EnhancedInputComponent", "GetBoundActionValue");
+
+	Params::EnhancedInputComponent_GetBoundActionValue Parms{};
+
+	Parms.Action = Action;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -3411,64 +3469,6 @@ void UInputMappingContext::UnmapKey(const class UInputAction* Action, const stru
 	UObject::ProcessEvent(Func, &Parms);
 
 	Func->FunctionFlags = Flgs;
-}
-
-
-// Function EnhancedInput.InputModifier.GetVisualizationColor
-// (Native, Event, Public, HasDefaults, BlueprintEvent, Const)
-// Parameters:
-// const struct FInputActionValue&         SampleValue                                            (Parm, NoDestructor, NativeAccessSpecifierPublic)
-// const struct FInputActionValue&         FinalValue                                             (Parm, NoDestructor, NativeAccessSpecifierPublic)
-// struct FLinearColor                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FLinearColor UInputModifier::GetVisualizationColor(const struct FInputActionValue& SampleValue, const struct FInputActionValue& FinalValue) const
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVisualizationColor", FnName));
-
-	Params::InputModifier_GetVisualizationColor Parms{};
-
-	Parms.SampleValue = std::move(SampleValue);
-	Parms.FinalValue = std::move(FinalValue);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function EnhancedInput.InputModifier.ModifyRaw
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
-// Parameters:
-// const class UEnhancedPlayerInput*       PlayerInput                                            (ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const struct FInputActionValue&         CurrentValue                                           (Parm, NoDestructor, NativeAccessSpecifierPublic)
-// float                                   DeltaTime                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FInputActionValue                ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FInputActionValue UInputModifier::ModifyRaw(const class UEnhancedPlayerInput* PlayerInput, const struct FInputActionValue& CurrentValue, float DeltaTime) const
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyRaw", FnName));
-
-	Params::InputModifier_ModifyRaw Parms{};
-
-	Parms.PlayerInput = PlayerInput;
-	Parms.CurrentValue = std::move(CurrentValue);
-	Parms.DeltaTime = DeltaTime;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
 }
 
 

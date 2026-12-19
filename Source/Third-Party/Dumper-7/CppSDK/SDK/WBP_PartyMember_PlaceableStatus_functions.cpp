@@ -106,4 +106,22 @@ void UWBP_PartyMember_PlaceableStatus_C::PreConstruct(bool IsDesignTime)
 }
 
 
+// Function WBP_PartyMember_PlaceableStatus.WBP_PartyMember_PlaceableStatus_C.GetNoInitialChargesIcon
+// (BlueprintCosmetic, Event, Protected, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
+// Parameters:
+// TSoftObjectPtr<class UPaperSprite>      ReturnValue                                            (Parm, OutParm, ReturnParm, UObjectWrapper, HasGetValueTypeHash)
+
+TSoftObjectPtr<class UPaperSprite> UWBP_PartyMember_PlaceableStatus_C::GetNoInitialChargesIcon() const
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNoInitialChargesIcon", FnName));
+
+	Params::WBP_PartyMember_PlaceableStatus_C_GetNoInitialChargesIcon Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
 SDK_NAMESPACE_END

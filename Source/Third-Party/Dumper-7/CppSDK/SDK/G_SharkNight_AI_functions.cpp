@@ -16,71 +16,17 @@
 
 SDK_NAMESPACE_START
 
-// Function G_SharkNight_AI.G_SharkNight_AI_C.ExecuteUbergraph_G_SharkNight_AI
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SharkNight_AI_C::ExecuteUbergraph_G_SharkNight_AI(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "G_SharkNight_AI_C", "ExecuteUbergraph_G_SharkNight_AI", FuncInfo);
-
-	Params::G_SharkNight_AI_C_ExecuteUbergraph_G_SharkNight_AI Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SharkNight_AI.G_SharkNight_AI_C.EnableEnemyRoofSpawns
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    EnableSpawns                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SharkNight_AI_C::EnableEnemyRoofSpawns(bool EnableSpawns)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableEnemyRoofSpawns", FnName));
-
-	Params::G_SharkNight_AI_C_EnableEnemyRoofSpawns Parms{};
-
-	Parms.EnableSpawns = EnableSpawns;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature
+// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_SharkNight_AI_C::BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+void AG_SharkNight_AI_C::BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_SharkNight_AI_C::BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+	Params::G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
 	Parms.Pawn = Pawn;
 
@@ -106,19 +52,73 @@ void AG_SharkNight_AI_C::BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_1_K2Node
 }
 
 
-// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature
+// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_SharkNight_AI_C::BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+void AG_SharkNight_AI_C::BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+	Params::G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
 	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_SharkNight_AI_C::BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SharkNight_AI.G_SharkNight_AI_C.EnableEnemyRoofSpawns
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    EnableSpawns                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SharkNight_AI_C::EnableEnemyRoofSpawns(bool EnableSpawns)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableEnemyRoofSpawns", FnName));
+
+	Params::G_SharkNight_AI_C_EnableEnemyRoofSpawns Parms{};
+
+	Parms.EnableSpawns = EnableSpawns;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SharkNight_AI.G_SharkNight_AI_C.ExecuteUbergraph_G_SharkNight_AI
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SharkNight_AI_C::ExecuteUbergraph_G_SharkNight_AI(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "G_SharkNight_AI_C", "ExecuteUbergraph_G_SharkNight_AI", FuncInfo);
+
+	Params::G_SharkNight_AI_C_ExecuteUbergraph_G_SharkNight_AI Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

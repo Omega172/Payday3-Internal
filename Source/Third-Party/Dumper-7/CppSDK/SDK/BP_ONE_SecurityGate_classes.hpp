@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -46,13 +46,13 @@ public:
 	double                                        openAngle;                                         // 0x03F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void Timeline_Open__UpdateFunc();
-	void Timeline_Open__openNav__EventFunc();
-	void Timeline_Open__FinishedFunc();
-	void setMagneticLock(bool enabled);
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
+	void BndEvt__BP_ONE_SecurityGate_magneticLock_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState_0, bool bDoCosmetics);
 	void ExecuteUbergraph_BP_ONE_SecurityGate(int32 EntryPoint);
-	void BndEvt__BP_ONE_SecurityGate_magneticLock_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState, bool bDoCosmetics);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void setMagneticLock(bool enabled);
+	void Timeline_Open__FinishedFunc();
+	void Timeline_Open__openNav__EventFunc();
+	void Timeline_Open__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

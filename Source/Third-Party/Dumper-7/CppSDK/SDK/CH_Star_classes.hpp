@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_Star.CH_Star_C
-// 0x0000 (0x28F0 - 0x28F0)
+// 0x0000 (0x2A10 - 0x2A10)
 class ACH_Star_C final : public ACH_PlayerBase_C
 {
 public:

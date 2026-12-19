@@ -16,49 +16,25 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_TripperLaser.BP_TripperLaser_C.OnToolDestroyed
+// Function BP_TripperLaser.BP_TripperLaser_C.BP_OnLaserTripped
 // (Event, Protected, BlueprintEvent)
 
-void ABP_TripperLaser_C::OnToolDestroyed()
+void ABP_TripperLaser_C::BP_OnLaserTripped()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnToolDestroyed", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnLaserTripped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_TripperLaser.BP_TripperLaser_C.OnSensorAmmoDepleted
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_TripperLaser_C::OnSensorAmmoDepleted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSensorAmmoDepleted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_TripperLaser.BP_TripperLaser_C.OnReady
+// Function BP_TripperLaser.BP_TripperLaser_C.BP_OnLaserUntripped
 // (Event, Protected, BlueprintEvent)
 
-void ABP_TripperLaser_C::OnReady()
+void ABP_TripperLaser_C::BP_OnLaserUntripped()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReady", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_TripperLaser.BP_TripperLaser_C.OnActivated
-// (Event, Protected, BlueprintEvent)
-
-void ABP_TripperLaser_C::OnActivated()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivated", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnLaserUntripped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -82,25 +58,49 @@ void ABP_TripperLaser_C::ExecuteUbergraph_BP_TripperLaser(int32 EntryPoint)
 }
 
 
-// Function BP_TripperLaser.BP_TripperLaser_C.BP_OnLaserUntripped
+// Function BP_TripperLaser.BP_TripperLaser_C.OnActivated
 // (Event, Protected, BlueprintEvent)
 
-void ABP_TripperLaser_C::BP_OnLaserUntripped()
+void ABP_TripperLaser_C::OnActivated()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnLaserUntripped", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_TripperLaser.BP_TripperLaser_C.BP_OnLaserTripped
+// Function BP_TripperLaser.BP_TripperLaser_C.OnReady
 // (Event, Protected, BlueprintEvent)
 
-void ABP_TripperLaser_C::BP_OnLaserTripped()
+void ABP_TripperLaser_C::OnReady()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnLaserTripped", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReady", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_TripperLaser.BP_TripperLaser_C.OnSensorAmmoDepleted
+// (BlueprintCallable, BlueprintEvent)
+
+void ABP_TripperLaser_C::OnSensorAmmoDepleted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSensorAmmoDepleted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_TripperLaser.BP_TripperLaser_C.OnToolDestroyed
+// (Event, Protected, BlueprintEvent)
+
+void ABP_TripperLaser_C::OnToolDestroyed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnToolDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

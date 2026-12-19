@@ -16,19 +16,59 @@
 
 SDK_NAMESPACE_START
 
+// Function WBP_HeistStates_Assault.WBP_HeistStates_Assault_C.ActiveDramaUpdated
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// double                                  ActiveDrama                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_HeistStates_Assault_C::ActiveDramaUpdated(double ActiveDrama)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActiveDramaUpdated", FnName));
+
+	Params::WBP_HeistStates_Assault_C_ActiveDramaUpdated Parms{};
+
+	Parms.ActiveDrama = ActiveDrama;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_HeistStates_Assault.WBP_HeistStates_Assault_C.CREATEDELEGATE_PROXYFUNCTION_0
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const float                             DramaScale                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const float                             MaxAvailableDrama                                      (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_HeistStates_Assault_C::CREATEDELEGATE_PROXYFUNCTION_0(const float DramaScale, const float MaxAvailableDrama)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CREATEDELEGATE_PROXYFUNCTION_0", FnName));
+
+	Params::WBP_HeistStates_Assault_C_CREATEDELEGATE_PROXYFUNCTION_0 Parms{};
+
+	Parms.DramaScale = DramaScale;
+	Parms.MaxAvailableDrama = MaxAvailableDrama;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_HeistStates_Assault.WBP_HeistStates_Assault_C.DramaUpdated
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// float                                   NewDramaScale                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   DramaScale                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  ActiveDrama                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_HeistStates_Assault_C::DramaUpdated(float NewDramaScale)
+void UWBP_HeistStates_Assault_C::DramaUpdated(float DramaScale, double ActiveDrama)
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DramaUpdated", FnName));
 
 	Params::WBP_HeistStates_Assault_C_DramaUpdated Parms{};
 
-	Parms.NewDramaScale = NewDramaScale;
+	Parms.DramaScale = DramaScale;
+	Parms.ActiveDrama = ActiveDrama;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -76,6 +116,26 @@ void UWBP_HeistStates_Assault_C::Init()
 }
 
 
+// Function WBP_HeistStates_Assault.WBP_HeistStates_Assault_C.OnExceed
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const float                             ActiveDrama                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const float                             RequestedDrama                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_HeistStates_Assault_C::OnExceed(const float ActiveDrama, const float RequestedDrama)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExceed", FnName));
+
+	Params::WBP_HeistStates_Assault_C_OnExceed Parms{};
+
+	Parms.ActiveDrama = ActiveDrama;
+	Parms.RequestedDrama = RequestedDrama;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_HeistStates_Assault.WBP_HeistStates_Assault_C.Show
 // (BlueprintCallable, BlueprintEvent)
 
@@ -85,6 +145,26 @@ void UWBP_HeistStates_Assault_C::Show()
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_HeistStates_Assault.WBP_HeistStates_Assault_C.Tick
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+// Parameters:
+// const struct FGeometry&                 MyGeometry                                             (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
+// float                                   InDeltaTime                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_HeistStates_Assault_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
+
+	Params::WBP_HeistStates_Assault_C_Tick Parms{};
+
+	Parms.MyGeometry = std::move(MyGeometry);
+	Parms.InDeltaTime = InDeltaTime;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

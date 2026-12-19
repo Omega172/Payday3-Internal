@@ -35,10 +35,10 @@ public:
 	bool                                          Remove_all_doors;                                  // 0x0363(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void SetIsTraversable();
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_ContainerLarge(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void SetIsTraversable();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -30,10 +30,10 @@ public:
 	class UStaticMeshComponent*                   StaticMesh;                                        // 0x0380(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	class USBZOutlineComponent* GetSensorOutlineComponent();
-	class USBZSensorComponent* GetSensorComponent();
-	void ExecuteUbergraph_BP_KeycardBase(int32 EntryPoint);
 	void BndEvt__Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable_0, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void ExecuteUbergraph_BP_KeycardBase(int32 EntryPoint);
+	class USBZSensorComponent* GetSensorComponent();
+	class USBZOutlineComponent* GetSensorOutlineComponent();
 
 public:
 	static class UClass* StaticClass()

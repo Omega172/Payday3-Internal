@@ -17,25 +17,15 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_Chus_Calendar.BP_Chus_Calendar_C.SetStateInt
-// 0x0004 (0x0004 - 0x0000)
-struct BP_Chus_Calendar_C_SetStateInt final
+// Function BP_Chus_Calendar.BP_Chus_Calendar_C.BndEvt__BP_Chus_Clipboard_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct BP_Chus_Calendar_C_BndEvt__BP_Chus_Clipboard_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature final
 {
 public:
-	int32                                         State;                                             // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_Chus_Calendar_C_SetStateInt;
-
-// Function BP_Chus_Calendar.BP_Chus_Calendar_C.OnStateChanged
-// 0x000C (0x000C - 0x0000)
-struct BP_Chus_Calendar_C_OnStateChanged final
-{
-public:
-	int32                                         OldState_OnStateChanged;                           // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         NewState_OnStateChanged;                           // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics_OnStateChanged;                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_Chus_Calendar_C_OnStateChanged;
+DUMPER7_ASSERTS_BP_Chus_Calendar_C_BndEvt__BP_Chus_Clipboard_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature;
 
 // Function BP_Chus_Calendar.BP_Chus_Calendar_C.ExecuteUbergraph_BP_Chus_Calendar
 // 0x0568 (0x0568 - 0x0000)
@@ -64,15 +54,25 @@ public:
 };
 DUMPER7_ASSERTS_BP_Chus_Calendar_C_ExecuteUbergraph_BP_Chus_Calendar;
 
-// Function BP_Chus_Calendar.BP_Chus_Calendar_C.BndEvt__BP_Chus_Clipboard_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct BP_Chus_Calendar_C_BndEvt__BP_Chus_Clipboard_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature final
+// Function BP_Chus_Calendar.BP_Chus_Calendar_C.OnStateChanged
+// 0x000C (0x000C - 0x0000)
+struct BP_Chus_Calendar_C_OnStateChanged final
 {
 public:
-	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         OldState;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         NewState;                                          // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_Chus_Calendar_C_BndEvt__BP_Chus_Clipboard_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature;
+DUMPER7_ASSERTS_BP_Chus_Calendar_C_OnStateChanged;
+
+// Function BP_Chus_Calendar.BP_Chus_Calendar_C.SetStateInt
+// 0x0004 (0x0004 - 0x0000)
+struct BP_Chus_Calendar_C_SetStateInt final
+{
+public:
+	int32                                         State_0;                                           // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_Chus_Calendar_C_SetStateInt;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

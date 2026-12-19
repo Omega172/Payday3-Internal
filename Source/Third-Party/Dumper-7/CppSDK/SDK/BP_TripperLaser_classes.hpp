@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -26,13 +26,13 @@ public:
 	class UBoxComponent*                          Interactable_Collision;                            // 0x06B8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnToolDestroyed();
-	void OnSensorAmmoDepleted();
-	void OnReady();
-	void OnActivated();
-	void ExecuteUbergraph_BP_TripperLaser(int32 EntryPoint);
-	void BP_OnLaserUntripped();
 	void BP_OnLaserTripped();
+	void BP_OnLaserUntripped();
+	void ExecuteUbergraph_BP_TripperLaser(int32 EntryPoint);
+	void OnActivated();
+	void OnReady();
+	void OnSensorAmmoDepleted();
+	void OnToolDestroyed();
 
 public:
 	static class UClass* StaticClass()

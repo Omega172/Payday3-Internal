@@ -11,16 +11,16 @@
 #include "Basic.hpp"
 
 #include "Starbreeze_structs.hpp"
-#include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "UMG_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function WBP_PurchaseFlowConfirmationPopup.WBP_PurchaseFlowConfirmationPopup_C.ExecuteUbergraph_WBP_PurchaseFlowConfirmationPopup
-// 0x0388 (0x0388 - 0x0000)
+// 0x0390 (0x0390 - 0x0000)
 struct WBP_PurchaseFlowConfirmationPopup_C_ExecuteUbergraph_WBP_PurchaseFlowConfirmationPopup final
 {
 public:
@@ -60,30 +60,30 @@ public:
 	uint8                                         Pad_122[0x6];                                      // 0x0122(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector2D                              CallFunc_MakeVector2D_ReturnValue_1;               // 0x0128(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FText                                   K2Node_Select_Default_1;                           // 0x0138(0x0010)()
-	struct FSBZStoreItemUIData                    K2Node_Event_StoreItemUIData;                      // 0x0148(0x0180)(ConstParm)
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x02C8(0x0048)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0310(0x0010)(ReferenceParm)
-	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0320(0x0010)()
-	class USBZCoinData*                           K2Node_DynamicCast_AsSBZCoin_Data;                 // 0x0330(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0338(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_339[0x7];                                      // 0x0339(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   CallFunc_GetDisplayName_OutDisplayName;            // 0x0340(0x0010)()
-	bool                                          CallFunc_GetDisplayName_OutHasText;                // 0x0350(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_351[0x7];                                      // 0x0351(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   CallFunc_GetDisplayName_OutDisplayName_1;          // 0x0358(0x0010)()
-	bool                                          CallFunc_GetDisplayName_OutHasText_1;              // 0x0368(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_369[0x7];                                      // 0x0369(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   K2Node_Select_Default_2;                           // 0x0370(0x0010)()
-	ESlateVisibility                              K2Node_Select_Default_3;                           // 0x0380(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSBZStoreItemUIData                    K2Node_Event_StoreItemUIData;                      // 0x0148(0x0188)(ConstParm)
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x02D0(0x0048)(HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0318(0x0010)(ReferenceParm)
+	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0328(0x0010)()
+	class USBZCoinData*                           K2Node_DynamicCast_AsSBZCoin_Data;                 // 0x0338(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0340(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_341[0x7];                                      // 0x0341(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   CallFunc_GetDisplayName_OutDisplayName;            // 0x0348(0x0010)()
+	bool                                          CallFunc_GetDisplayName_OutHasText;                // 0x0358(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_359[0x7];                                      // 0x0359(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   CallFunc_GetDisplayName_OutDisplayName_1;          // 0x0360(0x0010)()
+	bool                                          CallFunc_GetDisplayName_OutHasText_1;              // 0x0370(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_371[0x7];                                      // 0x0371(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   K2Node_Select_Default_2;                           // 0x0378(0x0010)()
+	ESlateVisibility                              K2Node_Select_Default_3;                           // 0x0388(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_PurchaseFlowConfirmationPopup_C_ExecuteUbergraph_WBP_PurchaseFlowConfirmationPopup;
 
 // Function WBP_PurchaseFlowConfirmationPopup.WBP_PurchaseFlowConfirmationPopup_C.OnFlowConfigured
-// 0x0180 (0x0180 - 0x0000)
+// 0x0188 (0x0188 - 0x0000)
 struct WBP_PurchaseFlowConfirmationPopup_C_OnFlowConfigured final
 {
 public:
-	struct FSBZStoreItemUIData                    StoreItemUIData;                                   // 0x0000(0x0180)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	struct FSBZStoreItemUIData                    StoreItemUIData;                                   // 0x0000(0x0188)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 };
 DUMPER7_ASSERTS_WBP_PurchaseFlowConfirmationPopup_C_OnFlowConfigured;
 

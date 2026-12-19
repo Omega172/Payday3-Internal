@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Enum_LockCollisionSize_structs.hpp"
 #include "Engine_structs.hpp"
+#include "Enum_LockCollisionSize_structs.hpp"
 #include "Starbreeze_classes.hpp"
 
 
@@ -30,11 +30,11 @@ public:
 	TMulticastInlineDelegate<void()>              IsDestroyed;                                       // 0x03B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void ExecuteUbergraph_BP_Lock_Padlock(int32 EntryPoint);
-	void DisableVisibility();
-	void BP_OnMiniGameSuccess(bool bDoCosmetics_BP_OnMiniGameSuccess);
-	void BndEvt__BP_Lock_Padlock_SBZPropDamage_K2Node_ComponentBoundEvent_3_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
 	void BndEvt__BP_Lock_DisplayCase_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
+	void BndEvt__BP_Lock_Padlock_SBZPropDamage_K2Node_ComponentBoundEvent_3_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
+	void BP_OnMiniGameSuccess(bool bDoCosmetics);
+	void DisableVisibility();
+	void ExecuteUbergraph_BP_Lock_Padlock(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

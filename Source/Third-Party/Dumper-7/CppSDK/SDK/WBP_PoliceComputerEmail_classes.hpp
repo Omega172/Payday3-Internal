@@ -34,8 +34,8 @@ public:
 	class UImage*                                 TitleBackground_I;                                 // 0x0348(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void UpdateDisplayText(const struct FSBZHackableDisplayText& DisplayText);
 	void OnRep_CodePacket();
+	void UpdateDisplayText(const struct FSBZHackableDisplayText& DisplayText);
 
 public:
 	static class UClass* StaticClass()

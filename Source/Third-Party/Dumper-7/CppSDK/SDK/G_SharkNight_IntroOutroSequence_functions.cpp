@@ -16,31 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.OnIntroFinished
+// Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.ChosenPlayerSpawn
 // (BlueprintCallable, BlueprintEvent)
-
-void AG_SharkNight_IntroOutroSequence_C::OnIntroFinished()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnIntroFinished", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.IntroSequenceChanged
-// (Event, Public, BlueprintEvent)
 // Parameters:
-// bool                                    bIsStarted_IntroSequenceChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    SpawnIsLeft                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_SharkNight_IntroOutroSequence_C::IntroSequenceChanged(bool bIsStarted_IntroSequenceChanged)
+void AG_SharkNight_IntroOutroSequence_C::ChosenPlayerSpawn(bool SpawnIsLeft)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IntroSequenceChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChosenPlayerSpawn", FnName));
 
-	Params::G_SharkNight_IntroOutroSequence_C_IntroSequenceChanged Parms{};
+	Params::G_SharkNight_IntroOutroSequence_C_ChosenPlayerSpawn Parms{};
 
-	Parms.bIsStarted_IntroSequenceChanged = bIsStarted_IntroSequenceChanged;
+	Parms.SpawnIsLeft = SpawnIsLeft;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -64,21 +52,33 @@ void AG_SharkNight_IntroOutroSequence_C::ExecuteUbergraph_G_SharkNight_IntroOutr
 }
 
 
-// Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.ChosenPlayerSpawn
-// (BlueprintCallable, BlueprintEvent)
+// Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.IntroSequenceChanged
+// (Event, Public, BlueprintEvent)
 // Parameters:
-// bool                                    SpawnIsLeft                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsStarted                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_SharkNight_IntroOutroSequence_C::ChosenPlayerSpawn(bool SpawnIsLeft)
+void AG_SharkNight_IntroOutroSequence_C::IntroSequenceChanged(bool bIsStarted)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChosenPlayerSpawn", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IntroSequenceChanged", FnName));
 
-	Params::G_SharkNight_IntroOutroSequence_C_ChosenPlayerSpawn Parms{};
+	Params::G_SharkNight_IntroOutroSequence_C_IntroSequenceChanged Parms{};
 
-	Parms.SpawnIsLeft = SpawnIsLeft;
+	Parms.bIsStarted = bIsStarted;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.OnIntroFinished
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_SharkNight_IntroOutroSequence_C::OnIntroFinished()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnIntroFinished", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

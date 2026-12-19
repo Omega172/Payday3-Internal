@@ -16,15 +16,23 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_HackingMinigameActor_DisplayCase.BP_HackingMinigameActor_DisplayCase_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_HackingMinigameActor_DisplayCase.BP_HackingMinigameActor_DisplayCase_C.BP_OnEnabledStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bEnabled                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_HackingMinigameActor_DisplayCase_C::UserConstructionScript()
+void ABP_HackingMinigameActor_DisplayCase_C::BP_OnEnabledStateChanged(bool bEnabled, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEnabledStateChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_HackingMinigameActor_DisplayCase_C_BP_OnEnabledStateChanged Parms{};
+
+	Parms.bEnabled = bEnabled;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -46,23 +54,15 @@ void ABP_HackingMinigameActor_DisplayCase_C::ExecuteUbergraph_BP_HackingMinigame
 }
 
 
-// Function BP_HackingMinigameActor_DisplayCase.BP_HackingMinigameActor_DisplayCase_C.BP_OnEnabledStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bEnabled_BP_OnEnabledStateChanged                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_BP_OnEnabledStateChanged                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_HackingMinigameActor_DisplayCase.BP_HackingMinigameActor_DisplayCase_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_HackingMinigameActor_DisplayCase_C::BP_OnEnabledStateChanged(bool bEnabled_BP_OnEnabledStateChanged, bool bDoCosmetics_BP_OnEnabledStateChanged)
+void ABP_HackingMinigameActor_DisplayCase_C::UserConstructionScript()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEnabledStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	Params::BP_HackingMinigameActor_DisplayCase_C_BP_OnEnabledStateChanged Parms{};
-
-	Parms.bEnabled_BP_OnEnabledStateChanged = bEnabled_BP_OnEnabledStateChanged;
-	Parms.bDoCosmetics_BP_OnEnabledStateChanged = bDoCosmetics_BP_OnEnabledStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

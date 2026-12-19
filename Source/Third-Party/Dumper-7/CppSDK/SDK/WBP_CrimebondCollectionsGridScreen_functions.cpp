@@ -34,24 +34,6 @@ void UWBP_CrimebondCollectionsGridScreen_C::BndEvt__WBP_CrimebondBundleGridScree
 }
 
 
-// Function WBP_CrimebondCollectionsGridScreen.WBP_CrimebondCollectionsGridScreen_C.BndEvt__WBP_CrimebondCollectionsGridScreen_PurchaseCrimebond_Button_K2Node_ComponentBoundEvent_3_OnMenuButtonSelected__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_CrimebondCollectionsGridScreen_C::BndEvt__WBP_CrimebondCollectionsGridScreen_PurchaseCrimebond_Button_K2Node_ComponentBoundEvent_3_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CrimebondCollectionsGridScreen_PurchaseCrimebond_Button_K2Node_ComponentBoundEvent_3_OnMenuButtonSelected__DelegateSignature", FnName));
-
-	Params::WBP_CrimebondCollectionsGridScreen_C_BndEvt__WBP_CrimebondCollectionsGridScreen_PurchaseCrimebond_Button_K2Node_ComponentBoundEvent_3_OnMenuButtonSelected__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_CrimebondCollectionsGridScreen.WBP_CrimebondCollectionsGridScreen_C.BP_OnBuildTabs
 // (Event, Protected, HasOutParams, BlueprintEvent)
 // Parameters:
@@ -105,6 +87,18 @@ void UWBP_CrimebondCollectionsGridScreen_C::BP_OnDecoSelected(class USBZBundleIt
 	Parms.Deco = Deco;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_CrimebondCollectionsGridScreen.WBP_CrimebondCollectionsGridScreen_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_CrimebondCollectionsGridScreen_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -171,6 +165,24 @@ void UWBP_CrimebondCollectionsGridScreen_C::OnLostStackFocused()
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLostStackFocused", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_CrimebondCollectionsGridScreen.WBP_CrimebondCollectionsGridScreen_C.OnPanelCanScrollChanged
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bCanScroll                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_CrimebondCollectionsGridScreen_C::OnPanelCanScrollChanged(bool bCanScroll)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPanelCanScrollChanged", FnName));
+
+	Params::WBP_CrimebondCollectionsGridScreen_C_OnPanelCanScrollChanged Parms{};
+
+	Parms.bCanScroll = bCanScroll;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

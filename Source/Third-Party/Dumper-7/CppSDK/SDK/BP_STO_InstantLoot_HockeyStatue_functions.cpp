@@ -15,18 +15,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_STO_InstantLoot_HockeyStatue.BP_STO_InstantLoot_HockeyStatue_C.Set_Interaction_Enabled
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_STO_InstantLoot_HockeyStatue_C::Set_Interaction_Enabled()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set_Interaction_Enabled", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_STO_InstantLoot_HockeyStatue.BP_STO_InstantLoot_HockeyStatue_C.Set_Interaction_Disabled
 // (Public, BlueprintCallable, BlueprintEvent)
 
@@ -34,6 +22,18 @@ void ABP_STO_InstantLoot_HockeyStatue_C::Set_Interaction_Disabled()
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set_Interaction_Disabled", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_STO_InstantLoot_HockeyStatue.BP_STO_InstantLoot_HockeyStatue_C.Set_Interaction_Enabled
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_STO_InstantLoot_HockeyStatue_C::Set_Interaction_Enabled()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set_Interaction_Enabled", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

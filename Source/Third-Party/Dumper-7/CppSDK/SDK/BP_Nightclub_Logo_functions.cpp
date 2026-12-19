@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Nightclub_Logo.BP_Nightclub_Logo_C.ExecuteUbergraph_BP_Nightclub_Logo
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Nightclub_Logo_C::ExecuteUbergraph_BP_Nightclub_Logo(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Nightclub_Logo_C", "ExecuteUbergraph_BP_Nightclub_Logo", FuncInfo);
-
-	Params::BP_Nightclub_Logo_C_ExecuteUbergraph_BP_Nightclub_Logo Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_Nightclub_Logo.BP_Nightclub_Logo_C.BndEvt__BP_LGT_ArtCielingLamp_a_02_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -53,6 +35,24 @@ void ABP_Nightclub_Logo_C::BndEvt__BP_LGT_ArtCielingLamp_a_02_SBZPropDamage_K2No
 	Parms.Hits = Hits;
 	Parms.bDoCosmetics = bDoCosmetics;
 	Parms.DamageContext = std::move(DamageContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Nightclub_Logo.BP_Nightclub_Logo_C.ExecuteUbergraph_BP_Nightclub_Logo
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Nightclub_Logo_C::ExecuteUbergraph_BP_Nightclub_Logo(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Nightclub_Logo_C", "ExecuteUbergraph_BP_Nightclub_Logo", FuncInfo);
+
+	Params::BP_Nightclub_Logo_C_ExecuteUbergraph_BP_Nightclub_Logo Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -28,9 +28,9 @@ public:
 	double                                        Cable_Length;                                      // 0x0460(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void ExecuteUbergraph_BP_LGT_ArtCielingLamp_B(int32 EntryPoint);
 	void BndEvt__BP_LGT_ArtCielingLamp_b_02_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
+	void ExecuteUbergraph_BP_LGT_ArtCielingLamp_B(int32 EntryPoint);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

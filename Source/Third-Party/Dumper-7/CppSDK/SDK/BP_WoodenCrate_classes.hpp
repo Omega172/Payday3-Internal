@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Starbreeze_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "Starbreeze_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -48,24 +48,24 @@ public:
 	bool                                          binaryReactorState;                                // 0x0460(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void setMarking(bool visible);
-	void setBinaryState(bool state, bool doCosmetics);
-	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
-	void OnPreTakeDamage(const TArray<struct FHitResult>& HitResultArray, float DamagePerHit, float Distance, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier);
-	void OnPostTakenDamageEvent(const TArray<struct FHitResult>& HitResultArray, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier);
-	void ExecuteUbergraph_BP_WoodenCrate(int32 EntryPoint);
-	void BndEvt__BP_WoodenCrate_SBZPropDamage_K2Node_ComponentBoundEvent_1_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
-	void BndEvt__BP_WoodenCrate_marked_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState_0, bool bDoCosmetics);
 	void BndEvt__BP_ReplicatedBinaryActorVent_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BndEvt__BP_WoodenCrate_marked_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState_0, bool bDoCosmetics);
+	void BndEvt__BP_WoodenCrate_SBZPropDamage_K2Node_ComponentBoundEvent_1_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
+	void ExecuteUbergraph_BP_WoodenCrate(int32 EntryPoint);
+	void OnPostTakenDamageEvent(const TArray<struct FHitResult>& HitResultArray, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier);
+	void OnPreTakeDamage(const TArray<struct FHitResult>& HitResultArray, float DamagePerHit, float Distance, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void setBinaryState(bool state, bool doCosmetics);
+	void setMarking(bool visible);
+	void UserConstructionScript();
 
-	bool IsLockpickActor() const;
-	bool IsDamageTypeAllowed(const class USBZInteractorComponent* Interactor, const struct FGameplayTagContainer& InDamageTypeTags, bool bIsSawPropDamageOnly) const;
-	bool IsDamageEventBroadcastMerged(const TArray<struct FHitResult>& HitResultArray, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const;
-	bool IsDamageEventBroadcastKillshot(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const;
-	bool IsDamageEventBroadcastHitMarkerSoundAllowed(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const;
-	bool IsDamageEventBroadcastEnabled(const TArray<struct FHitResult>& HitResultArray, float DamagePerHit, float Distance, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const;
 	bool IsDamageEventBroadcastCritical(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const;
+	bool IsDamageEventBroadcastEnabled(const TArray<struct FHitResult>& HitResultArray, float DamagePerHit, float Distance, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const;
+	bool IsDamageEventBroadcastHitMarkerSoundAllowed(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const;
+	bool IsDamageEventBroadcastKillshot(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const;
+	bool IsDamageEventBroadcastMerged(const TArray<struct FHitResult>& HitResultArray, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const;
+	bool IsDamageTypeAllowed(const class ASBZCharacter* DamageInstigator, const struct FGameplayTagContainer& InDamageTypeTags, bool bIsSawPropDamageOnly) const;
+	bool IsLockpickActor() const;
 
 public:
 	static class UClass* StaticClass()

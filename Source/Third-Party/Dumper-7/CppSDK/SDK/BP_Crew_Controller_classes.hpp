@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_Crew_Controller.BP_Crew_Controller_C
-// 0x0000 (0x07A0 - 0x07A0)
+// 0x0000 (0x07D0 - 0x07D0)
 class ABP_Crew_Controller_C final : public ASBZAICrewController
 {
 public:

@@ -47,12 +47,12 @@ public:
 	int32                                         markerID;                                          // 0x0AC4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void showWP(bool show);
-	void ReceiveBeginPlay();
-	class FText GetMarkerText();
-	void ExecuteUbergraph_BP_EscapeVan(int32 EntryPoint);
 	void BndEvt__BP_EscapeVan_showWP_SBZBinaryState_K2Node_ComponentBoundEvent_1_SBZBinaryStateChangedSignature__DelegateSignature(bool bState, bool bDoCosmetics);
+	void ExecuteUbergraph_BP_EscapeVan(int32 EntryPoint);
+	class FText GetMarkerText();
+	void ReceiveBeginPlay();
+	void showWP(bool show);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

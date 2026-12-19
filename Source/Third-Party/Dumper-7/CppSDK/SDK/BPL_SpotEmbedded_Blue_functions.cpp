@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_SpotEmbedded_Blue.BPL_SpotEmbedded_Blue_C.ExecuteUbergraph_BPL_SpotEmbedded_Blue
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void BPL_SpotEmbedded_Blue::ABPL_SpotEmbedded_Blue_C::ExecuteUbergraph_BPL_SpotEmbedded_Blue(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_SpotEmbedded_Blue_C", "ExecuteUbergraph_BPL_SpotEmbedded_Blue", FuncInfo);
-
-	Params::BPL_SpotEmbedded_Blue_C_ExecuteUbergraph_BPL_SpotEmbedded_Blue Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_SpotEmbedded_Blue.BPL_SpotEmbedded_Blue_C.BndEvt__BPL_SpotEmbedded_Blue_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void BPL_SpotEmbedded_Blue::ABPL_SpotEmbedded_Blue_C::BndEvt__BPL_SpotEmbedded_B
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_SpotEmbedded_Blue.BPL_SpotEmbedded_Blue_C.ExecuteUbergraph_BPL_SpotEmbedded_Blue
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void BPL_SpotEmbedded_Blue::ABPL_SpotEmbedded_Blue_C::ExecuteUbergraph_BPL_SpotEmbedded_Blue(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_SpotEmbedded_Blue_C", "ExecuteUbergraph_BPL_SpotEmbedded_Blue", FuncInfo);
+
+	Params::BPL_SpotEmbedded_Blue_C_ExecuteUbergraph_BPL_SpotEmbedded_Blue Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

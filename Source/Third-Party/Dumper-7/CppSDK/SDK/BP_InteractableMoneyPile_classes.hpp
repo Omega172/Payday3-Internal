@@ -26,8 +26,8 @@ public:
 	class UStaticMeshComponent*                   StaticMesh;                                        // 0x03E8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_InteractableMoneyPile(int32 EntryPoint);
 	void BP_OnChangedToSecondaryType(bool bDoCosmetics);
+	void ExecuteUbergraph_BP_InteractableMoneyPile(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

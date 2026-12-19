@@ -26,9 +26,9 @@ public:
 	class ABP_ReplicatedActorVisibility_C*        BP_ReplicatedActorVisibility_BeforeExplosion_ExecuteUbergraph_L_Fort_Static_RefProperty; // 0x03E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveBeginPlay();
-	void onWallExplosion();
 	void ExecuteUbergraph_L_Fort_Static(int32 EntryPoint);
+	void onWallExplosion();
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

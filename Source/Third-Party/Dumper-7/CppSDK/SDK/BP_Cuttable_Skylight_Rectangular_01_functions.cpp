@@ -16,121 +16,29 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
-
-void ABP_Cuttable_Skylight_Rectangular_01_C::Timeline_0__UpdateFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.Timeline_0__FinishedFunc
-// (BlueprintEvent)
-
-void ABP_Cuttable_Skylight_Rectangular_01_C::Timeline_0__FinishedFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.OnCutCompleted
-// (Event, Public, BlueprintEvent)
-
-void ABP_Cuttable_Skylight_Rectangular_01_C::OnCutCompleted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCutCompleted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.GetMeltingMesh
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.BndEvt__BP_Cuttable_Glass_Pane_BoxComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature
+// (HasOutParams, BlueprintEvent)
 // Parameters:
-// class UStaticMeshComponent*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class UPrimitiveComponent*              OverlappedComponent                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           OtherActor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class UPrimitiveComponent*              OtherComp                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// int32                                   OtherBodyIndex                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bFromSweep                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FHitResult&                SweepResult                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 
-class UStaticMeshComponent* ABP_Cuttable_Skylight_Rectangular_01_C::GetMeltingMesh()
+void ABP_Cuttable_Skylight_Rectangular_01_C::BndEvt__BP_Cuttable_Glass_Pane_BoxComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeltingMesh", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_Cuttable_Glass_Pane_BoxComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
-	Params::BP_Cuttable_Skylight_Rectangular_01_C_GetMeltingMesh Parms{};
+	Params::BP_Cuttable_Skylight_Rectangular_01_C_BndEvt__BP_Cuttable_Glass_Pane_BoxComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.GetMaterialBillboardComponent
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_Cuttable_Skylight_Rectangular_01_C::GetMaterialBillboardComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaterialBillboardComponent", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.GetCuttableSplineComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZCuttableSplineComponent*      ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class USBZCuttableSplineComponent* ABP_Cuttable_Skylight_Rectangular_01_C::GetCuttableSplineComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableSplineComponent", FnName));
-
-	Params::BP_Cuttable_Skylight_Rectangular_01_C_GetCuttableSplineComponent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.GetCuttableComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZCuttableComponent*            ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class USBZCuttableComponent* ABP_Cuttable_Skylight_Rectangular_01_C::GetCuttableComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableComponent", FnName));
-
-	Params::BP_Cuttable_Skylight_Rectangular_01_C_GetCuttableComponent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.ExecuteUbergraph_BP_Cuttable_Skylight_Rectangular_01
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Cuttable_Skylight_Rectangular_01_C::ExecuteUbergraph_BP_Cuttable_Skylight_Rectangular_01(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Cuttable_Skylight_Rectangular_01_C", "ExecuteUbergraph_BP_Cuttable_Skylight_Rectangular_01", FuncInfo);
-
-	Params::BP_Cuttable_Skylight_Rectangular_01_C_ExecuteUbergraph_BP_Cuttable_Skylight_Rectangular_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
+	Parms.OverlappedComponent = OverlappedComponent;
+	Parms.OtherActor = OtherActor;
+	Parms.OtherComp = OtherComp;
+	Parms.OtherBodyIndex = OtherBodyIndex;
+	Parms.bFromSweep = bFromSweep;
+	Parms.SweepResult = std::move(SweepResult);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -160,31 +68,123 @@ void ABP_Cuttable_Skylight_Rectangular_01_C::BndEvt__BP_Cuttable_Glass_Pane_BoxC
 }
 
 
-// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.BndEvt__BP_Cuttable_Glass_Pane_BoxComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature
-// (HasOutParams, BlueprintEvent)
+// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.ExecuteUbergraph_BP_Cuttable_Skylight_Rectangular_01
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// class UPrimitiveComponent*              OverlappedComponent                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           OtherActor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class UPrimitiveComponent*              OtherComp                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// int32                                   OtherBodyIndex                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bFromSweep                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct FHitResult&                SweepResult                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Cuttable_Skylight_Rectangular_01_C::BndEvt__BP_Cuttable_Glass_Pane_BoxComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
+void ABP_Cuttable_Skylight_Rectangular_01_C::ExecuteUbergraph_BP_Cuttable_Skylight_Rectangular_01(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_Cuttable_Glass_Pane_BoxComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Cuttable_Skylight_Rectangular_01_C", "ExecuteUbergraph_BP_Cuttable_Skylight_Rectangular_01", FuncInfo);
 
-	Params::BP_Cuttable_Skylight_Rectangular_01_C_BndEvt__BP_Cuttable_Glass_Pane_BoxComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature Parms{};
+	Params::BP_Cuttable_Skylight_Rectangular_01_C_ExecuteUbergraph_BP_Cuttable_Skylight_Rectangular_01 Parms{};
 
-	Parms.OverlappedComponent = OverlappedComponent;
-	Parms.OtherActor = OtherActor;
-	Parms.OtherComp = OtherComp;
-	Parms.OtherBodyIndex = OtherBodyIndex;
-	Parms.bFromSweep = bFromSweep;
-	Parms.SweepResult = std::move(SweepResult);
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.GetCuttableComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZCuttableComponent*            ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class USBZCuttableComponent* ABP_Cuttable_Skylight_Rectangular_01_C::GetCuttableComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableComponent", FnName));
+
+	Params::BP_Cuttable_Skylight_Rectangular_01_C_GetCuttableComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.GetCuttableSplineComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZCuttableSplineComponent*      ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class USBZCuttableSplineComponent* ABP_Cuttable_Skylight_Rectangular_01_C::GetCuttableSplineComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableSplineComponent", FnName));
+
+	Params::BP_Cuttable_Skylight_Rectangular_01_C_GetCuttableSplineComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.GetMaterialBillboardComponent
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Cuttable_Skylight_Rectangular_01_C::GetMaterialBillboardComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaterialBillboardComponent", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.GetMeltingMesh
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UStaticMeshComponent*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class UStaticMeshComponent* ABP_Cuttable_Skylight_Rectangular_01_C::GetMeltingMesh()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeltingMesh", FnName));
+
+	Params::BP_Cuttable_Skylight_Rectangular_01_C_GetMeltingMesh Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.OnCutCompleted
+// (Event, Public, BlueprintEvent)
+
+void ABP_Cuttable_Skylight_Rectangular_01_C::OnCutCompleted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCutCompleted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.Timeline_0__FinishedFunc
+// (BlueprintEvent)
+
+void ABP_Cuttable_Skylight_Rectangular_01_C::Timeline_0__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Cuttable_Skylight_Rectangular_01.BP_Cuttable_Skylight_Rectangular_01_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void ABP_Cuttable_Skylight_Rectangular_01_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

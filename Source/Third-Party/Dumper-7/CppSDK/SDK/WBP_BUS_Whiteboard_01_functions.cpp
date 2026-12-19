@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function WBP_BUS_Whiteboard_01.WBP_BUS_Whiteboard_01_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_BUS_Whiteboard_01_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_BUS_Whiteboard_01.WBP_BUS_Whiteboard_01_C.ExecuteUbergraph_WBP_BUS_Whiteboard_01
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void UWBP_BUS_Whiteboard_01_C::ExecuteUbergraph_WBP_BUS_Whiteboard_01(int32 Entr
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_BUS_Whiteboard_01.WBP_BUS_Whiteboard_01_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_BUS_Whiteboard_01_C::Construct()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

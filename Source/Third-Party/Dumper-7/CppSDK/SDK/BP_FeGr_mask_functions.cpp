@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_FeGr_mask.BP_FeGr_mask_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_FeGr_mask_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_FeGr_mask.BP_FeGr_mask_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_FeGr_mask_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_FeGr_mask.BP_FeGr_mask_C.ExecuteUbergraph_BP_FeGr_mask
 // (Final, UbergraphFunction)
 // Parameters:
@@ -55,6 +31,30 @@ void ABP_FeGr_mask_C::ExecuteUbergraph_BP_FeGr_mask(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_FeGr_mask.BP_FeGr_mask_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_FeGr_mask_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_FeGr_mask.BP_FeGr_mask_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_FeGr_mask_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

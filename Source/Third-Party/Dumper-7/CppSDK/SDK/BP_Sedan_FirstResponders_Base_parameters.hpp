@@ -14,15 +14,25 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_Sedan_FirstResponders_Base.BP_Sedan_FirstResponders_Base_C.On End Of Spline
+// Function BP_Sedan_FirstResponders_Base.BP_Sedan_FirstResponders_Base_C.CustomEvent_1
 // 0x0010 (0x0010 - 0x0000)
-struct BP_Sedan_FirstResponders_Base_C_On_End_Of_Spline final
+struct BP_Sedan_FirstResponders_Base_C_CustomEvent_1 final
 {
 public:
-	class ASBZWheeledVehicle*                     Vehicle;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZSpline*                             Spline;                                            // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_Sedan_FirstResponders_Base_C_On_End_Of_Spline;
+DUMPER7_ASSERTS_BP_Sedan_FirstResponders_Base_C_CustomEvent_1;
+
+// Function BP_Sedan_FirstResponders_Base.BP_Sedan_FirstResponders_Base_C.CustomEvent_2
+// 0x0010 (0x0010 - 0x0000)
+struct BP_Sedan_FirstResponders_Base_C_CustomEvent_2 final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_Sedan_FirstResponders_Base_C_CustomEvent_2;
 
 // Function BP_Sedan_FirstResponders_Base.BP_Sedan_FirstResponders_Base_C.ExecuteUbergraph_BP_Sedan_FirstResponders_Base
 // 0x0120 (0x0120 - 0x0000)
@@ -72,25 +82,15 @@ public:
 };
 DUMPER7_ASSERTS_BP_Sedan_FirstResponders_Base_C_ExecuteUbergraph_BP_Sedan_FirstResponders_Base;
 
-// Function BP_Sedan_FirstResponders_Base.BP_Sedan_FirstResponders_Base_C.CustomEvent_2
+// Function BP_Sedan_FirstResponders_Base.BP_Sedan_FirstResponders_Base_C.On End Of Spline
 // 0x0010 (0x0010 - 0x0000)
-struct BP_Sedan_FirstResponders_Base_C_CustomEvent_2 final
+struct BP_Sedan_FirstResponders_Base_C_On_End_Of_Spline final
 {
 public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWheeledVehicle*                     Vehicle;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZSpline*                             Spline;                                            // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_Sedan_FirstResponders_Base_C_CustomEvent_2;
-
-// Function BP_Sedan_FirstResponders_Base.BP_Sedan_FirstResponders_Base_C.CustomEvent_1
-// 0x0010 (0x0010 - 0x0000)
-struct BP_Sedan_FirstResponders_Base_C_CustomEvent_1 final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_Sedan_FirstResponders_Base_C_CustomEvent_1;
+DUMPER7_ASSERTS_BP_Sedan_FirstResponders_Base_C_On_End_Of_Spline;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

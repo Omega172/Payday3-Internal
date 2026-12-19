@@ -136,6 +136,24 @@ void UWBP_CrimebondCollectionsListItem_C::OnListItemObjectSet(class UObject* Lis
 }
 
 
+// Function WBP_CrimebondCollectionsListItem.WBP_CrimebondCollectionsListItem_C.OnListItemUpdated
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// class UObject*                          Item                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_CrimebondCollectionsListItem_C::OnListItemUpdated(class UObject* Item)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListItemUpdated", FnName));
+
+	Params::WBP_CrimebondCollectionsListItem_C_OnListItemUpdated Parms{};
+
+	Parms.Item = Item;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_CrimebondCollectionsListItem.WBP_CrimebondCollectionsListItem_C.UpdateVisualState
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:

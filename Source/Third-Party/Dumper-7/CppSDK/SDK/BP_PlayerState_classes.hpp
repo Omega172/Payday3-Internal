@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_PlayerState.BP_PlayerState_C
-// 0x0008 (0x1A80 - 0x1A78)
+// 0x0008 (0x1B70 - 0x1B68)
 class ABP_PlayerState_C final : public ASBZPlayerState
 {
 public:
-	class USceneComponent*                        DefaultSceneRoot;                                  // 0x1A78(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USceneComponent*                        DefaultSceneRoot;                                  // 0x1B68(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

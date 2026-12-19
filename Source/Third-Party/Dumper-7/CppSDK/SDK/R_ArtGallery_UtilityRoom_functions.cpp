@@ -16,15 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function R_ArtGallery_UtilityRoom.R_ArtGallery_UtilityRoom_C.OnRandomSublevelPlaced
-// (Event, Public, BlueprintEvent)
+// Function R_ArtGallery_UtilityRoom.R_ArtGallery_UtilityRoom_C.ArtGallery_UtilityRoomKeycardEvent
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    Bool                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AR_ArtGallery_UtilityRoom_C::OnRandomSublevelPlaced()
+void AR_ArtGallery_UtilityRoom_C::ArtGallery_UtilityRoomKeycardEvent(bool Bool)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomSublevelPlaced", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ArtGallery_UtilityRoomKeycardEvent", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::R_ArtGallery_UtilityRoom_C_ArtGallery_UtilityRoomKeycardEvent Parms{};
+
+	Parms.Bool = Bool;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -46,21 +52,15 @@ void AR_ArtGallery_UtilityRoom_C::ExecuteUbergraph_R_ArtGallery_UtilityRoom(int3
 }
 
 
-// Function R_ArtGallery_UtilityRoom.R_ArtGallery_UtilityRoom_C.ArtGallery_UtilityRoomKeycardEvent
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    Bool                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function R_ArtGallery_UtilityRoom.R_ArtGallery_UtilityRoom_C.OnRandomSublevelPlaced
+// (Event, Public, BlueprintEvent)
 
-void AR_ArtGallery_UtilityRoom_C::ArtGallery_UtilityRoomKeycardEvent(bool Bool)
+void AR_ArtGallery_UtilityRoom_C::OnRandomSublevelPlaced()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ArtGallery_UtilityRoomKeycardEvent", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomSublevelPlaced", FnName));
 
-	Params::R_ArtGallery_UtilityRoom_C_ArtGallery_UtilityRoomKeycardEvent Parms{};
-
-	Parms.Bool = Bool;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

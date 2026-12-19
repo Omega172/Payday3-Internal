@@ -17,27 +17,16 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_IGl_BRE_ATT_2HIT_Animated.BP_IGl_BRE_ATT_2HIT_Animated_C.UserConstructionScript
-// 0x01E0 (0x01E0 - 0x0000)
-struct BP_IGl_BRE_ATT_2HIT_Animated_C_UserConstructionScript final
+// Function BP_IGl_BRE_ATT_2HIT_Animated.BP_IGl_BRE_ATT_2HIT_Animated_C.BndEvt__BP_IGl_BRE_ATT_2HIT_Animated_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_IGl_BRE_ATT_2HIT_Animated_C_BndEvt__BP_IGl_BRE_ATT_2HIT_Animated_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature final
 {
 public:
-	bool                                          Temp_bool_Variable;                                // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1[0xF];                                        // 0x0001(0x000F)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x0010(0x0060)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FTransform                             K2Node_Select_Default;                             // 0x0070(0x0060)(ConstParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FHitResult                             CallFunc_K2_SetRelativeTransform_SweepHitResult;   // 0x00D0(0x0108)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_IGl_BRE_ATT_2HIT_Animated_C_UserConstructionScript;
-
-// Function BP_IGl_BRE_ATT_2HIT_Animated.BP_IGl_BRE_ATT_2HIT_Animated_C.setInteraction
-// 0x0001 (0x0001 - 0x0000)
-struct BP_IGl_BRE_ATT_2HIT_Animated_C_setInteraction final
-{
-public:
-	bool                                          bEnabled;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_IGl_BRE_ATT_2HIT_Animated_C_setInteraction;
+DUMPER7_ASSERTS_BP_IGl_BRE_ATT_2HIT_Animated_C_BndEvt__BP_IGl_BRE_ATT_2HIT_Animated_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature;
 
 // Function BP_IGl_BRE_ATT_2HIT_Animated.BP_IGl_BRE_ATT_2HIT_Animated_C.ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT_Animated
 // 0x0370 (0x0370 - 0x0000)
@@ -62,16 +51,27 @@ public:
 };
 DUMPER7_ASSERTS_BP_IGl_BRE_ATT_2HIT_Animated_C_ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT_Animated;
 
-// Function BP_IGl_BRE_ATT_2HIT_Animated.BP_IGl_BRE_ATT_2HIT_Animated_C.BndEvt__BP_IGl_BRE_ATT_2HIT_Animated_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_IGl_BRE_ATT_2HIT_Animated_C_BndEvt__BP_IGl_BRE_ATT_2HIT_Animated_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature final
+// Function BP_IGl_BRE_ATT_2HIT_Animated.BP_IGl_BRE_ATT_2HIT_Animated_C.setInteraction
+// 0x0001 (0x0001 - 0x0000)
+struct BP_IGl_BRE_ATT_2HIT_Animated_C_setInteraction final
 {
 public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bEnabled;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_IGl_BRE_ATT_2HIT_Animated_C_BndEvt__BP_IGl_BRE_ATT_2HIT_Animated_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature;
+DUMPER7_ASSERTS_BP_IGl_BRE_ATT_2HIT_Animated_C_setInteraction;
+
+// Function BP_IGl_BRE_ATT_2HIT_Animated.BP_IGl_BRE_ATT_2HIT_Animated_C.UserConstructionScript
+// 0x01E0 (0x01E0 - 0x0000)
+struct BP_IGl_BRE_ATT_2HIT_Animated_C_UserConstructionScript final
+{
+public:
+	bool                                          Temp_bool_Variable;                                // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1[0xF];                                        // 0x0001(0x000F)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x0010(0x0060)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FTransform                             K2Node_Select_Default;                             // 0x0070(0x0060)(ConstParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FHitResult                             CallFunc_K2_SetRelativeTransform_SweepHitResult;   // 0x00D0(0x0108)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
+};
+DUMPER7_ASSERTS_BP_IGl_BRE_ATT_2HIT_Animated_C_UserConstructionScript;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

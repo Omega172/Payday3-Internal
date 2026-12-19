@@ -16,35 +16,15 @@
 
 SDK_NAMESPACE_START
 
-// Function A_SharkNight.A_SharkNight_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function A_SharkNight.A_SharkNight_C.AUDIO_Alarms_Triggered
+// (BlueprintCallable, BlueprintEvent)
 
-void AA_SharkNight_C::ReceiveBeginPlay()
+void AA_SharkNight_C::AUDIO_Alarms_Triggered()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AUDIO_Alarms_Triggered", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function A_SharkNight.A_SharkNight_C.HeistStateChanged
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// EPD3HeistState                          OldHeistState_HeistStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EPD3HeistState                          CurrentHeistState_HeistStateChanged                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AA_SharkNight_C::HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeistStateChanged", FnName));
-
-	Params::A_SharkNight_C_HeistStateChanged Parms{};
-
-	Parms.OldHeistState_HeistStateChanged = OldHeistState_HeistStateChanged;
-	Parms.CurrentHeistState_HeistStateChanged = CurrentHeistState_HeistStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -66,13 +46,33 @@ void AA_SharkNight_C::ExecuteUbergraph_A_SharkNight(int32 EntryPoint)
 }
 
 
-// Function A_SharkNight.A_SharkNight_C.AUDIO_Alarms_Triggered
-// (BlueprintCallable, BlueprintEvent)
+// Function A_SharkNight.A_SharkNight_C.HeistStateChanged
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// EPD3HeistState                          OldHeistState                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPD3HeistState                          CurrentHeistState                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AA_SharkNight_C::AUDIO_Alarms_Triggered()
+void AA_SharkNight_C::HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AUDIO_Alarms_Triggered", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeistStateChanged", FnName));
+
+	Params::A_SharkNight_C_HeistStateChanged Parms{};
+
+	Parms.OldHeistState = OldHeistState;
+	Parms.CurrentHeistState = CurrentHeistState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function A_SharkNight.A_SharkNight_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void AA_SharkNight_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

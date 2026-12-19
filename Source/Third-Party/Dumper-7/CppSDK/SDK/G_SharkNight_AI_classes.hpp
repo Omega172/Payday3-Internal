@@ -17,30 +17,32 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass G_SharkNight_AI.G_SharkNight_AI_C
-// 0x0060 (0x0430 - 0x03D0)
+// 0x0070 (0x0440 - 0x03D0)
 class AG_SharkNight_AI_C final : public ASBZLevelScriptActor
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_2_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x03D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_1_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x03E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_3_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x03E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_4_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x03F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_5_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x03F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_6_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Roof1_15_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0408(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Roof2_14_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0410(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Roof2_2_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0418(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_SniperRoof5_1_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0420(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_SniperRoof3_1_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Roof2_0_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x03D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_2_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x03E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_1_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x03E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_3_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x03F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_4_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x03F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_5_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_6_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0408(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Roof1_15_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0410(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Roof2_14_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0418(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Roof2_2_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0420(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_SniperRoof5_1_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_SniperRoof3_1_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0430(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Roof2_1_ExecuteUbergraph_G_SharkNight_AI_RefProperty; // 0x0438(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_G_SharkNight_AI(int32 EntryPoint);
-	void EnableEnemyRoofSpawns(bool EnableSpawns);
-	void BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
 	void BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void EnableEnemyRoofSpawns(bool EnableSpawns);
+	void ExecuteUbergraph_G_SharkNight_AI(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

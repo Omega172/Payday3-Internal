@@ -41,8 +41,8 @@ public:
 	class ABP_LoadoutMannequin_C*                 BP_LoadoutMannequin_10_ExecuteUbergraph_G_NewShootingRange_Scripting_RefProperty; // 0x0428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_G_NewShootingRange_Scripting(int32 EntryPoint);
 	void BlackScreenStarted();
+	void ExecuteUbergraph_G_NewShootingRange_Scripting(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

@@ -26,8 +26,8 @@ public:
 	class UNiagaraComponent*                      Niagara;                                           // 0x0400(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_STO_MonitorArm_02_B(int32 EntryPoint);
 	void BndEvt__BP_STO_StockScreen_01_B_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext);
+	void ExecuteUbergraph_BP_STO_MonitorArm_02_B(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

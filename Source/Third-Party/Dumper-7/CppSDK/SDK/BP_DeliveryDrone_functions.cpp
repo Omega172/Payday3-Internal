@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function BP_DeliveryDrone.BP_DeliveryDrone_C.BP_OnBagDropped
+// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
+
+void ABP_DeliveryDrone_C::BP_OnBagDropped()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnBagDropped", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function BP_DeliveryDrone.BP_DeliveryDrone_C.ExecuteUbergraph_BP_DeliveryDrone
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void ABP_DeliveryDrone_C::ExecuteUbergraph_BP_DeliveryDrone(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_DeliveryDrone.BP_DeliveryDrone_C.BP_OnBagDropped
-// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
-
-void ABP_DeliveryDrone_C::BP_OnBagDropped()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnBagDropped", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

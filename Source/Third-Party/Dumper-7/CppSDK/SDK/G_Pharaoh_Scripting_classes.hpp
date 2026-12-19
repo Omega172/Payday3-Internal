@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
 #include "GameplayAbilities_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "LowEntryExtendedStandardLibrary_structs.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -366,406 +366,406 @@ public:
 	class ASBZObjective*                          SBZObjective3_ReachTheSewer_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x10D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ABP_Int_DoubleDoor_Reinforced_Industrial_02_C* BP_Int_DoubleDoor_Reinforced_Industrial_8_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x10D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ASBZWaypoint*                           SBZWaypoint_HideBody_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x10E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_DoubleDoor_Reinforced_Industrial_02_C* BP_Int_DoubleDoor_Reinforced_Industrial_7_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x10E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoMetro7_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x10F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoStairwell_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x10F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoStairwell2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1100(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_ShootDoor_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1108(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoBank1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1110(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LookSecurityRoom_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1118(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_FindBlueKeycard_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1120(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_InteractBlueKeycardreader_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1128(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_QRPhone_C*                          BP_QRPhone_2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1130(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_InteractQRCode_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1138(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_InteractQReader_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1140(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_SecurityScreenLarge_C*              BP_SecurityScreenLarge_2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1148(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoBank2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1150(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoBank3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1158(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerLookAtTrigger*                SBZPlayerLookAtTrigger_Keypad_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1160(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LookKeypad_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1168(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_Generic_PC1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1170(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_InteractPC1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1178(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Keypad_C*                           BP_Keypad_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1180(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ONE_VaultDoor_C*                    BP_ONE_VaultDoor_5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1188(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1190(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_InteractSafe_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1198(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_InteractLoot_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZLaserGrid*                          SBZLaserGrid1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoBank4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Bank4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_InteractDrill_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PocketDrill_C*                      BP_PocketDrill4_5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Matrix1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Matrix2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Matrix3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Matrix4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ONE_MetalDoor_01_C*                 BP_ONE_MetalDoor_LeftWingHallway_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoLobby1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoLobby2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1200(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_PlayerNearEscape_Stealth1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1208(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_Stealth1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1210(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Stealth_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1218(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies15_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1220(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies16_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1228(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_LeftWing1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1230(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective3_Escort_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1238(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective3_Lure_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1240(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective3_Lockpick_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1248(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective3_GetPastCameras_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1250(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective4_GetPastSewers_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1258(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective4_OpenSewerBars_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1260(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective5_GetPastMetro_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1268(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective5_GetPastCameras_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1270(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective5_KillGuard_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1278(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective5_HideBody_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1280(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective5_AnswerRadio_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1288(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective6_InfilitrateTheBank_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1290(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective6_IrisScanner_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1298(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective6_TieUpCiv_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective7_BlueKeycard_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective7_EnterSecurityRoom_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective7_KillGuard_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective7_AnswerRadio_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective7_DisableTheCameras_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective8_ReachTheVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective8_QRCode_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective9_TieUpCivs_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective9_Code_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_InteractKeypad_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective9_AccessVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective10_LootVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1300(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective10_CrackSafe_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1308(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective11_LeaveVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1310(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective12_TradeCivs_0_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1318(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Drill_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1320(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoBank5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1328(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective12_PrepareForCombat_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1330(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective13_PlaceDrill_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1338(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective13_DefendDrill_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1340(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective13_FixDrill_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1348(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective13_OpenAPath_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1350(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective14_SecureTheLoot_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1358(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective15_Escape_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1360(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective13_Remove_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1368(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_InteractEquipment_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1370(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined155_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1378(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined156_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1380(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_04_C* BP_Int_SingleDoor_Reinforced_Industrial_04_2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1388(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_03_C* BP_InteractableUnBreachableSingleDoor5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1390(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_ManagerPublic2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1398(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Goto1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_InteractIrisCiv_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Lure_Radio_C*                       BP_Lure_Radio9_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective5_MaskUp_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective12_PlaceEquipment_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_ReachMatrixRoom_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective8_TieUpCivs_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_MatrixReceptionist1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_VaultEmployee1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_VaultEmployee2_0_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_MatrixReceptionist2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Employee5_0_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_DoubleDoor_Reinforced_Wood_02_C* BP_Int_DoubleDoor_Reinforced_Wood_02_2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1408(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Wood_01_C*           BP_InteractableBreachableDoor_Wood_Office5_0_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1410(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_DoubleDoor_Reinforced_Industrial_02_C* BP_Int_DoubleDoor_Reinforced_Industrial_3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1418(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABlockingVolume*                        BlockingVolume_1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1420(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_TradeHostage1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_TradeHostage2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1430(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Bank2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1438(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective13_CallOVK_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1440(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABlockingVolume*                        BlockingVolume10_5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1448(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABlockingVolume*                        BlockingVolume11_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1450(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_03_C* BP_InteractableUnBreachableSingleDoor3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1458(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective13_CallOVK2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1460(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup14_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1468(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup13_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1470(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_SewerBars_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1478(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Checkpoint8_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1480(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective8_LocateVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1488(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective8_UseCameras_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1490(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_ForceSpawns1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1498(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns3_5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup17_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_UseCameras_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_03_C* BP_InteractableUnBreachableSingleDoor7_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_SecurityCamera_C*                   BP_SecurityCamera22_0_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AAkAmbientSound*                        AkAmbientSound_Alarm1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup19_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_ForceSpawns2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns6_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LookIris_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1500(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoMetro6_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1508(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns7_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1510(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns8_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1518(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Blowtorch_C*                        BP_Blowtorch_2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1520(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_HackCamera_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1528(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DestroyAllLoot_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1530(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Int_SingleDoor_Reinforced_Industrial_03_C* BP_InteractableUnBreachableSingleDoor4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1538(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABlockingVolume*                        BlockingVolume9_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1540(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoSewer5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1548(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Sewer6_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1550(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerLookAtTrigger*                SBZPlayerLookAtTriggerVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1558(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABlockingVolume*                        BlockingVolume4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1560(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Vault1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1568(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Vault2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1570(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Vault3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1578(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Vault4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1580(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ToggleableBagCollision_C*           BP_ToggleableBagCollision_C_1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1588(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoMetro7_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x10E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoStairwell_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x10F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoStairwell2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x10F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_ShootDoor_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1100(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoBank1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1108(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LookSecurityRoom_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1110(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_FindBlueKeycard_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1118(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_InteractBlueKeycardreader_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1120(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_QRPhone_C*                          BP_QRPhone_2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1128(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_InteractQRCode_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1130(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_InteractQReader_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1138(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_SecurityScreenLarge_C*              BP_SecurityScreenLarge_2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1140(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoBank2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1148(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoBank3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1150(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerLookAtTrigger*                SBZPlayerLookAtTrigger_Keypad_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1158(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LookKeypad_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1160(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_GenericHackableComputer_NoActiveWaypoint_C* BP_Generic_PC1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1168(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_InteractPC1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1170(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Keypad_C*                           BP_Keypad_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1178(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ONE_VaultDoor_C*                    BP_ONE_VaultDoor_5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1180(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1188(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_InteractSafe_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1190(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_InteractLoot_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1198(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZLaserGrid*                          SBZLaserGrid1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoBank4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Bank4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_InteractDrill_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PocketDrill_C*                      BP_PocketDrill4_5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Matrix1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Matrix2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Matrix3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Matrix4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ONE_MetalDoor_01_C*                 BP_ONE_MetalDoor_LeftWingHallway_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoLobby1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoLobby2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x11F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_PlayerNearEscape_Stealth1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1200(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_Stealth1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1208(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Stealth_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1210(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies15_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1218(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies16_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1220(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_LeftWing1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1228(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective3_Escort_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1230(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective3_Lure_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1238(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective3_Lockpick_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1240(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective3_GetPastCameras_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1248(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective4_GetPastSewers_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1250(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective4_OpenSewerBars_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1258(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective5_GetPastMetro_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1260(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective5_GetPastCameras_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1268(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective5_KillGuard_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1270(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective5_AnswerRadio_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1278(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective6_InfilitrateTheBank_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1280(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective6_IrisScanner_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1288(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective6_TieUpCiv_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1290(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective7_BlueKeycard_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1298(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective7_EnterSecurityRoom_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective7_KillGuard_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective7_AnswerRadio_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective7_DisableTheCameras_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective8_ReachTheVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective8_QRCode_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective9_TieUpCivs_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective9_Code_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_InteractKeypad_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective9_AccessVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective5_HideBody_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective10_LootVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x12F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective10_CrackSafe_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1300(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective11_LeaveVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1308(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective12_TradeCivs_0_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1310(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Drill_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1318(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoBank5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1320(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective12_PrepareForCombat_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1328(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective13_PlaceDrill_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1330(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective13_DefendDrill_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1338(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective13_FixDrill_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1340(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective13_OpenAPath_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1348(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective14_SecureTheLoot_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1350(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective15_Escape_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1358(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective13_Remove_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1360(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_InteractEquipment_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1368(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined155_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1370(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined156_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1378(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_04_C* BP_Int_SingleDoor_Reinforced_Industrial_04_2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1380(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_03_C* BP_InteractableUnBreachableSingleDoor5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1388(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_ManagerPublic2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1390(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Goto1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1398(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_InteractIrisCiv_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Lure_Radio_C*                       BP_Lure_Radio9_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective5_MaskUp_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective12_PlaceEquipment_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_ReachMatrixRoom_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective8_TieUpCivs_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_MatrixReceptionist1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_VaultEmployee1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_VaultEmployee2_0_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_MatrixReceptionist2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Employee5_0_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x13F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_DoubleDoor_Reinforced_Wood_02_C* BP_Int_DoubleDoor_Reinforced_Wood_02_2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Wood_01_C*           BP_InteractableBreachableDoor_Wood_Office5_0_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1408(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_DoubleDoor_Reinforced_Industrial_02_C* BP_Int_DoubleDoor_Reinforced_Industrial_3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1410(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABlockingVolume*                        BlockingVolume_1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1418(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_TradeHostage1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1420(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_TradeHostage2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Bank2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1430(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective13_CallOVK_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1438(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABlockingVolume*                        BlockingVolume10_5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1440(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABlockingVolume*                        BlockingVolume11_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1448(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_03_C* BP_InteractableUnBreachableSingleDoor3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1450(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective13_CallOVK2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1458(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup14_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1460(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup13_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1468(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_SewerBars_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1470(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Checkpoint8_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1478(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective8_LocateVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1480(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective8_UseCameras_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1488(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_ForceSpawns1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1490(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1498(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns3_5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup17_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_UseCameras_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_03_C* BP_InteractableUnBreachableSingleDoor7_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_SecurityCamera_C*                   BP_SecurityCamera22_0_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AAkAmbientSound*                        AkAmbientSound_Alarm1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup19_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_ForceSpawns2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns6_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LookIris_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x14F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoMetro6_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1500(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns7_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1508(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies__ForceSpawns8_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1510(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Blowtorch_C*                        BP_Blowtorch_2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1518(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_HackCamera_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1520(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DestroyAllLoot_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1528(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_SingleDoor_Reinforced_Industrial_03_C* BP_InteractableUnBreachableSingleDoor4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1530(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABlockingVolume*                        BlockingVolume9_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1538(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoSewer5_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1540(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_Sewer6_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1548(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerLookAtTrigger*                SBZPlayerLookAtTriggerVault_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1550(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABlockingVolume*                        BlockingVolume4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1558(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Vault1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1560(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Vault2_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1568(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Vault3_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1570(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_Enemies_Vault4_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1578(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ToggleableBagCollision_C*           BP_ToggleableBagCollision_C_1_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1580(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Int_DoubleDoor_Reinforced_Industrial_02_C* BP_Int_DoubleDoor_Reinforced_Industrial_7_ExecuteUbergraph_G_Pharaoh_Scripting_RefProperty; // 0x1588(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void TurnOffLasers(TArray<class ASBZLaserGrid*>& Array);
-	void TryActivateEscapeZone();
-	void StartLaserPatterns(TArray<class ASBZLaserGrid*>& self2);
-	void SpawnMatrixRoomEmployees();
-	void SewerVO();
-	void SecureLootLoud(int32 Progress);
-	void SecureLoot(int32 Progress);
-	void RemoveThrowBagPopup(class FName ClosingActionName);
-	void RemoveRunKeybind2();
-	void RemoveRunKeybind1();
-	void RemovePlaceItemKeybind();
-	void RemoveOverkillWeaponPopup(class FName ClosingActionName);
-	void RemoveMarkCameraKeybind();
-	void RemoveHackCameraObj();
-	void RemoveHackCameraKeybind();
-	void RemoveCrouchKeybind();
-	void PrepareForCombat();
-	void PlayVOSpawn();
-	void PlayMatrixVO();
-	void PlayBankVO();
-	void OnVaultEmployeeHogtied(class ASBZAICharacter* Character, bool bHogTied);
-	void OnServerKeyItemTagAdded(const struct FGameplayTag& KeyTag_OnServerKeyItemTagAdded);
-	void OnSecurityRoomPagerAnswered(int32 AnswerValue, int32 MaxPagerAnswerValue);
-	void OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer_OnPreplanningAssetsTagsApplied);
-	void OnPlayerInstantLootTaken(class ASBZInstantLoot* InstantLoot_OnPlayerInstantLootTaken, class ASBZPlayerCharacter* TakenByPlayer_OnPlayerInstantLootTaken);
-	void OnPlayerDefeatStateChanged(class ASBZPlayerState* PlayerState_OnPlayerDefeatStateChanged, EPD3DefeatState OldDefeatState_OnPlayerDefeatStateChanged, EPD3DefeatState DefeatState_OnPlayerDefeatStateChanged);
-	void OnOverkillWeaponRequested();
-	void OnNegotiationStarted();
-	void OnMatrixHumanShield(class ASBZAICharacter* Character, class ASBZCharacter* Instigator, bool bHumanShield);
-	void OnMatrixEmployeeHogtied(class ASBZAICharacter* Character, bool bHogTied);
-	void OnLocalPlayerCarryChanged(bool bIsCarrying, bool bIsHumanShield);
-	void OnKillGuardRadioAnswered(class ASBZAICharacter* Character, bool bIsEnabled, bool bIsFailed);
-	void OnItGuyHumanShield(class ASBZAICharacter* Character, class ASBZCharacter* Instigator, bool bHumanShield);
-	void OnIrisHumanShield(class ASBZAICharacter* Character, class ASBZCharacter* Instigator, bool bHumanShield);
-	void OnHostage2Released(class ASBZAICharacter* Character);
-	void OnHostage1Released(class ASBZAICharacter* Character);
-	void OnEscortGuardInCombat(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory);
-	void OnCivillianHogtied(class ASBZAICharacter* Character, bool bHogTied);
-	void MoneyCartBagSecured(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void MaskOnChanged(const class ASBZPlayerCharacter* PlayerCharacter, bool bIsMaskOn);
-	void LootValueFilter(class UObject* BagType);
-	void LootBagHandle(class USBZSecuredBagVisualizeComponent* Target, const struct FSBZBagHandle& BagHandle);
-	void InsideManPushLiveAction(class AActor* SpecificActionComponentOwner);
-	void InpActEvt_UI_OpenChat_K2Node_InputActionEvent_0(const struct FKey& Key);
-	void InpActEvt_Shout_K2Node_InputActionEvent_3(const struct FKey& Key);
-	void InpActEvt_Run_K2Node_InputActionEvent_1(const struct FKey& Key);
-	void InpActEvt_RequestOverkillWeapon_K2Node_InputActionEvent_8(const struct FKey& Key);
-	void InpActEvt_PlaceItem_K2Node_InputActionEvent_9(const struct FKey& Key);
-	void InpActEvt_HUDOverlay_K2Node_InputActionEvent_2(const struct FKey& Key);
-	void InpActEvt_EquipSecondaryWeapon_K2Node_InputActionEvent_4(const struct FKey& Key);
-	void InpActEvt_EquipPrimaryWeapon_K2Node_InputActionEvent_5(const struct FKey& Key);
-	void InpActEvt_EquipPreviousWeapon_K2Node_InputActionEvent_6(const struct FKey& Key);
-	void InpActEvt_EquipNextWeapon_K2Node_InputActionEvent_7(const struct FKey& Key);
-	void InpActEvt_Crouch_K2Node_InputActionEvent_11(const struct FKey& Key);
-	void InpActEvt_Crouch_K2Node_InputActionEvent_10(const struct FKey& Key);
-	void IncreaseSuspense(int32 Amount);
-	void HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged);
-	void GuardInCombat(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory);
-	class FText GetMarkerText();
-	void FirstResponse();
-	void ExecuteUbergraph_G_Pharaoh_Scripting(int32 EntryPoint);
-	void EscortGuardBehavior(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory);
-	void EnableInteractionOxygenTanks(TArray<class ABP_BreachingEquipmentFuelTank_C*>& Array);
-	void EnableInteractionInServerRoomForOxygenTanks();
-	void EnableInteractionInServerRoomForBreachingBags();
-	void EnableInteractionBreachingBags(TArray<class ABP_BreachingEquipmentBagGenerator_C*>& Array);
-	void EmployeeKilled();
-	void DisableIrisScannerEvent();
-	void DifficultyChanceBranch(double ChanceNormal, double ChanceHard, double ChanceVeryHard, double ChanceOverkill, int32 MixedSeed, ESBZDifficulty* NewParam, bool* NewParam1);
-	void CountMaxLoot();
-	void ControlledDestroy(int32 HowMany, const class FString& Indexs, TArray<class AActor*>& ArrayOfAssets);
-	void ControlCounter();
-	void CloseWeaponsPopUp(class FName ClosingActionName);
-	void CloseTieUpPopUp();
-	void CloseTieCivPopUp(class FName ClosingActionName);
-	void CloseShootPopUp(class FName ClosingActionName);
-	void CloseShootDoorPopUp(class FName ClosingActionName);
-	void CloseSecurityRoom2PopUp(class FName ClosingActionName);
-	void CloseSecurityRoom1PopUp(class FName ClosingActionName);
-	void CloseSecurityLevelsPopUp(class FName ClosingActionName);
-	void CloseSafePopUp(class FName ClosingActionName);
-	void CloseRadiosPopUp(class FName ClosingActionName);
-	void CloseObjectivesPopup(class FName ClosingActionName);
-	void CloseObjectiveNotification();
-	void CloseNegotiationPopUp(class FName ClosingActionName);
-	void CloseMaskUpPopUp(class FName ClosingActionName);
-	void CloseLurePopUp(class FName ClosingActionName);
-	void CloseLockpickingPopup(class FName ClosingActionName);
-	void CloseKeypadPopUp(class FName ClosingActionName);
-	void CloseIrisScannerPopUp(class FName ClosingActionName);
-	void CloseIncorrectCodePopup(class FName ClosingActionName);
-	void CloseHideBodyPopUp(class FName ClosingActionName);
-	void CloseHackCameraPopUp(class FName ClosingActionName);
-	void CloseEscortPopUp(class FName ClosingActionName);
-	void CloseDefendDrillPopUp(class FName ClosingActionName);
-	void CloseCamerasPopUp(class FName ClosingActionName);
-	void CameraGuardKilled();
-	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature();
-	void BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_WoodenDoors_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vent_K2Node_ActorBoundEvent_7_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vault_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase2_K2Node_ActorBoundEvent_195_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase1_K2Node_ActorBoundEvent_191_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Stairwell_K2Node_ActorBoundEvent_14_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Staircase2_K2Node_ActorBoundEvent_199_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer6_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer5_K2Node_ActorBoundEvent_218_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer4_K2Node_ActorBoundEvent_217_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer3_K2Node_ActorBoundEvent_215_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer2_K2Node_ActorBoundEvent_214_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer1_K2Node_ActorBoundEvent_213_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_safe_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip_K2Node_ActorBoundEvent_163_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip2_K2Node_ActorBoundEvent_164_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_ReachMatrixRoom_K2Node_ActorBoundEvent_77_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_OVKWeapon_K2Node_ActorBoundEvent_92_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MetroMaskUp_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro6_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_45_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_224_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro3_K2Node_ActorBoundEvent_220_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro2_K2Node_ActorBoundEvent_219_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MatrixSecurity_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MarkingTooltip_K2Node_ActorBoundEvent_212_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_LureActivation_K2Node_ActorBoundEvent_207_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lockpicking_K2Node_ActorBoundEvent_162_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby2_K2Node_ActorBoundEvent_40_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby1_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_KillGuard_K2Node_ActorBoundEvent_221_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner2_K2Node_ActorBoundEvent_11_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GotoGarageBasement_K2Node_ActorBoundEvent_203_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE9_6_K2Node_ActorBoundEvent_73_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE8_K2Node_ActorBoundEvent_72_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE7_K2Node_ActorBoundEvent_71_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE6_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE5_K2Node_ActorBoundEvent_68_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE4_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE3_1_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE2_K2Node_ActorBoundEvent_64_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE1_K2Node_ActorBoundEvent_44_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_33_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasementGuards_K2Node_ActorBoundEvent_225_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasement2_K2Node_ActorBoundEvent_204_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination_K2Node_ActorBoundEvent_205_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination2_K2Node_ActorBoundEvent_216_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EndlessAssault_K2Node_ActorBoundEvent_90_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Drill_K2Node_ActorBoundEvent_22_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint9_K2Node_ActorBoundEvent_63_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint8_K2Node_ActorBoundEvent_62_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint7_K2Node_ActorBoundEvent_61_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint6_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint5_K2Node_ActorBoundEvent_60_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint4_K2Node_ActorBoundEvent_56_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint3_K2Node_ActorBoundEvent_59_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint2_K2Node_ActorBoundEvent_51_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint1_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint0_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle3_K2Node_ActorBoundEvent_94_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle2_K2Node_ActorBoundEvent_74_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle1_K2Node_ActorBoundEvent_210_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_BoilerRoom_K2Node_ActorBoundEvent_5_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank4_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank3_K2Node_ActorBoundEvent_26_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank2_K2Node_ActorBoundEvent_25_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank1_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume3_3_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint9_K2Node_ActorBoundEvent_103_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint8_K2Node_ActorBoundEvent_102_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint7_K2Node_ActorBoundEvent_101_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint6_K2Node_ActorBoundEvent_99_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint5_K2Node_ActorBoundEvent_105_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint4_K2Node_ActorBoundEvent_100_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint3_K2Node_ActorBoundEvent_55_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint2_K2Node_ActorBoundEvent_58_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_1_K2Node_ActorBoundEvent_41_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint9_K2Node_ActorBoundEvent_79_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint8_K2Node_ActorBoundEvent_87_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint7_K2Node_ActorBoundEvent_86_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTriggerVault_K2Node_ActorBoundEvent_69_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTrigger_Keypad_K2Node_ActorBoundEvent_28_SBZBooleanStateDynamicDelegate__DelegateSignature(bool State);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_43_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_42_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_83_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_82_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_78_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_76_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_85_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_80_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_75_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_13_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_223_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_222_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_Employee5_0_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_Pharaoh_Scripting_SBZLaserGrid1_K2Node_ActorBoundEvent_27_SBZOnLaserGridTriggered__DelegateSignature(class ASBZLaserGrid* LaserGrid, class ASBZPlayerCharacter* PlayerCharacter);
-	void BndEvt__G_Pharaoh_Scripting_SBZFilteredTriggerVolume_GuardLure_K2Node_ActorBoundEvent_206_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Pharaoh_Scripting_BP_SewerBars_2_K2Node_ActorBoundEvent_84_SBZOnCuttableActorCutComplete__DelegateSignature(class ASBZCuttableActor* CuttableActor);
-	void BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_93_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_16_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
-	void BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Vault7_K2Node_ActorBoundEvent_88_SBZPlayerViewingChanged__DelegateSignature(class ASBZSecurityCamera* Camera, bool bIsViewTarget, bool bIsLocalPlayer);
-	void BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix4_K2Node_ActorBoundEvent_97_SBZPlayerViewingChanged__DelegateSignature(class ASBZSecurityCamera* Camera, bool bIsViewTarget, bool bIsLocalPlayer);
-	void BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix3_K2Node_ActorBoundEvent_98_SBZPlayerViewingChanged__DelegateSignature(class ASBZSecurityCamera* Camera, bool bIsViewTarget, bool bIsLocalPlayer);
-	void BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix2_K2Node_ActorBoundEvent_96_SBZPlayerViewingChanged__DelegateSignature(class ASBZSecurityCamera* Camera, bool bIsViewTarget, bool bIsLocalPlayer);
-	void BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera22_0_K2Node_ActorBoundEvent_3_SBZPlayerViewingChanged__DelegateSignature(class ASBZSecurityCamera* Camera, bool bIsViewTarget, bool bIsLocalPlayer);
-	void BndEvt__G_Pharaoh_Scripting_BP_Safe_14_K2Node_ActorBoundEvent_37_SBZOnMinigameDoneDelegate__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_ReplicatedBinaryActor_Ventilation_2_K2Node_ActorBoundEvent_6_VentOpened__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_QRPhone_2_K2Node_ActorBoundEvent_23_OnInteractedComplete__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_PocketDrill4_5_K2Node_ActorBoundEvent_51_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_PocketDrill4_5_K2Node_ActorBoundEvent_50_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_PocketDrill4_5_K2Node_ActorBoundEvent_49_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_PocketDrill4_5_K2Node_ActorBoundEvent_36_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_PocketDrill4_5_K2Node_ActorBoundEvent_35_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_Lure_Radio9_K2Node_ActorBoundEvent_209_LureTriggered__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_Keypad_K2Node_ActorBoundEvent_95_SBZOnCodeEntered__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_Keypad_K2Node_ActorBoundEvent_32_SBZOnCodeEntered__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_InteractableUnBreachableSingleDoor8_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Pharaoh_Scripting_BP_InteractableOpal_2_K2Node_ActorBoundEvent_38_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_InteractableBreachableDoor_Wood_Office5_0_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_202_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_200_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_01_2_K2Node_ActorBoundEvent_196_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Pharaoh_Scripting_BP_Int_DoubleDoor_Reinforced_Industrial_1_K2Node_ActorBoundEvent_208_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Pharaoh_Scripting_BP_Generic_PC1_K2Node_ActorBoundEvent_30_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_Generic_PC1_K2Node_ActorBoundEvent_27_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Pharaoh_Scripting_BP_EyeScanner2_K2Node_ActorBoundEvent_12_SBZOnEyeScannerStateChanged__DelegateSignature(ESBZEyeScannerState Oldstate, ESBZEyeScannerState NewState);
-	void BndEvt__G_Pharaoh_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_24_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Pharaoh_Scripting_BP_BodyDisposerDumpster_2_K2Node_ActorBoundEvent_4_onInteracted__DelegateSignature(int32 numBodies);
-	void BndEvt__G_Pharaoh_Scripting_BP_Blowtorch_2_K2Node_ActorBoundEvent_81_onPickedUp__DelegateSignature();
-	void BndEvt__G_ONE_Scripting_SBZBagTriggerVolume_Globe_K2Node_ActorBoundEvent_151_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BlockThrowables();
-	void BlockSwitchWeapons();
-	void BlockSprint();
-	void BlockPlacables();
-	void BlockOverkillWeapon();
-	void BlockMaskUp();
-	void BlockGadgets();
-	void AssaultCounter();
-	void ActivateTieUpPopUp(class APawn* Pawn);
-	void ActivateSwitchWeaponPopup();
-	void ActivateOVKWeapons();
-	void ActivateMaskUp();
-	void ActivateIrisScanner();
-	void ActivateGrenades();
-	void ActivateEscortGuard();
 	void ActivateCombat();
+	void ActivateEscortGuard();
+	void ActivateGrenades();
+	void ActivateIrisScanner();
+	void ActivateMaskUp();
+	void ActivateOVKWeapons();
+	void ActivateSwitchWeaponPopup();
+	void ActivateTieUpPopUp(class APawn* Pawn);
+	void AssaultCounter();
+	void BlockGadgets();
+	void BlockMaskUp();
+	void BlockOverkillWeapon();
+	void BlockPlacables();
+	void BlockSprint();
+	void BlockSwitchWeapons();
+	void BlockThrowables();
+	void BndEvt__G_ONE_Scripting_SBZBagTriggerVolume_Globe_K2Node_ActorBoundEvent_151_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Pharaoh_Scripting_BP_Blowtorch_2_K2Node_ActorBoundEvent_81_onPickedUp__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_BodyDisposerDumpster_2_K2Node_ActorBoundEvent_4_onInteracted__DelegateSignature(int32 numBodies);
+	void BndEvt__G_Pharaoh_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_24_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Pharaoh_Scripting_BP_EyeScanner2_K2Node_ActorBoundEvent_12_SBZOnEyeScannerStateChanged__DelegateSignature(ESBZEyeScannerState Oldstate, ESBZEyeScannerState NewState);
+	void BndEvt__G_Pharaoh_Scripting_BP_Generic_PC1_K2Node_ActorBoundEvent_27_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_Generic_PC1_K2Node_ActorBoundEvent_30_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_Int_DoubleDoor_Reinforced_Industrial_1_K2Node_ActorBoundEvent_208_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_01_2_K2Node_ActorBoundEvent_196_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_200_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_202_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Pharaoh_Scripting_BP_InteractableBreachableDoor_Wood_Office5_0_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Pharaoh_Scripting_BP_InteractableOpal_2_K2Node_ActorBoundEvent_38_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_InteractableUnBreachableSingleDoor8_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Pharaoh_Scripting_BP_Keypad_K2Node_ActorBoundEvent_32_SBZOnCodeEntered__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_Keypad_K2Node_ActorBoundEvent_95_SBZOnCodeEntered__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_Lure_Radio9_K2Node_ActorBoundEvent_209_LureTriggered__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_PocketDrill4_5_K2Node_ActorBoundEvent_35_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_PocketDrill4_5_K2Node_ActorBoundEvent_36_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_PocketDrill4_5_K2Node_ActorBoundEvent_49_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_PocketDrill4_5_K2Node_ActorBoundEvent_50_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_PocketDrill4_5_K2Node_ActorBoundEvent_51_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_QRPhone_2_K2Node_ActorBoundEvent_23_OnInteractedComplete__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_ReplicatedBinaryActor_Ventilation_2_K2Node_ActorBoundEvent_6_VentOpened__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_Safe_14_K2Node_ActorBoundEvent_37_SBZOnMinigameDoneDelegate__DelegateSignature();
+	void BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera22_0_K2Node_ActorBoundEvent_3_SBZPlayerViewingChanged__DelegateSignature(class ASBZSecurityCamera* Camera, bool bIsViewTarget, bool bIsLocalPlayer);
+	void BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix2_K2Node_ActorBoundEvent_96_SBZPlayerViewingChanged__DelegateSignature(class ASBZSecurityCamera* Camera, bool bIsViewTarget, bool bIsLocalPlayer);
+	void BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix3_K2Node_ActorBoundEvent_98_SBZPlayerViewingChanged__DelegateSignature(class ASBZSecurityCamera* Camera, bool bIsViewTarget, bool bIsLocalPlayer);
+	void BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix4_K2Node_ActorBoundEvent_97_SBZPlayerViewingChanged__DelegateSignature(class ASBZSecurityCamera* Camera, bool bIsViewTarget, bool bIsLocalPlayer);
+	void BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Vault7_K2Node_ActorBoundEvent_88_SBZPlayerViewingChanged__DelegateSignature(class ASBZSecurityCamera* Camera, bool bIsViewTarget, bool bIsLocalPlayer);
+	void BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_16_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_93_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_Pharaoh_Scripting_BP_SewerBars_2_K2Node_ActorBoundEvent_84_SBZOnCuttableActorCutComplete__DelegateSignature(class ASBZCuttableActor* CuttableActor);
+	void BndEvt__G_Pharaoh_Scripting_SBZFilteredTriggerVolume_GuardLure_K2Node_ActorBoundEvent_206_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Pharaoh_Scripting_SBZLaserGrid1_K2Node_ActorBoundEvent_27_SBZOnLaserGridTriggered__DelegateSignature(class ASBZLaserGrid* LaserGrid, class ASBZPlayerCharacter* PlayerCharacter);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_Employee5_0_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_222_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_223_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_13_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_75_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_80_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_85_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_76_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_78_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_82_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_83_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_42_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner);
+	void BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_43_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTrigger_Keypad_K2Node_ActorBoundEvent_28_SBZBooleanStateDynamicDelegate__DelegateSignature(bool State);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTriggerVault_K2Node_ActorBoundEvent_69_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint7_K2Node_ActorBoundEvent_86_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint8_K2Node_ActorBoundEvent_87_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint9_K2Node_ActorBoundEvent_79_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_1_K2Node_ActorBoundEvent_41_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint2_K2Node_ActorBoundEvent_58_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint3_K2Node_ActorBoundEvent_55_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint4_K2Node_ActorBoundEvent_100_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint5_K2Node_ActorBoundEvent_105_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint6_K2Node_ActorBoundEvent_99_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint7_K2Node_ActorBoundEvent_101_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint8_K2Node_ActorBoundEvent_102_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint9_K2Node_ActorBoundEvent_103_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume3_3_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank1_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank2_K2Node_ActorBoundEvent_25_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank3_K2Node_ActorBoundEvent_26_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank4_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_BoilerRoom_K2Node_ActorBoundEvent_5_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle1_K2Node_ActorBoundEvent_210_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle2_K2Node_ActorBoundEvent_74_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle3_K2Node_ActorBoundEvent_94_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint0_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint1_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint2_K2Node_ActorBoundEvent_51_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint3_K2Node_ActorBoundEvent_59_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint4_K2Node_ActorBoundEvent_56_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint5_K2Node_ActorBoundEvent_60_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint6_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint7_K2Node_ActorBoundEvent_61_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint8_K2Node_ActorBoundEvent_62_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint9_K2Node_ActorBoundEvent_63_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Drill_K2Node_ActorBoundEvent_22_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EndlessAssault_K2Node_ActorBoundEvent_90_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination2_K2Node_ActorBoundEvent_216_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination_K2Node_ActorBoundEvent_205_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasement2_K2Node_ActorBoundEvent_204_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasementGuards_K2Node_ActorBoundEvent_225_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_33_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE1_K2Node_ActorBoundEvent_44_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE2_K2Node_ActorBoundEvent_64_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE3_1_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE4_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE5_K2Node_ActorBoundEvent_68_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE6_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE7_K2Node_ActorBoundEvent_71_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE8_K2Node_ActorBoundEvent_72_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE9_6_K2Node_ActorBoundEvent_73_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GotoGarageBasement_K2Node_ActorBoundEvent_203_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner2_K2Node_ActorBoundEvent_11_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_KillGuard_K2Node_ActorBoundEvent_221_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby1_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby2_K2Node_ActorBoundEvent_40_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lockpicking_K2Node_ActorBoundEvent_162_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_LureActivation_K2Node_ActorBoundEvent_207_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MarkingTooltip_K2Node_ActorBoundEvent_212_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MatrixSecurity_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro2_K2Node_ActorBoundEvent_219_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro3_K2Node_ActorBoundEvent_220_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_224_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_45_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro6_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MetroMaskUp_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_OVKWeapon_K2Node_ActorBoundEvent_92_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_ReachMatrixRoom_K2Node_ActorBoundEvent_77_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip2_K2Node_ActorBoundEvent_164_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip_K2Node_ActorBoundEvent_163_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_safe_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer1_K2Node_ActorBoundEvent_213_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer2_K2Node_ActorBoundEvent_214_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer3_K2Node_ActorBoundEvent_215_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer4_K2Node_ActorBoundEvent_217_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer5_K2Node_ActorBoundEvent_218_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer6_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Staircase2_K2Node_ActorBoundEvent_199_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Stairwell_K2Node_ActorBoundEvent_14_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase1_K2Node_ActorBoundEvent_191_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase2_K2Node_ActorBoundEvent_195_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vault_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vent_K2Node_ActorBoundEvent_7_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_WoodenDoors_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature();
+	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void CameraGuardKilled();
+	void CloseCamerasPopUp(class FName ClosingActionName);
+	void CloseDefendDrillPopUp(class FName ClosingActionName);
+	void CloseEscortPopUp(class FName ClosingActionName);
+	void CloseHackCameraPopUp(class FName ClosingActionName);
+	void CloseHideBodyPopUp(class FName ClosingActionName);
+	void CloseIncorrectCodePopup(class FName ClosingActionName);
+	void CloseIrisScannerPopUp(class FName ClosingActionName);
+	void CloseKeypadPopUp(class FName ClosingActionName);
+	void CloseLockpickingPopup(class FName ClosingActionName);
+	void CloseLurePopUp(class FName ClosingActionName);
+	void CloseMaskUpPopUp(class FName ClosingActionName);
+	void CloseNegotiationPopUp(class FName ClosingActionName);
+	void CloseObjectiveNotification();
+	void CloseObjectivesPopup(class FName ClosingActionName);
+	void CloseRadiosPopUp(class FName ClosingActionName);
+	void CloseSafePopUp(class FName ClosingActionName);
+	void CloseSecurityLevelsPopUp(class FName ClosingActionName);
+	void CloseSecurityRoom1PopUp(class FName ClosingActionName);
+	void CloseSecurityRoom2PopUp(class FName ClosingActionName);
+	void CloseShootDoorPopUp(class FName ClosingActionName);
+	void CloseShootPopUp(class FName ClosingActionName);
+	void CloseTieCivPopUp(class FName ClosingActionName);
+	void CloseTieUpPopUp();
+	void CloseWeaponsPopUp(class FName ClosingActionName);
+	void ControlCounter();
+	void ControlledDestroy(int32 HowMany, const class FString& Indexs, TArray<class AActor*>& ArrayOfAssets);
+	void CountMaxLoot();
+	void DifficultyChanceBranch(double ChanceNormal, double ChanceHard, double ChanceVeryHard, double ChanceOverkill, int32 MixedSeed, ESBZDifficulty* NewParam, bool* NewParam1);
+	void DisableIrisScannerEvent();
+	void EmployeeKilled();
+	void EnableInteractionBreachingBags(TArray<class ABP_BreachingEquipmentBagGenerator_C*>& Array);
+	void EnableInteractionInServerRoomForBreachingBags();
+	void EnableInteractionInServerRoomForOxygenTanks();
+	void EnableInteractionOxygenTanks(TArray<class ABP_BreachingEquipmentFuelTank_C*>& Array);
+	void EscortGuardBehavior(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory);
+	void ExecuteUbergraph_G_Pharaoh_Scripting(int32 EntryPoint);
+	void FirstResponse();
+	class FText GetMarkerText();
+	void GuardInCombat(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory);
+	void HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState_0);
+	void IncreaseSuspense(int32 Amount);
+	void InpActEvt_Crouch_K2Node_InputActionEvent_10(const struct FKey& Key);
+	void InpActEvt_Crouch_K2Node_InputActionEvent_11(const struct FKey& Key);
+	void InpActEvt_EquipNextWeapon_K2Node_InputActionEvent_7(const struct FKey& Key);
+	void InpActEvt_EquipPreviousWeapon_K2Node_InputActionEvent_6(const struct FKey& Key);
+	void InpActEvt_EquipPrimaryWeapon_K2Node_InputActionEvent_5(const struct FKey& Key);
+	void InpActEvt_EquipSecondaryWeapon_K2Node_InputActionEvent_4(const struct FKey& Key);
+	void InpActEvt_HUDOverlay_K2Node_InputActionEvent_2(const struct FKey& Key);
+	void InpActEvt_PlaceItem_K2Node_InputActionEvent_9(const struct FKey& Key);
+	void InpActEvt_RequestOverkillWeapon_K2Node_InputActionEvent_8(const struct FKey& Key);
+	void InpActEvt_Run_K2Node_InputActionEvent_1(const struct FKey& Key);
+	void InpActEvt_Shout_K2Node_InputActionEvent_3(const struct FKey& Key);
+	void InpActEvt_UI_OpenChat_K2Node_InputActionEvent_0(const struct FKey& Key);
+	void InsideManPushLiveAction(class AActor* SpecificActionComponentOwner);
+	void LootBagHandle(class USBZSecuredBagVisualizeComponent* Target, const struct FSBZBagHandle& BagHandle);
+	void LootValueFilter(class UObject* BagType);
+	void MaskOnChanged(const class ASBZPlayerCharacter* PlayerCharacter, bool bIsMaskOn);
+	void MoneyCartBagSecured(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void OnCivillianHogtied(class ASBZAICharacter* Character, bool bHogTied);
+	void OnEscortGuardInCombat(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory);
+	void OnHostage1Released(class ASBZAICharacter* Character);
+	void OnHostage2Released(class ASBZAICharacter* Character);
+	void OnIrisHumanShield(class ASBZAICharacter* Character, class ASBZCharacter* Instigator_0, bool bHumanShield);
+	void OnItGuyHumanShield(class ASBZAICharacter* Character, class ASBZCharacter* Instigator_0, bool bHumanShield);
+	void OnKillGuardRadioAnswered(class ASBZAICharacter* Character, bool bIsEnabled, bool bIsFailed);
+	void OnLocalPlayerCarryChanged(bool bIsCarrying, bool bIsHumanShield);
+	void OnMatrixEmployeeHogtied(class ASBZAICharacter* Character, bool bHogTied);
+	void OnMatrixHumanShield(class ASBZAICharacter* Character, class ASBZCharacter* Instigator_0, bool bHumanShield);
+	void OnNegotiationStarted();
+	void OnOverkillWeaponRequested();
+	void OnPlayerDefeatStateChanged(class ASBZPlayerState* PlayerState, EPD3DefeatState OldDefeatState, EPD3DefeatState DefeatState);
+	void OnPlayerInstantLootTaken(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer);
+	void OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer);
+	void OnSecurityRoomPagerAnswered(int32 AnswerValue, int32 MaxPagerAnswerValue);
+	void OnServerKeyItemTagAdded(const struct FGameplayTag& KeyTag);
+	void OnVaultEmployeeHogtied(class ASBZAICharacter* Character, bool bHogTied);
+	void PlayBankVO();
+	void PlayMatrixVO();
+	void PlayVOSpawn();
+	void PrepareForCombat();
+	void RemoveCrouchKeybind();
+	void RemoveHackCameraKeybind();
+	void RemoveHackCameraObj();
+	void RemoveMarkCameraKeybind();
+	void RemoveOverkillWeaponPopup(class FName ClosingActionName);
+	void RemovePlaceItemKeybind();
+	void RemoveRunKeybind1();
+	void RemoveRunKeybind2();
+	void RemoveThrowBagPopup(class FName ClosingActionName);
+	void SecureLoot(int32 Progress);
+	void SecureLootLoud(int32 Progress);
+	void SewerVO();
+	void SpawnMatrixRoomEmployees();
+	void StartLaserPatterns(TArray<class ASBZLaserGrid*>& self2);
+	void TryActivateEscapeZone();
+	void TurnOffLasers(TArray<class ASBZLaserGrid*>& Array);
 
 public:
 	static class UClass* StaticClass()

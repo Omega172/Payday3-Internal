@@ -18,26 +18,26 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_Moon_Gun.BP_Moon_Gun_C
-// 0x0050 (0x0CB0 - 0x0C60)
+// 0x0050 (0x0D20 - 0x0CD0)
 class ABP_Moon_Gun_C : public ASBZAIDrone
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0C60(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UNiagaraComponent*                      fx_lensflare;                                      // 0x0C68(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USBZAmbientSoundComponent*              SBZAmbientSound;                                   // 0x0C70(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	double                                        DeathDuration;                                     // 0x0C78(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        DeathLinearForce;                                  // 0x0C80(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        DeathAngularForce;                                 // 0x0C88(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class USkeletalMesh*                          DeadMesh;                                          // 0x0C90(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                RandomDeathVector;                                 // 0x0C98(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0CD0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UNiagaraComponent*                      fx_lensflare;                                      // 0x0CD8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZAmbientSoundComponent*              SBZAmbientSound;                                   // 0x0CE0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	double                                        DeathDuration;                                     // 0x0CE8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        DeathLinearForce;                                  // 0x0CF0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        DeathAngularForce;                                 // 0x0CF8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USkeletalMesh*                          DeadMesh;                                          // 0x0D00(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                RandomDeathVector;                                 // 0x0D08(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void UpdateDeath(double ElapsedTimeSinceDeath, double LinearForce, double AngularForce, double Duration, const struct FVector& RandomVector);
-	void TickExec_8EDFF4314BB4D040A4F521AAA5A56326(const class UDelegateTimer* Timer, float ElapsedTime, float TimeSinceLast);
-	void TickExec_51BB4EA443607F8BF71EA7893F95BCE5(const class UDelegateTimer* Timer, float ElapsedTime, float TimeSinceLast);
-	void ExecuteUbergraph_BP_Moon_Gun(int32 EntryPoint);
 	void BP_OnKill_Client();
+	void ExecuteUbergraph_BP_Moon_Gun(int32 EntryPoint);
+	void TickExec_51BB4EA443607F8BF71EA7893F95BCE5(const class UDelegateTimer* Timer, float ElapsedTime, float TimeSinceLast);
+	void TickExec_8EDFF4314BB4D040A4F521AAA5A56326(const class UDelegateTimer* Timer, float ElapsedTime, float TimeSinceLast);
+	void UpdateDeath(double ElapsedTimeSinceDeath, double LinearForce, double AngularForce, double Duration, const struct FVector& RandomVector);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

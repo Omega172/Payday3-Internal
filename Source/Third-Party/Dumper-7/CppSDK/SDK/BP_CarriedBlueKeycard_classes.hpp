@@ -23,9 +23,9 @@ public:
 	class FText                                   text;                                              // 0x03A0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 
 public:
-	void UserConstructionScript();
-	class USBZOutlineComponent* GetSensorOutlineComponent();
 	class USBZSensorComponent* GetSensorComponent();
+	class USBZOutlineComponent* GetSensorOutlineComponent();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -32,8 +32,8 @@ public:
 	struct FSingleAnimationPlayData               NewVar_0;                                          // 0x0360(0x0018)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor)
 
 public:
-	void UserConstructionScript();
 	void SpawnVariation(int32 Index_0, const struct FVector& Location, struct FVector* NextLocation);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -24,8 +24,8 @@ public:
 	TArray<class ABP_LifeActionSpawner_Base_C*>   LifeActionSpawners;                                // 0x0330(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, Transient, DisableEditOnInstance)
 
 public:
-	void RegisterSpawner(class ABP_LifeActionSpawner_Base_C* Spawner);
 	void AssignEventTagAction(const struct FGameplayTag& EventActionTag, double DelayMin, double DelayMax);
+	void RegisterSpawner(class ABP_LifeActionSpawner_Base_C* Spawner);
 
 public:
 	static class UClass* StaticClass()

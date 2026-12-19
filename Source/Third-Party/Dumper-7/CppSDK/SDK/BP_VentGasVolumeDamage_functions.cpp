@@ -16,35 +16,17 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_VentGasVolumeDamage.BP_VentGasVolumeDamage_C.GetVolumeDamageType
+// Function BP_VentGasVolumeDamage.BP_VentGasVolumeDamage_C.GetVolumeDamageAddedTagContainer
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
-// TSubclassOf<class USBZDamageType>       ReturnValue_GetVolumeDamageType                        (Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
+// struct FGameplayTagContainer            ReturnValue                                            (Parm, OutParm, ReturnParm)
 
-TSubclassOf<class USBZDamageType> ABP_VentGasVolumeDamage_C::GetVolumeDamageType() const
+struct FGameplayTagContainer ABP_VentGasVolumeDamage_C::GetVolumeDamageAddedTagContainer() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVolumeDamageType", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVolumeDamageAddedTagContainer", FnName));
 
-	Params::BP_VentGasVolumeDamage_C_GetVolumeDamageType Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_VentGasVolumeDamage.BP_VentGasVolumeDamage_C.GetVolumeDamageTickSeconds
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
-// Parameters:
-// float                                   ReturnValue_GetVolumeDamageTickSeconds                 (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-float ABP_VentGasVolumeDamage_C::GetVolumeDamageTickSeconds() const
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVolumeDamageTickSeconds", FnName));
-
-	Params::BP_VentGasVolumeDamage_C_GetVolumeDamageTickSeconds Parms{};
+	Params::BP_VentGasVolumeDamage_C_GetVolumeDamageAddedTagContainer Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 
@@ -55,7 +37,7 @@ float ABP_VentGasVolumeDamage_C::GetVolumeDamageTickSeconds() const
 // Function BP_VentGasVolumeDamage.BP_VentGasVolumeDamage_C.GetVolumeDamagePerSecond
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
-// float                                   ReturnValue_GetVolumeDamagePerSecond                   (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 float ABP_VentGasVolumeDamage_C::GetVolumeDamagePerSecond() const
 {
@@ -70,17 +52,35 @@ float ABP_VentGasVolumeDamage_C::GetVolumeDamagePerSecond() const
 }
 
 
-// Function BP_VentGasVolumeDamage.BP_VentGasVolumeDamage_C.GetVolumeDamageAddedTagContainer
+// Function BP_VentGasVolumeDamage.BP_VentGasVolumeDamage_C.GetVolumeDamageTickSeconds
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
-// struct FGameplayTagContainer            ReturnValue_GetVolumeDamageAddedTagContainer           (Parm, OutParm, ReturnParm)
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-struct FGameplayTagContainer ABP_VentGasVolumeDamage_C::GetVolumeDamageAddedTagContainer() const
+float ABP_VentGasVolumeDamage_C::GetVolumeDamageTickSeconds() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVolumeDamageAddedTagContainer", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVolumeDamageTickSeconds", FnName));
 
-	Params::BP_VentGasVolumeDamage_C_GetVolumeDamageAddedTagContainer Parms{};
+	Params::BP_VentGasVolumeDamage_C_GetVolumeDamageTickSeconds Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_VentGasVolumeDamage.BP_VentGasVolumeDamage_C.GetVolumeDamageType
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
+// Parameters:
+// TSubclassOf<class USBZDamageType>       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
+
+TSubclassOf<class USBZDamageType> ABP_VentGasVolumeDamage_C::GetVolumeDamageType() const
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVolumeDamageType", FnName));
+
+	Params::BP_VentGasVolumeDamage_C_GetVolumeDamageType Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 

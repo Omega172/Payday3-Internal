@@ -19,17 +19,17 @@ SDK_NAMESPACE_START
 // Function BP_Order_TouchReaction.BP_Order_TouchReaction_C.ExecPredicate
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// const class UObject*                    Owner_ExecPredicate                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// bool                                    ReturnValue_ExecPredicate                              (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const class UObject*                    Owner                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-bool UBP_Order_TouchReaction_C::ExecPredicate(const class UObject* Owner_ExecPredicate) const
+bool UBP_Order_TouchReaction_C::ExecPredicate(const class UObject* Owner) const
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExecPredicate", FnName));
 
 	Params::BP_Order_TouchReaction_C_ExecPredicate Parms{};
 
-	Parms.Owner_ExecPredicate = Owner_ExecPredicate;
+	Parms.Owner = Owner;
 
 	UObject::ProcessEvent(Func, &Parms);
 

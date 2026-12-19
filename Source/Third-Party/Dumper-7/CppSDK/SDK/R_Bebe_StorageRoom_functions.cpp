@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function R_Bebe_StorageRoom.R_Bebe_StorageRoom_C.RandomizedRoomTest_RemoteEvent1
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Bebe_StorageRoom_C::RandomizedRoomTest_RemoteEvent1()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizedRoomTest_RemoteEvent1", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Bebe_StorageRoom.R_Bebe_StorageRoom_C.OnRandomSublevelPlaced
-// (Event, Public, BlueprintEvent)
-
-void AR_Bebe_StorageRoom_C::OnRandomSublevelPlaced()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomSublevelPlaced", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function R_Bebe_StorageRoom.R_Bebe_StorageRoom_C.ExecuteUbergraph_R_Bebe_StorageRoom
 // (Final, UbergraphFunction)
 // Parameters:
@@ -55,6 +31,30 @@ void AR_Bebe_StorageRoom_C::ExecuteUbergraph_R_Bebe_StorageRoom(int32 EntryPoint
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_Bebe_StorageRoom.R_Bebe_StorageRoom_C.OnRandomSublevelPlaced
+// (Event, Public, BlueprintEvent)
+
+void AR_Bebe_StorageRoom_C::OnRandomSublevelPlaced()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomSublevelPlaced", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Bebe_StorageRoom.R_Bebe_StorageRoom_C.RandomizedRoomTest_RemoteEvent1
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Bebe_StorageRoom_C::RandomizedRoomTest_RemoteEvent1()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizedRoomTest_RemoteEvent1", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

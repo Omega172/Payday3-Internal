@@ -16,19 +16,15 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_Tablet.BP_Tablet_C.setGlitching
-// 0x0028 (0x0028 - 0x0000)
-struct BP_Tablet_C_setGlitching final
+// Function BP_Tablet.BP_Tablet_C.BP_OnReactorStateChanged
+// 0x0002 (0x0002 - 0x0000)
+struct BP_Tablet_C_BP_OnReactorStateChanged final
 {
 public:
-	double                                        isOff;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        glitchStep;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        glitchSpeed;                                       // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_SetDefaultCustomPrimitiveDataFloat_Value_ImplicitCast; // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_SetDefaultCustomPrimitiveDataFloat_Value_ImplicitCast_1; // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_SetDefaultCustomPrimitiveDataFloat_Value_ImplicitCast_2; // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZEventReactorState                         NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_Tablet_C_setGlitching;
+DUMPER7_ASSERTS_BP_Tablet_C_BP_OnReactorStateChanged;
 
 // Function BP_Tablet.BP_Tablet_C.ExecuteUbergraph_BP_Tablet
 // 0x0008 (0x0008 - 0x0000)
@@ -42,15 +38,19 @@ public:
 };
 DUMPER7_ASSERTS_BP_Tablet_C_ExecuteUbergraph_BP_Tablet;
 
-// Function BP_Tablet.BP_Tablet_C.BP_OnReactorStateChanged
-// 0x0002 (0x0002 - 0x0000)
-struct BP_Tablet_C_BP_OnReactorStateChanged final
+// Function BP_Tablet.BP_Tablet_C.setGlitching
+// 0x0028 (0x0028 - 0x0000)
+struct BP_Tablet_C_setGlitching final
 {
 public:
-	ESBZEventReactorState                         NewState_BP_OnReactorStateChanged;                 // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics_BP_OnReactorStateChanged;             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        isOff;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        glitchStep;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        glitchSpeed;                                       // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_SetDefaultCustomPrimitiveDataFloat_Value_ImplicitCast; // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_SetDefaultCustomPrimitiveDataFloat_Value_ImplicitCast_1; // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_SetDefaultCustomPrimitiveDataFloat_Value_ImplicitCast_2; // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_Tablet_C_BP_OnReactorStateChanged;
+DUMPER7_ASSERTS_BP_Tablet_C_setGlitching;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

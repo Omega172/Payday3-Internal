@@ -10,15 +10,15 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_DAT_C4Explosive_01_Location.BP_DAT_C4Explosive_01_Location_C
-// 0x0080 (0x0570 - 0x04F0)
+// 0x00A0 (0x0590 - 0x04F0)
 class ABP_DAT_C4Explosive_01_Location_C final : public ASBZExplosiveChargesLevelProp
 {
 public:
@@ -37,26 +37,31 @@ public:
 	class UStaticMeshComponent*                   LGT_Volume_Omni3;                                  // 0x0550(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class UStaticMeshComponent*                   LGT_Volume_Omni2;                                  // 0x0558(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class USceneComponent*                        DefaultSceneRoot;                                  // 0x0560(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	struct FTimerHandle                           toggleTimer;                                       // 0x0568(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
+	TArray<class ANavModifierVolume*>             navVolumes;                                        // 0x0568(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate)
+	struct FTimerHandle                           toggleTimer;                                       // 0x0578(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraSystem*                         explosionVFX;                                      // 0x0580(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         markerID;                                          // 0x0588(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void toggleLight();
-	void setExplosivesVisibility(bool visible);
-	void ReceiveBeginPlay();
-	void onServerOnChargesChanged(int32 NewCount);
-	void onExplosivePlaced(class UActorComponent* interactor);
-	void onAllChargesPlaced();
-	void HandleInteractionStateChanged(bool bNewState, class UStaticMeshComponent* StaticMesh);
-	void ExecuteUbergraph_BP_DAT_C4Explosive_01_Location(int32 EntryPoint);
-	void BP_OnExplosion(bool bDoCosmetics_BP_OnExplosion);
-	void BP_EnabledChanged(bool bEnabled_BP_EnabledChanged, bool bDoCosmetics_BP_EnabledChanged);
-	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable3_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
-	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable3_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
-	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable2_K2Node_ComponentBoundEvent_5_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
-	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable2_K2Node_ComponentBoundEvent_1_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
-	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable1_K2Node_ComponentBoundEvent_4_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
 	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable1_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
+	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable1_K2Node_ComponentBoundEvent_4_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable2_K2Node_ComponentBoundEvent_1_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
+	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable2_K2Node_ComponentBoundEvent_5_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable3_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
+	void BndEvt__BP_TestExplodingWall_SBZExplosiveInteractable3_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BP_EnabledChanged(bool bEnabled, bool bDoCosmetics);
+	void BP_OnExplosion(bool bDoCosmetics);
+	void ExecuteUbergraph_BP_DAT_C4Explosive_01_Location(int32 EntryPoint);
+	void HandleInteractionStateChanged(bool bNewState, class UStaticMeshComponent* StaticMesh);
+	void onAllChargesPlaced();
+	void onExplosivePlaced(class UActorComponent* interactor);
+	void onServerOnChargesChanged(int32 NewCount);
+	void ReceiveBeginPlay();
+	void setExplosivesVisibility(bool visible);
+	void setMarker(const class USBZMarkerDataAsset* MarkerDataAsset);
+	void setNavVolumes(TSubclassOf<class UNavArea> NewAreaClass);
+	void toggleLight();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

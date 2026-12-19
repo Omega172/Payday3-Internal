@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_CinematicCharacter_Bad_Guy.BP_CinematicCharacter_Bad_Guy_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_CinematicCharacter_Bad_Guy_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_CinematicCharacter_Bad_Guy.BP_CinematicCharacter_Bad_Guy_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_CinematicCharacter_Bad_Guy_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_CinematicCharacter_Bad_Guy.BP_CinematicCharacter_Bad_Guy_C.ExecuteUbergraph_BP_CinematicCharacter_Bad_Guy
 // (Final, UbergraphFunction)
 // Parameters:
@@ -55,6 +31,30 @@ void ABP_CinematicCharacter_Bad_Guy_C::ExecuteUbergraph_BP_CinematicCharacter_Ba
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_CinematicCharacter_Bad_Guy.BP_CinematicCharacter_Bad_Guy_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_CinematicCharacter_Bad_Guy_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_CinematicCharacter_Bad_Guy.BP_CinematicCharacter_Bad_Guy_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_CinematicCharacter_Bad_Guy_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

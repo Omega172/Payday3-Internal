@@ -46,24 +46,6 @@ void UWBP_VendorButton_C::BP_OnItemSelectionChanged(bool bIsSelected)
 }
 
 
-// Function WBP_VendorButton.WBP_VendorButton_C.ButtonFocusChanging
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bInHasFocus                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_VendorButton_C::ButtonFocusChanging(bool bInHasFocus)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ButtonFocusChanging", FnName));
-
-	Params::WBP_VendorButton_C_ButtonFocusChanging Parms{};
-
-	Parms.bInHasFocus = bInHasFocus;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_VendorButton.WBP_VendorButton_C.ButtonFocusedChanged
 // (Event, Protected, BlueprintEvent)
 // Parameters:
@@ -82,20 +64,8 @@ void UWBP_VendorButton_C::ButtonFocusedChanged(bool bInHasFocus)
 }
 
 
-// Function WBP_VendorButton.WBP_VendorButton_C.ButtonSelected
-// (Event, Protected, BlueprintEvent)
-
-void UWBP_VendorButton_C::ButtonSelected()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ButtonSelected", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function WBP_VendorButton.WBP_VendorButton_C.ExecuteUbergraph_WBP_VendorButton
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
@@ -127,6 +97,18 @@ void UWBP_VendorButton_C::Initialize_Item(class USBZInventoryBaseData* Inventory
 	Parms.Inventory_Data = Inventory_Data;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_VendorButton.WBP_VendorButton_C.OnAcceptPressed
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_VendorButton_C::OnAcceptPressed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAcceptPressed", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -166,44 +148,6 @@ void UWBP_VendorButton_C::OnListItemObjectSet(class UObject* ListItemObject)
 }
 
 
-// Function WBP_VendorButton.WBP_VendorButton_C.OnMouseEnter
-// (BlueprintCosmetic, Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FGeometry&                 MyGeometry                                             (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
-// const struct FPointerEvent&             MouseEvent                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void UWBP_VendorButton_C::OnMouseEnter(const struct FGeometry& MyGeometry, const struct FPointerEvent& MouseEvent)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseEnter", FnName));
-
-	Params::WBP_VendorButton_C_OnMouseEnter Parms{};
-
-	Parms.MyGeometry = std::move(MyGeometry);
-	Parms.MouseEvent = std::move(MouseEvent);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_VendorButton.WBP_VendorButton_C.PreConstruct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-// Parameters:
-// bool                                    IsDesignTime                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_VendorButton_C::PreConstruct(bool IsDesignTime)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
-
-	Params::WBP_VendorButton_C_PreConstruct Parms{};
-
-	Parms.IsDesignTime = IsDesignTime;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_VendorButton.WBP_VendorButton_C.SelectionChanged
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -217,62 +161,6 @@ void UWBP_VendorButton_C::SelectionChanged(bool IsSelected)
 	Params::WBP_VendorButton_C_SelectionChanged Parms{};
 
 	Parms.IsSelected = IsSelected;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_VendorButton.WBP_VendorButton_C.SetItemVisuals
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZInventoryBaseData*            InInventoryData                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_VendorButton_C::SetItemVisuals(class USBZInventoryBaseData* InInventoryData)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetItemVisuals", FnName));
-
-	Params::WBP_VendorButton_C_SetItemVisuals Parms{};
-
-	Parms.InInventoryData = InInventoryData;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_VendorButton.WBP_VendorButton_C.TryPlayActionAnimation
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    Selected                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class USBZBundleItemDecorator*          InBundleDecorator                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_VendorButton_C::TryPlayActionAnimation(bool Selected, class USBZBundleItemDecorator* InBundleDecorator)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryPlayActionAnimation", FnName));
-
-	Params::WBP_VendorButton_C_TryPlayActionAnimation Parms{};
-
-	Parms.Selected = Selected;
-	Parms.InBundleDecorator = InBundleDecorator;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_VendorButton.WBP_VendorButton_C.UpdateActions
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZBundleItemDecorator*          InBundleDecorator                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_VendorButton_C::UpdateActions(class USBZBundleItemDecorator* InBundleDecorator)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateActions", FnName));
-
-	Params::WBP_VendorButton_C_UpdateActions Parms{};
-
-	Parms.InBundleDecorator = InBundleDecorator;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

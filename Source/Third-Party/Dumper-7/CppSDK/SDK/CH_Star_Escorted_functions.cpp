@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function CH_Star_Escorted.CH_Star_Escorted_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ACH_Star_Escorted_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function CH_Star_Escorted.CH_Star_Escorted_C.ExecuteUbergraph_CH_Star_Escorted
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -43,6 +31,18 @@ void ACH_Star_Escorted_C::ExecuteUbergraph_CH_Star_Escorted(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function CH_Star_Escorted.CH_Star_Escorted_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ACH_Star_Escorted_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

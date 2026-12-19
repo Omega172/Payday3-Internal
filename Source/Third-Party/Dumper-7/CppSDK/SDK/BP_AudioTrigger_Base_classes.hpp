@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -33,9 +33,9 @@ public:
 	bool                                          TriggerOnExit;                                     // 0x0359(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveActorEndOverlap(class AActor* OtherActor);
-	void ReceiveActorBeginOverlap(class AActor* OtherActor);
 	void ExecuteUbergraph_BP_AudioTrigger_Base(int32 EntryPoint);
+	void ReceiveActorBeginOverlap(class AActor* OtherActor);
+	void ReceiveActorEndOverlap(class AActor* OtherActor);
 
 public:
 	static class UClass* StaticClass()

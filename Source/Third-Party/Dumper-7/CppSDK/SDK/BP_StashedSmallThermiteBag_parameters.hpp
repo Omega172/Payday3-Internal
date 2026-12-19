@@ -14,6 +14,15 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
+// Function BP_StashedSmallThermiteBag.BP_StashedSmallThermiteBag_C.BP_OnChangedToSecondaryType
+// 0x0001 (0x0001 - 0x0000)
+struct BP_StashedSmallThermiteBag_C_BP_OnChangedToSecondaryType final
+{
+public:
+	bool                                          bDoCosmetics;                                      // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_StashedSmallThermiteBag_C_BP_OnChangedToSecondaryType;
+
 // Function BP_StashedSmallThermiteBag.BP_StashedSmallThermiteBag_C.ExecuteUbergraph_BP_StashedSmallThermiteBag
 // 0x0018 (0x0018 - 0x0000)
 struct BP_StashedSmallThermiteBag_C_ExecuteUbergraph_BP_StashedSmallThermiteBag final
@@ -26,15 +35,6 @@ public:
 	float                                         CallFunc_SetCustomPrimitiveDataFloat_Value_ImplicitCast; // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_StashedSmallThermiteBag_C_ExecuteUbergraph_BP_StashedSmallThermiteBag;
-
-// Function BP_StashedSmallThermiteBag.BP_StashedSmallThermiteBag_C.BP_OnChangedToSecondaryType
-// 0x0001 (0x0001 - 0x0000)
-struct BP_StashedSmallThermiteBag_C_BP_OnChangedToSecondaryType final
-{
-public:
-	bool                                          bDoCosmetics_BP_OnChangedToSecondaryType;          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_StashedSmallThermiteBag_C_BP_OnChangedToSecondaryType;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

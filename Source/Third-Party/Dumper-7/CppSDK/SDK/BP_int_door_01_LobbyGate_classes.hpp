@@ -16,9 +16,13 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_int_door_01_LobbyGate.BP_int_door_01_LobbyGate_C
-// 0x0000 (0x0758 - 0x0758)
+// 0x0010 (0x0768 - 0x0758)
 class ABP_int_door_01_LobbyGate_C final : public ABP_int_door_01_doubleSliding_C
 {
+public:
+	class UBoxComponent*                          BoxInteractionB;                                   // 0x0758(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBoxComponent*                          BoxInteractionA;                                   // 0x0760(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+
 public:
 	static class UClass* StaticClass()
 	{

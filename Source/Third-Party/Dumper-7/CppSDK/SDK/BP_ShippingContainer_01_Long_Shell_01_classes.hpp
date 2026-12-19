@@ -31,9 +31,9 @@ public:
 	class UStaticMesh*                            secondaryDecalMesh;                                // 0x0358(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void setBinaryState(bool state, bool doCosmetics);
 	void ExecuteUbergraph_BP_ShippingContainer_01_Long_Shell_01(int32 EntryPoint);
+	void setBinaryState(bool state, bool doCosmetics);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

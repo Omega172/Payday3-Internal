@@ -16,39 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_KeypadUVLightInteraction.WBP_KeypadUVLightInteraction_C.SetKeypad
-// (BlueprintCallable, BlueprintEvent)
+// Function WBP_KeypadUVLightInteraction.WBP_KeypadUVLightInteraction_C.ExecuteUbergraph_WBP_KeypadUVLightInteraction
+// (Final, UbergraphFunction)
 // Parameters:
-// class ABP_KeyPad_C*                     Keypad                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_KeypadUVLightInteraction_C::SetKeypad(class ABP_KeyPad_C* Keypad)
+void UWBP_KeypadUVLightInteraction_C::ExecuteUbergraph_WBP_KeypadUVLightInteraction(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetKeypad", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_KeypadUVLightInteraction_C", "ExecuteUbergraph_WBP_KeypadUVLightInteraction", FuncInfo);
 
-	Params::WBP_KeypadUVLightInteraction_C_SetKeypad Parms{};
+	Params::WBP_KeypadUVLightInteraction_C_ExecuteUbergraph_WBP_KeypadUVLightInteraction Parms{};
 
-	Parms.Keypad = Keypad;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_KeypadUVLightInteraction.WBP_KeypadUVLightInteraction_C.GetBrushColor_0
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// struct FLinearColor                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-struct FLinearColor UWBP_KeypadUVLightInteraction_C::GetBrushColor_0()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBrushColor_0", FnName));
-
-	Params::WBP_KeypadUVLightInteraction_C_GetBrushColor_0 Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
 }
 
 
@@ -70,19 +52,37 @@ class FText UWBP_KeypadUVLightInteraction_C::Get_CodeText_Text_0()
 }
 
 
-// Function WBP_KeypadUVLightInteraction.WBP_KeypadUVLightInteraction_C.ExecuteUbergraph_WBP_KeypadUVLightInteraction
-// (Final, UbergraphFunction)
+// Function WBP_KeypadUVLightInteraction.WBP_KeypadUVLightInteraction_C.GetBrushColor_0
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// struct FLinearColor                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_KeypadUVLightInteraction_C::ExecuteUbergraph_WBP_KeypadUVLightInteraction(int32 EntryPoint)
+struct FLinearColor UWBP_KeypadUVLightInteraction_C::GetBrushColor_0()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_KeypadUVLightInteraction_C", "ExecuteUbergraph_WBP_KeypadUVLightInteraction", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBrushColor_0", FnName));
 
-	Params::WBP_KeypadUVLightInteraction_C_ExecuteUbergraph_WBP_KeypadUVLightInteraction Parms{};
+	Params::WBP_KeypadUVLightInteraction_C_GetBrushColor_0 Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function WBP_KeypadUVLightInteraction.WBP_KeypadUVLightInteraction_C.SetKeypad
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ABP_KeyPad_C*                     Keypad_0                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_KeypadUVLightInteraction_C::SetKeypad(class ABP_KeyPad_C* Keypad_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetKeypad", FnName));
+
+	Params::WBP_KeypadUVLightInteraction_C_SetKeypad Parms{};
+
+	Parms.Keypad_0 = Keypad_0;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "SlateCore_structs.hpp"
 #include "UMG_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "SlateCore_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Engine_structs.hpp"
 
@@ -54,46 +54,46 @@ public:
 DUMPER7_ASSERTS_WBP_UI_MainMenu_CrimeNet_ServerButton_C_ExecuteUbergraph_WBP_UI_MainMenu_CrimeNet_ServerButton;
 
 // Function WBP_UI_MainMenu_CrimeNet_ServerButton.WBP_UI_MainMenu_CrimeNet_ServerButton_C.GetPartyTypeFromSessionParams
-// 0x01D8 (0x01D8 - 0x0000)
+// 0x0208 (0x0208 - 0x0000)
 struct WBP_UI_MainMenu_CrimeNet_ServerButton_C_GetPartyTypeFromSessionParams final
 {
 public:
-	struct FSBZOnlineSessionParams                SessionParams;                                     // 0x0000(0x0088)(BlueprintVisible, BlueprintReadOnly, Parm)
-	class FText                                   ReturnValue;                                       // 0x0088(0x0010)(Parm, OutParm, ReturnParm)
-	class FText                                   SessionPhaseStringIn;                              // 0x0098(0x0010)(Edit, BlueprintVisible)
-	class UTextBlock*                             SessionPhaseString;                                // 0x00A8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class FText                                   Temp_text_Variable;                                // 0x00B0(0x0010)()
-	class FText                                   Temp_text_Variable_1;                              // 0x00C0(0x0010)()
-	class FText                                   Temp_text_Variable_2;                              // 0x00D0(0x0010)()
-	class FText                                   Temp_text_Variable_3;                              // 0x00E0(0x0010)()
-	class FText                                   Temp_text_Variable_4;                              // 0x00F0(0x0010)()
-	class FText                                   Temp_text_Variable_5;                              // 0x0100(0x0010)()
-	class FText                                   Temp_text_Variable_6;                              // 0x0110(0x0010)()
-	class FText                                   Temp_text_Variable_7;                              // 0x0120(0x0010)()
-	class FText                                   Temp_text_Variable_8;                              // 0x0130(0x0010)()
-	class FText                                   Temp_text_Variable_9;                              // 0x0140(0x0010)()
-	class FText                                   Temp_text_Variable_10;                             // 0x0150(0x0010)()
-	class FText                                   Temp_text_Variable_11;                             // 0x0160(0x0010)()
-	bool                                          Temp_bool_Variable;                                // 0x0170(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_171[0x7];                                      // 0x0171(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   Temp_text_Variable_12;                             // 0x0178(0x0010)()
-	bool                                          Temp_bool_Variable_1;                              // 0x0188(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_189[0x7];                                      // 0x0189(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   Temp_text_Variable_13;                             // 0x0190(0x0010)()
-	ESBZOnlineSessionPhase                        Temp_byte_Variable;                                // 0x01A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSBZOnlineSessionParams                SessionParams;                                     // 0x0000(0x00B8)(BlueprintVisible, BlueprintReadOnly, Parm)
+	class FText                                   ReturnValue;                                       // 0x00B8(0x0010)(Parm, OutParm, ReturnParm)
+	class FText                                   SessionPhaseStringIn;                              // 0x00C8(0x0010)(Edit, BlueprintVisible)
+	class UTextBlock*                             SessionPhaseString;                                // 0x00D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class FText                                   Temp_text_Variable;                                // 0x00E0(0x0010)()
+	class FText                                   Temp_text_Variable_1;                              // 0x00F0(0x0010)()
+	class FText                                   Temp_text_Variable_2;                              // 0x0100(0x0010)()
+	class FText                                   Temp_text_Variable_3;                              // 0x0110(0x0010)()
+	class FText                                   Temp_text_Variable_4;                              // 0x0120(0x0010)()
+	class FText                                   Temp_text_Variable_5;                              // 0x0130(0x0010)()
+	class FText                                   Temp_text_Variable_6;                              // 0x0140(0x0010)()
+	class FText                                   Temp_text_Variable_7;                              // 0x0150(0x0010)()
+	class FText                                   Temp_text_Variable_8;                              // 0x0160(0x0010)()
+	class FText                                   Temp_text_Variable_9;                              // 0x0170(0x0010)()
+	class FText                                   Temp_text_Variable_10;                             // 0x0180(0x0010)()
+	class FText                                   Temp_text_Variable_11;                             // 0x0190(0x0010)()
+	bool                                          Temp_bool_Variable;                                // 0x01A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1A1[0x7];                                      // 0x01A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   K2Node_Select_Default;                             // 0x01A8(0x0010)()
-	class FText                                   K2Node_Select_Default_1;                           // 0x01B8(0x0010)()
-	class FText                                   K2Node_Select_Default_2;                           // 0x01C8(0x0010)()
+	class FText                                   Temp_text_Variable_12;                             // 0x01A8(0x0010)()
+	bool                                          Temp_bool_Variable_1;                              // 0x01B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1B9[0x7];                                      // 0x01B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   Temp_text_Variable_13;                             // 0x01C0(0x0010)()
+	ESBZOnlineSessionPhase                        Temp_byte_Variable;                                // 0x01D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1D1[0x7];                                      // 0x01D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   K2Node_Select_Default;                             // 0x01D8(0x0010)()
+	class FText                                   K2Node_Select_Default_1;                           // 0x01E8(0x0010)()
+	class FText                                   K2Node_Select_Default_2;                           // 0x01F8(0x0010)()
 };
 DUMPER7_ASSERTS_WBP_UI_MainMenu_CrimeNet_ServerButton_C_GetPartyTypeFromSessionParams;
 
 // Function WBP_UI_MainMenu_CrimeNet_ServerButton.WBP_UI_MainMenu_CrimeNet_ServerButton_C.GetSessionInfo
-// 0x0210 (0x0210 - 0x0000)
+// 0x0240 (0x0240 - 0x0000)
 struct WBP_UI_MainMenu_CrimeNet_ServerButton_C_GetSessionInfo final
 {
 public:
-	struct FSBZOnlineSearchResult                 SessionInfo;                                       // 0x0000(0x0210)(Parm, OutParm)
+	struct FSBZOnlineSearchResult                 SessionInfo;                                       // 0x0000(0x0240)(Parm, OutParm)
 };
 DUMPER7_ASSERTS_WBP_UI_MainMenu_CrimeNet_ServerButton_C_GetSessionInfo;
 
@@ -169,52 +169,52 @@ public:
 DUMPER7_ASSERTS_WBP_UI_MainMenu_CrimeNet_ServerButton_C_SetIsActive;
 
 // Function WBP_UI_MainMenu_CrimeNet_ServerButton.WBP_UI_MainMenu_CrimeNet_ServerButton_C.SetSessionInfo
-// 0x05D0 (0x05D0 - 0x0000)
+// 0x0600 (0x0600 - 0x0000)
 struct WBP_UI_MainMenu_CrimeNet_ServerButton_C_SetSessionInfo final
 {
 public:
-	struct FSBZOnlineSearchResult                 SBZOnlineSearchResult;                             // 0x0000(0x0210)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-	class FText                                   CallFunc_Conv_IntToText_ReturnValue;               // 0x0210(0x0010)()
-	class FText                                   CallFunc_Conv_IntToText_ReturnValue_1;             // 0x0220(0x0010)()
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0230(0x0048)(HasGetValueTypeHash)
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x0278(0x0048)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x02C0(0x0010)(ReferenceParm)
-	class FString                                 CallFunc_GetEnumeratorUserFriendlyName_ReturnValue; // 0x02D0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FText                                   CallFunc_Format_ReturnValue;                       // 0x02E0(0x0010)()
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x02F0(0x0010)()
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0300(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_301[0x7];                                      // 0x0301(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_2;            // 0x0308(0x0048)(HasGetValueTypeHash)
-	struct FSoftObjectPath                        CallFunc_LevelIdxToPath_ReturnValue;               // 0x0350(0x0028)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_GetEnumeratorUserFriendlyName_ReturnValue_1; // 0x0378(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_BreakSoftObjectPath_PathString;           // 0x0388(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x0398(0x0010)()
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue_2;          // 0x03A8(0x0010)()
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_3;            // 0x03B8(0x0048)(HasGetValueTypeHash)
-	class FString                                 CallFunc_Conv_TextToString_ReturnValue;            // 0x0400(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0410(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_411[0x7];                                      // 0x0411(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         CallFunc_ParseIntoArray_ReturnValue;               // 0x0418(0x0010)(ReferenceParm)
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue_3;          // 0x0428(0x0010)()
-	int32                                         CallFunc_Array_LastIndex_ReturnValue;              // 0x0438(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_43C[0x4];                                      // 0x043C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_4;            // 0x0440(0x0048)(HasGetValueTypeHash)
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue_4;          // 0x0488(0x0010)()
-	struct FSlateColor                            K2Node_MakeStruct_SlateColor;                      // 0x0498(0x0014)()
-	struct FSlateColor                            K2Node_MakeStruct_SlateColor_1;                    // 0x04AC(0x0014)()
-	int32                                         CallFunc_MakeLiteralInt_ReturnValue;               // 0x04C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Subtract_IntInt_ReturnValue;              // 0x04C4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FText                                   CallFunc_Conv_IntToText_ReturnValue_2;             // 0x04C8(0x0010)()
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_5;            // 0x04D8(0x0048)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0520(0x0010)(ReferenceParm)
-	ESBZServerSessionType                         Temp_byte_Variable;                                // 0x0530(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_531[0x7];                                      // 0x0531(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0538(0x0010)()
-	class FString                                 K2Node_Select_Default;                             // 0x0548(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue_5;          // 0x0558(0x0010)()
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_6;            // 0x0568(0x0048)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x05B0(0x0010)(ReferenceParm)
-	class FText                                   CallFunc_Format_ReturnValue_2;                     // 0x05C0(0x0010)()
+	struct FSBZOnlineSearchResult                 SBZOnlineSearchResult;                             // 0x0000(0x0240)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	class FText                                   CallFunc_Conv_IntToText_ReturnValue;               // 0x0240(0x0010)()
+	class FText                                   CallFunc_Conv_IntToText_ReturnValue_1;             // 0x0250(0x0010)()
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0260(0x0048)(HasGetValueTypeHash)
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x02A8(0x0048)(HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x02F0(0x0010)(ReferenceParm)
+	class FString                                 CallFunc_GetEnumeratorUserFriendlyName_ReturnValue; // 0x0300(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0310(0x0010)()
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0320(0x0010)()
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0330(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_331[0x7];                                      // 0x0331(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_2;            // 0x0338(0x0048)(HasGetValueTypeHash)
+	struct FSoftObjectPath                        CallFunc_LevelIdxToPath_ReturnValue;               // 0x0380(0x0028)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_GetEnumeratorUserFriendlyName_ReturnValue_1; // 0x03A8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_BreakSoftObjectPath_PathString;           // 0x03B8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x03C8(0x0010)()
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue_2;          // 0x03D8(0x0010)()
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_3;            // 0x03E8(0x0048)(HasGetValueTypeHash)
+	class FString                                 CallFunc_Conv_TextToString_ReturnValue;            // 0x0430(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0440(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_441[0x7];                                      // 0x0441(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class FString>                         CallFunc_ParseIntoArray_ReturnValue;               // 0x0448(0x0010)(ReferenceParm)
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue_3;          // 0x0458(0x0010)()
+	int32                                         CallFunc_Array_LastIndex_ReturnValue;              // 0x0468(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_46C[0x4];                                      // 0x046C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_4;            // 0x0470(0x0048)(HasGetValueTypeHash)
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue_4;          // 0x04B8(0x0010)()
+	struct FSlateColor                            K2Node_MakeStruct_SlateColor;                      // 0x04C8(0x0014)()
+	struct FSlateColor                            K2Node_MakeStruct_SlateColor_1;                    // 0x04DC(0x0014)()
+	int32                                         CallFunc_MakeLiteralInt_ReturnValue;               // 0x04F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Subtract_IntInt_ReturnValue;              // 0x04F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FText                                   CallFunc_Conv_IntToText_ReturnValue_2;             // 0x04F8(0x0010)()
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_5;            // 0x0508(0x0048)(HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0550(0x0010)(ReferenceParm)
+	ESBZServerSessionType                         Temp_byte_Variable;                                // 0x0560(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_561[0x7];                                      // 0x0561(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0568(0x0010)()
+	class FString                                 K2Node_Select_Default;                             // 0x0578(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue_5;          // 0x0588(0x0010)()
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_6;            // 0x0598(0x0048)(HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x05E0(0x0010)(ReferenceParm)
+	class FText                                   CallFunc_Format_ReturnValue_2;                     // 0x05F0(0x0010)()
 };
 DUMPER7_ASSERTS_WBP_UI_MainMenu_CrimeNet_ServerButton_C_SetSessionInfo;
 

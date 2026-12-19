@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_TankAttributeSet.BP_TankAttributeSet_C
-// 0x0000 (0x0318 - 0x0318)
+// 0x0000 (0x0370 - 0x0370)
 class UBP_TankAttributeSet_C final : public USBZTankAttributeSet
 {
 public:

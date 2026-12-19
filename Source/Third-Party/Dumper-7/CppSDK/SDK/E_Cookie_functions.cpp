@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function E_Cookie.E_Cookie_C.OnRandomPlacementStarted
-// (Event, Public, BlueprintEvent)
-
-void AE_Cookie_C::OnRandomPlacementStarted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomPlacementStarted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function E_Cookie.E_Cookie_C.ExecuteUbergraph_E_Cookie
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void AE_Cookie_C::ExecuteUbergraph_E_Cookie(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function E_Cookie.E_Cookie_C.OnRandomPlacementStarted
+// (Event, Public, BlueprintEvent)
+
+void AE_Cookie_C::OnRandomPlacementStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomPlacementStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

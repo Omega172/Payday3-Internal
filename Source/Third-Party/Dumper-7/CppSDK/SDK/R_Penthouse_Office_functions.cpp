@@ -16,25 +16,13 @@
 
 SDK_NAMESPACE_START
 
-// Function R_Penthouse_Office.R_Penthouse_Office_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function R_Penthouse_Office.R_Penthouse_Office_C.BndEvt__R_Penthouse_Office_SBZSpawnLocationHandler1_K2Node_ActorBoundEvent_3_SBZSpawnLocationHandlerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AR_Penthouse_Office_C::ReceiveBeginPlay()
+void AR_Penthouse_Office_C::BndEvt__R_Penthouse_Office_SBZSpawnLocationHandler1_K2Node_ActorBoundEvent_3_SBZSpawnLocationHandlerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function R_Penthouse_Office.R_Penthouse_Office_C.OnRandomSublevelPlaced
-// (Event, Public, BlueprintEvent)
-
-void AR_Penthouse_Office_C::OnRandomSublevelPlaced()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomSublevelPlaced", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Penthouse_Office_SBZSpawnLocationHandler1_K2Node_ActorBoundEvent_3_SBZSpawnLocationHandlerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,13 +46,25 @@ void AR_Penthouse_Office_C::ExecuteUbergraph_R_Penthouse_Office(int32 EntryPoint
 }
 
 
-// Function R_Penthouse_Office.R_Penthouse_Office_C.BndEvt__R_Penthouse_Office_SBZSpawnLocationHandler1_K2Node_ActorBoundEvent_3_SBZSpawnLocationHandlerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function R_Penthouse_Office.R_Penthouse_Office_C.OnRandomSublevelPlaced
+// (Event, Public, BlueprintEvent)
 
-void AR_Penthouse_Office_C::BndEvt__R_Penthouse_Office_SBZSpawnLocationHandler1_K2Node_ActorBoundEvent_3_SBZSpawnLocationHandlerDelegate__DelegateSignature()
+void AR_Penthouse_Office_C::OnRandomSublevelPlaced()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__R_Penthouse_Office_SBZSpawnLocationHandler1_K2Node_ActorBoundEvent_3_SBZSpawnLocationHandlerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomSublevelPlaced", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function R_Penthouse_Office.R_Penthouse_Office_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void AR_Penthouse_Office_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

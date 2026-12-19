@@ -16,19 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function G_Chus_Coverpoints.G_Chus_Coverpoints_C.OnPreplanningAssetsTagsApplied
-// (Event, Public, HasOutParams, BlueprintEvent)
+// Function G_Chus_Coverpoints.G_Chus_Coverpoints_C.ExecuteUbergraph_G_Chus_Coverpoints
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// const struct FGameplayTagContainer&     PreplanningTagContainer_OnPreplanningAssetsTagsApplied (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_Chus_Coverpoints_C::OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer_OnPreplanningAssetsTagsApplied)
+void AG_Chus_Coverpoints_C::ExecuteUbergraph_G_Chus_Coverpoints(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreplanningAssetsTagsApplied", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "G_Chus_Coverpoints_C", "ExecuteUbergraph_G_Chus_Coverpoints", FuncInfo);
 
-	Params::G_Chus_Coverpoints_C_OnPreplanningAssetsTagsApplied Parms{};
+	Params::G_Chus_Coverpoints_C_ExecuteUbergraph_G_Chus_Coverpoints Parms{};
 
-	Parms.PreplanningTagContainer_OnPreplanningAssetsTagsApplied = std::move(PreplanningTagContainer_OnPreplanningAssetsTagsApplied);
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -46,19 +46,19 @@ void AG_Chus_Coverpoints_C::MetalDetectorsDisabledToggleRoomtype()
 }
 
 
-// Function G_Chus_Coverpoints.G_Chus_Coverpoints_C.ExecuteUbergraph_G_Chus_Coverpoints
-// (Final, UbergraphFunction, HasDefaults)
+// Function G_Chus_Coverpoints.G_Chus_Coverpoints_C.OnPreplanningAssetsTagsApplied
+// (Event, Public, HasOutParams, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FGameplayTagContainer&     PreplanningTagContainer                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 
-void AG_Chus_Coverpoints_C::ExecuteUbergraph_G_Chus_Coverpoints(int32 EntryPoint)
+void AG_Chus_Coverpoints_C::OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "G_Chus_Coverpoints_C", "ExecuteUbergraph_G_Chus_Coverpoints", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreplanningAssetsTagsApplied", FnName));
 
-	Params::G_Chus_Coverpoints_C_ExecuteUbergraph_G_Chus_Coverpoints Parms{};
+	Params::G_Chus_Coverpoints_C_OnPreplanningAssetsTagsApplied Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.PreplanningTagContainer = std::move(PreplanningTagContainer);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

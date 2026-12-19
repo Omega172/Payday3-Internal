@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "ControlRig_structs.hpp"
 #include "Engine_structs.hpp"
 #include "AnimGraphRuntime_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "ControlRig_structs.hpp"
 #include "Starbreeze_classes.hpp"
 
 
@@ -36,7 +36,7 @@ public:
 	struct FVector                                __CustomProperty_Velocity_5EDB93024FE086C233BEDB80FB05A585; // 0x0C10(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void AnimGraph(const struct FPoseLink& InPose, struct FPoseLink* AnimGraph);
+	void AnimGraph(const struct FPoseLink& InPose, struct FPoseLink* AnimGraph_0);
 
 public:
 	static class UClass* StaticClass()

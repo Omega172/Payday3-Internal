@@ -16,43 +16,13 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_JewelryMachine.WBP_JewelryMachine_C.SetAmount
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_JewelryMachine_C::SetAmount(const class FText& InText)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAmount", FnName));
-
-	Params::WBP_JewelryMachine_C_SetAmount Parms{};
-
-	Parms.InText = std::move(InText);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_JewelryMachine.WBP_JewelryMachine_C.Scanning
+// Function WBP_JewelryMachine.WBP_JewelryMachine_C.Error
 // (BlueprintCallable, BlueprintEvent)
 
-void UWBP_JewelryMachine_C::Scanning()
+void UWBP_JewelryMachine_C::Error()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Scanning", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_JewelryMachine.WBP_JewelryMachine_C.Ready
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_JewelryMachine_C::Ready()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Ready", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Error", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -76,15 +46,45 @@ void UWBP_JewelryMachine_C::ExecuteUbergraph_WBP_JewelryMachine(int32 EntryPoint
 }
 
 
-// Function WBP_JewelryMachine.WBP_JewelryMachine_C.Error
+// Function WBP_JewelryMachine.WBP_JewelryMachine_C.Ready
 // (BlueprintCallable, BlueprintEvent)
 
-void UWBP_JewelryMachine_C::Error()
+void UWBP_JewelryMachine_C::Ready()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Error", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Ready", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_JewelryMachine.WBP_JewelryMachine_C.Scanning
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_JewelryMachine_C::Scanning()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Scanning", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_JewelryMachine.WBP_JewelryMachine_C.SetAmount
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_JewelryMachine_C::SetAmount(const class FText& InText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAmount", FnName));
+
+	Params::WBP_JewelryMachine_C_SetAmount Parms{};
+
+	Parms.InText = std::move(InText);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

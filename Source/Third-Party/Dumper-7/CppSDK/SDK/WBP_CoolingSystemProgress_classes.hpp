@@ -35,10 +35,10 @@ public:
 	double                                        Percentage;                                        // 0x0350(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void Progress(double Percentage);
-	void HideAllWidgetsButOne(class UWidget* WidgetToShow);
-	float GetPercent();
 	void ExecuteUbergraph_WBP_CoolingSystemProgress(int32 EntryPoint);
+	float GetPercent();
+	void HideAllWidgetsButOne(class UWidget* WidgetToShow);
+	void Progress(double Percentage_0);
 
 public:
 	static class UClass* StaticClass()

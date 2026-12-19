@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "CompState_structs.hpp"
 #include "Engine_structs.hpp"
+#include "CompState_structs.hpp"
 #include "UMG_classes.hpp"
 
 
@@ -25,7 +25,7 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02F0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class UWBP_ComputerNonActive_C*               WBP_ComputerNonActive;                             // 0x02F8(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_ComputerTrueActive_C*              WBP_ComputerTrueActive;                            // 0x0300(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class WBP_HackingTimer_0::UWBP_HackingTimer_C* WBP_HackingTimer;                                 // 0x0308(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class WBP_HackingTimer::UWBP_HackingTimer_C*  WBP_HackingTimer;                                  // 0x0308(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_Menu_1_C*                          WBP_Menu_1;                                        // 0x0310(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_Menu_2_C*                          WBP_Menu_2;                                        // 0x0318(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_Menu_3_C*                          WBP_Menu_3;                                        // 0x0320(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
@@ -33,15 +33,15 @@ public:
 	ECompState                                    Int;                                               // 0x0330(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void SetScrollUpFocus(bool NewParam);
-	void SetScrollDownFocus(bool NewParam);
-	void SetMenuFocusOnButtons(int32 NewParam, bool NewParam2);
-	void SetBackButtonFocus(int32 Int, bool NewParam);
-	void SetArtList(const class FString& NewParam);
-	void SetActiveButtonFocus(int32 Selection, bool NewParam);
-	void Set_State(ECompState Int_0);
-	void Set_ButtonUsed();
 	void ExecuteUbergraph_WBP_3D_Widget(int32 EntryPoint);
+	void Set_ButtonUsed();
+	void Set_State(ECompState Int_0);
+	void SetActiveButtonFocus(int32 Selection, bool NewParam);
+	void SetArtList(const class FString& NewParam);
+	void SetBackButtonFocus(int32 Int_0, bool NewParam);
+	void SetMenuFocusOnButtons(int32 NewParam, bool NewParam2);
+	void SetScrollDownFocus(bool NewParam);
+	void SetScrollUpFocus(bool NewParam);
 
 public:
 	static class UClass* StaticClass()

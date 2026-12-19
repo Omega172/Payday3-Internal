@@ -16,133 +16,159 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.clearTarget
+// (Net, NetMulticast, BlueprintCallable, BlueprintEvent)
 
-void ABP_ShootingRangeTarget_C::UserConstructionScript()
+void ABP_ShootingRangeTarget_C::clearTarget()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"clearTarget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.updateTargetRange
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.DrawExplosionHitOnSlave
 // (Private, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// E_ShootingRangeTargetDistances          distance                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  damage                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ShootingRangeTarget_C::updateTargetRange(E_ShootingRangeTargetDistances distance)
+void ABP_ShootingRangeTarget_C::DrawExplosionHitOnSlave(double damage)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateTargetRange", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawExplosionHitOnSlave", FnName));
 
-	Params::BP_ShootingRangeTarget_C_updateTargetRange Parms{};
+	Params::BP_ShootingRangeTarget_C_DrawExplosionHitOnSlave Parms{};
 
-	Parms.distance = distance;
+	Parms.damage = damage;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.updateDistance
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.DrawHitOnSlave
 // (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// double                                  distance                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  Damage                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FVector&                   impactPoint                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ShootingRangeTarget_C::updateDistance(double distance)
+void ABP_ShootingRangeTarget_C::DrawHitOnSlave(double Damage, const struct FVector& impactPoint)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateDistance", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawHitOnSlave", FnName));
 
-	Params::BP_ShootingRangeTarget_C_updateDistance Parms{};
+	Params::BP_ShootingRangeTarget_C_DrawHitOnSlave Parms{};
 
-	Parms.distance = distance;
+	Parms.Damage = Damage;
+	Parms.impactPoint = std::move(impactPoint);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.setDistance
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.ExecuteUbergraph_BP_ShootingRangeTarget
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// E_ShootingRangeTargetDistances          distance                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    doCosmetics                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ShootingRangeTarget_C::setDistance(E_ShootingRangeTargetDistances distance, bool doCosmetics)
+void ABP_ShootingRangeTarget_C::ExecuteUbergraph_BP_ShootingRangeTarget(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setDistance", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ShootingRangeTarget_C", "ExecuteUbergraph_BP_ShootingRangeTarget", FuncInfo);
 
-	Params::BP_ShootingRangeTarget_C_setDistance Parms{};
+	Params::BP_ShootingRangeTarget_C_ExecuteUbergraph_BP_ShootingRangeTarget Parms{};
 
-	Parms.distance = distance;
-	Parms.doCosmetics = doCosmetics;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.ResetTarget
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.FloatPrecision
+// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// double                                  Float                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   Decimal_Precision                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ShootingRangeTarget_C::ResetTarget()
+double ABP_ShootingRangeTarget_C::FloatPrecision(double Float, int32 Decimal_Precision)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetTarget", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FloatPrecision", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_ShootingRangeTarget_C_FloatPrecision Parms{};
+
+	Parms.Float = Float;
+	Parms.Decimal_Precision = Decimal_Precision;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.getWidget
+// (Private, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// float                                   DeltaSeconds_ReceiveTick                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UWBP_TargetDisplay_C**            widget_0                                               (Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ShootingRangeTarget_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
+void ABP_ShootingRangeTarget_C::getWidget(class UWBP_TargetDisplay_C** widget_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"getWidget", FnName));
 
-	Params::BP_ShootingRangeTarget_C_ReceiveTick Parms{};
+	Params::BP_ShootingRangeTarget_C_getWidget Parms{};
 
-	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (widget_0 != nullptr)
+		*widget_0 = Parms.widget_0;
+}
+
+
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.HitDebugDraw
+// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FVector&                   Hit_Location                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  Hit_Damage                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  Hit_Distance                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ShootingRangeTarget_C::HitDebugDraw(const struct FVector& Hit_Location, double Hit_Damage, double Hit_Distance)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HitDebugDraw", FnName));
+
+	Params::BP_ShootingRangeTarget_C_HitDebugDraw Parms{};
+
+	Parms.Hit_Location = std::move(Hit_Location);
+	Parms.Hit_Damage = Hit_Damage;
+	Parms.Hit_Distance = Hit_Distance;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_ShootingRangeTarget_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.OnPostTakenDamageEvent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   OldState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const TArray<struct FHitResult>&        HitResultArray                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
+// const struct FSBZDamageEvent&           DamageEvent                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const class USBZWeaponFireData*         FireData                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// float                                   DamageMultiplier                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   CriticalDamageMultiplier                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ShootingRangeTarget_C::OnStateChanged(int32 OldState_OnStateChanged, int32 NewState_OnStateChanged, bool bDoCosmetics_OnStateChanged)
+void ABP_ShootingRangeTarget_C::OnPostTakenDamageEvent(const TArray<struct FHitResult>& HitResultArray, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPostTakenDamageEvent", FnName));
 
-	Params::BP_ShootingRangeTarget_C_OnStateChanged Parms{};
+	Params::BP_ShootingRangeTarget_C_OnPostTakenDamageEvent Parms{};
 
-	Parms.OldState_OnStateChanged = OldState_OnStateChanged;
-	Parms.NewState_OnStateChanged = NewState_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
+	Parms.HitResultArray = std::move(HitResultArray);
+	Parms.DamageEvent = std::move(DamageEvent);
+	Parms.FireData = FireData;
+	Parms.DamageMultiplier = DamageMultiplier;
+	Parms.CriticalDamageMultiplier = CriticalDamageMultiplier;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -176,238 +202,166 @@ void ABP_ShootingRangeTarget_C::OnPreTakeDamage(const TArray<struct FHitResult>&
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.OnPostTakenDamageEvent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// const TArray<struct FHitResult>&        HitResultArray                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
-// const struct FSBZDamageEvent&           DamageEvent                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const class USBZWeaponFireData*         FireData                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// float                                   DamageMultiplier                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float                                   CriticalDamageMultiplier                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ShootingRangeTarget_C::OnPostTakenDamageEvent(const TArray<struct FHitResult>& HitResultArray, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier)
+void ABP_ShootingRangeTarget_C::OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPostTakenDamageEvent", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
 
-	Params::BP_ShootingRangeTarget_C_OnPostTakenDamageEvent Parms{};
+	Params::BP_ShootingRangeTarget_C_OnStateChanged Parms{};
 
-	Parms.HitResultArray = std::move(HitResultArray);
-	Parms.DamageEvent = std::move(DamageEvent);
-	Parms.FireData = FireData;
-	Parms.DamageMultiplier = DamageMultiplier;
-	Parms.CriticalDamageMultiplier = CriticalDamageMultiplier;
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.HitDebugDraw
-// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const struct FVector&                   Hit_Location                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double                                  Hit_Damage                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double                                  Hit_Distance                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_ShootingRangeTarget_C::HitDebugDraw(const struct FVector& Hit_Location, double Hit_Damage, double Hit_Distance)
+void ABP_ShootingRangeTarget_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HitDebugDraw", FnName));
-
-	Params::BP_ShootingRangeTarget_C_HitDebugDraw Parms{};
-
-	Parms.Hit_Location = std::move(Hit_Location);
-	Parms.Hit_Damage = Hit_Damage;
-	Parms.Hit_Distance = Hit_Distance;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.getWidget
-// (Private, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UWBP_TargetDisplay_C**            widget                                                 (Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ShootingRangeTarget_C::getWidget(class UWBP_TargetDisplay_C** widget)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"getWidget", FnName));
-
-	Params::BP_ShootingRangeTarget_C_getWidget Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (widget != nullptr)
-		*widget = Parms.widget;
-}
-
-
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.FloatPrecision
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// double                                  Float                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   Decimal_Precision                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double                                  ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-double ABP_ShootingRangeTarget_C::FloatPrecision(double Float, int32 Decimal_Precision)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FloatPrecision", FnName));
-
-	Params::BP_ShootingRangeTarget_C_FloatPrecision Parms{};
-
-	Parms.Float = Float;
-	Parms.Decimal_Precision = Decimal_Precision;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.ExecuteUbergraph_BP_ShootingRangeTarget
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ShootingRangeTarget_C::ExecuteUbergraph_BP_ShootingRangeTarget(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ShootingRangeTarget_C", "ExecuteUbergraph_BP_ShootingRangeTarget", FuncInfo);
-
-	Params::BP_ShootingRangeTarget_C_ExecuteUbergraph_BP_ShootingRangeTarget Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.DrawHitOnSlave
-// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// double                                  Damage                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct FVector&                   impactPoint                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ShootingRangeTarget_C::DrawHitOnSlave(double Damage, const struct FVector& impactPoint)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawHitOnSlave", FnName));
-
-	Params::BP_ShootingRangeTarget_C_DrawHitOnSlave Parms{};
-
-	Parms.Damage = Damage;
-	Parms.impactPoint = std::move(impactPoint);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.DrawExplosionHitOnSlave
-// (Private, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// double                                  damage                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ShootingRangeTarget_C::DrawExplosionHitOnSlave(double damage)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawExplosionHitOnSlave", FnName));
-
-	Params::BP_ShootingRangeTarget_C_DrawExplosionHitOnSlave Parms{};
-
-	Parms.damage = damage;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.clearTarget
-// (Net, NetMulticast, BlueprintCallable, BlueprintEvent)
-
-void ABP_ShootingRangeTarget_C::clearTarget()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"clearTarget", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsLockpickActor
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
 // Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-bool ABP_ShootingRangeTarget_C::IsLockpickActor() const
+void ABP_ShootingRangeTarget_C::ReceiveTick(float DeltaSeconds)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLockpickActor", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
-	Params::BP_ShootingRangeTarget_C_IsLockpickActor Parms{};
+	Params::BP_ShootingRangeTarget_C_ReceiveTick Parms{};
+
+	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsDamageTypeAllowed
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
-// Parameters:
-// const class USBZInteractorComponent*    Interactor                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// const struct FGameplayTagContainer&     InDamageTypeTags                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// bool                                    bIsSawPropDamageOnly                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.ResetTarget
+// (BlueprintCallable, BlueprintEvent)
 
-bool ABP_ShootingRangeTarget_C::IsDamageTypeAllowed(const class USBZInteractorComponent* Interactor, const struct FGameplayTagContainer& InDamageTypeTags, bool bIsSawPropDamageOnly) const
+void ABP_ShootingRangeTarget_C::ResetTarget()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDamageTypeAllowed", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetTarget", FnName));
 
-	Params::BP_ShootingRangeTarget_C_IsDamageTypeAllowed Parms{};
-
-	Parms.Interactor = Interactor;
-	Parms.InDamageTypeTags = std::move(InDamageTypeTags);
-	Parms.bIsSawPropDamageOnly = bIsSawPropDamageOnly;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsDamageEventBroadcastMerged
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.setDistance
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FHitResult>&        HitResultArray                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
-// const struct FSBZDamageEvent&           DamageEvent                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const class USBZWeaponFireData*         FireData                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// float                                   DamageMultiplier                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float                                   CriticalDamageMultiplier                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// E_ShootingRangeTargetDistances          distance                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    doCosmetics                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastMerged(const TArray<struct FHitResult>& HitResultArray, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const
+void ABP_ShootingRangeTarget_C::setDistance(E_ShootingRangeTargetDistances distance, bool doCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDamageEventBroadcastMerged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setDistance", FnName));
 
-	Params::BP_ShootingRangeTarget_C_IsDamageEventBroadcastMerged Parms{};
+	Params::BP_ShootingRangeTarget_C_setDistance Parms{};
+
+	Parms.distance = distance;
+	Parms.doCosmetics = doCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.updateDistance
+// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// double                                  distance                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ShootingRangeTarget_C::updateDistance(double distance)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateDistance", FnName));
+
+	Params::BP_ShootingRangeTarget_C_updateDistance Parms{};
+
+	Parms.distance = distance;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.updateTargetRange
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// E_ShootingRangeTargetDistances          distance                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ShootingRangeTarget_C::updateTargetRange(E_ShootingRangeTargetDistances distance)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"updateTargetRange", FnName));
+
+	Params::BP_ShootingRangeTarget_C_updateTargetRange Parms{};
+
+	Parms.distance = distance;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_ShootingRangeTarget_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsArrayWithinDistance
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// Parameters:
+// TArray<struct FHitResult>&              HitResultArray                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
+// const double                            WithinDistance                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool*                                   IsWithin                                               (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ShootingRangeTarget_C::IsArrayWithinDistance(TArray<struct FHitResult>& HitResultArray, const double WithinDistance, bool* IsWithin) const
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsArrayWithinDistance", FnName));
+
+	Params::BP_ShootingRangeTarget_C_IsArrayWithinDistance Parms{};
 
 	Parms.HitResultArray = std::move(HitResultArray);
-	Parms.DamageEvent = std::move(DamageEvent);
-	Parms.FireData = FireData;
-	Parms.DamageMultiplier = DamageMultiplier;
-	Parms.CriticalDamageMultiplier = CriticalDamageMultiplier;
+	Parms.WithinDistance = WithinDistance;
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	return Parms.ReturnValue;
+	HitResultArray = std::move(Parms.HitResultArray);
+
+	if (IsWithin != nullptr)
+		*IsWithin = Parms.IsWithin;
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsDamageEventBroadcastKillshot
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsDamageEventBroadcastCritical
+// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // const struct FHitResult&                HitResult                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 // const struct FSBZDamageEvent&           DamageEvent                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
@@ -416,41 +370,12 @@ bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastMerged(const TArray<struct
 // float                                   CriticalDamageMultiplier                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastKillshot(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const
+bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastCritical(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDamageEventBroadcastKillshot", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDamageEventBroadcastCritical", FnName));
 
-	Params::BP_ShootingRangeTarget_C_IsDamageEventBroadcastKillshot Parms{};
-
-	Parms.HitResult = std::move(HitResult);
-	Parms.DamageEvent = std::move(DamageEvent);
-	Parms.FireData = FireData;
-	Parms.DamageMultiplier = DamageMultiplier;
-	Parms.CriticalDamageMultiplier = CriticalDamageMultiplier;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsDamageEventBroadcastHitMarkerSoundAllowed
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
-// Parameters:
-// const struct FHitResult&                HitResult                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
-// const struct FSBZDamageEvent&           DamageEvent                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const class USBZWeaponFireData*         FireData                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// float                                   DamageMultiplier                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float                                   CriticalDamageMultiplier                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastHitMarkerSoundAllowed(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDamageEventBroadcastHitMarkerSoundAllowed", FnName));
-
-	Params::BP_ShootingRangeTarget_C_IsDamageEventBroadcastHitMarkerSoundAllowed Parms{};
+	Params::BP_ShootingRangeTarget_C_IsDamageEventBroadcastCritical Parms{};
 
 	Parms.HitResult = std::move(HitResult);
 	Parms.DamageEvent = std::move(DamageEvent);
@@ -495,8 +420,8 @@ bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastEnabled(const TArray<struc
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsDamageEventBroadcastCritical
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsDamageEventBroadcastHitMarkerSoundAllowed
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // const struct FHitResult&                HitResult                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 // const struct FSBZDamageEvent&           DamageEvent                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
@@ -505,12 +430,12 @@ bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastEnabled(const TArray<struc
 // float                                   CriticalDamageMultiplier                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastCritical(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const
+bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastHitMarkerSoundAllowed(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDamageEventBroadcastCritical", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDamageEventBroadcastHitMarkerSoundAllowed", FnName));
 
-	Params::BP_ShootingRangeTarget_C_IsDamageEventBroadcastCritical Parms{};
+	Params::BP_ShootingRangeTarget_C_IsDamageEventBroadcastHitMarkerSoundAllowed Parms{};
 
 	Parms.HitResult = std::move(HitResult);
 	Parms.DamageEvent = std::move(DamageEvent);
@@ -524,29 +449,104 @@ bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastCritical(const struct FHit
 }
 
 
-// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsArrayWithinDistance
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsDamageEventBroadcastKillshot
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// TArray<struct FHitResult>&              HitResultArray                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
-// const double                            WithinDistance                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool*                                   IsWithin                                               (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FHitResult&                HitResult                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
+// const struct FSBZDamageEvent&           DamageEvent                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const class USBZWeaponFireData*         FireData                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// float                                   DamageMultiplier                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   CriticalDamageMultiplier                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ShootingRangeTarget_C::IsArrayWithinDistance(TArray<struct FHitResult>& HitResultArray, const double WithinDistance, bool* IsWithin) const
+bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastKillshot(const struct FHitResult& HitResult, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsArrayWithinDistance", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDamageEventBroadcastKillshot", FnName));
 
-	Params::BP_ShootingRangeTarget_C_IsArrayWithinDistance Parms{};
+	Params::BP_ShootingRangeTarget_C_IsDamageEventBroadcastKillshot Parms{};
 
-	Parms.HitResultArray = std::move(HitResultArray);
-	Parms.WithinDistance = WithinDistance;
+	Parms.HitResult = std::move(HitResult);
+	Parms.DamageEvent = std::move(DamageEvent);
+	Parms.FireData = FireData;
+	Parms.DamageMultiplier = DamageMultiplier;
+	Parms.CriticalDamageMultiplier = CriticalDamageMultiplier;
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	HitResultArray = std::move(Parms.HitResultArray);
+	return Parms.ReturnValue;
+}
 
-	if (IsWithin != nullptr)
-		*IsWithin = Parms.IsWithin;
+
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsDamageEventBroadcastMerged
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// Parameters:
+// const TArray<struct FHitResult>&        HitResultArray                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
+// const struct FSBZDamageEvent&           DamageEvent                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const class USBZWeaponFireData*         FireData                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// float                                   DamageMultiplier                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   CriticalDamageMultiplier                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+bool ABP_ShootingRangeTarget_C::IsDamageEventBroadcastMerged(const TArray<struct FHitResult>& HitResultArray, const struct FSBZDamageEvent& DamageEvent, const class USBZWeaponFireData* FireData, float DamageMultiplier, float CriticalDamageMultiplier) const
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDamageEventBroadcastMerged", FnName));
+
+	Params::BP_ShootingRangeTarget_C_IsDamageEventBroadcastMerged Parms{};
+
+	Parms.HitResultArray = std::move(HitResultArray);
+	Parms.DamageEvent = std::move(DamageEvent);
+	Parms.FireData = FireData;
+	Parms.DamageMultiplier = DamageMultiplier;
+	Parms.CriticalDamageMultiplier = CriticalDamageMultiplier;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsDamageTypeAllowed
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// Parameters:
+// const class ASBZCharacter*              DamageInstigator                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FGameplayTagContainer&     InDamageTypeTags                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// bool                                    bIsSawPropDamageOnly                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+bool ABP_ShootingRangeTarget_C::IsDamageTypeAllowed(const class ASBZCharacter* DamageInstigator, const struct FGameplayTagContainer& InDamageTypeTags, bool bIsSawPropDamageOnly) const
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDamageTypeAllowed", FnName));
+
+	Params::BP_ShootingRangeTarget_C_IsDamageTypeAllowed Parms{};
+
+	Parms.DamageInstigator = DamageInstigator;
+	Parms.InDamageTypeTags = std::move(InDamageTypeTags);
+	Parms.bIsSawPropDamageOnly = bIsSawPropDamageOnly;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_ShootingRangeTarget.BP_ShootingRangeTarget_C.IsLockpickActor
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+bool ABP_ShootingRangeTarget_C::IsLockpickActor() const
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLockpickActor", FnName));
+
+	Params::BP_ShootingRangeTarget_C_IsLockpickActor Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 

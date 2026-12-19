@@ -11,59 +11,35 @@
 #include "Basic.hpp"
 
 #include "CoreUObject_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_structs.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.UserConstructionScript
-// 0x00C0 (0x00C0 - 0x0000)
-struct BP_SafetyBox_WheeledVehicle_C_UserConstructionScript final
+// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.BndEvt__BP_SafetyBox_WheeledVehicle_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
+// 0x0030 (0x0030 - 0x0000)
+struct BP_SafetyBox_WheeledVehicle_C_BndEvt__BP_SafetyBox_WheeledVehicle_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature final
 {
 public:
-	class USceneComponent*                        CallFunc_K2_GetRootComponent_ReturnValue;          // 0x0000(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_8[0x8];                                        // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             CallFunc_K2_GetComponentToWorld_ReturnValue;       // 0x0010(0x0060)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<class USceneComponent*, struct FTransform> K2Node_MakeMap_Map;                              // 0x0070(0x0050)(ContainsInstancedReference)
+	class UActorComponent*                        PoolComponent;                                     // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	int32                                         Hits;                                              // 0x0008(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x000C(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_D[0x3];                                        // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZPropDamageContext                  DamageContext;                                     // 0x0010(0x0020)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
 };
-DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_UserConstructionScript;
+DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_BndEvt__BP_SafetyBox_WheeledVehicle_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature;
 
-// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.Relocate
-// 0x0190 (0x0190 - 0x0000)
-struct BP_SafetyBox_WheeledVehicle_C_Relocate final
+// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.BP_OnMiniGameSuccess
+// 0x0001 (0x0001 - 0x0000)
+struct BP_SafetyBox_WheeledVehicle_C_BP_OnMiniGameSuccess final
 {
 public:
-	class USceneComponent*                        CallFunc_K2_GetRootComponent_ReturnValue;          // 0x0000(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_8[0x8];                                        // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             CallFunc_GetSocketTransform_ReturnValue;           // 0x0010(0x0060)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_K2_AttachToComponent_ReturnValue;         // 0x0070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_71[0x7];                                       // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FHitResult                             CallFunc_K2_SetActorTransform_SweepHitResult;      // 0x0078(0x0108)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
-	bool                                          CallFunc_K2_SetActorTransform_ReturnValue;         // 0x0180(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_Relocate;
-
-// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.PopulateSpawnInformationMap
-// 0x0050 (0x0050 - 0x0000)
-struct BP_SafetyBox_WheeledVehicle_C_PopulateSpawnInformationMap final
-{
-public:
-	TMap<class USceneComponent*, struct FTransform> InOutSpawnDataMap;                               // 0x0000(0x0050)(Parm, OutParm, ContainsInstancedReference)
-};
-DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_PopulateSpawnInformationMap;
-
-// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.OnActorSpawned
-// 0x0010 (0x0010 - 0x0000)
-struct BP_SafetyBox_WheeledVehicle_C_OnActorSpawned final
-{
-public:
-	class AActor*                                 SpawnedActor;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USceneComponent*                        AttachParent;                                      // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_OnActorSpawned;
+DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_BP_OnMiniGameSuccess;
 
 // Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.ExecuteUbergraph_BP_SafetyBox_WheeledVehicle
 // 0x0088 (0x0088 - 0x0000)
@@ -96,27 +72,51 @@ public:
 };
 DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_ExecuteUbergraph_BP_SafetyBox_WheeledVehicle;
 
-// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.BP_OnMiniGameSuccess
-// 0x0001 (0x0001 - 0x0000)
-struct BP_SafetyBox_WheeledVehicle_C_BP_OnMiniGameSuccess final
+// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.OnActorSpawned
+// 0x0010 (0x0010 - 0x0000)
+struct BP_SafetyBox_WheeledVehicle_C_OnActorSpawned final
 {
 public:
-	bool                                          bDoCosmetics_BP_OnMiniGameSuccess;                 // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 SpawnedActor;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USceneComponent*                        AttachParent;                                      // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_BP_OnMiniGameSuccess;
+DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_OnActorSpawned;
 
-// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.BndEvt__BP_SafetyBox_WheeledVehicle_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
-// 0x0030 (0x0030 - 0x0000)
-struct BP_SafetyBox_WheeledVehicle_C_BndEvt__BP_SafetyBox_WheeledVehicle_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature final
+// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.PopulateSpawnInformationMap
+// 0x0050 (0x0050 - 0x0000)
+struct BP_SafetyBox_WheeledVehicle_C_PopulateSpawnInformationMap final
 {
 public:
-	class UActorComponent*                        PoolComponent;                                     // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	int32                                         Hits;                                              // 0x0008(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics;                                      // 0x000C(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_D[0x3];                                        // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZPropDamageContext                  DamageContext;                                     // 0x0010(0x0020)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+	TMap<class USceneComponent*, struct FTransform> InOutSpawnDataMap;                               // 0x0000(0x0050)(Parm, OutParm, ContainsInstancedReference)
 };
-DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_BndEvt__BP_SafetyBox_WheeledVehicle_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature;
+DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_PopulateSpawnInformationMap;
+
+// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.Relocate
+// 0x0190 (0x0190 - 0x0000)
+struct BP_SafetyBox_WheeledVehicle_C_Relocate final
+{
+public:
+	class USceneComponent*                        CallFunc_K2_GetRootComponent_ReturnValue;          // 0x0000(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_8[0x8];                                        // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             CallFunc_GetSocketTransform_ReturnValue;           // 0x0010(0x0060)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_K2_AttachToComponent_ReturnValue;         // 0x0070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_71[0x7];                                       // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FHitResult                             CallFunc_K2_SetActorTransform_SweepHitResult;      // 0x0078(0x0108)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
+	bool                                          CallFunc_K2_SetActorTransform_ReturnValue;         // 0x0180(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_Relocate;
+
+// Function BP_SafetyBox_WheeledVehicle.BP_SafetyBox_WheeledVehicle_C.UserConstructionScript
+// 0x00C0 (0x00C0 - 0x0000)
+struct BP_SafetyBox_WheeledVehicle_C_UserConstructionScript final
+{
+public:
+	class USceneComponent*                        CallFunc_K2_GetRootComponent_ReturnValue;          // 0x0000(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_8[0x8];                                        // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             CallFunc_K2_GetComponentToWorld_ReturnValue;       // 0x0010(0x0060)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TMap<class USceneComponent*, struct FTransform> K2Node_MakeMap_Map;                              // 0x0070(0x0050)(ContainsInstancedReference)
+};
+DUMPER7_ASSERTS_BP_SafetyBox_WheeledVehicle_C_UserConstructionScript;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

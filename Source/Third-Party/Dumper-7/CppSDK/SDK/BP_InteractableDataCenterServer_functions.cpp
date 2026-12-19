@@ -16,33 +16,25 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_InteractableDataCenterServer.BP_InteractableDataCenterServer_C.setInteractable
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_InteractableDataCenterServer.BP_InteractableDataCenterServer_C.BndEvt__BP_InteractableDataCenterServer_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class USBZBaseInteractableComponent*    Interactable_0                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_InteractableDataCenterServer_C::setInteractable(bool interactable)
+void ABP_InteractableDataCenterServer_C::BndEvt__BP_InteractableDataCenterServer_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable_0, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setInteractable", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_InteractableDataCenterServer_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature", FnName));
 
-	Params::BP_InteractableDataCenterServer_C_setInteractable Parms{};
+	Params::BP_InteractableDataCenterServer_C_BndEvt__BP_InteractableDataCenterServer_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature Parms{};
 
-	Parms.interactable = interactable;
+	Parms.Interactable_0 = Interactable_0;
+	Parms.Interactor = Interactor;
+	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_InteractableDataCenterServer.BP_InteractableDataCenterServer_C.OnRep_RenderOutlines
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_InteractableDataCenterServer_C::OnRep_RenderOutlines()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_RenderOutlines", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -64,23 +56,31 @@ void ABP_InteractableDataCenterServer_C::ExecuteUbergraph_BP_InteractableDataCen
 }
 
 
-// Function BP_InteractableDataCenterServer.BP_InteractableDataCenterServer_C.BndEvt__BP_InteractableDataCenterServer_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_InteractableDataCenterServer.BP_InteractableDataCenterServer_C.OnRep_RenderOutlines
+// (BlueprintCallable, BlueprintEvent)
 
-void ABP_InteractableDataCenterServer_C::BndEvt__BP_InteractableDataCenterServer_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
+void ABP_InteractableDataCenterServer_C::OnRep_RenderOutlines()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_InteractableDataCenterServer_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_RenderOutlines", FnName));
 
-	Params::BP_InteractableDataCenterServer_C_BndEvt__BP_InteractableDataCenterServer_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
+
+// Function BP_InteractableDataCenterServer.BP_InteractableDataCenterServer_C.setInteractable
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_InteractableDataCenterServer_C::setInteractable(bool interactable)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setInteractable", FnName));
+
+	Params::BP_InteractableDataCenterServer_C_setInteractable Parms{};
+
+	Parms.interactable = interactable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

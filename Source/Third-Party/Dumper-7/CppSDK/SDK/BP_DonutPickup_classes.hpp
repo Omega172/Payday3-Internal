@@ -25,8 +25,8 @@ public:
 	class UStaticMeshComponent*                   StaticMesh;                                        // 0x0360(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	class USBZOutlineComponent* GetSensorOutlineComponent();
 	class USBZSensorComponent* GetSensorComponent();
+	class USBZOutlineComponent* GetSensorOutlineComponent();
 
 public:
 	static class UClass* StaticClass()

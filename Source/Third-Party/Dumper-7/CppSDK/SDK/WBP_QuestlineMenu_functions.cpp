@@ -94,6 +94,18 @@ void UWBP_QuestlineMenu_C::Construct()
 }
 
 
+// Function WBP_QuestlineMenu.WBP_QuestlineMenu_C.Destruct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_QuestlineMenu_C::Destruct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_QuestlineMenu.WBP_QuestlineMenu_C.ExecuteUbergraph_WBP_QuestlineMenu
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -291,6 +303,26 @@ void UWBP_QuestlineMenu_C::OnMissionGiverSelected(int32 MissionGiverIndex)
 }
 
 
+// Function WBP_QuestlineMenu.WBP_QuestlineMenu_C.OnQuestButtonFocusChanged
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsEnabled_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_QuestlineMenu_C::OnQuestButtonFocusChanged(class USBZMenuButton* Button, bool bIsEnabled_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnQuestButtonFocusChanged", FnName));
+
+	Params::WBP_QuestlineMenu_C_OnQuestButtonFocusChanged Parms{};
+
+	Parms.Button = Button;
+	Parms.bIsEnabled_0 = bIsEnabled_0;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_QuestlineMenu.WBP_QuestlineMenu_C.OnQuestButtonHoverChanged
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -324,6 +356,26 @@ void UWBP_QuestlineMenu_C::OnQuestButtonSelected(class USBZMenuButton* Button)
 	Params::WBP_QuestlineMenu_C_OnQuestButtonSelected Parms{};
 
 	Parms.Button = Button;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_QuestlineMenu.WBP_QuestlineMenu_C.OnQuestRewardClaimDone_Event
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class FName                             QuestId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsRewardGranted                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_QuestlineMenu_C::OnQuestRewardClaimDone_Event(class FName QuestId, bool bIsRewardGranted)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnQuestRewardClaimDone_Event", FnName));
+
+	Params::WBP_QuestlineMenu_C_OnQuestRewardClaimDone_Event Parms{};
+
+	Parms.QuestId = QuestId;
+	Parms.bIsRewardGranted = bIsRewardGranted;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -16,31 +16,41 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ONE_IndicatorLight_Controllable_01.BP_ONE_IndicatorLight_Controllable_01_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ONE_IndicatorLight_Controllable_01.BP_ONE_IndicatorLight_Controllable_01_C.ExecuteUbergraph_BP_ONE_IndicatorLight_Controllable_01
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ONE_IndicatorLight_Controllable_01_C::UserConstructionScript()
+void ABP_ONE_IndicatorLight_Controllable_01_C::ExecuteUbergraph_BP_ONE_IndicatorLight_Controllable_01(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ONE_IndicatorLight_Controllable_01_C", "ExecuteUbergraph_BP_ONE_IndicatorLight_Controllable_01", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_ONE_IndicatorLight_Controllable_01_C_ExecuteUbergraph_BP_ONE_IndicatorLight_Controllable_01 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ONE_IndicatorLight_Controllable_01.BP_ONE_IndicatorLight_Controllable_01_C.setLightState
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ONE_IndicatorLight_Controllable_01.BP_ONE_IndicatorLight_Controllable_01_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// int32                                   state                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ONE_IndicatorLight_Controllable_01_C::setLightState(int32 state)
+void ABP_ONE_IndicatorLight_Controllable_01_C::OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setLightState", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
 
-	Params::BP_ONE_IndicatorLight_Controllable_01_C_setLightState Parms{};
+	Params::BP_ONE_IndicatorLight_Controllable_01_C_OnStateChanged Parms{};
 
-	Parms.state = state;
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -66,43 +76,33 @@ void ABP_ONE_IndicatorLight_Controllable_01_C::setLight(double intensity, const 
 }
 
 
-// Function BP_ONE_IndicatorLight_Controllable_01.BP_ONE_IndicatorLight_Controllable_01_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
+// Function BP_ONE_IndicatorLight_Controllable_01.BP_ONE_IndicatorLight_Controllable_01_C.setLightState
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   OldState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   state                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ONE_IndicatorLight_Controllable_01_C::OnStateChanged(int32 OldState_OnStateChanged, int32 NewState_OnStateChanged, bool bDoCosmetics_OnStateChanged)
+void ABP_ONE_IndicatorLight_Controllable_01_C::setLightState(int32 state)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setLightState", FnName));
 
-	Params::BP_ONE_IndicatorLight_Controllable_01_C_OnStateChanged Parms{};
+	Params::BP_ONE_IndicatorLight_Controllable_01_C_setLightState Parms{};
 
-	Parms.OldState_OnStateChanged = OldState_OnStateChanged;
-	Parms.NewState_OnStateChanged = NewState_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
+	Parms.state = state;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ONE_IndicatorLight_Controllable_01.BP_ONE_IndicatorLight_Controllable_01_C.ExecuteUbergraph_BP_ONE_IndicatorLight_Controllable_01
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_ONE_IndicatorLight_Controllable_01.BP_ONE_IndicatorLight_Controllable_01_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_ONE_IndicatorLight_Controllable_01_C::ExecuteUbergraph_BP_ONE_IndicatorLight_Controllable_01(int32 EntryPoint)
+void ABP_ONE_IndicatorLight_Controllable_01_C::UserConstructionScript()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ONE_IndicatorLight_Controllable_01_C", "ExecuteUbergraph_BP_ONE_IndicatorLight_Controllable_01", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	Params::BP_ONE_IndicatorLight_Controllable_01_C_ExecuteUbergraph_BP_ONE_IndicatorLight_Controllable_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

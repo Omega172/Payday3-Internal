@@ -16,97 +16,49 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetNeedsFuel
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.BP_OnRefuelingNeeded
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// bool                                    bNeedsFuel                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsFuelingNeeded                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ThermalLanceWidget_C::SetNeedsFuel(bool bNeedsFuel)
+void UWBP_ThermalLanceWidget_C::BP_OnRefuelingNeeded(bool bIsFuelingNeeded)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNeedsFuel", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnRefuelingNeeded", FnName));
 
-	Params::WBP_ThermalLanceWidget_C_SetNeedsFuel Parms{};
+	Params::WBP_ThermalLanceWidget_C_BP_OnRefuelingNeeded Parms{};
 
-	Parms.bNeedsFuel = bNeedsFuel;
+	Parms.bIsFuelingNeeded = bIsFuelingNeeded;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillPercentage
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void UWBP_ThermalLanceWidget_C::SetDrillPercentage()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDrillPercentage", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillingHalted
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.BP_OnStateChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// bool                                    bIsHalted                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZBreachingEquipmentState             NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ThermalLanceWidget_C::SetDrillingHalted(bool bIsHalted)
+void UWBP_ThermalLanceWidget_C::BP_OnStateChanged(ESBZBreachingEquipmentState NewState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDrillingHalted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
 
-	Params::WBP_ThermalLanceWidget_C_SetDrillingHalted Parms{};
+	Params::WBP_ThermalLanceWidget_C_BP_OnStateChanged Parms{};
 
-	Parms.bIsHalted = bIsHalted;
+	Parms.NewState = NewState;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillActive
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bIsActive                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.BP_OnThermalLanceSet
+// (Event, Protected, BlueprintEvent)
 
-void UWBP_ThermalLanceWidget_C::SetDrillActive(bool bIsActive)
+void UWBP_ThermalLanceWidget_C::BP_OnThermalLanceSet()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDrillActive", FnName));
-
-	Params::WBP_ThermalLanceWidget_C_SetDrillActive Parms{};
-
-	Parms.bIsActive = bIsActive;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.PreConstruct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-// Parameters:
-// bool                                    IsDesignTime_PreConstruct                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ThermalLanceWidget_C::PreConstruct(bool IsDesignTime_PreConstruct)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
-
-	Params::WBP_ThermalLanceWidget_C_PreConstruct Parms{};
-
-	Parms.IsDesignTime_PreConstruct = IsDesignTime_PreConstruct;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.OnInitialized
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_ThermalLanceWidget_C::OnInitialized()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialized", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnThermalLanceSet", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -130,49 +82,97 @@ void UWBP_ThermalLanceWidget_C::ExecuteUbergraph_WBP_ThermalLanceWidget(int32 En
 }
 
 
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.BP_OnThermalLanceSet
-// (Event, Protected, BlueprintEvent)
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.OnInitialized
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
-void UWBP_ThermalLanceWidget_C::BP_OnThermalLanceSet()
+void UWBP_ThermalLanceWidget_C::OnInitialized()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnThermalLanceSet", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialized", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.BP_OnStateChanged
-// (Event, Protected, BlueprintEvent)
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.PreConstruct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
 // Parameters:
-// ESBZBreachingEquipmentState             NewState_BP_OnStateChanged                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    IsDesignTime                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ThermalLanceWidget_C::BP_OnStateChanged(ESBZBreachingEquipmentState NewState_BP_OnStateChanged)
+void UWBP_ThermalLanceWidget_C::PreConstruct(bool IsDesignTime)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
-	Params::WBP_ThermalLanceWidget_C_BP_OnStateChanged Parms{};
+	Params::WBP_ThermalLanceWidget_C_PreConstruct Parms{};
 
-	Parms.NewState_BP_OnStateChanged = NewState_BP_OnStateChanged;
+	Parms.IsDesignTime = IsDesignTime;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.BP_OnRefuelingNeeded
-// (Event, Protected, BlueprintEvent)
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillActive
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    bIsFuelingNeeded_BP_OnRefuelingNeeded                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsActive                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ThermalLanceWidget_C::BP_OnRefuelingNeeded(bool bIsFuelingNeeded_BP_OnRefuelingNeeded)
+void UWBP_ThermalLanceWidget_C::SetDrillActive(bool bIsActive)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnRefuelingNeeded", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDrillActive", FnName));
 
-	Params::WBP_ThermalLanceWidget_C_BP_OnRefuelingNeeded Parms{};
+	Params::WBP_ThermalLanceWidget_C_SetDrillActive Parms{};
 
-	Parms.bIsFuelingNeeded_BP_OnRefuelingNeeded = bIsFuelingNeeded_BP_OnRefuelingNeeded;
+	Parms.bIsActive = bIsActive;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillingHalted
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bIsHalted                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ThermalLanceWidget_C::SetDrillingHalted(bool bIsHalted)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDrillingHalted", FnName));
+
+	Params::WBP_ThermalLanceWidget_C_SetDrillingHalted Parms{};
+
+	Parms.bIsHalted = bIsHalted;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetDrillPercentage
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void UWBP_ThermalLanceWidget_C::SetDrillPercentage()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDrillPercentage", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_ThermalLanceWidget.WBP_ThermalLanceWidget_C.SetNeedsFuel
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bNeedsFuel                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ThermalLanceWidget_C::SetNeedsFuel(bool bNeedsFuel)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNeedsFuel", FnName));
+
+	Params::WBP_ThermalLanceWidget_C_SetNeedsFuel Parms{};
+
+	Parms.bNeedsFuel = bNeedsFuel;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

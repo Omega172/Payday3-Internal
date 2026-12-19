@@ -39,9 +39,9 @@ public:
 	bool                                          Toggle_Weapon_Right;                               // 0x037D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_CinematicCharacter_Bad_Guy(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

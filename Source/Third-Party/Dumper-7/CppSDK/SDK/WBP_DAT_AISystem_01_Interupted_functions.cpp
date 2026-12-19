@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_DAT_AISystem_01_Interupted.WBP_DAT_AISystem_01_Interupted_C.setProgress
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_DAT_AISystem_01_Interupted_C::setProgress(int32 InputPin)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setProgress", FnName));
-
-	Params::WBP_DAT_AISystem_01_Interupted_C_setProgress Parms{};
-
-	Parms.InputPin = InputPin;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_DAT_AISystem_01_Interupted.WBP_DAT_AISystem_01_Interupted_C.ExecuteUbergraph_WBP_DAT_AISystem_01_Interupted
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -47,6 +29,24 @@ void UWBP_DAT_AISystem_01_Interupted_C::ExecuteUbergraph_WBP_DAT_AISystem_01_Int
 	Params::WBP_DAT_AISystem_01_Interupted_C_ExecuteUbergraph_WBP_DAT_AISystem_01_Interupted Parms{};
 
 	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_DAT_AISystem_01_Interupted.WBP_DAT_AISystem_01_Interupted_C.setProgress
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_DAT_AISystem_01_Interupted_C::setProgress(int32 InputPin)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setProgress", FnName));
+
+	Params::WBP_DAT_AISystem_01_Interupted_C_setProgress Parms{};
+
+	Parms.InputPin = InputPin;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

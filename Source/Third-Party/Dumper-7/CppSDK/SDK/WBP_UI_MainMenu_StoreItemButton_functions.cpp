@@ -65,7 +65,7 @@ void UWBP_UI_MainMenu_StoreItemButton_C::DisabledButtonSelected()
 
 
 // Function WBP_UI_MainMenu_StoreItemButton.WBP_UI_MainMenu_StoreItemButton_C.ExecuteUbergraph_WBP_UI_MainMenu_StoreItemButton
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

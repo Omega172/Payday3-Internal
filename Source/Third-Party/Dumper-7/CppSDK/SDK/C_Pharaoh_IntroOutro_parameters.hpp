@@ -16,23 +16,14 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.OutroSequenceStarted
-// 0x0004 (0x0004 - 0x0000)
-struct C_Pharaoh_IntroOutro_C_OutroSequenceStarted final
+// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct C_Pharaoh_IntroOutro_C_BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature final
 {
 public:
-	int32                                         OutroVariation_OutroSequenceStarted;               // 0x0000(0x0004)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_C_Pharaoh_IntroOutro_C_OutroSequenceStarted;
-
-// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.IntroSequenceChanged
-// 0x0001 (0x0001 - 0x0000)
-struct C_Pharaoh_IntroOutro_C_IntroSequenceChanged final
-{
-public:
-	bool                                          bIsStarted_IntroSequenceChanged;                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_C_Pharaoh_IntroOutro_C_IntroSequenceChanged;
+DUMPER7_ASSERTS_C_Pharaoh_IntroOutro_C_BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature;
 
 // Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.ExecuteUbergraph_C_Pharaoh_IntroOutro
 // 0x0070 (0x0070 - 0x0000)
@@ -58,14 +49,23 @@ public:
 };
 DUMPER7_ASSERTS_C_Pharaoh_IntroOutro_C_ExecuteUbergraph_C_Pharaoh_IntroOutro;
 
-// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct C_Pharaoh_IntroOutro_C_BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature final
+// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.IntroSequenceChanged
+// 0x0001 (0x0001 - 0x0000)
+struct C_Pharaoh_IntroOutro_C_IntroSequenceChanged final
 {
 public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsStarted;                                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_C_Pharaoh_IntroOutro_C_BndEvt__C_Pharaoh_IntroOutro_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature;
+DUMPER7_ASSERTS_C_Pharaoh_IntroOutro_C_IntroSequenceChanged;
+
+// Function C_Pharaoh_IntroOutro.C_Pharaoh_IntroOutro_C.OutroSequenceStarted
+// 0x0004 (0x0004 - 0x0000)
+struct C_Pharaoh_IntroOutro_C_OutroSequenceStarted final
+{
+public:
+	int32                                         OutroVariation;                                    // 0x0000(0x0004)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_C_Pharaoh_IntroOutro_C_OutroSequenceStarted;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

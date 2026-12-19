@@ -85,33 +85,33 @@ public:
 DUMPER7_ASSERTS_WBP_PlayerNameplate_C_InitPlayer;
 
 // Function WBP_PlayerNameplate.WBP_PlayerNameplate_C.ExecuteUbergraph_WBP_PlayerNameplate
-// 0x09D8 (0x09D8 - 0x0000)
+// 0x0A00 (0x0A00 - 0x0000)
 struct WBP_PlayerNameplate_C_ExecuteUbergraph_WBP_PlayerNameplate final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZLobbyCharacterInfoUi               K2Node_Event_InLobbyInfo;                          // 0x0008(0x0468)(ConstParm)
-	struct FSBZUser                               K2Node_Event_InUserData;                           // 0x0470(0x04C8)(ConstParm)
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0938(0x0010)()
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x0948(0x0010)()
-	int32                                         K2Node_Event_InfamyLevel;                          // 0x0958(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_95C[0x4];                                      // 0x095C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	int64                                         CallFunc_Conv_IntToInt64_ReturnValue;              // 0x0960(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         K2Node_Event_RenownLevel;                          // 0x0968(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_96C[0x4];                                      // 0x096C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0970(0x0048)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x09B8(0x0010)(ReferenceParm)
-	class FText                                   CallFunc_Format_ReturnValue;                       // 0x09C8(0x0010)()
+	struct FSBZLobbyCharacterInfoUi               K2Node_Event_InLobbyInfo;                          // 0x0008(0x0480)(ConstParm)
+	struct FSBZUser                               K2Node_Event_InUserData;                           // 0x0488(0x04D8)(ConstParm)
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0960(0x0010)()
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x0970(0x0010)()
+	int32                                         K2Node_Event_InfamyLevel;                          // 0x0980(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_984[0x4];                                      // 0x0984(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	int64                                         CallFunc_Conv_IntToInt64_ReturnValue;              // 0x0988(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         K2Node_Event_RenownLevel;                          // 0x0990(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_994[0x4];                                      // 0x0994(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0998(0x0048)(HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x09E0(0x0010)(ReferenceParm)
+	class FText                                   CallFunc_Format_ReturnValue;                       // 0x09F0(0x0010)()
 };
 DUMPER7_ASSERTS_WBP_PlayerNameplate_C_ExecuteUbergraph_WBP_PlayerNameplate;
 
 // Function WBP_PlayerNameplate.WBP_PlayerNameplate_C.BP_SetUserData
-// 0x04C8 (0x04C8 - 0x0000)
+// 0x04D8 (0x04D8 - 0x0000)
 struct WBP_PlayerNameplate_C_BP_SetUserData final
 {
 public:
-	struct FSBZUser                               InUserData_BP_SetUserData;                         // 0x0000(0x04C8)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	struct FSBZUser                               InUserData_BP_SetUserData;                         // 0x0000(0x04D8)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 };
 DUMPER7_ASSERTS_WBP_PlayerNameplate_C_BP_SetUserData;
 
@@ -125,11 +125,11 @@ public:
 DUMPER7_ASSERTS_WBP_PlayerNameplate_C_BP_SetRenownLevel;
 
 // Function WBP_PlayerNameplate.WBP_PlayerNameplate_C.BP_SetLobbyInfo
-// 0x0468 (0x0468 - 0x0000)
+// 0x0480 (0x0480 - 0x0000)
 struct WBP_PlayerNameplate_C_BP_SetLobbyInfo final
 {
 public:
-	struct FSBZLobbyCharacterInfoUi               InLobbyInfo_BP_SetLobbyInfo;                       // 0x0000(0x0468)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	struct FSBZLobbyCharacterInfoUi               InLobbyInfo_BP_SetLobbyInfo;                       // 0x0000(0x0480)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 };
 DUMPER7_ASSERTS_WBP_PlayerNameplate_C_BP_SetLobbyInfo;
 

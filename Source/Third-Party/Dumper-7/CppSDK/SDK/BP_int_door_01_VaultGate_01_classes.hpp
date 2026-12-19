@@ -16,11 +16,13 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_int_door_01_VaultGate_01.BP_int_door_01_VaultGate_01_C
-// 0x0008 (0x0760 - 0x0758)
+// 0x0018 (0x0770 - 0x0758)
 class ABP_int_door_01_VaultGate_01_C final : public ABP_int_door_01_doubleSliding_C
 {
 public:
-	double                                        Slide_opening_factor_0;                            // 0x0758(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UBoxComponent*                          BoxInteractionB;                                   // 0x0758(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBoxComponent*                          BoxInteractionA;                                   // 0x0760(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	double                                        Slide_opening_factor_0;                            // 0x0768(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

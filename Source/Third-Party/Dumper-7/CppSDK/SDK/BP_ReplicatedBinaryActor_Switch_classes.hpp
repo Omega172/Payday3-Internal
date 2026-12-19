@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -35,14 +35,14 @@ public:
 	int32                                         LEDInt;                                            // 0x03B0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void SetC();
-	void SetB();
-	void SetA();
-	void ReceiveBeginPlay();
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void ExecuteUbergraph_BP_ReplicatedBinaryActor_Switch(int32 EntryPoint);
 	void BndEvt__BP_ReplicatedBinaryActor_Switch_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void ExecuteUbergraph_BP_ReplicatedBinaryActor_Switch(int32 EntryPoint);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void ReceiveBeginPlay();
+	void SetA();
+	void SetB();
+	void SetC();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

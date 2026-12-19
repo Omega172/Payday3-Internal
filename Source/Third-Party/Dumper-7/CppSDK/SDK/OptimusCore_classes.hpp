@@ -276,6 +276,85 @@ public:
 };
 DUMPER7_ASSERTS_IOptimusDeprecatedExecutionDataInterface;
 
+// Class OptimusCore.OptimusNode
+// 0x00E0 (0x0110 - 0x0030)
+class UOptimusNode : public UObject
+{
+public:
+	uint8                                         Pad_30[0x8];                                       // 0x0030(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   DisplayName;                                       // 0x0038(0x0010)(NonTransactional, NativeAccessSpecifierPrivate)
+	struct FVector2D                              GraphPosition;                                     // 0x0048(0x0010)(ZeroConstructor, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class UOptimusNodePin*>                Pins;                                              // 0x0058(0x0010)(ZeroConstructor, NonTransactional, UObjectWrapper, NativeAccessSpecifierPrivate, TObjectPtr)
+	TSet<class FName>                             ExpandedPins;                                      // 0x0068(0x0050)(NonTransactional, NativeAccessSpecifierPrivate)
+	EOptimusDiagnosticLevel                       DiagnosticLevel;                                   // 0x00B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_B9[0x57];                                      // 0x00B9(0x0057)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	bool SetGraphPosition(const struct FVector2D& InPosition);
+
+	class FText GetDisplayName() const;
+	struct FVector2D GetGraphPosition() const;
+	class FName GetNodeCategory() const;
+	class FName GetNodeName() const;
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("OptimusNode")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"OptimusNode")
+	}
+	static class UOptimusNode* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UOptimusNode>();
+	}
+};
+DUMPER7_ASSERTS_UOptimusNode;
+
+// Class OptimusCore.OptimusNode_ComputeKernelBase
+// 0x0008 (0x0118 - 0x0110)
+class UOptimusNode_ComputeKernelBase : public UOptimusNode, public IOptimusComputeKernelProvider
+{
+public:
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("OptimusNode_ComputeKernelBase")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"OptimusNode_ComputeKernelBase")
+	}
+	static class UOptimusNode_ComputeKernelBase* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UOptimusNode_ComputeKernelBase>();
+	}
+};
+DUMPER7_ASSERTS_UOptimusNode_ComputeKernelBase;
+
+// Class OptimusCore.OptimusNode_ComputeKernelFunction
+// 0x0000 (0x0118 - 0x0118)
+class UOptimusNode_ComputeKernelFunction final : public UOptimusNode_ComputeKernelBase
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("OptimusNode_ComputeKernelFunction")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"OptimusNode_ComputeKernelFunction")
+	}
+	static class UOptimusNode_ComputeKernelFunction* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UOptimusNode_ComputeKernelFunction>();
+	}
+};
+DUMPER7_ASSERTS_UOptimusNode_ComputeKernelFunction;
+
 // Class OptimusCore.OptimusExecutionDomainProvider
 // 0x0008 (0x0008 - 0x0000)
 class IOptimusExecutionDomainProvider
@@ -404,9 +483,9 @@ public:
 };
 DUMPER7_ASSERTS_IOptimusNodeFunctionLibraryOwner;
 
-// Class OptimusCore.OptimusNodeGraphCollectionOwner
+// Class OptimusCore.OptimusNodePinRouter
 // 0x0008 (0x0008 - 0x0000)
-class IOptimusNodeGraphCollectionOwner
+class IOptimusNodePinRouter
 {
 public:
 	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
@@ -414,15 +493,15 @@ public:
 public:
 	static class UClass* StaticClass()
 	{
-		STATIC_CLASS_IMPL("OptimusNodeGraphCollectionOwner")
+		STATIC_CLASS_IMPL("OptimusNodePinRouter")
 	}
 	static const class FName& StaticName()
 	{
-		STATIC_NAME_IMPL(L"OptimusNodeGraphCollectionOwner")
+		STATIC_NAME_IMPL(L"OptimusNodePinRouter")
 	}
-	static class IOptimusNodeGraphCollectionOwner* GetDefaultObj()
+	static class IOptimusNodePinRouter* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<IOptimusNodeGraphCollectionOwner>();
+		return GetDefaultObjImpl<IOptimusNodePinRouter>();
 	}
 
 	class UObject* AsUObject()
@@ -434,7 +513,7 @@ public:
 		return reinterpret_cast<const UObject*>(this);
 	}
 };
-DUMPER7_ASSERTS_IOptimusNodeGraphCollectionOwner;
+DUMPER7_ASSERTS_IOptimusNodePinRouter;
 
 // Class OptimusCore.OptimusNodeGraphProvider
 // 0x0008 (0x0008 - 0x0000)
@@ -468,70 +547,6 @@ public:
 };
 DUMPER7_ASSERTS_IOptimusNodeGraphProvider;
 
-// Class OptimusCore.OptimusNodePairProvider
-// 0x0008 (0x0008 - 0x0000)
-class IOptimusNodePairProvider
-{
-public:
-	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("OptimusNodePairProvider")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"OptimusNodePairProvider")
-	}
-	static class IOptimusNodePairProvider* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<IOptimusNodePairProvider>();
-	}
-
-	class UObject* AsUObject()
-	{
-		return reinterpret_cast<UObject*>(this);
-	}
-	const class UObject* AsUObject() const
-	{
-		return reinterpret_cast<const UObject*>(this);
-	}
-};
-DUMPER7_ASSERTS_IOptimusNodePairProvider;
-
-// Class OptimusCore.OptimusNodePinRouter
-// 0x0008 (0x0008 - 0x0000)
-class IOptimusNodePinRouter
-{
-public:
-	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("OptimusNodePinRouter")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"OptimusNodePinRouter")
-	}
-	static class IOptimusNodePinRouter* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<IOptimusNodePinRouter>();
-	}
-
-	class UObject* AsUObject()
-	{
-		return reinterpret_cast<UObject*>(this);
-	}
-	const class UObject* AsUObject() const
-	{
-		return reinterpret_cast<const UObject*>(this);
-	}
-};
-DUMPER7_ASSERTS_IOptimusNodePinRouter;
-
 // Class OptimusCore.OptimusNodeSubGraphReferencer
 // 0x0008 (0x0008 - 0x0000)
 class IOptimusNodeSubGraphReferencer
@@ -563,6 +578,94 @@ public:
 	}
 };
 DUMPER7_ASSERTS_IOptimusNodeSubGraphReferencer;
+
+// Class OptimusCore.OptimusNode_FunctionReference
+// 0x0050 (0x0160 - 0x0110)
+class UOptimusNode_FunctionReference final : public UOptimusNode, public IOptimusNodePinRouter, public IOptimusNodeGraphProvider, public IOptimusNodeSubGraphReferencer
+{
+public:
+	TSoftObjectPtr<class UOptimusFunctionNodeGraph> FunctionGraph;                                   // 0x0128(0x0030)(Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TWeakObjectPtr<class UOptimusNodePin>         DefaultComponentPin;                               // 0x0158(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("OptimusNode_FunctionReference")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"OptimusNode_FunctionReference")
+	}
+	static class UOptimusNode_FunctionReference* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UOptimusNode_FunctionReference>();
+	}
+};
+DUMPER7_ASSERTS_UOptimusNode_FunctionReference;
+
+// Class OptimusCore.OptimusNodeGraphCollectionOwner
+// 0x0008 (0x0008 - 0x0000)
+class IOptimusNodeGraphCollectionOwner
+{
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("OptimusNodeGraphCollectionOwner")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"OptimusNodeGraphCollectionOwner")
+	}
+	static class IOptimusNodeGraphCollectionOwner* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<IOptimusNodeGraphCollectionOwner>();
+	}
+
+	class UObject* AsUObject()
+	{
+		return reinterpret_cast<UObject*>(this);
+	}
+	const class UObject* AsUObject() const
+	{
+		return reinterpret_cast<const UObject*>(this);
+	}
+};
+DUMPER7_ASSERTS_IOptimusNodeGraphCollectionOwner;
+
+// Class OptimusCore.OptimusNodePairProvider
+// 0x0008 (0x0008 - 0x0000)
+class IOptimusNodePairProvider
+{
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("OptimusNodePairProvider")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"OptimusNodePairProvider")
+	}
+	static class IOptimusNodePairProvider* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<IOptimusNodePairProvider>();
+	}
+
+	class UObject* AsUObject()
+	{
+		return reinterpret_cast<UObject*>(this);
+	}
+	const class UObject* AsUObject() const
+	{
+		return reinterpret_cast<const UObject*>(this);
+	}
+};
+DUMPER7_ASSERTS_IOptimusNodePairProvider;
 
 // Class OptimusCore.OptimusNonCollapsibleNode
 // 0x0008 (0x0008 - 0x0000)
@@ -628,6 +731,31 @@ public:
 };
 DUMPER7_ASSERTS_IOptimusNonCopyableNode;
 
+// Class OptimusCore.OptimusNode_GraphTerminal
+// 0x0038 (0x0148 - 0x0110)
+class UOptimusNode_GraphTerminal final : public UOptimusNode, public IOptimusNodePinRouter, public IOptimusAlternativeSelectedObjectProvider, public IOptimusNonCollapsibleNode, public IOptimusNonCopyableNode
+{
+public:
+	EOptimusTerminalType                          TerminalType;                                      // 0x0130(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TWeakObjectPtr<class UOptimusNodePin>         DefaultComponentPin;                               // 0x0134(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_13C[0xC];                                      // 0x013C(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("OptimusNode_GraphTerminal")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"OptimusNode_GraphTerminal")
+	}
+	static class UOptimusNode_GraphTerminal* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UOptimusNode_GraphTerminal>();
+	}
+};
+DUMPER7_ASSERTS_UOptimusNode_GraphTerminal;
+
 // Class OptimusCore.OptimusOutputBufferWriter
 // 0x0008 (0x0008 - 0x0000)
 class IOptimusOutputBufferWriter
@@ -659,6 +787,31 @@ public:
 	}
 };
 DUMPER7_ASSERTS_IOptimusOutputBufferWriter;
+
+// Class OptimusCore.OptimusNode_SubGraphReference
+// 0x0038 (0x0148 - 0x0110)
+class UOptimusNode_SubGraphReference final : public UOptimusNode, public IOptimusNodePinRouter, public IOptimusNodeGraphProvider, public IOptimusNodeSubGraphReferencer
+{
+public:
+	class FName                                   SubGraphName;                                      // 0x0128(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TWeakObjectPtr<class UOptimusNodePin>         DefaultComponentPin;                               // 0x0134(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_13C[0xC];                                      // 0x013C(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("OptimusNode_SubGraphReference")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"OptimusNode_SubGraphReference")
+	}
+	static class UOptimusNode_SubGraphReference* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UOptimusNode_SubGraphReference>();
+	}
+};
+DUMPER7_ASSERTS_UOptimusNode_SubGraphReference;
 
 // Class OptimusCore.OptimusParameterBindingProvider
 // 0x0008 (0x0008 - 0x0000)
@@ -1710,6 +1863,30 @@ public:
 };
 DUMPER7_ASSERTS_UOptimusMorphTargetDataInterface;
 
+// Class OptimusCore.OptimusNodePair
+// 0x0010 (0x0040 - 0x0030)
+class UOptimusNodePair final : public UObject
+{
+public:
+	class UOptimusNode*                           First;                                             // 0x0030(0x0008)(ZeroConstructor, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected, TObjectPtr)
+	class UOptimusNode*                           Second;                                            // 0x0038(0x0008)(ZeroConstructor, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected, TObjectPtr)
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("OptimusNodePair")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"OptimusNodePair")
+	}
+	static class UOptimusNodePair* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UOptimusNodePair>();
+	}
+};
+DUMPER7_ASSERTS_UOptimusNodePair;
+
 // Class OptimusCore.OptimusMorphTargetDataProvider
 // 0x0008 (0x0038 - 0x0030)
 class UOptimusMorphTargetDataProvider final : public UComputeDataProvider
@@ -2193,43 +2370,6 @@ public:
 };
 DUMPER7_ASSERTS_UOptimusSkinnedMeshWriteDataProvider;
 
-// Class OptimusCore.OptimusNode
-// 0x00E0 (0x0110 - 0x0030)
-class UOptimusNode : public UObject
-{
-public:
-	uint8                                         Pad_30[0x8];                                       // 0x0030(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   DisplayName;                                       // 0x0038(0x0010)(NonTransactional, NativeAccessSpecifierPrivate)
-	struct FVector2D                              GraphPosition;                                     // 0x0048(0x0010)(ZeroConstructor, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TArray<class UOptimusNodePin*>                Pins;                                              // 0x0058(0x0010)(ZeroConstructor, NonTransactional, UObjectWrapper, NativeAccessSpecifierPrivate, TObjectPtr)
-	TSet<class FName>                             ExpandedPins;                                      // 0x0068(0x0050)(NonTransactional, NativeAccessSpecifierPrivate)
-	EOptimusDiagnosticLevel                       DiagnosticLevel;                                   // 0x00B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_B9[0x57];                                      // 0x00B9(0x0057)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	bool SetGraphPosition(const struct FVector2D& InPosition);
-
-	class FText GetDisplayName() const;
-	struct FVector2D GetGraphPosition() const;
-	class FName GetNodeCategory() const;
-	class FName GetNodeName() const;
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("OptimusNode")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"OptimusNode")
-	}
-	static class UOptimusNode* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UOptimusNode>();
-	}
-};
-DUMPER7_ASSERTS_UOptimusNode;
-
 // Class OptimusCore.OptimusNode_DataInterface
 // 0x0030 (0x0140 - 0x0110)
 class UOptimusNode_DataInterface : public UOptimusNode, public IOptimusDataInterfaceProvider, public IOptimusComponentBindingProvider, public IOptimusPinMutabilityDefiner, public IOptimusPropertyPinProvider
@@ -2298,28 +2438,6 @@ public:
 };
 DUMPER7_ASSERTS_UOptimusNode_ComponentSource;
 
-// Class OptimusCore.OptimusNode_ComputeKernelBase
-// 0x0008 (0x0118 - 0x0110)
-class UOptimusNode_ComputeKernelBase : public UOptimusNode, public IOptimusComputeKernelProvider
-{
-public:
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("OptimusNode_ComputeKernelBase")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"OptimusNode_ComputeKernelBase")
-	}
-	static class UOptimusNode_ComputeKernelBase* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UOptimusNode_ComputeKernelBase>();
-	}
-};
-DUMPER7_ASSERTS_UOptimusNode_ComputeKernelBase;
-
 // Class OptimusCore.OptimusNode_ComputeKernelFunctionGeneratorClass
 // 0x0078 (0x0288 - 0x0210)
 class UOptimusNode_ComputeKernelFunctionGeneratorClass final : public UClass
@@ -2349,26 +2467,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UOptimusNode_ComputeKernelFunctionGeneratorClass;
-
-// Class OptimusCore.OptimusNode_ComputeKernelFunction
-// 0x0000 (0x0118 - 0x0118)
-class UOptimusNode_ComputeKernelFunction final : public UOptimusNode_ComputeKernelBase
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("OptimusNode_ComputeKernelFunction")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"OptimusNode_ComputeKernelFunction")
-	}
-	static class UOptimusNode_ComputeKernelFunction* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UOptimusNode_ComputeKernelFunction>();
-	}
-};
-DUMPER7_ASSERTS_UOptimusNode_ComputeKernelFunction;
 
 // Class OptimusCore.OptimusNode_ConstantValueGeneratorClass
 // 0x0040 (0x0250 - 0x0210)
@@ -2450,30 +2548,6 @@ public:
 };
 DUMPER7_ASSERTS_UOptimusNode_CustomComputeKernel;
 
-// Class OptimusCore.OptimusNode_FunctionReference
-// 0x0050 (0x0160 - 0x0110)
-class UOptimusNode_FunctionReference final : public UOptimusNode, public IOptimusNodePinRouter, public IOptimusNodeGraphProvider, public IOptimusNodeSubGraphReferencer
-{
-public:
-	TSoftObjectPtr<class UOptimusFunctionNodeGraph> FunctionGraph;                                   // 0x0128(0x0030)(Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TWeakObjectPtr<class UOptimusNodePin>         DefaultComponentPin;                               // 0x0158(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("OptimusNode_FunctionReference")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"OptimusNode_FunctionReference")
-	}
-	static class UOptimusNode_FunctionReference* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UOptimusNode_FunctionReference>();
-	}
-};
-DUMPER7_ASSERTS_UOptimusNode_FunctionReference;
-
 // Class OptimusCore.OptimusNode_ResourceAccessorBase
 // 0x00C0 (0x01D0 - 0x0110)
 class UOptimusNode_ResourceAccessorBase : public UOptimusNode, public IOptimusDataInterfaceProvider, public IOptimusComponentBindingProvider, public IOptimusPinMutabilityDefiner, public IOptimusNonCollapsibleNode
@@ -2544,31 +2618,6 @@ public:
 };
 DUMPER7_ASSERTS_UOptimusNode_GetVariable;
 
-// Class OptimusCore.OptimusNode_GraphTerminal
-// 0x0038 (0x0148 - 0x0110)
-class UOptimusNode_GraphTerminal final : public UOptimusNode, public IOptimusNodePinRouter, public IOptimusAlternativeSelectedObjectProvider, public IOptimusNonCollapsibleNode, public IOptimusNonCopyableNode
-{
-public:
-	EOptimusTerminalType                          TerminalType;                                      // 0x0130(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TWeakObjectPtr<class UOptimusNodePin>         DefaultComponentPin;                               // 0x0134(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_13C[0xC];                                      // 0x013C(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("OptimusNode_GraphTerminal")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"OptimusNode_GraphTerminal")
-	}
-	static class UOptimusNode_GraphTerminal* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UOptimusNode_GraphTerminal>();
-	}
-};
-DUMPER7_ASSERTS_UOptimusNode_GraphTerminal;
-
 // Class OptimusCore.OptimusNode_LoopTerminal
 // 0x0068 (0x0178 - 0x0110)
 class UOptimusNode_LoopTerminal final : public UOptimusNode, public IOptimusNodeAdderPinProvider, public IOptimusUnnamedNodePinProvider, public IOptimusNodePairProvider, public IOptimusPinMutabilityDefiner, public IOptimusParameterBindingProvider
@@ -2636,31 +2685,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UOptimusNode_SetResource;
-
-// Class OptimusCore.OptimusNode_SubGraphReference
-// 0x0038 (0x0148 - 0x0110)
-class UOptimusNode_SubGraphReference final : public UOptimusNode, public IOptimusNodePinRouter, public IOptimusNodeGraphProvider, public IOptimusNodeSubGraphReferencer
-{
-public:
-	class FName                                   SubGraphName;                                      // 0x0128(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TWeakObjectPtr<class UOptimusNodePin>         DefaultComponentPin;                               // 0x0134(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_13C[0xC];                                      // 0x013C(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("OptimusNode_SubGraphReference")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"OptimusNode_SubGraphReference")
-	}
-	static class UOptimusNode_SubGraphReference* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UOptimusNode_SubGraphReference>();
-	}
-};
-DUMPER7_ASSERTS_UOptimusNode_SubGraphReference;
 
 // Class OptimusCore.OptimusActionStack
 // 0x00B0 (0x00E0 - 0x0030)
@@ -3071,30 +3095,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UOptimusNodeLink;
-
-// Class OptimusCore.OptimusNodePair
-// 0x0010 (0x0040 - 0x0030)
-class UOptimusNodePair final : public UObject
-{
-public:
-	class UOptimusNode*                           First;                                             // 0x0030(0x0008)(ZeroConstructor, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected, TObjectPtr)
-	class UOptimusNode*                           Second;                                            // 0x0038(0x0008)(ZeroConstructor, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected, TObjectPtr)
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("OptimusNodePair")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"OptimusNodePair")
-	}
-	static class UOptimusNodePair* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UOptimusNodePair>();
-	}
-};
-DUMPER7_ASSERTS_UOptimusNodePair;
 
 // Class OptimusCore.OptimusNodePin
 // 0x0098 (0x00C8 - 0x0030)

@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_SBZNiagaraWwise_TrashbinRollout01.BP_SBZNiagaraWwise_TrashbinRollout01_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_SBZNiagaraWwise_TrashbinRollout01_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_SBZNiagaraWwise_TrashbinRollout01.BP_SBZNiagaraWwise_TrashbinRollout01_C.ExecuteUbergraph_BP_SBZNiagaraWwise_TrashbinRollout01
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void ABP_SBZNiagaraWwise_TrashbinRollout01_C::ExecuteUbergraph_BP_SBZNiagaraWwis
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_SBZNiagaraWwise_TrashbinRollout01.BP_SBZNiagaraWwise_TrashbinRollout01_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_SBZNiagaraWwise_TrashbinRollout01_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

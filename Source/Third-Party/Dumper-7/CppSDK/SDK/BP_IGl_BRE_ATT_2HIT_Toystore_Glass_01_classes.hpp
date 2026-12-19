@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "BPS_GlassHit_VFXData_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "BPS_GlassHit_VFXData_structs.hpp"
 #include "BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL_classes.hpp"
 
 

@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_SecureBagArea_01.BP_SecureBagArea_01_C.ExecuteUbergraph_BP_SecureBagArea_01
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_SecureBagArea_01_C::ExecuteUbergraph_BP_SecureBagArea_01(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_SecureBagArea_01_C", "ExecuteUbergraph_BP_SecureBagArea_01", FuncInfo);
-
-	Params::BP_SecureBagArea_01_C_ExecuteUbergraph_BP_SecureBagArea_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_SecureBagArea_01.BP_SecureBagArea_01_C.addBagHandle
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -47,6 +29,24 @@ void ABP_SecureBagArea_01_C::addBagHandle(const struct FSBZBagHandle& BagHandle)
 	Params::BP_SecureBagArea_01_C_addBagHandle Parms{};
 
 	Parms.BagHandle = std::move(BagHandle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_SecureBagArea_01.BP_SecureBagArea_01_C.ExecuteUbergraph_BP_SecureBagArea_01
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_SecureBagArea_01_C::ExecuteUbergraph_BP_SecureBagArea_01(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_SecureBagArea_01_C", "ExecuteUbergraph_BP_SecureBagArea_01", FuncInfo);
+
+	Params::BP_SecureBagArea_01_C_ExecuteUbergraph_BP_SecureBagArea_01 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

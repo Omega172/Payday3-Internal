@@ -16,35 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_DroneSpawner.BP_DroneSpawner_C.SpawnedPawnDelegate_Event_0
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_DroneSpawner.BP_DroneSpawner_C.ExecuteUbergraph_BP_DroneSpawner
+// (Final, UbergraphFunction)
 // Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DroneSpawner_C::SpawnedPawnDelegate_Event_0(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void ABP_DroneSpawner_C::ExecuteUbergraph_BP_DroneSpawner(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnedPawnDelegate_Event_0", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_DroneSpawner_C", "ExecuteUbergraph_BP_DroneSpawner", FuncInfo);
 
-	Params::BP_DroneSpawner_C_SpawnedPawnDelegate_Event_0 Parms{};
+	Params::BP_DroneSpawner_C_ExecuteUbergraph_BP_DroneSpawner Parms{};
 
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_DroneSpawner.BP_DroneSpawner_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_DroneSpawner_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -60,19 +46,33 @@ void ABP_DroneSpawner_C::OnSelectedTick()
 }
 
 
-// Function BP_DroneSpawner.BP_DroneSpawner_C.ExecuteUbergraph_BP_DroneSpawner
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_DroneSpawner.BP_DroneSpawner_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_DroneSpawner_C::ExecuteUbergraph_BP_DroneSpawner(int32 EntryPoint)
+void ABP_DroneSpawner_C::ReceiveBeginPlay()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_DroneSpawner_C", "ExecuteUbergraph_BP_DroneSpawner", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_DroneSpawner_C_ExecuteUbergraph_BP_DroneSpawner Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.EntryPoint = EntryPoint;
+
+// Function BP_DroneSpawner.BP_DroneSpawner_C.SpawnedPawnDelegate_Event_0
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void ABP_DroneSpawner_C::SpawnedPawnDelegate_Event_0(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnedPawnDelegate_Event_0", FnName));
+
+	Params::BP_DroneSpawner_C_SpawnedPawnDelegate_Event_0 Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

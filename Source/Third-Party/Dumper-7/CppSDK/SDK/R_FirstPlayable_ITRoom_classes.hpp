@@ -24,8 +24,8 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void OnRandomSublevelPlaced();
 	void ExecuteUbergraph_R_FirstPlayable_ITRoom(int32 EntryPoint);
+	void OnRandomSublevelPlaced();
 
 public:
 	static class UClass* StaticClass()

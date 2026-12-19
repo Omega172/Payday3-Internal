@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -45,12 +45,12 @@ public:
 	class ASBZAmbientSound*                       SBZAmbientSound_DistantSiren_01_16_ExecuteUbergraph_A_SnGBB_RefProperty; // 0x0460(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveBeginPlay();
-	void HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged);
-	void FirstResponders_Arrived();
-	void ExecuteUbergraph_A_SnGBB(int32 EntryPoint);
-	void BndEvt__A_BranchBank_TriggerBox_1_K2Node_ActorBoundEvent_0_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
 	void BndEvt__A_BranchBank_TriggerBox2_4_K2Node_ActorBoundEvent_1_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
+	void BndEvt__A_BranchBank_TriggerBox_1_K2Node_ActorBoundEvent_0_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
+	void ExecuteUbergraph_A_SnGBB(int32 EntryPoint);
+	void FirstResponders_Arrived();
+	void HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

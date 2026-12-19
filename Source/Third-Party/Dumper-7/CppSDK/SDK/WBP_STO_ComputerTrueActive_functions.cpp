@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function WBP_STO_ComputerTrueActive.WBP_STO_ComputerTrueActive_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_STO_ComputerTrueActive_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_STO_ComputerTrueActive.WBP_STO_ComputerTrueActive_C.ExecuteUbergraph_WBP_STO_ComputerTrueActive
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void UWBP_STO_ComputerTrueActive_C::ExecuteUbergraph_WBP_STO_ComputerTrueActive(
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_STO_ComputerTrueActive.WBP_STO_ComputerTrueActive_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_STO_ComputerTrueActive_C::Construct()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_DAT_IGl_BRE_ATT_2HIT44.BP_DAT_IGl_BRE_ATT_2HIT44_C.ExecuteUbergraph_BP_DAT_IGl_BRE_ATT_2HIT44
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_DAT_IGl_BRE_ATT_2HIT44_C::ExecuteUbergraph_BP_DAT_IGl_BRE_ATT_2HIT44(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_DAT_IGl_BRE_ATT_2HIT44_C", "ExecuteUbergraph_BP_DAT_IGl_BRE_ATT_2HIT44", FuncInfo);
-
-	Params::BP_DAT_IGl_BRE_ATT_2HIT44_C_ExecuteUbergraph_BP_DAT_IGl_BRE_ATT_2HIT44 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_DAT_IGl_BRE_ATT_2HIT44.BP_DAT_IGl_BRE_ATT_2HIT44_C.BndEvt__BP_DAT_IGl_BRE_ATT_2HIT44_SBZAirNavLink_K2Node_ComponentBoundEvent_0_SBZDynamicAirNavLinkDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
 // Parameters:
@@ -47,6 +29,24 @@ void ABP_DAT_IGl_BRE_ATT_2HIT44_C::BndEvt__BP_DAT_IGl_BRE_ATT_2HIT44_SBZAirNavLi
 	Params::BP_DAT_IGl_BRE_ATT_2HIT44_C_BndEvt__BP_DAT_IGl_BRE_ATT_2HIT44_SBZAirNavLink_K2Node_ComponentBoundEvent_0_SBZDynamicAirNavLinkDelegate__DelegateSignature Parms{};
 
 	Parms.NavLinkUser = NavLinkUser;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_DAT_IGl_BRE_ATT_2HIT44.BP_DAT_IGl_BRE_ATT_2HIT44_C.ExecuteUbergraph_BP_DAT_IGl_BRE_ATT_2HIT44
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_DAT_IGl_BRE_ATT_2HIT44_C::ExecuteUbergraph_BP_DAT_IGl_BRE_ATT_2HIT44(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_DAT_IGl_BRE_ATT_2HIT44_C", "ExecuteUbergraph_BP_DAT_IGl_BRE_ATT_2HIT44", FuncInfo);
+
+	Params::BP_DAT_IGl_BRE_ATT_2HIT44_C_ExecuteUbergraph_BP_DAT_IGl_BRE_ATT_2HIT44 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

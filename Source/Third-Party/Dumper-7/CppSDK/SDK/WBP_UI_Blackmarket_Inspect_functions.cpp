@@ -37,6 +37,18 @@ bool UWBP_UI_Blackmarket_Inspect_C::CanInspectItem(const class USBZInventoryBase
 }
 
 
+// Function WBP_UI_Blackmarket_Inspect.WBP_UI_Blackmarket_Inspect_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_UI_Blackmarket_Inspect_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_UI_Blackmarket_Inspect.WBP_UI_Blackmarket_Inspect_C.ExecuteUbergraph_WBP_UI_Blackmarket_Inspect
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -127,6 +139,24 @@ void UWBP_UI_Blackmarket_Inspect_C::OnGainedStackFocused(const class FName& Prev
 }
 
 
+// Function WBP_UI_Blackmarket_Inspect.WBP_UI_Blackmarket_Inspect_C.OnInfoPanelCanScrollChanged
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bCanScroll                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_UI_Blackmarket_Inspect_C::OnInfoPanelCanScrollChanged(bool bCanScroll)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInfoPanelCanScrollChanged", FnName));
+
+	Params::WBP_UI_Blackmarket_Inspect_C_OnInfoPanelCanScrollChanged Parms{};
+
+	Parms.bCanScroll = bCanScroll;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_UI_Blackmarket_Inspect.WBP_UI_Blackmarket_Inspect_C.OnInterrupted_A165E7FC40F3743584AB39B8F67756E1
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -208,6 +238,18 @@ void UWBP_UI_Blackmarket_Inspect_C::OnNotifyEnd_A165E7FC40F3743584AB39B8F67756E1
 	Parms.NotifyName = NotifyName;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_UI_Blackmarket_Inspect.WBP_UI_Blackmarket_Inspect_C.RefreshControlsReference
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_Blackmarket_Inspect_C::RefreshControlsReference()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshControlsReference", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

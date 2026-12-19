@@ -17,7 +17,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass WBP_UI_TutorialPopUpBody.WBP_UI_TutorialPopUpBody_C
-// 0x0040 (0x0360 - 0x0320)
+// 0x0068 (0x0388 - 0x0320)
 class UWBP_UI_TutorialPopUpBody_C final : public USBZTutorialPopUpBody
 {
 public:
@@ -28,7 +28,7 @@ public:
 	class UWBP_UI_TutorialControlsReference_C*    WBP_UI_TutorialControlsReference;                  // 0x0340(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UBinkMediaTexture*                      Tutorial_Video_Texture;                            // 0x0348(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 	class UBinkMediaPlayer*                       Tutorial_Video_Media_Player;                       // 0x0350(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
-	class USBZTutorialPopUpDataAsset*             In_Pop_Up_Data_Asset;                              // 0x0358(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
+	TSoftObjectPtr<class USBZTutorialPopUpDataAsset> PreviewPopupData;                               // 0x0358(0x0030)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_WBP_UI_TutorialPopUpBody(int32 EntryPoint);

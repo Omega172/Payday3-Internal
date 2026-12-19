@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function R_Fort_SecurityRoom.R_Fort_SecurityRoom_C.RandomizedRoomTest_RemoteEvent1
-// (BlueprintCallable, BlueprintEvent)
-
-void AR_Fort_SecurityRoom_C::RandomizedRoomTest_RemoteEvent1()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizedRoomTest_RemoteEvent1", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function R_Fort_SecurityRoom.R_Fort_SecurityRoom_C.ExecuteUbergraph_R_Fort_SecurityRoom
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void AR_Fort_SecurityRoom_C::ExecuteUbergraph_R_Fort_SecurityRoom(int32 EntryPoi
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function R_Fort_SecurityRoom.R_Fort_SecurityRoom_C.RandomizedRoomTest_RemoteEvent1
+// (BlueprintCallable, BlueprintEvent)
+
+void AR_Fort_SecurityRoom_C::RandomizedRoomTest_RemoteEvent1()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizedRoomTest_RemoteEvent1", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

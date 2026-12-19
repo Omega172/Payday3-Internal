@@ -41,4 +41,11 @@ public:
 };
 DUMPER7_ASSERTS_ABP_DoctorBag_EQP__FAnimBlueprintGeneratedConstantData;
 
+// ScriptStruct ABP_DoctorBag_EQP.ABP_DoctorBag_EQP_C.AnimBlueprintGeneratedMutableData
+// 0x0000 (0x0001 - 0x0001)
+struct ABP_DoctorBag_EQP::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
+{
+};
+DUMPER7_ASSERTS_ABP_DoctorBag_EQP__FAnimBlueprintGeneratedMutableData;
+
 SDK_NAMESPACE_END

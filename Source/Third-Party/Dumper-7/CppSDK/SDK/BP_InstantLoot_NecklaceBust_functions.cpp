@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_InstantLoot_NecklaceBust.BP_InstantLoot_NecklaceBust_C.OnLooted
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// bool                                    bDoCosmetics_OnLooted                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_InstantLoot_NecklaceBust_C::OnLooted(bool bDoCosmetics_OnLooted)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLooted", FnName));
-
-	Params::BP_InstantLoot_NecklaceBust_C_OnLooted Parms{};
-
-	Parms.bDoCosmetics_OnLooted = bDoCosmetics_OnLooted;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_InstantLoot_NecklaceBust.BP_InstantLoot_NecklaceBust_C.ExecuteUbergraph_BP_InstantLoot_NecklaceBust
 // (Final, UbergraphFunction)
 // Parameters:
@@ -47,6 +29,24 @@ void ABP_InstantLoot_NecklaceBust_C::ExecuteUbergraph_BP_InstantLoot_NecklaceBus
 	Params::BP_InstantLoot_NecklaceBust_C_ExecuteUbergraph_BP_InstantLoot_NecklaceBust Parms{};
 
 	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_InstantLoot_NecklaceBust.BP_InstantLoot_NecklaceBust_C.OnLooted
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_InstantLoot_NecklaceBust_C::OnLooted(bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLooted", FnName));
+
+	Params::BP_InstantLoot_NecklaceBust_C_OnLooted Parms{};
+
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

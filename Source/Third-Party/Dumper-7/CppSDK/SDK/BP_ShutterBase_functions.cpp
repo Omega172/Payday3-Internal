@@ -16,77 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ShutterBase.BP_ShutterBase_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_ShutterBase_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ShutterBase.BP_ShutterBase_C.SetStateFunction
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ShutterBase.BP_ShutterBase_C.ExecuteUbergraph_BP_ShutterBase
+// (Final, UbergraphFunction)
 // Parameters:
-// ESBZVehicleDoorState                    State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    animateOpening                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ShutterBase_C::SetStateFunction(ESBZVehicleDoorState State, bool animateOpening)
+void ABP_ShutterBase_C::ExecuteUbergraph_BP_ShutterBase(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateFunction", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ShutterBase_C", "ExecuteUbergraph_BP_ShutterBase", FuncInfo);
 
-	Params::BP_ShutterBase_C_SetStateFunction Parms{};
+	Params::BP_ShutterBase_C_ExecuteUbergraph_BP_ShutterBase Parms{};
 
-	Parms.State = State;
-	Parms.animateOpening = animateOpening;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ShutterBase.BP_ShutterBase_C.setShutterCollision
-// (Private, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    open                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ShutterBase_C::setShutterCollision(bool open)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setShutterCollision", FnName));
-
-	Params::BP_ShutterBase_C_setShutterCollision Parms{};
-
-	Parms.open = open;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ShutterBase.BP_ShutterBase_C.open_timeline__UpdateFunc
-// (BlueprintEvent)
-
-void ABP_ShutterBase_C::open_timeline__UpdateFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"open_timeline__UpdateFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ShutterBase.BP_ShutterBase_C.open_timeline__FinishedFunc
-// (BlueprintEvent)
-
-void ABP_ShutterBase_C::open_timeline__FinishedFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"open_timeline__FinishedFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -110,21 +54,77 @@ void ABP_ShutterBase_C::OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics)
 }
 
 
-// Function BP_ShutterBase.BP_ShutterBase_C.ExecuteUbergraph_BP_ShutterBase
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_ShutterBase.BP_ShutterBase_C.open_timeline__FinishedFunc
+// (BlueprintEvent)
 
-void ABP_ShutterBase_C::ExecuteUbergraph_BP_ShutterBase(int32 EntryPoint)
+void ABP_ShutterBase_C::open_timeline__FinishedFunc()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ShutterBase_C", "ExecuteUbergraph_BP_ShutterBase", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"open_timeline__FinishedFunc", FnName));
 
-	Params::BP_ShutterBase_C_ExecuteUbergraph_BP_ShutterBase Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.EntryPoint = EntryPoint;
+
+// Function BP_ShutterBase.BP_ShutterBase_C.open_timeline__UpdateFunc
+// (BlueprintEvent)
+
+void ABP_ShutterBase_C::open_timeline__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"open_timeline__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ShutterBase.BP_ShutterBase_C.setShutterCollision
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    open                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ShutterBase_C::setShutterCollision(bool open)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setShutterCollision", FnName));
+
+	Params::BP_ShutterBase_C_setShutterCollision Parms{};
+
+	Parms.open = open;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ShutterBase.BP_ShutterBase_C.SetStateFunction
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESBZVehicleDoorState                    State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    animateOpening                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ShutterBase_C::SetStateFunction(ESBZVehicleDoorState State, bool animateOpening)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateFunction", FnName));
+
+	Params::BP_ShutterBase_C_SetStateFunction Parms{};
+
+	Parms.State = State;
+	Parms.animateOpening = animateOpening;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ShutterBase.BP_ShutterBase_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ShutterBase_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

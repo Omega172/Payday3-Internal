@@ -31,11 +31,11 @@ public:
 	class ASBZRoomVolume*                         SBZRoomVolume8_3_ExecuteUbergraph_G_SnGBB_Coverpoints_RefProperty; // 0x0400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnLevelModifiersApplied(ESBZDifficulty InDifficulty_OnLevelModifiersApplied, const TArray<ESBZSecurityCompany>& InCompanies_OnLevelModifiersApplied);
-	void ExecuteUbergraph_G_SnGBB_Coverpoints(int32 EntryPoint);
-	void BranchBank_Stairs();
-	void BranchBank_Roof();
 	void BranchBank_Kitchen();
+	void BranchBank_Roof();
+	void BranchBank_Stairs();
+	void ExecuteUbergraph_G_SnGBB_Coverpoints(int32 EntryPoint);
+	void OnLevelModifiersApplied(ESBZDifficulty InDifficulty, const TArray<ESBZSecurityCompany>& InCompanies);
 
 public:
 	static class UClass* StaticClass()

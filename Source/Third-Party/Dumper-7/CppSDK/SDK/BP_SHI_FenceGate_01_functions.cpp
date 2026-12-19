@@ -16,59 +16,27 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.anim_timeline__FinishedFunc
+// (BlueprintEvent)
 
-void ABP_SHI_FenceGate_01_C::UserConstructionScript()
+void ABP_SHI_FenceGate_01_C::anim_timeline__FinishedFunc()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"anim_timeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.setOpen
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.anim_timeline__UpdateFunc
+// (BlueprintEvent)
 
-void ABP_SHI_FenceGate_01_C::setOpen()
+void ABP_SHI_FenceGate_01_C::anim_timeline__UpdateFunc()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setOpen", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"anim_timeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.setClosed
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_SHI_FenceGate_01_C::setClosed()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setClosed", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bStateToChangeTo_OnStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_SHI_FenceGate_01_C::OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
-
-	Params::BP_SHI_FenceGate_01_C_OnStateChanged Parms{};
-
-	Parms.bStateToChangeTo_OnStateChanged = bStateToChangeTo_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -90,25 +58,57 @@ void ABP_SHI_FenceGate_01_C::ExecuteUbergraph_BP_SHI_FenceGate_01(int32 EntryPoi
 }
 
 
-// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.anim_timeline__UpdateFunc
-// (BlueprintEvent)
+// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bStateToChangeTo                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_SHI_FenceGate_01_C::anim_timeline__UpdateFunc()
+void ABP_SHI_FenceGate_01_C::OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"anim_timeline__UpdateFunc", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+
+	Params::BP_SHI_FenceGate_01_C_OnStateChanged Parms{};
+
+	Parms.bStateToChangeTo = bStateToChangeTo;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.setClosed
+// (BlueprintCallable, BlueprintEvent)
+
+void ABP_SHI_FenceGate_01_C::setClosed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setClosed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.anim_timeline__FinishedFunc
-// (BlueprintEvent)
+// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.setOpen
+// (BlueprintCallable, BlueprintEvent)
 
-void ABP_SHI_FenceGate_01_C::anim_timeline__FinishedFunc()
+void ABP_SHI_FenceGate_01_C::setOpen()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"anim_timeline__FinishedFunc", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setOpen", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_SHI_FenceGate_01.BP_SHI_FenceGate_01_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_SHI_FenceGate_01_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

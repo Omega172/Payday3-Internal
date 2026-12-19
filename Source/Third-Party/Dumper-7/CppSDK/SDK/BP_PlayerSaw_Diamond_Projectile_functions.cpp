@@ -16,37 +16,41 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_PlayerSaw_Diamond_Projectile.BP_PlayerSaw_Diamond_Projectile_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
+// Function BP_PlayerSaw_Diamond_Projectile.BP_PlayerSaw_Diamond_Projectile_C.BndEvt__BP_PlayerSaw_Diamond_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// float                                   DeltaSeconds_ReceiveTick                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UActorComponent*                  Component                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bReset                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PlayerSaw_Diamond_Projectile_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
+void ABP_PlayerSaw_Diamond_Projectile_C::BndEvt__BP_PlayerSaw_Diamond_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature(class UActorComponent* Component, bool bReset)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_PlayerSaw_Diamond_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature", FnName));
 
-	Params::BP_PlayerSaw_Diamond_Projectile_C_ReceiveTick Parms{};
+	Params::BP_PlayerSaw_Diamond_Projectile_C_BndEvt__BP_PlayerSaw_Diamond_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature Parms{};
 
-	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
+	Parms.Component = Component;
+	Parms.bReset = bReset;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_PlayerSaw_Diamond_Projectile.BP_PlayerSaw_Diamond_Projectile_C.ExecuteUbergraph_BP_PlayerSaw_Diamond_Projectile
-// (Final, UbergraphFunction, HasDefaults)
+// Function BP_PlayerSaw_Diamond_Projectile.BP_PlayerSaw_Diamond_Projectile_C.BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature
+// (HasOutParams, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FHitResult&                ImpactResult                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
+// const struct FVector&                   ImpactVelocity                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PlayerSaw_Diamond_Projectile_C::ExecuteUbergraph_BP_PlayerSaw_Diamond_Projectile(int32 EntryPoint)
+void ABP_PlayerSaw_Diamond_Projectile_C::BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature(const struct FHitResult& ImpactResult, const struct FVector& ImpactVelocity)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_PlayerSaw_Diamond_Projectile_C", "ExecuteUbergraph_BP_PlayerSaw_Diamond_Projectile", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature", FnName));
 
-	Params::BP_PlayerSaw_Diamond_Projectile_C_ExecuteUbergraph_BP_PlayerSaw_Diamond_Projectile Parms{};
+	Params::BP_PlayerSaw_Diamond_Projectile_C_BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.ImpactResult = std::move(ImpactResult);
+	Parms.ImpactVelocity = std::move(ImpactVelocity);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -78,41 +82,37 @@ void ABP_PlayerSaw_Diamond_Projectile_C::BndEvt__BP_PlayerSaw_Silent_Projectile_
 }
 
 
-// Function BP_PlayerSaw_Diamond_Projectile.BP_PlayerSaw_Diamond_Projectile_C.BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature
-// (HasOutParams, BlueprintEvent)
+// Function BP_PlayerSaw_Diamond_Projectile.BP_PlayerSaw_Diamond_Projectile_C.ExecuteUbergraph_BP_PlayerSaw_Diamond_Projectile
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// const struct FHitResult&                ImpactResult                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
-// const struct FVector&                   ImpactVelocity                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PlayerSaw_Diamond_Projectile_C::BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature(const struct FHitResult& ImpactResult, const struct FVector& ImpactVelocity)
+void ABP_PlayerSaw_Diamond_Projectile_C::ExecuteUbergraph_BP_PlayerSaw_Diamond_Projectile(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_PlayerSaw_Diamond_Projectile_C", "ExecuteUbergraph_BP_PlayerSaw_Diamond_Projectile", FuncInfo);
 
-	Params::BP_PlayerSaw_Diamond_Projectile_C_BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature Parms{};
+	Params::BP_PlayerSaw_Diamond_Projectile_C_ExecuteUbergraph_BP_PlayerSaw_Diamond_Projectile Parms{};
 
-	Parms.ImpactResult = std::move(ImpactResult);
-	Parms.ImpactVelocity = std::move(ImpactVelocity);
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_PlayerSaw_Diamond_Projectile.BP_PlayerSaw_Diamond_Projectile_C.BndEvt__BP_PlayerSaw_Diamond_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature
-// (BlueprintEvent)
+// Function BP_PlayerSaw_Diamond_Projectile.BP_PlayerSaw_Diamond_Projectile_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
 // Parameters:
-// class UActorComponent*                  Component                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bReset                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PlayerSaw_Diamond_Projectile_C::BndEvt__BP_PlayerSaw_Diamond_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature(class UActorComponent* Component, bool bReset)
+void ABP_PlayerSaw_Diamond_Projectile_C::ReceiveTick(float DeltaSeconds)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_PlayerSaw_Diamond_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
-	Params::BP_PlayerSaw_Diamond_Projectile_C_BndEvt__BP_PlayerSaw_Diamond_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature Parms{};
+	Params::BP_PlayerSaw_Diamond_Projectile_C_ReceiveTick Parms{};
 
-	Parms.Component = Component;
-	Parms.bReset = bReset;
+	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

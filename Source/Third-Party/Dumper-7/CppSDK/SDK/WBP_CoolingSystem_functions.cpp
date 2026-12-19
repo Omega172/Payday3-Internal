@@ -16,63 +16,15 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_CoolingSystem.WBP_CoolingSystem_C.Progress
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// double                                  Percentage                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_CoolingSystem_C::Progress(double Percentage)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Progress", FnName));
-
-	Params::WBP_CoolingSystem_C_Progress Parms{};
-
-	Parms.Percentage = Percentage;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_CoolingSystem.WBP_CoolingSystem_C.NotActive
+// Function WBP_CoolingSystem.WBP_CoolingSystem_C.Completed
 // (BlueprintCallable, BlueprintEvent)
 
-void UWBP_CoolingSystem_C::NotActive()
+void UWBP_CoolingSystem_C::Completed()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NotActive", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Completed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_CoolingSystem.WBP_CoolingSystem_C.Interrupted
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_CoolingSystem_C::Interrupted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Interrupted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_CoolingSystem.WBP_CoolingSystem_C.HideAllWidgetsButOne
-// (Private, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UWidget*                          WidgetToShow                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_CoolingSystem_C::HideAllWidgetsButOne(class UWidget* WidgetToShow)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideAllWidgetsButOne", FnName));
-
-	Params::WBP_CoolingSystem_C_HideAllWidgetsButOne Parms{};
-
-	Parms.WidgetToShow = WidgetToShow;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -94,15 +46,63 @@ void UWBP_CoolingSystem_C::ExecuteUbergraph_WBP_CoolingSystem(int32 EntryPoint)
 }
 
 
-// Function WBP_CoolingSystem.WBP_CoolingSystem_C.Completed
-// (BlueprintCallable, BlueprintEvent)
+// Function WBP_CoolingSystem.WBP_CoolingSystem_C.HideAllWidgetsButOne
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UWidget*                          WidgetToShow                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_CoolingSystem_C::Completed()
+void UWBP_CoolingSystem_C::HideAllWidgetsButOne(class UWidget* WidgetToShow)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Completed", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideAllWidgetsButOne", FnName));
+
+	Params::WBP_CoolingSystem_C_HideAllWidgetsButOne Parms{};
+
+	Parms.WidgetToShow = WidgetToShow;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_CoolingSystem.WBP_CoolingSystem_C.Interrupted
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_CoolingSystem_C::Interrupted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Interrupted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_CoolingSystem.WBP_CoolingSystem_C.NotActive
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_CoolingSystem_C::NotActive()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NotActive", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_CoolingSystem.WBP_CoolingSystem_C.Progress
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// double                                  Percentage_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_CoolingSystem_C::Progress(double Percentage_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Progress", FnName));
+
+	Params::WBP_CoolingSystem_C_Progress Parms{};
+
+	Parms.Percentage_0 = Percentage_0;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

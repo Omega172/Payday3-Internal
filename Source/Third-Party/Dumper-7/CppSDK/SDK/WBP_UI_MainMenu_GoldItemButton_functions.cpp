@@ -77,7 +77,7 @@ void UWBP_UI_MainMenu_GoldItemButton_C::DisabledButtonSelected()
 
 
 // Function WBP_UI_MainMenu_GoldItemButton.WBP_UI_MainMenu_GoldItemButton_C.ExecuteUbergraph_WBP_UI_MainMenu_GoldItemButton
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
@@ -226,18 +226,6 @@ void UWBP_UI_MainMenu_GoldItemButton_C::PreConstruct(bool IsDesignTime)
 }
 
 
-// Function WBP_UI_MainMenu_GoldItemButton.WBP_UI_MainMenu_GoldItemButton_C.SetGoldProgress
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void UWBP_UI_MainMenu_GoldItemButton_C::SetGoldProgress()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGoldProgress", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function WBP_UI_MainMenu_GoldItemButton.WBP_UI_MainMenu_GoldItemButton_C.SetPrice
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -253,38 +241,6 @@ void UWBP_UI_MainMenu_GoldItemButton_C::SetPrice(int64 Price, ESBZCurrencyCode C
 
 	Parms.Price = Price;
 	Parms.Currency = Currency;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_MainMenu_GoldItemButton.WBP_UI_MainMenu_GoldItemButton_C.SetTimer
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void UWBP_UI_MainMenu_GoldItemButton_C::SetTimer()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTimer", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_UI_MainMenu_GoldItemButton.WBP_UI_MainMenu_GoldItemButton_C.Tick
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-// Parameters:
-// const struct FGeometry&                 MyGeometry                                             (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
-// float                                   InDeltaTime                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_MainMenu_GoldItemButton_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
-
-	Params::WBP_UI_MainMenu_GoldItemButton_C_Tick Parms{};
-
-	Parms.MyGeometry = std::move(MyGeometry);
-	Parms.InDeltaTime = InDeltaTime;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

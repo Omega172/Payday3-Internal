@@ -16,65 +16,41 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.Timeline_0__UpdateFunc
+// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.BndEvt__BP_DAT_PipeValverIntActor_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
 // (BlueprintEvent)
-
-void ABP_DAT_PipeValverIntActor_C::Timeline_0__UpdateFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.Timeline_0__FinishedFunc
-// (BlueprintEvent)
-
-void ABP_DAT_PipeValverIntActor_C::Timeline_0__FinishedFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.SetStateInt
-// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   NewParam                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DAT_PipeValverIntActor_C::SetStateInt(int32 NewParam)
+void ABP_DAT_PipeValverIntActor_C::BndEvt__BP_DAT_PipeValverIntActor_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateInt", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_DAT_PipeValverIntActor_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature", FnName));
 
-	Params::BP_DAT_PipeValverIntActor_C_SetStateInt Parms{};
+	Params::BP_DAT_PipeValverIntActor_C_BndEvt__BP_DAT_PipeValverIntActor_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature Parms{};
 
-	Parms.NewParam = NewParam;
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
+// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.ExecuteUbergraph_BP_DAT_PipeValverIntActor
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// int32                                   OldState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DAT_PipeValverIntActor_C::OnStateChanged(int32 OldState_OnStateChanged, int32 NewState_OnStateChanged, bool bDoCosmetics_OnStateChanged)
+void ABP_DAT_PipeValverIntActor_C::ExecuteUbergraph_BP_DAT_PipeValverIntActor(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_DAT_PipeValverIntActor_C", "ExecuteUbergraph_BP_DAT_PipeValverIntActor", FuncInfo);
 
-	Params::BP_DAT_PipeValverIntActor_C_OnStateChanged Parms{};
+	Params::BP_DAT_PipeValverIntActor_C_ExecuteUbergraph_BP_DAT_PipeValverIntActor Parms{};
 
-	Parms.OldState_OnStateChanged = OldState_OnStateChanged;
-	Parms.NewState_OnStateChanged = NewState_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -98,43 +74,67 @@ class FText ABP_DAT_PipeValverIntActor_C::GetMarkerText()
 }
 
 
-// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.ExecuteUbergraph_BP_DAT_PipeValverIntActor
-// (Final, UbergraphFunction, HasDefaults)
+// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DAT_PipeValverIntActor_C::ExecuteUbergraph_BP_DAT_PipeValverIntActor(int32 EntryPoint)
+void ABP_DAT_PipeValverIntActor_C::OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_DAT_PipeValverIntActor_C", "ExecuteUbergraph_BP_DAT_PipeValverIntActor", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
 
-	Params::BP_DAT_PipeValverIntActor_C_ExecuteUbergraph_BP_DAT_PipeValverIntActor Parms{};
+	Params::BP_DAT_PipeValverIntActor_C_OnStateChanged Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.BndEvt__BP_DAT_PipeValverIntActor_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
-// (BlueprintEvent)
+// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.SetStateInt
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewParam                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DAT_PipeValverIntActor_C::BndEvt__BP_DAT_PipeValverIntActor_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
+void ABP_DAT_PipeValverIntActor_C::SetStateInt(int32 NewParam)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_DAT_PipeValverIntActor_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateInt", FnName));
 
-	Params::BP_DAT_PipeValverIntActor_C_BndEvt__BP_DAT_PipeValverIntActor_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature Parms{};
+	Params::BP_DAT_PipeValverIntActor_C_SetStateInt Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
+	Parms.NewParam = NewParam;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.Timeline_0__FinishedFunc
+// (BlueprintEvent)
+
+void ABP_DAT_PipeValverIntActor_C::Timeline_0__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_DAT_PipeValverIntActor.BP_DAT_PipeValverIntActor_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void ABP_DAT_PipeValverIntActor_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

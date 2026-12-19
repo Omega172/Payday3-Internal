@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_BUS_WhiteboardWidget.BP_BUS_WhiteboardWidget_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_BUS_WhiteboardWidget_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_BUS_WhiteboardWidget.BP_BUS_WhiteboardWidget_C.ExecuteUbergraph_BP_BUS_WhiteboardWidget
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void ABP_BUS_WhiteboardWidget_C::ExecuteUbergraph_BP_BUS_WhiteboardWidget(int32 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_BUS_WhiteboardWidget.BP_BUS_WhiteboardWidget_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_BUS_WhiteboardWidget_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

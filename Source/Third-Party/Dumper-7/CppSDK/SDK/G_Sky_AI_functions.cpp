@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function G_Sky_AI.G_Sky_AI_C.ActionPhaseStarted
+// (Event, Public, BlueprintEvent)
+
+void AG_Sky_AI_C::ActionPhaseStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function G_Sky_AI.G_Sky_AI_C.ExecuteUbergraph_G_Sky_AI
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void AG_Sky_AI_C::ExecuteUbergraph_G_Sky_AI(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Sky_AI.G_Sky_AI_C.ActionPhaseStarted
-// (Event, Public, BlueprintEvent)
-
-void AG_Sky_AI_C::ActionPhaseStarted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -25,9 +25,9 @@ public:
 	class ALevelSequenceActor*                    DEMA_CAR_ESCAPEMaster_5_ExecuteUbergraph_C_Dema_Outro_RefProperty; // 0x03D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OutroSequenceStarted(const int32 OutroVariation_OutroSequenceStarted);
-	void OnOutroFinished();
 	void ExecuteUbergraph_C_Dema_Outro(int32 EntryPoint);
+	void OnOutroFinished();
+	void OutroSequenceStarted(const int32 OutroVariation);
 
 public:
 	static class UClass* StaticClass()

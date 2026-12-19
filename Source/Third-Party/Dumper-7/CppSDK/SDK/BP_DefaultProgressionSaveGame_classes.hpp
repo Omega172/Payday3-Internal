@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_DefaultProgressionSaveGame.BP_DefaultProgressionSaveGame_C
-// 0x0000 (0x06A0 - 0x06A0)
+// 0x0000 (0x0700 - 0x0700)
 class UBP_DefaultProgressionSaveGame_C final : public USBZProgressionSaveGame
 {
 public:

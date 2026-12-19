@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -44,14 +44,14 @@ public:
 	ESBZDisplayCaseState                          DisplayState;                                      // 0x0560(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OpenClose_Timeline__UpdateFunc();
-	void OpenClose_Timeline__FinishedFunc();
-	void LockDownTimeline__UpdateFunc();
-	void LockDownTimeline__FinishedFunc();
-	void ExecuteUbergraph_BP_JewelryDisplayCase_Movable(int32 EntryPoint);
+	void BP_OnGlassBroken(bool bDoCosmetics);
+	void BP_OnStateChanged(ESBZDisplayCaseState OldState, ESBZDisplayCaseState NewState, bool bDoCosmetics);
 	void EnableLockdown(bool bInEnabled);
-	void BP_OnStateChanged(ESBZDisplayCaseState OldState_BP_OnStateChanged, ESBZDisplayCaseState NewState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged);
-	void BP_OnGlassBroken(bool bDoCosmetics_BP_OnGlassBroken);
+	void ExecuteUbergraph_BP_JewelryDisplayCase_Movable(int32 EntryPoint);
+	void LockDownTimeline__FinishedFunc();
+	void LockDownTimeline__UpdateFunc();
+	void OpenClose_Timeline__FinishedFunc();
+	void OpenClose_Timeline__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

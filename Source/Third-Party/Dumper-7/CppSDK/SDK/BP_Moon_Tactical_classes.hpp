@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_Moon_Tactical.BP_Moon_Tactical_C
-// 0x0000 (0x0CB0 - 0x0CB0)
+// 0x0000 (0x0D20 - 0x0D20)
 class ABP_Moon_Tactical_C final : public ABP_Moon_Gun_C
 {
 public:

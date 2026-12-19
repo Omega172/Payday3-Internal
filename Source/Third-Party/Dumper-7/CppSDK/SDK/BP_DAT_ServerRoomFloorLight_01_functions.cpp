@@ -16,15 +16,41 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_DAT_ServerRoomFloorLight_01.BP_DAT_ServerRoomFloorLight_01_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_DAT_ServerRoomFloorLight_01.BP_DAT_ServerRoomFloorLight_01_C.ExecuteUbergraph_BP_DAT_ServerRoomFloorLight_01
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DAT_ServerRoomFloorLight_01_C::UserConstructionScript()
+void ABP_DAT_ServerRoomFloorLight_01_C::ExecuteUbergraph_BP_DAT_ServerRoomFloorLight_01(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_DAT_ServerRoomFloorLight_01_C", "ExecuteUbergraph_BP_DAT_ServerRoomFloorLight_01", FuncInfo);
+
+	Params::BP_DAT_ServerRoomFloorLight_01_C_ExecuteUbergraph_BP_DAT_ServerRoomFloorLight_01 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_DAT_ServerRoomFloorLight_01.BP_DAT_ServerRoomFloorLight_01_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bStateToChangeTo                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_DAT_ServerRoomFloorLight_01_C::OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_DAT_ServerRoomFloorLight_01_C_OnStateChanged Parms{};
+
+	Parms.bStateToChangeTo = bStateToChangeTo;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -46,41 +72,15 @@ void ABP_DAT_ServerRoomFloorLight_01_C::setLightState(bool state)
 }
 
 
-// Function BP_DAT_ServerRoomFloorLight_01.BP_DAT_ServerRoomFloorLight_01_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bStateToChangeTo_OnStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_DAT_ServerRoomFloorLight_01.BP_DAT_ServerRoomFloorLight_01_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_DAT_ServerRoomFloorLight_01_C::OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged)
+void ABP_DAT_ServerRoomFloorLight_01_C::UserConstructionScript()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	Params::BP_DAT_ServerRoomFloorLight_01_C_OnStateChanged Parms{};
-
-	Parms.bStateToChangeTo_OnStateChanged = bStateToChangeTo_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_DAT_ServerRoomFloorLight_01.BP_DAT_ServerRoomFloorLight_01_C.ExecuteUbergraph_BP_DAT_ServerRoomFloorLight_01
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_DAT_ServerRoomFloorLight_01_C::ExecuteUbergraph_BP_DAT_ServerRoomFloorLight_01(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_DAT_ServerRoomFloorLight_01_C", "ExecuteUbergraph_BP_DAT_ServerRoomFloorLight_01", FuncInfo);
-
-	Params::BP_DAT_ServerRoomFloorLight_01_C_ExecuteUbergraph_BP_DAT_ServerRoomFloorLight_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

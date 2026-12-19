@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_BaseHumanAI.CH_BaseHumanAI_C
-// 0x0000 (0x2240 - 0x2240)
+// 0x0000 (0x22C0 - 0x22C0)
 class ACH_BaseHumanAI_C : public ASBZAICharacter
 {
 public:

@@ -33,10 +33,11 @@ public:
 	bool                                          isOn;                                              // 0x0368(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void setLight(bool on);
-	void ExecuteUbergraph_BP_LGT_IndustrialLight_Controllable(int32 EntryPoint);
 	void BndEvt__BPL_Red_WallLampIndustrial_Bulb_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext);
+	void ExecuteUbergraph_BP_LGT_IndustrialLight_Controllable(int32 EntryPoint);
+	void setBinaryState(bool state, bool doCosmetics);
+	void setLight(bool on);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

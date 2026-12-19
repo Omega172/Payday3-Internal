@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_NonAssault_Dozer.CH_NonAssault_Dozer_C
-// 0x0000 (0x2270 - 0x2270)
+// 0x0000 (0x22F0 - 0x22F0)
 class ACH_NonAssault_Dozer_C final : public ACH_Dozer_C
 {
 public:

@@ -29,8 +29,8 @@ public:
 	class UNiagaraComponent*                      FX_SparkBurst_M;                                   // 0x0378(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_ONE_BPL_DeskLamp_(int32 EntryPoint);
 	void BndEvt__BPL_DeskLamp_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext);
+	void ExecuteUbergraph_ONE_BPL_DeskLamp_(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

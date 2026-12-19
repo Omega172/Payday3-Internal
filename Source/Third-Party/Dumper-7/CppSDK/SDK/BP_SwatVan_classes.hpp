@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "BP_WheeledVehicle_Base_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_WheeledVehicle_Base_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -24,10 +24,10 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0A28(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void SWAT_On_Spline_End_Reached(class ASBZWheeledVehicle* Vehicle, class ASBZSpline* Spline);
-	void ReceiveBeginPlay();
-	void ExecuteUbergraph_BP_SwatVan(int32 EntryPoint);
 	void BndEvt__BP_Sedan_FirstResponders_Base_SplineFollowingComponent_K2Node_ComponentBoundEvent_0_SBZVehicleOnStarted__DelegateSignature();
+	void ExecuteUbergraph_BP_SwatVan(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void SWAT_On_Spline_End_Reached(class ASBZWheeledVehicle* Vehicle, class ASBZSpline* Spline);
 
 public:
 	static class UClass* StaticClass()

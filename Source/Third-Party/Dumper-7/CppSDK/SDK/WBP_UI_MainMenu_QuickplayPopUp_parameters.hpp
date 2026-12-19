@@ -76,7 +76,7 @@ public:
 DUMPER7_ASSERTS_WBP_UI_MainMenu_QuickplayPopUp_C_BndEvt__WBP_UI_MainMenu_QuickplayPopUp_WBP_UI_MatchmakeButton_InspectScreen_K2Node_ComponentBoundEvent_4_OnMenuButtonSelected__DelegateSignature;
 
 // Function WBP_UI_MainMenu_QuickplayPopUp.WBP_UI_MainMenu_QuickplayPopUp_C.ExecuteUbergraph_WBP_UI_MainMenu_QuickplayPopUp
-// 0x01F0 (0x01F0 - 0x0000)
+// 0x0200 (0x0200 - 0x0000)
 struct WBP_UI_MainMenu_QuickplayPopUp_C_ExecuteUbergraph_WBP_UI_MainMenu_QuickplayPopUp final
 {
 public:
@@ -123,7 +123,7 @@ public:
 	bool                                          K2Node_ComponentBoundEvent_bIsEnabled;             // 0x01A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1A1[0x7];                                      // 0x01A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USBZPartyManager*                       CallFunc_GetPartyManager_ReturnValue;              // 0x01A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZOnlineMatchmakingParams            K2Node_MakeStruct_SBZOnlineMatchmakingParams;      // 0x01B0(0x0040)()
+	struct FSBZOnlineMatchmakingParams            K2Node_MakeStruct_SBZOnlineMatchmakingParams;      // 0x01B0(0x0050)()
 };
 DUMPER7_ASSERTS_WBP_UI_MainMenu_QuickplayPopUp_C_ExecuteUbergraph_WBP_UI_MainMenu_QuickplayPopUp;
 

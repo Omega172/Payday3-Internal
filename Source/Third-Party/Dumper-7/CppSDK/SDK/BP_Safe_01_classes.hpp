@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -35,12 +35,12 @@ public:
 	double                                        openAngle;                                         // 0x03D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void phaseDoor(bool shouldPhase);
-	void open_timeline__UpdateFunc();
-	void open_timeline__FinishedFunc();
-	void ExecuteUbergraph_BP_Safe_01(int32 EntryPoint);
-	void BP_OnMiniGameSuccess(bool bDoCosmetics);
 	void BndEvt__BP_Safe_01_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
+	void BP_OnMiniGameSuccess(bool bDoCosmetics);
+	void ExecuteUbergraph_BP_Safe_01(int32 EntryPoint);
+	void open_timeline__FinishedFunc();
+	void open_timeline__UpdateFunc();
+	void phaseDoor(bool shouldPhase);
 
 public:
 	static class UClass* StaticClass()

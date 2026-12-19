@@ -16,441 +16,173 @@
 
 SDK_NAMESPACE_START
 
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller2_K2Node_ActorBoundEvent_8_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void AG_SnGBB_Navlinks_C::ReceiveBeginPlay()
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller2_K2Node_ActorBoundEvent_8_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller2_K2Node_ActorBoundEvent_8_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller2_K2Node_ActorBoundEvent_8_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller3_K2Node_ActorBoundEvent_9_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller3_K2Node_ActorBoundEvent_9_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller3_K2Node_ActorBoundEvent_9_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller3_K2Node_ActorBoundEvent_9_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller4_K2Node_ActorBoundEvent_10_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller4_K2Node_ActorBoundEvent_10_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller4_K2Node_ActorBoundEvent_10_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller4_K2Node_ActorBoundEvent_10_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller5_K2Node_ActorBoundEvent_11_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller5_K2Node_ActorBoundEvent_11_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller5_K2Node_ActorBoundEvent_11_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller5_K2Node_ActorBoundEvent_11_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller6_K2Node_ActorBoundEvent_12_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller6_K2Node_ActorBoundEvent_12_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller6_K2Node_ActorBoundEvent_12_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller6_K2Node_ActorBoundEvent_12_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller7_K2Node_ActorBoundEvent_13_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller7_K2Node_ActorBoundEvent_13_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller7_K2Node_ActorBoundEvent_13_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller7_K2Node_ActorBoundEvent_13_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller_2_K2Node_ActorBoundEvent_7_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller_2_K2Node_ActorBoundEvent_7_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller_2_K2Node_ActorBoundEvent_7_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller_2_K2Node_ActorBoundEvent_7_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_018_K2Node_ActorBoundEvent_26_SkylightBroken__DelegateSignature
+// (BlueprintEvent)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_018_K2Node_ActorBoundEvent_26_SkylightBroken__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_018_K2Node_ActorBoundEvent_26_SkylightBroken__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.HeistStateChanged
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// EPD3HeistState                          OldHeistState_HeistStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EPD3HeistState                          CurrentHeistState_HeistStateChanged                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeistStateChanged", FnName));
-
-	Params::G_SnGBB_Navlinks_C_HeistStateChanged Parms{};
-
-	Parms.OldHeistState_HeistStateChanged = OldHeistState_HeistStateChanged;
-	Parms.CurrentHeistState_HeistStateChanged = CurrentHeistState_HeistStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.ExecuteUbergraph_G_SnGBB_Navlinks
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::ExecuteUbergraph_G_SnGBB_Navlinks(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "G_SnGBB_Navlinks_C", "ExecuteUbergraph_G_SnGBB_Navlinks", FuncInfo);
-
-	Params::G_SnGBB_Navlinks_C_ExecuteUbergraph_G_SnGBB_Navlinks Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_LobbyWindow_01_NAV2_K2Node_ActorBoundEvent_25_SBZGateStateChangedDelegate__DelegateSignature
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_0_ActorDestroyedSignature__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           DestroyedActor                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_LobbyWindow_01_NAV2_K2Node_ActorBoundEvent_25_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_0_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_LobbyWindow_01_NAV2_K2Node_ActorBoundEvent_25_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_0_ActorDestroyedSignature__DelegateSignature", FnName));
 
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_LobbyWindow_01_NAV2_K2Node_ActorBoundEvent_25_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_0_ActorDestroyedSignature__DelegateSignature Parms{};
 
-	Parms.OldState = OldState;
-	Parms.State = State;
+	Parms.DestroyedActor = DestroyedActor;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI3_K2Node_ActorBoundEvent_23_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI3_K2Node_ActorBoundEvent_23_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI3_K2Node_ActorBoundEvent_23_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI3_K2Node_ActorBoundEvent_23_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI2_K2Node_ActorBoundEvent_24_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI2_K2Node_ActorBoundEvent_24_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI2_K2Node_ActorBoundEvent_24_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI2_K2Node_ActorBoundEvent_24_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_2_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_2_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_2_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_2_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV9_12_K2Node_ActorBoundEvent_22_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV9_12_K2Node_ActorBoundEvent_22_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV9_12_K2Node_ActorBoundEvent_22_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV9_12_K2Node_ActorBoundEvent_22_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV6_K2Node_ActorBoundEvent_5_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV6_K2Node_ActorBoundEvent_5_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV6_K2Node_ActorBoundEvent_5_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV6_K2Node_ActorBoundEvent_5_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV5_K2Node_ActorBoundEvent_14_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV5_K2Node_ActorBoundEvent_14_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV5_K2Node_ActorBoundEvent_14_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV5_K2Node_ActorBoundEvent_14_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV4_K2Node_ActorBoundEvent_3_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV4_K2Node_ActorBoundEvent_3_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV4_K2Node_ActorBoundEvent_3_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV4_K2Node_ActorBoundEvent_3_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B15_K2Node_ActorBoundEvent_20_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B15_K2Node_ActorBoundEvent_20_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B15_K2Node_ActorBoundEvent_20_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B15_K2Node_ActorBoundEvent_20_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B14_K2Node_ActorBoundEvent_16_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B14_K2Node_ActorBoundEvent_16_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B14_K2Node_ActorBoundEvent_16_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B14_K2Node_ActorBoundEvent_16_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B11_K2Node_ActorBoundEvent_15_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B11_K2Node_ActorBoundEvent_15_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B11_K2Node_ActorBoundEvent_15_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B11_K2Node_ActorBoundEvent_15_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV_4_K2Node_ActorBoundEvent_6_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV_4_K2Node_ActorBoundEvent_6_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV_4_K2Node_ActorBoundEvent_6_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV_4_K2Node_ActorBoundEvent_6_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV6_11_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV6_11_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV6_11_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV6_11_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV5_K2Node_ActorBoundEvent_19_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV5_K2Node_ActorBoundEvent_19_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV5_K2Node_ActorBoundEvent_19_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV5_K2Node_ActorBoundEvent_19_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV4_K2Node_ActorBoundEvent_17_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV4_K2Node_ActorBoundEvent_17_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV4_K2Node_ActorBoundEvent_17_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV4_K2Node_ActorBoundEvent_17_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV3_K2Node_ActorBoundEvent_4_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV3_K2Node_ActorBoundEvent_4_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV3_K2Node_ActorBoundEvent_4_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV3_K2Node_ActorBoundEvent_4_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV2_K2Node_ActorBoundEvent_2_SBZGateStateChangedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV2_K2Node_ActorBoundEvent_2_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV2_K2Node_ActorBoundEvent_2_SBZGateStateChangedDelegate__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV2_K2Node_ActorBoundEvent_2_SBZGateStateChangedDelegate__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.State = State;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_6_K2Node_ActorBoundEvent_27_SkylightBroken__DelegateSignature
-// (BlueprintEvent)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_6_K2Node_ActorBoundEvent_27_SkylightBroken__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_6_K2Node_ActorBoundEvent_27_SkylightBroken__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_4_K2Node_ActorBoundEvent_29_SkylightBroken__DelegateSignature
-// (BlueprintEvent)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_4_K2Node_ActorBoundEvent_29_SkylightBroken__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_4_K2Node_ActorBoundEvent_29_SkylightBroken__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_2_K2Node_ActorBoundEvent_28_SkylightBroken__DelegateSignature
-// (BlueprintEvent)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_2_K2Node_ActorBoundEvent_28_SkylightBroken__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_2_K2Node_ActorBoundEvent_28_SkylightBroken__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_30_SkylightBroken__DelegateSignature
-// (BlueprintEvent)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_30_SkylightBroken__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_30_SkylightBroken__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -480,173 +212,441 @@ void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable
 }
 
 
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_0_ActorDestroyedSignature__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class AActor*                           DestroyedActor                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_0_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_0_ActorDestroyedSignature__DelegateSignature", FnName));
-
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_0_ActorDestroyedSignature__DelegateSignature Parms{};
-
-	Parms.DestroyedActor = DestroyedActor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_018_K2Node_ActorBoundEvent_26_SkylightBroken__DelegateSignature
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_30_SkylightBroken__DelegateSignature
 // (BlueprintEvent)
 
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_018_K2Node_ActorBoundEvent_26_SkylightBroken__DelegateSignature()
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_30_SkylightBroken__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_018_K2Node_ActorBoundEvent_26_SkylightBroken__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_11_K2Node_ActorBoundEvent_30_SkylightBroken__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller_2_K2Node_ActorBoundEvent_7_SBZActorOnInteraction__DelegateSignature
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_2_K2Node_ActorBoundEvent_28_SkylightBroken__DelegateSignature
 // (BlueprintEvent)
-// Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller_2_K2Node_ActorBoundEvent_7_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_2_K2Node_ActorBoundEvent_28_SkylightBroken__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller_2_K2Node_ActorBoundEvent_7_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_2_K2Node_ActorBoundEvent_28_SkylightBroken__DelegateSignature", FnName));
 
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller_2_K2Node_ActorBoundEvent_7_SBZActorOnInteraction__DelegateSignature Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_4_K2Node_ActorBoundEvent_29_SkylightBroken__DelegateSignature
+// (BlueprintEvent)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_4_K2Node_ActorBoundEvent_29_SkylightBroken__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_4_K2Node_ActorBoundEvent_29_SkylightBroken__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_6_K2Node_ActorBoundEvent_27_SkylightBroken__DelegateSignature
+// (BlueprintEvent)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_6_K2Node_ActorBoundEvent_27_SkylightBroken__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Cuttable_destructable_Skylight_Rectangular_6_K2Node_ActorBoundEvent_27_SkylightBroken__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV2_K2Node_ActorBoundEvent_2_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV2_K2Node_ActorBoundEvent_2_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV2_K2Node_ActorBoundEvent_2_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV2_K2Node_ActorBoundEvent_2_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller7_K2Node_ActorBoundEvent_13_SBZActorOnInteraction__DelegateSignature
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV3_K2Node_ActorBoundEvent_4_SBZGateStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller7_K2Node_ActorBoundEvent_13_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV3_K2Node_ActorBoundEvent_4_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller7_K2Node_ActorBoundEvent_13_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV3_K2Node_ActorBoundEvent_4_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller7_K2Node_ActorBoundEvent_13_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV3_K2Node_ActorBoundEvent_4_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller6_K2Node_ActorBoundEvent_12_SBZActorOnInteraction__DelegateSignature
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV4_K2Node_ActorBoundEvent_17_SBZGateStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller6_K2Node_ActorBoundEvent_12_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV4_K2Node_ActorBoundEvent_17_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller6_K2Node_ActorBoundEvent_12_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV4_K2Node_ActorBoundEvent_17_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller6_K2Node_ActorBoundEvent_12_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV4_K2Node_ActorBoundEvent_17_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller5_K2Node_ActorBoundEvent_11_SBZActorOnInteraction__DelegateSignature
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV5_K2Node_ActorBoundEvent_19_SBZGateStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller5_K2Node_ActorBoundEvent_11_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV5_K2Node_ActorBoundEvent_19_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller5_K2Node_ActorBoundEvent_11_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV5_K2Node_ActorBoundEvent_19_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller5_K2Node_ActorBoundEvent_11_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV5_K2Node_ActorBoundEvent_19_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller4_K2Node_ActorBoundEvent_10_SBZActorOnInteraction__DelegateSignature
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV6_11_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller4_K2Node_ActorBoundEvent_10_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV6_11_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller4_K2Node_ActorBoundEvent_10_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV6_11_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller4_K2Node_ActorBoundEvent_10_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV6_11_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller3_K2Node_ActorBoundEvent_9_SBZActorOnInteraction__DelegateSignature
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV_4_K2Node_ActorBoundEvent_6_SBZGateStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller3_K2Node_ActorBoundEvent_9_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV_4_K2Node_ActorBoundEvent_6_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller3_K2Node_ActorBoundEvent_9_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV_4_K2Node_ActorBoundEvent_6_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller3_K2Node_ActorBoundEvent_9_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_A_NAV_4_K2Node_ActorBoundEvent_6_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller2_K2Node_ActorBoundEvent_8_SBZActorOnInteraction__DelegateSignature
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B11_K2Node_ActorBoundEvent_15_SBZGateStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller2_K2Node_ActorBoundEvent_8_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B11_K2Node_ActorBoundEvent_15_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller2_K2Node_ActorBoundEvent_8_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B11_K2Node_ActorBoundEvent_15_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_Blinders_Controller2_K2Node_ActorBoundEvent_8_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B11_K2Node_ActorBoundEvent_15_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B14_K2Node_ActorBoundEvent_16_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B14_K2Node_ActorBoundEvent_16_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B14_K2Node_ActorBoundEvent_16_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B14_K2Node_ActorBoundEvent_16_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B15_K2Node_ActorBoundEvent_20_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B15_K2Node_ActorBoundEvent_20_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B15_K2Node_ActorBoundEvent_20_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B15_K2Node_ActorBoundEvent_20_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV4_K2Node_ActorBoundEvent_3_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV4_K2Node_ActorBoundEvent_3_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV4_K2Node_ActorBoundEvent_3_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV4_K2Node_ActorBoundEvent_3_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV5_K2Node_ActorBoundEvent_14_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV5_K2Node_ActorBoundEvent_14_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV5_K2Node_ActorBoundEvent_14_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV5_K2Node_ActorBoundEvent_14_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV6_K2Node_ActorBoundEvent_5_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV6_K2Node_ActorBoundEvent_5_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV6_K2Node_ActorBoundEvent_5_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV6_K2Node_ActorBoundEvent_5_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV9_12_K2Node_ActorBoundEvent_22_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV9_12_K2Node_ActorBoundEvent_22_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV9_12_K2Node_ActorBoundEvent_22_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV9_12_K2Node_ActorBoundEvent_22_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_2_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_2_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_2_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_2_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI2_K2Node_ActorBoundEvent_24_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI2_K2Node_ActorBoundEvent_24_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI2_K2Node_ActorBoundEvent_24_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI2_K2Node_ActorBoundEvent_24_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI3_K2Node_ActorBoundEvent_23_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI3_K2Node_ActorBoundEvent_23_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI3_K2Node_ActorBoundEvent_23_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_FacadeWindow_01_B_NAV_BLI3_K2Node_ActorBoundEvent_23_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.BndEvt__G_BranchBank_Navlinks_BP_LobbyWindow_01_NAV2_K2Node_ActorBoundEvent_25_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::BndEvt__G_BranchBank_Navlinks_BP_LobbyWindow_01_NAV2_K2Node_ActorBoundEvent_25_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_BranchBank_Navlinks_BP_LobbyWindow_01_NAV2_K2Node_ActorBoundEvent_25_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+
+	Params::G_SnGBB_Navlinks_C_BndEvt__G_BranchBank_Navlinks_BP_LobbyWindow_01_NAV2_K2Node_ActorBoundEvent_25_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.ExecuteUbergraph_G_SnGBB_Navlinks
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::ExecuteUbergraph_G_SnGBB_Navlinks(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "G_SnGBB_Navlinks_C", "ExecuteUbergraph_G_SnGBB_Navlinks", FuncInfo);
+
+	Params::G_SnGBB_Navlinks_C_ExecuteUbergraph_G_SnGBB_Navlinks Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.HeistStateChanged
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// EPD3HeistState                          OldHeistState                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPD3HeistState                          CurrentHeistState                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_SnGBB_Navlinks_C::HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeistStateChanged", FnName));
+
+	Params::G_SnGBB_Navlinks_C_HeistStateChanged Parms{};
+
+	Parms.OldHeistState = OldHeistState;
+	Parms.CurrentHeistState = CurrentHeistState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_SnGBB_Navlinks.G_SnGBB_Navlinks_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void AG_SnGBB_Navlinks_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

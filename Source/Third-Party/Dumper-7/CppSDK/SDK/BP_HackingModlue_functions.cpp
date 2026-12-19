@@ -19,7 +19,7 @@ SDK_NAMESPACE_START
 // Function BP_HackingModlue.BP_HackingModlue_C.GetHackableLocation
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// struct FVector                          ReturnValue_GetHackableLocation                        (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 struct FVector ABP_HackingModlue_C::GetHackableLocation() const
 {

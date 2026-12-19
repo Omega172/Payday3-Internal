@@ -17,18 +17,18 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_AI_Throwable_Flashbang.BP_AI_Throwable_Flashbang_C
-// 0x0010 (0x07A0 - 0x0790)
+// 0x0020 (0x07D0 - 0x07B0)
 class ABP_AI_Throwable_Flashbang_C final : public ABP_Throwable_Flashbang_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BP_AI_Throwable_Flashbang_C;        // 0x0788(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UNiagaraComponent*                      FX_Light;                                          // 0x0790(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      FX_Trail;                                          // 0x0798(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BP_AI_Throwable_Flashbang_C;        // 0x07B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UNiagaraComponent*                      FX_Light;                                          // 0x07B8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      FX_Trail;                                          // 0x07C0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveDestroyed();
-	void OnThrow();
 	void ExecuteUbergraph_BP_AI_Throwable_Flashbang(int32 EntryPoint);
+	void OnThrow();
+	void ReceiveDestroyed();
 
 public:
 	static class UClass* StaticClass()

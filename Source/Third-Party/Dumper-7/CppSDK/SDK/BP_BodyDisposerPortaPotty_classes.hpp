@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "BP_BodyDisposerBase_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -31,14 +31,14 @@ public:
 	double                                        lid01_startOpen;                                   // 0x0508(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void ExecuteUbergraph_BP_BodyDisposerPortaPotty(int32 EntryPoint);
-	void easeRemapedAlpha(double alpha, double alphaRangeA, double alphaRangeB, double targetA, double targetB, bool muteTargetA, double* Result);
-	void dumpBodyOpen_tick(double alpha);
-	void dumpBodyOpen_finished();
-	void BP_OnActorDisposed(int32 NumDisposed_BP_OnActorDisposed, bool bDoCosmetics_BP_OnActorDisposed);
-	void BndEvt__BP_BodyDisposerDumpster_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
 	void BndEvt__BP_BodyDisposerDumpster_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BndEvt__BP_BodyDisposerDumpster_InteractableComponent_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BP_OnActorDisposed(int32 NumDisposed, bool bDoCosmetics);
+	void dumpBodyOpen_finished();
+	void dumpBodyOpen_tick(double alpha);
+	void easeRemapedAlpha(double alpha, double alphaRangeA, double alphaRangeB, double targetA, double targetB, bool muteTargetA, double* Result);
+	void ExecuteUbergraph_BP_BodyDisposerPortaPotty(int32 EntryPoint);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -25,8 +25,8 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_BP_Int_DoubleDoor_Reinforced_NightClub_02_C; // 0x07C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void ReactToCloset(bool bActorsInCloset, bool bDoCosmetics);
 	void ExecuteUbergraph_BP_Int_DoubleDoor_Reinforced_NightClub_02(int32 EntryPoint);
+	void ReactToCloset(bool bActorsInCloset, bool bDoCosmetics);
 
 public:
 	static class UClass* StaticClass()

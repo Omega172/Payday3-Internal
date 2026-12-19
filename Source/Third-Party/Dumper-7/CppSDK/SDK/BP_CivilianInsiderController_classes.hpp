@@ -17,17 +17,17 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_CivilianInsiderController.BP_CivilianInsiderController_C
-// 0x0010 (0x0768 - 0x0758)
+// 0x0010 (0x07B8 - 0x07A8)
 class ABP_CivilianInsiderController_C final : public ASBZAIController
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0758(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class USBZAIVisualDetectionComponent*         SBZAIVisualDetection;                              // 0x0760(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x07A8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class USBZAIVisualDetectionComponent*         SBZAIVisualDetection;                              // 0x07B0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceivePossess(class APawn* PossessedPawn_ReceivePossess);
-	void ExecuteUbergraph_BP_CivilianInsiderController(int32 EntryPoint);
 	void BP_OnCurrentEnemyAssigned();
+	void ExecuteUbergraph_BP_CivilianInsiderController(int32 EntryPoint);
+	void ReceivePossess(class APawn* PossessedPawn);
 
 public:
 	static class UClass* StaticClass()

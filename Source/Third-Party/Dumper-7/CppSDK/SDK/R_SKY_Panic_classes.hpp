@@ -27,8 +27,8 @@ public:
 	class ASBZDestroyGroup*                       SBZDestroyGroup_MasonsArmor_ExecuteUbergraph_R_SKY_Panic_RefProperty; // 0x03E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_R_SKY_Panic(int32 EntryPoint);
 	void DestroyMasonsArmor();
+	void ExecuteUbergraph_R_SKY_Panic(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

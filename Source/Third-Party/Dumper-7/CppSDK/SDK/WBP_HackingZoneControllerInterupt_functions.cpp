@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_HackingZoneControllerInterupt.WBP_HackingZoneControllerInterupt_C.setText
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_HackingZoneControllerInterupt_C::setText(const class FText& InText)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setText", FnName));
-
-	Params::WBP_HackingZoneControllerInterupt_C_setText Parms{};
-
-	Parms.InText = std::move(InText);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_HackingZoneControllerInterupt.WBP_HackingZoneControllerInterupt_C.ExecuteUbergraph_WBP_HackingZoneControllerInterupt
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -47,6 +29,24 @@ void UWBP_HackingZoneControllerInterupt_C::ExecuteUbergraph_WBP_HackingZoneContr
 	Params::WBP_HackingZoneControllerInterupt_C_ExecuteUbergraph_WBP_HackingZoneControllerInterupt Parms{};
 
 	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_HackingZoneControllerInterupt.WBP_HackingZoneControllerInterupt_C.setText
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_HackingZoneControllerInterupt_C::setText(const class FText& InText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setText", FnName));
+
+	Params::WBP_HackingZoneControllerInterupt_C_setText Parms{};
+
+	Parms.InText = std::move(InText);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

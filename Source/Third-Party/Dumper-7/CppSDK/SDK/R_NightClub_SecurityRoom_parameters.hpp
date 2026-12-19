@@ -14,6 +14,15 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
+// Function R_NightClub_SecurityRoom.R_NightClub_SecurityRoom_C.BndEvt__R_NightClub_SecurityRoom_SBZPlayerTriggerVolume_PlayerInSecRoom_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct R_NightClub_SecurityRoom_C_BndEvt__R_NightClub_SecurityRoom_SBZPlayerTriggerVolume_PlayerInSecRoom_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_R_NightClub_SecurityRoom_C_BndEvt__R_NightClub_SecurityRoom_SBZPlayerTriggerVolume_PlayerInSecRoom_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature;
+
 // Function R_NightClub_SecurityRoom.R_NightClub_SecurityRoom_C.ExecuteUbergraph_R_NightClub_SecurityRoom
 // 0x0038 (0x0038 - 0x0000)
 struct R_NightClub_SecurityRoom_C_ExecuteUbergraph_R_NightClub_SecurityRoom final
@@ -28,15 +37,6 @@ public:
 	TArray<class AActor*>                         CallFunc_DestroyActors_DestroyedActors;            // 0x0028(0x0010)(ReferenceParm)
 };
 DUMPER7_ASSERTS_R_NightClub_SecurityRoom_C_ExecuteUbergraph_R_NightClub_SecurityRoom;
-
-// Function R_NightClub_SecurityRoom.R_NightClub_SecurityRoom_C.BndEvt__R_NightClub_SecurityRoom_SBZPlayerTriggerVolume_PlayerInSecRoom_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct R_NightClub_SecurityRoom_C_BndEvt__R_NightClub_SecurityRoom_SBZPlayerTriggerVolume_PlayerInSecRoom_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_R_NightClub_SecurityRoom_C_BndEvt__R_NightClub_SecurityRoom_SBZPlayerTriggerVolume_PlayerInSecRoom_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

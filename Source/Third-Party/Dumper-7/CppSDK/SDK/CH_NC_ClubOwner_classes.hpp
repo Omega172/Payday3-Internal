@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_NC_ClubOwner.CH_NC_ClubOwner_C
-// 0x0000 (0x2290 - 0x2290)
+// 0x0000 (0x2310 - 0x2310)
 class ACH_NC_ClubOwner_C final : public ACH_BaseEmployeeCivilian_C
 {
 public:

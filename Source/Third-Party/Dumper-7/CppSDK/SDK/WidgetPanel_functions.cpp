@@ -16,31 +16,97 @@
 
 SDK_NAMESPACE_START
 
-// Function WidgetPanel.WidgetPanel_C.StopBlink
+// Function WidgetPanel.WidgetPanel_C.ExecuteUbergraph_WidgetPanel
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWidgetPanel_C::ExecuteUbergraph_WidgetPanel(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WidgetPanel_C", "ExecuteUbergraph_WidgetPanel", FuncInfo);
+
+	Params::WidgetPanel_C_ExecuteUbergraph_WidgetPanel Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WidgetPanel.WidgetPanel_C.Finished_56DA7E7C45AE0904DB1175BE7D4B46E4
 // (BlueprintCallable, BlueprintEvent)
 
-void UWidgetPanel_C::StopBlink()
+void UWidgetPanel_C::Finished_56DA7E7C45AE0904DB1175BE7D4B46E4()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopBlink", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finished_56DA7E7C45AE0904DB1175BE7D4B46E4", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function WidgetPanel.WidgetPanel_C.RotateRight
+// Function WidgetPanel.WidgetPanel_C.Finished_7B946C3149FA1BC9E44D33B46F1CB58B
 // (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UWBP_TurnStuff_C*                 NewParam                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void UWidgetPanel_C::RotateRight(class UWBP_TurnStuff_C* NewParam)
+void UWidgetPanel_C::Finished_7B946C3149FA1BC9E44D33B46F1CB58B()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotateRight", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finished_7B946C3149FA1BC9E44D33B46F1CB58B", FnName));
 
-	Params::WidgetPanel_C_RotateRight Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.NewParam = NewParam;
+
+// Function WidgetPanel.WidgetPanel_C.Finished_86331D804645B60084E04BB6FBA2BB1D
+// (BlueprintCallable, BlueprintEvent)
+
+void UWidgetPanel_C::Finished_86331D804645B60084E04BB6FBA2BB1D()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finished_86331D804645B60084E04BB6FBA2BB1D", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WidgetPanel.WidgetPanel_C.Finished_EE8205CE46CCF146B3BC2FA96BFAADC8
+// (BlueprintCallable, BlueprintEvent)
+
+void UWidgetPanel_C::Finished_EE8205CE46CCF146B3BC2FA96BFAADC8()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finished_EE8205CE46CCF146B3BC2FA96BFAADC8", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WidgetPanel.WidgetPanel_C.PlayBlink
+// (BlueprintCallable, BlueprintEvent)
+
+void UWidgetPanel_C::PlayBlink()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayBlink", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WidgetPanel.WidgetPanel_C.ResetRotation
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// double                                  Angle                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWidgetPanel_C::ResetRotation(double Angle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetRotation", FnName));
+
+	Params::WidgetPanel_C_ResetRotation Parms{};
+
+	Parms.Angle = Angle;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -64,99 +130,33 @@ void UWidgetPanel_C::RotateLeft(class UWBP_TurnStuff_C* NewParam)
 }
 
 
-// Function WidgetPanel.WidgetPanel_C.ResetRotation
+// Function WidgetPanel.WidgetPanel_C.RotateRight
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// double                                  Angle                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UWBP_TurnStuff_C*                 NewParam                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void UWidgetPanel_C::ResetRotation(double Angle)
+void UWidgetPanel_C::RotateRight(class UWBP_TurnStuff_C* NewParam)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetRotation", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotateRight", FnName));
 
-	Params::WidgetPanel_C_ResetRotation Parms{};
+	Params::WidgetPanel_C_RotateRight Parms{};
 
-	Parms.Angle = Angle;
+	Parms.NewParam = NewParam;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WidgetPanel.WidgetPanel_C.PlayBlink
+// Function WidgetPanel.WidgetPanel_C.StopBlink
 // (BlueprintCallable, BlueprintEvent)
 
-void UWidgetPanel_C::PlayBlink()
+void UWidgetPanel_C::StopBlink()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayBlink", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopBlink", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WidgetPanel.WidgetPanel_C.Finished_EE8205CE46CCF146B3BC2FA96BFAADC8
-// (BlueprintCallable, BlueprintEvent)
-
-void UWidgetPanel_C::Finished_EE8205CE46CCF146B3BC2FA96BFAADC8()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finished_EE8205CE46CCF146B3BC2FA96BFAADC8", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WidgetPanel.WidgetPanel_C.Finished_86331D804645B60084E04BB6FBA2BB1D
-// (BlueprintCallable, BlueprintEvent)
-
-void UWidgetPanel_C::Finished_86331D804645B60084E04BB6FBA2BB1D()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finished_86331D804645B60084E04BB6FBA2BB1D", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WidgetPanel.WidgetPanel_C.Finished_7B946C3149FA1BC9E44D33B46F1CB58B
-// (BlueprintCallable, BlueprintEvent)
-
-void UWidgetPanel_C::Finished_7B946C3149FA1BC9E44D33B46F1CB58B()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finished_7B946C3149FA1BC9E44D33B46F1CB58B", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WidgetPanel.WidgetPanel_C.Finished_56DA7E7C45AE0904DB1175BE7D4B46E4
-// (BlueprintCallable, BlueprintEvent)
-
-void UWidgetPanel_C::Finished_56DA7E7C45AE0904DB1175BE7D4B46E4()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finished_56DA7E7C45AE0904DB1175BE7D4B46E4", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WidgetPanel.WidgetPanel_C.ExecuteUbergraph_WidgetPanel
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWidgetPanel_C::ExecuteUbergraph_WidgetPanel(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WidgetPanel_C", "ExecuteUbergraph_WidgetPanel", FuncInfo);
-
-	Params::WidgetPanel_C_ExecuteUbergraph_WidgetPanel Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 

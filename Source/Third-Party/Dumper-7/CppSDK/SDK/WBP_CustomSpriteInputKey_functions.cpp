@@ -17,7 +17,7 @@
 SDK_NAMESPACE_START
 
 // Function WBP_CustomSpriteInputKey.WBP_CustomSpriteInputKey_C.ExecuteUbergraph_WBP_CustomSpriteInputKey
-// (Final, UbergraphFunction)
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
@@ -47,6 +47,24 @@ void UWBP_CustomSpriteInputKey_C::OnKeyIconChanged(class UPaperSprite* NewAction
 	Params::WBP_CustomSpriteInputKey_C_OnKeyIconChanged Parms{};
 
 	Parms.NewActionKeyIcon = NewActionKeyIcon;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_CustomSpriteInputKey.WBP_CustomSpriteInputKey_C.OnKeyNameChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// const class FString&                    NewActionKeyName                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+
+void UWBP_CustomSpriteInputKey_C::OnKeyNameChanged(const class FString& NewActionKeyName)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyNameChanged", FnName));
+
+	Params::WBP_CustomSpriteInputKey_C_OnKeyNameChanged Parms{};
+
+	Parms.NewActionKeyName = std::move(NewActionKeyName);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -103,6 +121,18 @@ void UWBP_CustomSpriteInputKey_C::SetSprite(const class UPaperSprite* Sprite)
 	Parms.Sprite = Sprite;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_CustomSpriteInputKey.WBP_CustomSpriteInputKey_C.UpdateKeyNameColor
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_CustomSpriteInputKey_C::UpdateKeyNameColor()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateKeyNameColor", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

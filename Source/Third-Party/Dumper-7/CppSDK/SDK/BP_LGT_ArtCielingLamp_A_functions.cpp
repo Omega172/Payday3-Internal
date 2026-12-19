@@ -16,36 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_LGT_ArtCielingLamp_A.BP_LGT_ArtCielingLamp_A_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_LGT_ArtCielingLamp_A_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LGT_ArtCielingLamp_A.BP_LGT_ArtCielingLamp_A_C.ExecuteUbergraph_BP_LGT_ArtCielingLamp_A
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LGT_ArtCielingLamp_A_C::ExecuteUbergraph_BP_LGT_ArtCielingLamp_A(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_LGT_ArtCielingLamp_A_C", "ExecuteUbergraph_BP_LGT_ArtCielingLamp_A", FuncInfo);
-
-	Params::BP_LGT_ArtCielingLamp_A_C_ExecuteUbergraph_BP_LGT_ArtCielingLamp_A Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_LGT_ArtCielingLamp_A.BP_LGT_ArtCielingLamp_A_C.BndEvt__BP_LGT_ArtCielingLamp_a_02_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -67,6 +37,36 @@ void ABP_LGT_ArtCielingLamp_A_C::BndEvt__BP_LGT_ArtCielingLamp_a_02_SBZPropDamag
 	Parms.DamageContext = std::move(DamageContext);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LGT_ArtCielingLamp_A.BP_LGT_ArtCielingLamp_A_C.ExecuteUbergraph_BP_LGT_ArtCielingLamp_A
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LGT_ArtCielingLamp_A_C::ExecuteUbergraph_BP_LGT_ArtCielingLamp_A(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_LGT_ArtCielingLamp_A_C", "ExecuteUbergraph_BP_LGT_ArtCielingLamp_A", FuncInfo);
+
+	Params::BP_LGT_ArtCielingLamp_A_C_ExecuteUbergraph_BP_LGT_ArtCielingLamp_A Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LGT_ArtCielingLamp_A.BP_LGT_ArtCielingLamp_A_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_LGT_ArtCielingLamp_A_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

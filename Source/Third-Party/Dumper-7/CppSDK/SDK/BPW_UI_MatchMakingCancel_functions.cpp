@@ -76,4 +76,16 @@ void UBPW_UI_MatchMakingCancel_C::ExecuteUbergraph_BPW_UI_MatchMakingCancel(int3
 }
 
 
+// Function BPW_UI_MatchMakingCancel.BPW_UI_MatchMakingCancel_C.OnInitialized
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UBPW_UI_MatchMakingCancel_C::OnInitialized()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialized", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 SDK_NAMESPACE_END

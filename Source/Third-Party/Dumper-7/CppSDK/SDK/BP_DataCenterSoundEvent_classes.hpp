@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -29,9 +29,9 @@ public:
 	bool                                          DestroyOnComplete;                                 // 0x0378(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void OnCompleted(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo);
 	void ExecuteUbergraph_BP_DataCenterSoundEvent(int32 EntryPoint);
+	void OnCompleted(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
 
 public:
 	static class UClass* StaticClass()

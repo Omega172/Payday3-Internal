@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Starbreeze_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "Starbreeze_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -38,12 +38,12 @@ public:
 	bool                                          playOnLoad;                                        // 0x03F8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void toggleEmissiveLight();
-	void setEmissiveLight(bool enabled);
-	void setAudioState(int32 NewState);
-	void OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics);
 	void ExecuteUbergraph_BP_VASystemBase(int32 EntryPoint);
+	void OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics);
+	void setAudioState(int32 NewState);
+	void setEmissiveLight(bool enabled);
+	void toggleEmissiveLight();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

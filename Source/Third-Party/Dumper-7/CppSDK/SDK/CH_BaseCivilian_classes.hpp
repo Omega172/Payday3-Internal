@@ -18,21 +18,21 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_BaseCivilian.CH_BaseCivilian_C
-// 0x0050 (0x2290 - 0x2240)
+// 0x0050 (0x2310 - 0x22C0)
 class ACH_BaseCivilian_C : public ACH_BaseHumanAI_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x2240(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class USBZAIStimuliReactionComponent*         SBZAIStimuliReaction;                              // 0x2248(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USBZEventReactionComponent*             SBZEventReaction;                                  // 0x2250(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USBZShoutTargetComponent*               SBZShoutTargetComponent;                           // 0x2258(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FLinearColor>                   RedZoneColors;                                     // 0x2260(0x0010)(Edit, BlueprintVisible)
-	TArray<struct FLinearColor>                   GreenZoneColors;                                   // 0x2270(0x0010)(Edit, BlueprintVisible)
-	TArray<struct FLinearColor>                   BlueZoneColors;                                    // 0x2280(0x0010)(Edit, BlueprintVisible)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x22C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class USBZAIStimuliReactionComponent*         SBZAIStimuliReaction;                              // 0x22C8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZEventReactionComponent*             SBZEventReaction;                                  // 0x22D0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZShoutTargetComponent*               SBZShoutTargetComponent;                           // 0x22D8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	TArray<struct FLinearColor>                   RedZoneColors;                                     // 0x22E0(0x0010)(Edit, BlueprintVisible)
+	TArray<struct FLinearColor>                   GreenZoneColors;                                   // 0x22F0(0x0010)(Edit, BlueprintVisible)
+	TArray<struct FLinearColor>                   BlueZoneColors;                                    // 0x2300(0x0010)(Edit, BlueprintVisible)
 
 public:
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_CH_BaseCivilian(int32 EntryPoint);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

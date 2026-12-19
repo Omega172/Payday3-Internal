@@ -16,87 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_openable_Van.BP_openable_Van_C.Show_Logo
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_openable_Van.BP_openable_Van_C.BP_OnMiniGameSuccess
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_openable_Van_C::Show_Logo()
+void ABP_openable_Van_C::BP_OnMiniGameSuccess(bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show_Logo", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnMiniGameSuccess", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
-}
+	Params::BP_openable_Van_C_BP_OnMiniGameSuccess Parms{};
 
+	Parms.bDoCosmetics = bDoCosmetics;
 
-// Function BP_openable_Van.BP_openable_Van_C.Set interaction enable
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_openable_Van_C::Set_interaction_enable()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set interaction enable", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_openable_Van.BP_openable_Van_C.Set interaction disable
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_openable_Van_C::Set_interaction_disable()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set interaction disable", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_openable_Van.BP_openable_Van_C.open_timeline__UpdateFunc
-// (BlueprintEvent)
-
-void ABP_openable_Van_C::open_timeline__UpdateFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"open_timeline__UpdateFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_openable_Van.BP_openable_Van_C.open_timeline__FinishedFunc
-// (BlueprintEvent)
-
-void ABP_openable_Van_C::open_timeline__FinishedFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"open_timeline__FinishedFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_openable_Van.BP_openable_Van_C.OnRep_Logo_visibility
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_openable_Van_C::OnRep_Logo_visibility()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_Logo_visibility", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_openable_Van.BP_openable_Van_C.Hide_Logo
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_openable_Van_C::Hide_Logo()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide_Logo", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -118,21 +52,87 @@ void ABP_openable_Van_C::ExecuteUbergraph_BP_openable_Van(int32 EntryPoint)
 }
 
 
-// Function BP_openable_Van.BP_openable_Van_C.BP_OnMiniGameSuccess
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bDoCosmetics_BP_OnMiniGameSuccess                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_openable_Van.BP_openable_Van_C.Hide_Logo
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_openable_Van_C::BP_OnMiniGameSuccess(bool bDoCosmetics_BP_OnMiniGameSuccess)
+void ABP_openable_Van_C::Hide_Logo()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnMiniGameSuccess", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide_Logo", FnName));
 
-	Params::BP_openable_Van_C_BP_OnMiniGameSuccess Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.bDoCosmetics_BP_OnMiniGameSuccess = bDoCosmetics_BP_OnMiniGameSuccess;
 
-	UObject::ProcessEvent(Func, &Parms);
+// Function BP_openable_Van.BP_openable_Van_C.OnRep_Logo_visibility
+// (BlueprintCallable, BlueprintEvent)
+
+void ABP_openable_Van_C::OnRep_Logo_visibility()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_Logo_visibility", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_openable_Van.BP_openable_Van_C.open_timeline__FinishedFunc
+// (BlueprintEvent)
+
+void ABP_openable_Van_C::open_timeline__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"open_timeline__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_openable_Van.BP_openable_Van_C.open_timeline__UpdateFunc
+// (BlueprintEvent)
+
+void ABP_openable_Van_C::open_timeline__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"open_timeline__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_openable_Van.BP_openable_Van_C.Set interaction disable
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_openable_Van_C::Set_interaction_disable()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set interaction disable", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_openable_Van.BP_openable_Van_C.Set interaction enable
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_openable_Van_C::Set_interaction_enable()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set interaction enable", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_openable_Van.BP_openable_Van_C.Show_Logo
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_openable_Van_C::Show_Logo()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show_Logo", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

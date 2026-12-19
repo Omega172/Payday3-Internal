@@ -24,8 +24,8 @@ public:
 	class UStaticMeshComponent*                   DoorTarp_A;                                        // 0x0760(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void Open_remotly();
 	void Close_remotly();
+	void Open_remotly();
 
 public:
 	static class UClass* StaticClass()

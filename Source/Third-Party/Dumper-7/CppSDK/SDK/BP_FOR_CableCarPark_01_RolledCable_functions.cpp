@@ -19,7 +19,7 @@ SDK_NAMESPACE_START
 // Function BP_FOR_CableCarPark_01_RolledCable.BP_FOR_CableCarPark_01_RolledCable_C.GetMarkerText
 // (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class FText                             ReturnValue_GetMarkerText                              (Parm, OutParm, ReturnParm)
+// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
 
 class FText ABP_FOR_CableCarPark_01_RolledCable_C::GetMarkerText()
 {

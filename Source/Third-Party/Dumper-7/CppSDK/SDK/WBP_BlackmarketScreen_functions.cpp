@@ -176,6 +176,26 @@ void UWBP_BlackmarketScreen_C::OnGainedStackFocused(const class FName& PreviousV
 }
 
 
+// Function WBP_BlackmarketScreen.WBP_BlackmarketScreen_C.OnVendorButtonFocused
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsEnabled_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_BlackmarketScreen_C::OnVendorButtonFocused(class USBZMenuButton* Button, bool bIsEnabled_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnVendorButtonFocused", FnName));
+
+	Params::WBP_BlackmarketScreen_C_OnVendorButtonFocused Parms{};
+
+	Parms.Button = Button;
+	Parms.bIsEnabled_0 = bIsEnabled_0;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_BlackmarketScreen.WBP_BlackmarketScreen_C.PostPush_81AD0A2146BDF652D694E69B0B8C9770
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:

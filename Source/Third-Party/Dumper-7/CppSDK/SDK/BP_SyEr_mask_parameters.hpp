@@ -14,15 +14,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_SyEr_mask.BP_SyEr_mask_C.UserConstructionScript
-// 0x0008 (0x0008 - 0x0000)
-struct BP_SyEr_mask_C_UserConstructionScript final
-{
-public:
-	class UMaterialInstanceDynamic*               CallFunc_CreateDynamicMaterialInstance_ReturnValue; // 0x0000(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_SyEr_mask_C_UserConstructionScript;
-
 // Function BP_SyEr_mask.BP_SyEr_mask_C.ExecuteUbergraph_BP_SyEr_mask
 // 0x0004 (0x0004 - 0x0000)
 struct BP_SyEr_mask_C_ExecuteUbergraph_BP_SyEr_mask final
@@ -31,6 +22,15 @@ public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_SyEr_mask_C_ExecuteUbergraph_BP_SyEr_mask;
+
+// Function BP_SyEr_mask.BP_SyEr_mask_C.UserConstructionScript
+// 0x0008 (0x0008 - 0x0000)
+struct BP_SyEr_mask_C_UserConstructionScript final
+{
+public:
+	class UMaterialInstanceDynamic*               CallFunc_CreateDynamicMaterialInstance_ReturnValue; // 0x0000(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_SyEr_mask_C_UserConstructionScript;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

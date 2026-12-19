@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "BP_WheeledVehicle_Base_classes.hpp"
-#include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
+#include "BP_WheeledVehicle_Base_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -49,14 +49,14 @@ public:
 	int32                                         maxBagCapacity;                                    // 0x0AF4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void setMarker(bool visible);
-	class FText GetMarkerText();
-	void ExecuteUbergraph_BP_EscapeGarbageTruck(int32 EntryPoint);
-	void BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
-	void BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
-	void BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
-	void BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_4_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured);
 	void BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_4_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured);
+	void BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
+	void BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void ExecuteUbergraph_BP_EscapeGarbageTruck(int32 EntryPoint);
+	class FText GetMarkerText();
+	void setMarker(bool visible);
 
 public:
 	static class UClass* StaticClass()

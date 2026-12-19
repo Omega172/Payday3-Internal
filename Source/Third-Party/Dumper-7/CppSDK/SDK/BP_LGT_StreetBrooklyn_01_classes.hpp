@@ -27,8 +27,8 @@ public:
 	class USpotLightComponent*                    SpotLight;                                         // 0x0450(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_LGT_StreetBrooklyn_01(int32 EntryPoint);
 	void BndEvt__BP_SpotOuter_01_A_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext);
+	void ExecuteUbergraph_BP_LGT_StreetBrooklyn_01(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_CableBox.WBP_CableBox_C.SetState
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_CableBox_C::SetState(const class FText& InText)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetState", FnName));
-
-	Params::WBP_CableBox_C_SetState Parms{};
-
-	Parms.InText = std::move(InText);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_CableBox.WBP_CableBox_C.SetCodeText
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -45,6 +27,24 @@ void UWBP_CableBox_C::SetCodeText(const class FText& InText)
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCodeText", FnName));
 
 	Params::WBP_CableBox_C_SetCodeText Parms{};
+
+	Parms.InText = std::move(InText);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_CableBox.WBP_CableBox_C.SetState
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_CableBox_C::SetState(const class FText& InText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetState", FnName));
+
+	Params::WBP_CableBox_C_SetState Parms{};
 
 	Parms.InText = std::move(InText);
 

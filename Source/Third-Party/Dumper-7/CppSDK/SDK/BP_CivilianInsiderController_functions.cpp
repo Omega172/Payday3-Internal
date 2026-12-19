@@ -16,21 +16,15 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_CivilianInsiderController.BP_CivilianInsiderController_C.ReceivePossess
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class APawn*                            PossessedPawn_ReceivePossess                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// Function BP_CivilianInsiderController.BP_CivilianInsiderController_C.BP_OnCurrentEnemyAssigned
+// (Event, Public, BlueprintEvent)
 
-void ABP_CivilianInsiderController_C::ReceivePossess(class APawn* PossessedPawn_ReceivePossess)
+void ABP_CivilianInsiderController_C::BP_OnCurrentEnemyAssigned()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivePossess", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCurrentEnemyAssigned", FnName));
 
-	Params::BP_CivilianInsiderController_C_ReceivePossess Parms{};
-
-	Parms.PossessedPawn_ReceivePossess = PossessedPawn_ReceivePossess;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -52,15 +46,21 @@ void ABP_CivilianInsiderController_C::ExecuteUbergraph_BP_CivilianInsiderControl
 }
 
 
-// Function BP_CivilianInsiderController.BP_CivilianInsiderController_C.BP_OnCurrentEnemyAssigned
-// (Event, Public, BlueprintEvent)
+// Function BP_CivilianInsiderController.BP_CivilianInsiderController_C.ReceivePossess
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class APawn*                            PossessedPawn                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void ABP_CivilianInsiderController_C::BP_OnCurrentEnemyAssigned()
+void ABP_CivilianInsiderController_C::ReceivePossess(class APawn* PossessedPawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCurrentEnemyAssigned", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivePossess", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_CivilianInsiderController_C_ReceivePossess Parms{};
+
+	Parms.PossessedPawn = PossessedPawn;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

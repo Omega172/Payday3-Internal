@@ -16,35 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_PoliceHelicopter.BP_PoliceHelicopter_C.ReceiveOnDoorStateChanged
-// (Event, Public, BlueprintEvent)
+// Function BP_PoliceHelicopter.BP_PoliceHelicopter_C.ExecuteUbergraph_BP_PoliceHelicopter
+// (Final, UbergraphFunction)
 // Parameters:
-// ESBZAerialVehicleDoor                   Door_ReceiveOnDoorStateChanged                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsDoorOpen_ReceiveOnDoorStateChanged                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PoliceHelicopter_C::ReceiveOnDoorStateChanged(ESBZAerialVehicleDoor Door_ReceiveOnDoorStateChanged, bool bIsDoorOpen_ReceiveOnDoorStateChanged)
+void ABP_PoliceHelicopter_C::ExecuteUbergraph_BP_PoliceHelicopter(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnDoorStateChanged", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_PoliceHelicopter_C", "ExecuteUbergraph_BP_PoliceHelicopter", FuncInfo);
 
-	Params::BP_PoliceHelicopter_C_ReceiveOnDoorStateChanged Parms{};
+	Params::BP_PoliceHelicopter_C_ExecuteUbergraph_BP_PoliceHelicopter Parms{};
 
-	Parms.Door_ReceiveOnDoorStateChanged = Door_ReceiveOnDoorStateChanged;
-	Parms.bIsDoorOpen_ReceiveOnDoorStateChanged = bIsDoorOpen_ReceiveOnDoorStateChanged;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_PoliceHelicopter.BP_PoliceHelicopter_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_PoliceHelicopter_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -70,19 +56,33 @@ void ABP_PoliceHelicopter_C::OnPawnSpawned(class APD3PawnSpawnGroup* SpawnGroup,
 }
 
 
-// Function BP_PoliceHelicopter.BP_PoliceHelicopter_C.ExecuteUbergraph_BP_PoliceHelicopter
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_PoliceHelicopter.BP_PoliceHelicopter_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_PoliceHelicopter_C::ExecuteUbergraph_BP_PoliceHelicopter(int32 EntryPoint)
+void ABP_PoliceHelicopter_C::ReceiveBeginPlay()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_PoliceHelicopter_C", "ExecuteUbergraph_BP_PoliceHelicopter", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_PoliceHelicopter_C_ExecuteUbergraph_BP_PoliceHelicopter Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.EntryPoint = EntryPoint;
+
+// Function BP_PoliceHelicopter.BP_PoliceHelicopter_C.ReceiveOnDoorStateChanged
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// ESBZAerialVehicleDoor                   Door                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsDoorOpen                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_PoliceHelicopter_C::ReceiveOnDoorStateChanged(ESBZAerialVehicleDoor Door, bool bIsDoorOpen)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnDoorStateChanged", FnName));
+
+	Params::BP_PoliceHelicopter_C_ReceiveOnDoorStateChanged Parms{};
+
+	Parms.Door = Door;
+	Parms.bIsDoorOpen = bIsDoorOpen;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

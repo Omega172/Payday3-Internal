@@ -28,8 +28,8 @@ public:
 	class UTextBlock*                             Proc;                                              // 0x0310(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void setProgress(int32 InputPin);
 	void ExecuteUbergraph_WBP_DAT_AISystem_01_Interupted(int32 EntryPoint);
+	void setProgress(int32 InputPin);
 
 public:
 	static class UClass* StaticClass()

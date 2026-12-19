@@ -17,16 +17,16 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_Star_Escorted.CH_Star_Escorted_C
-// 0x0020 (0x2260 - 0x2240)
+// 0x0020 (0x22E0 - 0x22C0)
 class ACH_Star_Escorted_C final : public ACH_BaseHumanAI_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x2240(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class FName                                   TargetBBKey;                                       // 0x2248(0x000C)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x22C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class FName                                   TargetBBKey;                                       // 0x22C8(0x000C)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_CH_Star_Escorted(int32 EntryPoint);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

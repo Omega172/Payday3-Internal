@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_DefaultPawnSpawnPreview.BP_DefaultPawnSpawnPreview_C
-// 0x0000 (0x1940 - 0x1940)
+// 0x0000 (0x1970 - 0x1970)
 class ABP_DefaultPawnSpawnPreview_C final : public ASBZCharacter
 {
 public:

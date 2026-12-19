@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_penthouse_PH_DisplayPillar_G_02.BP_penthouse_PH_DisplayPillar_G_02_C.ExecuteUbergraph_BP_penthouse_PH_DisplayPillar_G_02
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_penthouse_PH_DisplayPillar_G_02_C::ExecuteUbergraph_BP_penthouse_PH_DisplayPillar_G_02(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_penthouse_PH_DisplayPillar_G_02_C", "ExecuteUbergraph_BP_penthouse_PH_DisplayPillar_G_02", FuncInfo);
-
-	Params::BP_penthouse_PH_DisplayPillar_G_02_C_ExecuteUbergraph_BP_penthouse_PH_DisplayPillar_G_02 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_penthouse_PH_DisplayPillar_G_02.BP_penthouse_PH_DisplayPillar_G_02_C.BndEvt__NewBlueprint_PropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -53,6 +35,24 @@ void ABP_penthouse_PH_DisplayPillar_G_02_C::BndEvt__NewBlueprint_PropDamage_K2No
 	Parms.Hits = Hits;
 	Parms.bDoCosmetics = bDoCosmetics;
 	Parms.DamageContext = std::move(DamageContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_penthouse_PH_DisplayPillar_G_02.BP_penthouse_PH_DisplayPillar_G_02_C.ExecuteUbergraph_BP_penthouse_PH_DisplayPillar_G_02
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_penthouse_PH_DisplayPillar_G_02_C::ExecuteUbergraph_BP_penthouse_PH_DisplayPillar_G_02(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_penthouse_PH_DisplayPillar_G_02_C", "ExecuteUbergraph_BP_penthouse_PH_DisplayPillar_G_02", FuncInfo);
+
+	Params::BP_penthouse_PH_DisplayPillar_G_02_C_ExecuteUbergraph_BP_penthouse_PH_DisplayPillar_G_02 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

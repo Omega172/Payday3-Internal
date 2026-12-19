@@ -33,8 +33,8 @@ public:
 	class UTextBlock*                             CodeText;                                          // 0x0340(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void SetText(int32 Value);
 	void SetKeypad(int32 TrueCode, int32 RandomCode, bool ShowTrueCode);
+	void SetText(int32 Value);
 
 public:
 	static class UClass* StaticClass()

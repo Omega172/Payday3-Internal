@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -31,10 +31,10 @@ public:
 	class UStaticMeshComponent*                   ST_EQ_Medic_Charge_1;                              // 0x06E0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ReceiveBeginPlay();
-	void OnThrown();
-	void OnChargesChanged(float ChargesChangeTo_OnChargesChanged, bool bDoCosmetics_OnChargesChanged);
 	void ExecuteUbergraph_BP_PlaceablebleFirstAidPack(int32 EntryPoint);
+	void OnChargesChanged(float ChargesChangeTo, bool bDoCosmetics);
+	void OnThrown();
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

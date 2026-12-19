@@ -16,15 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_SwatVan_Spawner.BP_SwatVan_Spawner_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_SwatVan_Spawner.BP_SwatVan_Spawner_C.ExecuteUbergraph_BP_SwatVan_Spawner
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_SwatVan_Spawner_C::ReceiveBeginPlay()
+void ABP_SwatVan_Spawner_C::ExecuteUbergraph_BP_SwatVan_Spawner(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_SwatVan_Spawner_C", "ExecuteUbergraph_BP_SwatVan_Spawner", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_SwatVan_Spawner_C_ExecuteUbergraph_BP_SwatVan_Spawner Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -48,21 +54,15 @@ void ABP_SwatVan_Spawner_C::PawnSpawned(class APawn* SpawnedPawn, class ASBZCarr
 }
 
 
-// Function BP_SwatVan_Spawner.BP_SwatVan_Spawner_C.ExecuteUbergraph_BP_SwatVan_Spawner
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_SwatVan_Spawner.BP_SwatVan_Spawner_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_SwatVan_Spawner_C::ExecuteUbergraph_BP_SwatVan_Spawner(int32 EntryPoint)
+void ABP_SwatVan_Spawner_C::ReceiveBeginPlay()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_SwatVan_Spawner_C", "ExecuteUbergraph_BP_SwatVan_Spawner", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_SwatVan_Spawner_C_ExecuteUbergraph_BP_SwatVan_Spawner Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

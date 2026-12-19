@@ -26,8 +26,8 @@ public:
 	class FText                                   secondaryText;                                     // 0x0308(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 
 public:
-	void setText(const class FText& primary, const class FText& secondary);
 	void ExecuteUbergraph_WBP_DynamicSign_Base(int32 EntryPoint);
+	void setText(const class FText& primary, const class FText& secondary);
 
 public:
 	static class UClass* StaticClass()

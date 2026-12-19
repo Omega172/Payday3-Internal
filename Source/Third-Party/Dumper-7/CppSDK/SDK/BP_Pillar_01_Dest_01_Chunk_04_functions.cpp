@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Pillar_01_Dest_01_Chunk_04.BP_Pillar_01_Dest_01_Chunk_04_C.ExecuteUbergraph_BP_Pillar_01_Dest_01_Chunk_04
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Pillar_01_Dest_01_Chunk_04_C::ExecuteUbergraph_BP_Pillar_01_Dest_01_Chunk_04(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Pillar_01_Dest_01_Chunk_04_C", "ExecuteUbergraph_BP_Pillar_01_Dest_01_Chunk_04", FuncInfo);
-
-	Params::BP_Pillar_01_Dest_01_Chunk_04_C_ExecuteUbergraph_BP_Pillar_01_Dest_01_Chunk_04 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_Pillar_01_Dest_01_Chunk_04.BP_Pillar_01_Dest_01_Chunk_04_C.BndEvt__BP_NeoClassical_Pillar_Destructible_Chunk_01_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_Pillar_01_Dest_01_Chunk_04_C::BndEvt__BP_NeoClassical_Pillar_Destructib
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Pillar_01_Dest_01_Chunk_04.BP_Pillar_01_Dest_01_Chunk_04_C.ExecuteUbergraph_BP_Pillar_01_Dest_01_Chunk_04
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Pillar_01_Dest_01_Chunk_04_C::ExecuteUbergraph_BP_Pillar_01_Dest_01_Chunk_04(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Pillar_01_Dest_01_Chunk_04_C", "ExecuteUbergraph_BP_Pillar_01_Dest_01_Chunk_04", FuncInfo);
+
+	Params::BP_Pillar_01_Dest_01_Chunk_04_C_ExecuteUbergraph_BP_Pillar_01_Dest_01_Chunk_04 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

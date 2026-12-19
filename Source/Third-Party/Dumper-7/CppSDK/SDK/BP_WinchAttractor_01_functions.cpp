@@ -16,15 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_WinchAttractor_01.BP_WinchAttractor_01_C.triggerNoise
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_WinchAttractor_01.BP_WinchAttractor_01_C.ExecuteUbergraph_BP_WinchAttractor_01
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_WinchAttractor_01_C::triggerNoise()
+void ABP_WinchAttractor_01_C::ExecuteUbergraph_BP_WinchAttractor_01(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"triggerNoise", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_WinchAttractor_01_C", "ExecuteUbergraph_BP_WinchAttractor_01", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_WinchAttractor_01_C_ExecuteUbergraph_BP_WinchAttractor_01 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -46,21 +52,15 @@ void ABP_WinchAttractor_01_C::triggerAttractor(bool makeNoise)
 }
 
 
-// Function BP_WinchAttractor_01.BP_WinchAttractor_01_C.ExecuteUbergraph_BP_WinchAttractor_01
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_WinchAttractor_01.BP_WinchAttractor_01_C.triggerNoise
+// (BlueprintCallable, BlueprintEvent)
 
-void ABP_WinchAttractor_01_C::ExecuteUbergraph_BP_WinchAttractor_01(int32 EntryPoint)
+void ABP_WinchAttractor_01_C::triggerNoise()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_WinchAttractor_01_C", "ExecuteUbergraph_BP_WinchAttractor_01", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"triggerNoise", FnName));
 
-	Params::BP_WinchAttractor_01_C_ExecuteUbergraph_BP_WinchAttractor_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

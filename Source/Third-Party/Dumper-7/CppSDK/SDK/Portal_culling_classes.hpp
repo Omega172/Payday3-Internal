@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "ActorLayerUtilities_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
+#include "ActorLayerUtilities_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -31,12 +31,12 @@ public:
 	TArray<class AActor*>                         actorlist;                                         // 0x0350(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate)
 
 public:
-	void shower();
-	void hidder();
-	void feeder();
-	void ExecuteUbergraph_Portal_culling(int32 EntryPoint);
-	void BndEvt__Portal_culling_Box_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex);
 	void BndEvt__Portal_culling_Box_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult);
+	void BndEvt__Portal_culling_Box_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex);
+	void ExecuteUbergraph_Portal_culling(int32 EntryPoint);
+	void feeder();
+	void hidder();
+	void shower();
 
 public:
 	static class UClass* StaticClass()

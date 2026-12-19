@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -33,13 +33,13 @@ public:
 	struct FRotator                               EndRotation;                                       // 0x0538(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 public:
-	void OpenSidewaysTimeline__UpdateFunc();
-	void OpenSidewaysTimeline__FinishedFunc();
-	void OnCutCompleted();
-	void ExecuteUbergraph_BP_DisplayWallCabinet_01_Glass_04(int32 EntryPoint);
-	void BP_OnStateChanged(ESBZDisplayCaseState OldState_BP_OnStateChanged, ESBZDisplayCaseState NewState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged);
-	void BP_OnCuttingEnabledChanged(bool bCuttingEnabled_BP_OnCuttingEnabledChanged);
 	void BndEvt__BP_DisplayWallCabinet_01_Glass_04_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BP_OnCuttingEnabledChanged(bool bCuttingEnabled);
+	void BP_OnStateChanged(ESBZDisplayCaseState OldState, ESBZDisplayCaseState NewState, bool bDoCosmetics);
+	void ExecuteUbergraph_BP_DisplayWallCabinet_01_Glass_04(int32 EntryPoint);
+	void OnCutCompleted();
+	void OpenSidewaysTimeline__FinishedFunc();
+	void OpenSidewaysTimeline__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

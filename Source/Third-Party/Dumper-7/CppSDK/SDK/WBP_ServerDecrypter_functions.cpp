@@ -16,39 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_ServerDecrypter.WBP_ServerDecrypter_C.setText
+// Function WBP_ServerDecrypter.WBP_ServerDecrypter_C.setMachineRunning
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const class FText&                      top                                                    (BlueprintVisible, BlueprintReadOnly, Parm)
-// const class FText&                      bottom                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+// bool                                    State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ServerDecrypter_C::setText(const class FText& top, const class FText& bottom)
+void UWBP_ServerDecrypter_C::setMachineRunning(bool State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setText", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setMachineRunning", FnName));
 
-	Params::WBP_ServerDecrypter_C_setText Parms{};
+	Params::WBP_ServerDecrypter_C_setMachineRunning Parms{};
 
-	Parms.top = std::move(top);
-	Parms.bottom = std::move(bottom);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ServerDecrypter.WBP_ServerDecrypter_C.setProgressbarVisibility
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ServerDecrypter_C::setProgressbarVisibility(bool visible)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setProgressbarVisibility", FnName));
-
-	Params::WBP_ServerDecrypter_C_setProgressbarVisibility Parms{};
-
-	Parms.visible = visible;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -72,19 +52,39 @@ void UWBP_ServerDecrypter_C::setProgress(double progress)
 }
 
 
-// Function WBP_ServerDecrypter.WBP_ServerDecrypter_C.setMachineRunning
+// Function WBP_ServerDecrypter.WBP_ServerDecrypter_C.setProgressbarVisibility
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ServerDecrypter_C::setMachineRunning(bool State)
+void UWBP_ServerDecrypter_C::setProgressbarVisibility(bool visible)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setMachineRunning", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setProgressbarVisibility", FnName));
 
-	Params::WBP_ServerDecrypter_C_setMachineRunning Parms{};
+	Params::WBP_ServerDecrypter_C_setProgressbarVisibility Parms{};
 
-	Parms.State = State;
+	Parms.visible = visible;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ServerDecrypter.WBP_ServerDecrypter_C.setText
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      top                                                    (BlueprintVisible, BlueprintReadOnly, Parm)
+// const class FText&                      bottom                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_ServerDecrypter_C::setText(const class FText& top, const class FText& bottom)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setText", FnName));
+
+	Params::WBP_ServerDecrypter_C_setText Parms{};
+
+	Parms.top = std::move(top);
+	Parms.bottom = std::move(bottom);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

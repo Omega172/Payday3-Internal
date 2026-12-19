@@ -53,7 +53,7 @@ void UWBP_UI_UnifiedButton_C::ButtonFocusedChanged(bool bInHasFocus)
 
 
 // Function WBP_UI_UnifiedButton.WBP_UI_UnifiedButton_C.ExecuteUbergraph_WBP_UI_UnifiedButton
-// (Final, UbergraphFunction)
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
@@ -67,6 +67,30 @@ void UWBP_UI_UnifiedButton_C::ExecuteUbergraph_WBP_UI_UnifiedButton(int32 EntryP
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_UI_UnifiedButton.WBP_UI_UnifiedButton_C.OnInitialized
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_UI_UnifiedButton_C::OnInitialized()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialized", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_UnifiedButton.WBP_UI_UnifiedButton_C.OnInputPressed
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_UnifiedButton_C::OnInputPressed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputPressed", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -85,6 +109,48 @@ void UWBP_UI_UnifiedButton_C::PreConstruct(bool IsDesignTime)
 	Parms.IsDesignTime = IsDesignTime;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_UI_UnifiedButton.WBP_UI_UnifiedButton_C.Set Text
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_UI_UnifiedButton_C::Set_Text(const class FText& InText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Text", FnName));
+
+	Params::WBP_UI_UnifiedButton_C_Set_Text Parms{};
+
+	Parms.InText = std::move(InText);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_UI_UnifiedButton.WBP_UI_UnifiedButton_C.Start Listen To Input
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_UnifiedButton_C::Start_Listen_To_Input()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Start Listen To Input", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_UnifiedButton.WBP_UI_UnifiedButton_C.Stop Listen To Input
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_UnifiedButton_C::Stop_Listen_To_Input()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stop Listen To Input", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

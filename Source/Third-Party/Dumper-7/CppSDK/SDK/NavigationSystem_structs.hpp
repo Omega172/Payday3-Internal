@@ -137,6 +137,16 @@ public:
 };
 DUMPER7_ASSERTS_FNavLinkGenerationJumpDownConfig;
 
+// ScriptStruct NavigationSystem.NavLinkCustomInstanceData
+// 0x0010 (0x0078 - 0x0068)
+struct FNavLinkCustomInstanceData final : public FActorComponentInstanceData
+{
+public:
+	struct FNavLinkId                             CustomLinkId;                                      // 0x0068(0x0008)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FNavLinkAuxiliaryId                    AuxiliaryCustomLinkId;                             // 0x0070(0x0008)(NoDestructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FNavLinkCustomInstanceData;
+
 // ScriptStruct NavigationSystem.NavCollisionCylinder
 // 0x0020 (0x0020 - 0x0000)
 struct FNavCollisionCylinder final
@@ -147,16 +157,6 @@ public:
 	float                                         Height;                                            // 0x001C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FNavCollisionCylinder;
-
-// ScriptStruct NavigationSystem.NavCollisionBox
-// 0x0030 (0x0030 - 0x0000)
-struct FNavCollisionBox final
-{
-public:
-	struct FVector                                Offset;                                            // 0x0000(0x0018)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector                                Extent;                                            // 0x0018(0x0018)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FNavCollisionBox;
 
 // ScriptStruct NavigationSystem.NavigationFilterArea
 // 0x0018 (0x0018 - 0x0000)
@@ -173,6 +173,16 @@ public:
 	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FNavigationFilterArea;
+
+// ScriptStruct NavigationSystem.NavCollisionBox
+// 0x0030 (0x0030 - 0x0000)
+struct FNavCollisionBox final
+{
+public:
+	struct FVector                                Offset;                                            // 0x0000(0x0018)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector                                Extent;                                            // 0x0018(0x0018)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FNavCollisionBox;
 
 // ScriptStruct NavigationSystem.NavigationFilterFlags
 // 0x0004 (0x0004 - 0x0000)
@@ -229,16 +239,6 @@ public:
 	TSubclassOf<class UObject>                    AreaClass;                                         // 0x0018(0x0008)(ZeroConstructor, Transient, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic, TObjectPtr)
 };
 DUMPER7_ASSERTS_FSupportedAreaData;
-
-// ScriptStruct NavigationSystem.NavLinkCustomInstanceData
-// 0x0010 (0x0078 - 0x0068)
-struct FNavLinkCustomInstanceData final : public FActorComponentInstanceData
-{
-public:
-	struct FNavLinkId                             CustomLinkId;                                      // 0x0068(0x0008)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FNavLinkAuxiliaryId                    AuxiliaryCustomLinkId;                             // 0x0070(0x0008)(NoDestructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FNavLinkCustomInstanceData;
 
 // ScriptStruct NavigationSystem.RecastNavMeshTileGenerationDebug
 // 0x0024 (0x0024 - 0x0000)

@@ -10,25 +10,25 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "BP_Throwable_FragGrenade_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_Throwable_SpringGrenade.BP_Throwable_SpringGrenade_C
-// 0x0020 (0x07E0 - 0x07C0)
+// 0x0020 (0x0810 - 0x07F0)
 class ABP_Throwable_SpringGrenade_C final : public ABP_Throwable_FragGrenade_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BP_Throwable_SpringGrenade_C;       // 0x07C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FVector                                OwnerVelocity_0;                                   // 0x07C8(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BP_Throwable_SpringGrenade_C;       // 0x07E8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FVector                                OwnerVelocity_0;                                   // 0x07F0(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_Throwable_SpringGrenade(int32 EntryPoint);
 	void BP_OnJump();
+	void ExecuteUbergraph_BP_Throwable_SpringGrenade(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

@@ -16,75 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
+// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.ExecuteUbergraph_BP_CosmeticSyringe
+// (Final, UbergraphFunction)
 // Parameters:
-// float                                   DeltaSeconds_ReceiveTick                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_CosmeticSyringe_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
+void ABP_CosmeticSyringe_C::ExecuteUbergraph_BP_CosmeticSyringe(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_CosmeticSyringe_C", "ExecuteUbergraph_BP_CosmeticSyringe", FuncInfo);
 
-	Params::BP_CosmeticSyringe_C_ReceiveTick Parms{};
+	Params::BP_CosmeticSyringe_C_ExecuteUbergraph_BP_CosmeticSyringe Parms{};
 
-	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_CosmeticSyringe_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.PlayAnimation
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UAnimSequence*                    Animation                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void ABP_CosmeticSyringe_C::PlayAnimation(class UAnimSequence* Animation)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayAnimation", FnName));
-
-	Params::BP_CosmeticSyringe_C_PlayAnimation Parms{};
-
-	Parms.Animation = Animation;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.OnUnpooled
-// (Event, Public, BlueprintEvent)
-
-void ABP_CosmeticSyringe_C::OnUnpooled()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUnpooled", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.OnPooled
-// (Event, Public, BlueprintEvent)
-
-void ABP_CosmeticSyringe_C::OnPooled()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPooled", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -110,19 +56,73 @@ void ABP_CosmeticSyringe_C::GetAnimation(double Duration, class UAnimSequence** 
 }
 
 
-// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.ExecuteUbergraph_BP_CosmeticSyringe
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.OnPooled
+// (Event, Public, BlueprintEvent)
 
-void ABP_CosmeticSyringe_C::ExecuteUbergraph_BP_CosmeticSyringe(int32 EntryPoint)
+void ABP_CosmeticSyringe_C::OnPooled()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_CosmeticSyringe_C", "ExecuteUbergraph_BP_CosmeticSyringe", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPooled", FnName));
 
-	Params::BP_CosmeticSyringe_C_ExecuteUbergraph_BP_CosmeticSyringe Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.EntryPoint = EntryPoint;
+
+// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.OnUnpooled
+// (Event, Public, BlueprintEvent)
+
+void ABP_CosmeticSyringe_C::OnUnpooled()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUnpooled", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.PlayAnimation
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UAnimSequence*                    Animation                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void ABP_CosmeticSyringe_C::PlayAnimation(class UAnimSequence* Animation)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayAnimation", FnName));
+
+	Params::BP_CosmeticSyringe_C_PlayAnimation Parms{};
+
+	Parms.Animation = Animation;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_CosmeticSyringe_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_CosmeticSyringe.BP_CosmeticSyringe_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_CosmeticSyringe_C::ReceiveTick(float DeltaSeconds)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+
+	Params::BP_CosmeticSyringe_C_ReceiveTick Parms{};
+
+	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

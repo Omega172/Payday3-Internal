@@ -16,27 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C.OnThrow
-// (Event, Protected, BlueprintEvent)
+// Function BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C.BndEvt__BP_Throwable_SmokeGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileStopDelegate__DelegateSignature
+// (HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FHitResult&                ImpactResult                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 
-void ABP_Throwable_SmokeGrenade_C::OnThrow()
+void ABP_Throwable_SmokeGrenade_C::BndEvt__BP_Throwable_SmokeGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileStopDelegate__DelegateSignature(const struct FHitResult& ImpactResult)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnThrow", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_Throwable_SmokeGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileStopDelegate__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
-}
+	Params::BP_Throwable_SmokeGrenade_C_BndEvt__BP_Throwable_SmokeGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileStopDelegate__DelegateSignature Parms{};
 
+	Parms.ImpactResult = std::move(ImpactResult);
 
-// Function BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C.OnArmed
-// (Event, Protected, BlueprintEvent)
-
-void ABP_Throwable_SmokeGrenade_C::OnArmed()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnArmed", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -58,40 +52,41 @@ void ABP_Throwable_SmokeGrenade_C::ExecuteUbergraph_BP_Throwable_SmokeGrenade(in
 }
 
 
-// Function BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C.BndEvt__BP_Throwable_SmokeGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileStopDelegate__DelegateSignature
-// (HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FHitResult&                ImpactResult                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
+// Function BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C.OnArmed
+// (Event, Protected, BlueprintEvent)
 
-void ABP_Throwable_SmokeGrenade_C::BndEvt__BP_Throwable_SmokeGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileStopDelegate__DelegateSignature(const struct FHitResult& ImpactResult)
+void ABP_Throwable_SmokeGrenade_C::OnArmed()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_Throwable_SmokeGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileStopDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnArmed", FnName));
 
-	Params::BP_Throwable_SmokeGrenade_C_BndEvt__BP_Throwable_SmokeGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileStopDelegate__DelegateSignature Parms{};
-
-	Parms.ImpactResult = std::move(ImpactResult);
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C.GetSightModifier
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
-// Parameters:
-// const struct FVector&                   Start                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct FVector&                   End                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C.OnThrow
+// (Event, Protected, BlueprintEvent)
 
-float ABP_Throwable_SmokeGrenade_C::GetSightModifier(const struct FVector& Start, const struct FVector& End) const
+void ABP_Throwable_SmokeGrenade_C::OnThrow()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSightModifier", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnThrow", FnName));
 
-	Params::BP_Throwable_SmokeGrenade_C_GetSightModifier Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.Start = std::move(Start);
-	Parms.End = std::move(End);
+
+// Function BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C.CanAffectStealth
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+bool ABP_Throwable_SmokeGrenade_C::CanAffectStealth() const
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanAffectStealth", FnName));
+
+	Params::BP_Throwable_SmokeGrenade_C_CanAffectStealth Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 
@@ -117,17 +112,22 @@ bool ABP_Throwable_SmokeGrenade_C::CanAffectTaser() const
 }
 
 
-// Function BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C.CanAffectStealth
+// Function BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C.GetSightModifier
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FVector&                   Start                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FVector&                   End                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-bool ABP_Throwable_SmokeGrenade_C::CanAffectStealth() const
+float ABP_Throwable_SmokeGrenade_C::GetSightModifier(const struct FVector& Start, const struct FVector& End) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanAffectStealth", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSightModifier", FnName));
 
-	Params::BP_Throwable_SmokeGrenade_C_CanAffectStealth Parms{};
+	Params::BP_Throwable_SmokeGrenade_C_GetSightModifier Parms{};
+
+	Parms.Start = std::move(Start);
+	Parms.End = std::move(End);
 
 	UObject::ProcessEvent(Func, &Parms);
 

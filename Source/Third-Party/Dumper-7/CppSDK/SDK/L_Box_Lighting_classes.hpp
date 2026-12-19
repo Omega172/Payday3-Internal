@@ -27,9 +27,9 @@ public:
 	class ASBZDestroyGroup*                       SBZDestroyGroup_EastYardContainerLights_ExecuteUbergraph_L_Box_Lighting_RefProperty; // 0x03E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void RemoveYardContainerLights();
-	void RemoveWarehouseContainerLights();
 	void ExecuteUbergraph_L_Box_Lighting(int32 EntryPoint);
+	void RemoveWarehouseContainerLights();
+	void RemoveYardContainerLights();
 
 public:
 	static class UClass* StaticClass()

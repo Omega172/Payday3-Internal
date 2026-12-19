@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "StreamlineDLSSGBlueprint_structs.hpp"
-#include "Engine_classes.hpp"
 #include "StreamlineBlueprint_structs.hpp"
+#include "Engine_classes.hpp"
+#include "StreamlineDLSSGBlueprint_structs.hpp"
 
 
 SDK_NAMESPACE_START

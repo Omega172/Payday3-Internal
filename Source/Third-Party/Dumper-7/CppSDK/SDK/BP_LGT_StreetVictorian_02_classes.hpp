@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
 #include "BP_Master_Light_Fixture_classes.hpp"
 #include "Starbreeze_structs.hpp"
 
@@ -28,8 +28,8 @@ public:
 	class URectLightComponent*                    RectLight;                                         // 0x0450(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_LGT_StreetVictorian_02(int32 EntryPoint);
 	void BndEvt__BP_LGT_StreetVictorian_02_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_3_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext);
+	void ExecuteUbergraph_BP_LGT_StreetVictorian_02(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

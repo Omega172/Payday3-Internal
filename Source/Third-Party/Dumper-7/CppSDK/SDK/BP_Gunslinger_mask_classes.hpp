@@ -27,9 +27,9 @@ public:
 	class USkeletalMeshComponent*                 CharacterMesh;                                     // 0x03E8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 
 public:
-	void ReceiveBeginPlay();
+	void BP_MaskOn(float AnimationDuration, ESBZMaskType MaskType, const class FName& MorphTargetName);
 	void ExecuteUbergraph_BP_Gunslinger_mask(int32 EntryPoint);
-	void BP_MaskOn(float AnimationDuration_BP_MaskOn, ESBZMaskType MaskType_BP_MaskOn, const class FName& MorphTargetName_BP_MaskOn);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

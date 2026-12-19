@@ -25,9 +25,9 @@ public:
 	class ALevelSequenceActor*                    C_DataCenter_Master_01_5_ExecuteUbergraph_C_DataCenter_IntroOutro_RefProperty; // 0x03D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnIntroFinished();
-	void IntroSequenceChanged(bool bIsStarted_IntroSequenceChanged);
 	void ExecuteUbergraph_C_DataCenter_IntroOutro(int32 EntryPoint);
+	void IntroSequenceChanged(bool bIsStarted);
+	void OnIntroFinished();
 
 public:
 	static class UClass* StaticClass()

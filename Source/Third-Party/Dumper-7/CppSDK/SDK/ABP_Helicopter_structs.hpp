@@ -15,13 +15,6 @@
 
 SDK_NAMESPACE_START
 
-// ScriptStruct ABP_Helicopter.ABP_Helicopter_C.AnimBlueprintGeneratedMutableData
-// 0x0000 (0x0001 - 0x0001)
-struct ABP_Helicopter::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
-{
-};
-DUMPER7_ASSERTS_ABP_Helicopter__FAnimBlueprintGeneratedMutableData;
-
 // ScriptStruct ABP_Helicopter.ABP_Helicopter_C.AnimBlueprintGeneratedConstantData
 // 0x022F (0x0230 - 0x0001)
 struct ABP_Helicopter::FAnimBlueprintGeneratedConstantData final : public FAnimBlueprintConstantData
@@ -41,5 +34,12 @@ public:
 	struct FAnimNodeExposedValueHandler_PropertyAccess AnimGraphNode_Root;                           // 0x01F8(0x0038)()
 };
 DUMPER7_ASSERTS_ABP_Helicopter__FAnimBlueprintGeneratedConstantData;
+
+// ScriptStruct ABP_Helicopter.ABP_Helicopter_C.AnimBlueprintGeneratedMutableData
+// 0x0000 (0x0001 - 0x0001)
+struct ABP_Helicopter::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
+{
+};
+DUMPER7_ASSERTS_ABP_Helicopter__FAnimBlueprintGeneratedMutableData;
 
 SDK_NAMESPACE_END

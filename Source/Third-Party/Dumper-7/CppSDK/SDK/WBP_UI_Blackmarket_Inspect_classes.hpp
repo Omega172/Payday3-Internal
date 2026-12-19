@@ -18,30 +18,34 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass WBP_UI_Blackmarket_Inspect.WBP_UI_Blackmarket_Inspect_C
-// 0x0060 (0x0428 - 0x03C8)
+// 0x0070 (0x0430 - 0x03C0)
 class UWBP_UI_Blackmarket_Inspect_C final : public USBZBlackMarketInspectWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03C8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UWidgetAnimation*                       intro;                                             // 0x03D0(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, RepSkip, NoDestructor, HasGetValueTypeHash)
-	class UWBP_UI_WeaponSlotDisplayPanel_C*       WBP_UI_WeaponSlotDisplayPanel;                     // 0x03D8(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class USBZModularPartSlotBase*                PatternSlot;                                       // 0x03E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSuitConfig                         TempSuitConfig;                                    // 0x03E8(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance)
-	TArray<struct FSBZButtonControlReference>     ControlsReferenceArray;                            // 0x0410(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
-	class USBZModularPartSlotBase*                WeaponStickerSlot;                                 // 0x0420(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UWidgetAnimation*                       intro;                                             // 0x03C8(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, RepSkip, NoDestructor, HasGetValueTypeHash)
+	class UWBP_Infopanel_C*                       InfoPanel;                                         // 0x03D0(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class USBZModularPartSlotBase*                PatternSlot;                                       // 0x03D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSuitConfig                         TempSuitConfig;                                    // 0x03E0(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TArray<struct FSBZButtonControlReference>     ControlsReferenceArray;                            // 0x0408(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
+	class USBZModularPartSlotBase*                WeaponStickerSlot;                                 // 0x0418(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
+	TArray<struct FSBZButtonControlReference>     ShownControlsReferenceArray;                       // 0x0420(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 
 public:
 	bool CanInspectItem(const class USBZInventoryBaseData* InInspectData);
+	void Construct();
 	void ExecuteUbergraph_WBP_UI_Blackmarket_Inspect(int32 EntryPoint);
 	void OnBlendOut_A165E7FC40F3743584AB39B8F67756E1(class FName NotifyName);
 	void OnCompleted_A165E7FC40F3743584AB39B8F67756E1(class FName NotifyName);
 	void OnControlReferenceClicked(class FName ActionName);
 	void OnGainedStackFocused(const class FName& PreviousValue);
+	void OnInfoPanelCanScrollChanged(bool bCanScroll);
 	void OnInterrupted_A165E7FC40F3743584AB39B8F67756E1(class FName NotifyName);
 	void OnLoaded_BCC49D6440060E030B1348B2BC9D612B(class UObject* Loaded);
 	void OnLostStackFocused();
 	void OnNotifyBegin_A165E7FC40F3743584AB39B8F67756E1(class FName NotifyName);
 	void OnNotifyEnd_A165E7FC40F3743584AB39B8F67756E1(class FName NotifyName);
+	void RefreshControlsReference();
 	void SetVisualsForInspect();
 
 public:

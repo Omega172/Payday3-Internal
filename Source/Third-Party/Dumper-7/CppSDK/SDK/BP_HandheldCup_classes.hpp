@@ -25,8 +25,8 @@ public:
 	TArray<class UStaticMesh*>                    CupArray;                                          // 0x0578(0x0010)(Edit, BlueprintVisible)
 
 public:
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_HandheldCup(int32 EntryPoint);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

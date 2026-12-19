@@ -36,9 +36,9 @@ public:
 	class ASBZRoomVolume*                         SBZRoomVolume3_ExecuteUbergraph_G_NightClub_Coverpoints_RefProperty; // 0x0430(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void SetRoomsSecure();
-	void SetRoomsPrivate();
 	void ExecuteUbergraph_G_NightClub_Coverpoints(int32 EntryPoint);
+	void SetRoomsPrivate();
+	void SetRoomsSecure();
 
 public:
 	static class UClass* StaticClass()

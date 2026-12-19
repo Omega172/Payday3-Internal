@@ -16,15 +16,25 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Balaclava_Mask.BP_Balaclava_Mask_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_Balaclava_Mask.BP_Balaclava_Mask_C.BP_MaskOn
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// float                                   AnimationDuration                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZMaskType                            MaskType                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const class FName&                      MorphTargetName                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Balaclava_Mask_C::ReceiveBeginPlay()
+void ABP_Balaclava_Mask_C::BP_MaskOn(float AnimationDuration, ESBZMaskType MaskType, const class FName& MorphTargetName)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_MaskOn", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_Balaclava_Mask_C_BP_MaskOn Parms{};
+
+	Parms.AnimationDuration = AnimationDuration;
+	Parms.MaskType = MaskType;
+	Parms.MorphTargetName = MorphTargetName;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -46,25 +56,15 @@ void ABP_Balaclava_Mask_C::ExecuteUbergraph_BP_Balaclava_Mask(int32 EntryPoint)
 }
 
 
-// Function BP_Balaclava_Mask.BP_Balaclava_Mask_C.BP_MaskOn
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// float                                   AnimationDuration_BP_MaskOn                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZMaskType                            MaskType_BP_MaskOn                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const class FName&                      MorphTargetName_BP_MaskOn                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_Balaclava_Mask.BP_Balaclava_Mask_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_Balaclava_Mask_C::BP_MaskOn(float AnimationDuration_BP_MaskOn, ESBZMaskType MaskType_BP_MaskOn, const class FName& MorphTargetName_BP_MaskOn)
+void ABP_Balaclava_Mask_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_MaskOn", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_Balaclava_Mask_C_BP_MaskOn Parms{};
-
-	Parms.AnimationDuration_BP_MaskOn = AnimationDuration_BP_MaskOn;
-	Parms.MaskType_BP_MaskOn = MaskType_BP_MaskOn;
-	Parms.MorphTargetName_BP_MaskOn = MorphTargetName_BP_MaskOn;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

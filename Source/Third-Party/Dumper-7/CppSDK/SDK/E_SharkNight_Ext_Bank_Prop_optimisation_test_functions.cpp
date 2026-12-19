@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function E_SharkNight_Ext_Bank_Prop_optimisation_test.E_SharkNight_Ext_Bank_Prop_optimisation_test_C.ActionPhaseStarted
+// (Event, Public, BlueprintEvent)
+
+void AE_SharkNight_Ext_Bank_Prop_optimisation_test_C::ActionPhaseStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function E_SharkNight_Ext_Bank_Prop_optimisation_test.E_SharkNight_Ext_Bank_Prop_optimisation_test_C.ExecuteUbergraph_E_SharkNight_Ext_Bank_Prop_optimisation_test
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void AE_SharkNight_Ext_Bank_Prop_optimisation_test_C::ExecuteUbergraph_E_SharkNi
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function E_SharkNight_Ext_Bank_Prop_optimisation_test.E_SharkNight_Ext_Bank_Prop_optimisation_test_C.ActionPhaseStarted
-// (Event, Public, BlueprintEvent)
-
-void AE_SharkNight_Ext_Bank_Prop_optimisation_test_C::ActionPhaseStarted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

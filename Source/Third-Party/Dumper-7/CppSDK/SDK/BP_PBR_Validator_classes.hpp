@@ -29,11 +29,11 @@ public:
 	struct FWeightedBlendables                    PPM_Roughness;                                     // 0x0358(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 
 public:
-	void UserConstructionScript();
-	void RoughnessChecker();
-	void ReceiveBeginPlay();
-	void ExecuteUbergraph_BP_PBR_Validator(int32 EntryPoint);
 	void AlbedoChecker();
+	void ExecuteUbergraph_BP_PBR_Validator(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void RoughnessChecker();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

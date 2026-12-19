@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -35,13 +35,13 @@ public:
 	struct FVector                                endLocation;                                       // 0x0390(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void setOpen();
-	void setClosed();
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void ExecuteUbergraph_BP_SHI_FenceGate_01(int32 EntryPoint);
-	void anim_timeline__UpdateFunc();
 	void anim_timeline__FinishedFunc();
+	void anim_timeline__UpdateFunc();
+	void ExecuteUbergraph_BP_SHI_FenceGate_01(int32 EntryPoint);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void setClosed();
+	void setOpen();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

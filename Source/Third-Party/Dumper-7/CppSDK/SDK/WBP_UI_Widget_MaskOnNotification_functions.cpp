@@ -52,6 +52,18 @@ void UWBP_UI_Widget_MaskOnNotification_C::MaskOnChanged(bool bInIsPuttingOnMask)
 }
 
 
+// Function WBP_UI_Widget_MaskOnNotification.WBP_UI_Widget_MaskOnNotification_C.OnInitialized
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_UI_Widget_MaskOnNotification_C::OnInitialized()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialized", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_UI_Widget_MaskOnNotification.WBP_UI_Widget_MaskOnNotification_C.OnProgressChanged
 // (Event, Protected, BlueprintEvent)
 // Parameters:

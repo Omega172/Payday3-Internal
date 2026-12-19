@@ -17,24 +17,25 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_Throwable_SmokeGrenade.BP_Throwable_SmokeGrenade_C
-// 0x0020 (0x0830 - 0x0810)
+// 0x0030 (0x0860 - 0x0830)
 class ABP_Throwable_SmokeGrenade_C final : public ASBZSmokeGrenade
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0810(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UStaticMeshComponent*                   Mesh_Lever;                                        // 0x0818(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      FX_GrenadeTrail;                                   // 0x0820(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	double                                        SmokeAccuracyMod;                                  // 0x0828(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0830(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UBoxComponent*                          Shootable_Collision;                               // 0x0838(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UStaticMeshComponent*                   Mesh_Lever;                                        // 0x0840(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      FX_GrenadeTrail;                                   // 0x0848(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	double                                        SmokeAccuracyMod;                                  // 0x0850(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnThrow();
-	void OnArmed();
-	void ExecuteUbergraph_BP_Throwable_SmokeGrenade(int32 EntryPoint);
 	void BndEvt__BP_Throwable_SmokeGrenade_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileStopDelegate__DelegateSignature(const struct FHitResult& ImpactResult);
+	void ExecuteUbergraph_BP_Throwable_SmokeGrenade(int32 EntryPoint);
+	void OnArmed();
+	void OnThrow();
 
-	float GetSightModifier(const struct FVector& Start, const struct FVector& End) const;
-	bool CanAffectTaser() const;
 	bool CanAffectStealth() const;
+	bool CanAffectTaser() const;
+	float GetSightModifier(const struct FVector& Start, const struct FVector& End) const;
 
 public:
 	static class UClass* StaticClass()

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "BP_InstantLoot_CatFigure_01Base_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -38,10 +38,10 @@ public:
 	class USBZIntStateComponent*                  SBZIntState;                                       // 0x03E8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnLooted(bool bDoCosmetics_OnLooted);
-	void ExecuteUbergraph_BP_InstantLoot_CatFigure_01_Matryoshka(int32 EntryPoint);
+	void BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_openMatryoshka_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable_0, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
 	void BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_SBZIntState_K2Node_ComponentBoundEvent_0_SBZIntStateChangedSignature__DelegateSignature(int32 OldState, int32 NewState, bool bDoCosmetics);
-	void BndEvt__BP_InstantLoot_CatFigure_01_Matryoshka_openMatryoshka_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void ExecuteUbergraph_BP_InstantLoot_CatFigure_01_Matryoshka(int32 EntryPoint);
+	void OnLooted(bool bDoCosmetics);
 
 public:
 	static class UClass* StaticClass()

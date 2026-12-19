@@ -16,77 +16,31 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.ElevatorLoop
+// (Private, BlueprintCallable, BlueprintEvent)
 
-void ABP_ElevatorDisplay_C::UserConstructionScript()
+void ABP_ElevatorDisplay_C::ElevatorLoop()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ElevatorLoop", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.setFloor
-// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.ExecuteUbergraph_BP_ElevatorDisplay
+// (Final, UbergraphFunction)
 // Parameters:
-// int32                                   floor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ElevatorDisplay_C::setFloor(int32 floor)
+void ABP_ElevatorDisplay_C::ExecuteUbergraph_BP_ElevatorDisplay(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setFloor", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ElevatorDisplay_C", "ExecuteUbergraph_BP_ElevatorDisplay", FuncInfo);
 
-	Params::BP_ElevatorDisplay_C_setFloor Parms{};
+	Params::BP_ElevatorDisplay_C_ExecuteUbergraph_BP_ElevatorDisplay Parms{};
 
-	Parms.floor = floor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.resume
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_ElevatorDisplay_C::resume()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"resume", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.pause
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_ElevatorDisplay_C::pause()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"pause", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// int32                                   OldState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ElevatorDisplay_C::OnStateChanged(int32 OldState_OnStateChanged, int32 NewState_OnStateChanged, bool bDoCosmetics_OnStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
-
-	Params::BP_ElevatorDisplay_C_OnStateChanged Parms{};
-
-	Parms.OldState_OnStateChanged = OldState_OnStateChanged;
-	Parms.NewState_OnStateChanged = NewState_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -112,31 +66,77 @@ void ABP_ElevatorDisplay_C::goToFloor(int32 floor, bool instant)
 }
 
 
-// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.ExecuteUbergraph_BP_ElevatorDisplay
-// (Final, UbergraphFunction)
+// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ElevatorDisplay_C::ExecuteUbergraph_BP_ElevatorDisplay(int32 EntryPoint)
+void ABP_ElevatorDisplay_C::OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ElevatorDisplay_C", "ExecuteUbergraph_BP_ElevatorDisplay", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
 
-	Params::BP_ElevatorDisplay_C_ExecuteUbergraph_BP_ElevatorDisplay Parms{};
+	Params::BP_ElevatorDisplay_C_OnStateChanged Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.ElevatorLoop
-// (Private, BlueprintCallable, BlueprintEvent)
+// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.pause
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_ElevatorDisplay_C::ElevatorLoop()
+void ABP_ElevatorDisplay_C::pause()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ElevatorLoop", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"pause", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.resume
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ElevatorDisplay_C::resume()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"resume", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.setFloor
+// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   floor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ElevatorDisplay_C::setFloor(int32 floor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setFloor", FnName));
+
+	Params::BP_ElevatorDisplay_C_setFloor Parms{};
+
+	Parms.floor = floor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ElevatorDisplay.BP_ElevatorDisplay_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ElevatorDisplay_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

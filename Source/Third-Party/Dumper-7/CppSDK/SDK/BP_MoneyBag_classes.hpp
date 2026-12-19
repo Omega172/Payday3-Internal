@@ -10,20 +10,20 @@
 
 #include "Basic.hpp"
 
-#include "BP_BaseValuableBag_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_BaseValuableBag_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_MoneyBag.BP_MoneyBag_C
-// 0x0018 (0x0460 - 0x0448)
+// 0x0018 (0x0470 - 0x0458)
 class ABP_MoneyBag_C final : public ABP_BaseValuableBag_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BP_MoneyBag_C;                      // 0x0448(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class USkeletalMeshComponent*                 SkeletalMesh;                                      // 0x0450(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USBZOutlineComponent*                   SBZOutline;                                        // 0x0458(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BP_MoneyBag_C;                      // 0x0458(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class USkeletalMeshComponent*                 SkeletalMesh;                                      // 0x0460(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZOutlineComponent*                   SBZOutline;                                        // 0x0468(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_BP_MoneyBag(int32 EntryPoint);

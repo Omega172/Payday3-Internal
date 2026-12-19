@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 class AG_Pharaoh_LivingWorld_C final : public ASBZLevelScriptActor
 {
 public:
-	void PushLiveAction(class AActor* SpecificActionComponentOwner, class UObject* Owner, int32 MixedSeed);
+	void PushLiveAction(class AActor* SpecificActionComponentOwner, class UObject* Owner_0, int32 MixedSeed);
 
 public:
 	static class UClass* StaticClass()

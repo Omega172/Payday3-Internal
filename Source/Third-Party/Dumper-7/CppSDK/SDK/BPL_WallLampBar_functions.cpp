@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_WallLampBar.BPL_WallLampBar_C.ExecuteUbergraph_BPL_WallLampBar
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPL_WallLampBar_C::ExecuteUbergraph_BPL_WallLampBar(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_WallLampBar_C", "ExecuteUbergraph_BPL_WallLampBar", FuncInfo);
-
-	Params::BPL_WallLampBar_C_ExecuteUbergraph_BPL_WallLampBar Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_WallLampBar.BPL_WallLampBar_C.BndEvt__BPL_WallLampBar_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPL_WallLampBar_C::BndEvt__BPL_WallLampBar_SBZCosmeticDestruction_K2Node_C
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_WallLampBar.BPL_WallLampBar_C.ExecuteUbergraph_BPL_WallLampBar
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPL_WallLampBar_C::ExecuteUbergraph_BPL_WallLampBar(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_WallLampBar_C", "ExecuteUbergraph_BPL_WallLampBar", FuncInfo);
+
+	Params::BPL_WallLampBar_C_ExecuteUbergraph_BPL_WallLampBar Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

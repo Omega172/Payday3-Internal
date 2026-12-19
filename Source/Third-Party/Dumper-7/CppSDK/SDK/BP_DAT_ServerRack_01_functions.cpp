@@ -16,45 +16,31 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_DAT_ServerRack_01.BP_DAT_ServerRack_01_C.validateServers
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_DAT_ServerRack_01.BP_DAT_ServerRack_01_C.autoAddServers
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 
-void ABP_DAT_ServerRack_01_C::validateServers()
+void ABP_DAT_ServerRack_01_C::autoAddServers()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"validateServers", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"autoAddServers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_DAT_ServerRack_01.BP_DAT_ServerRack_01_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_DAT_ServerRack_01_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_DAT_ServerRack_01.BP_DAT_ServerRack_01_C.onStateChanged
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_DAT_ServerRack_01.BP_DAT_ServerRack_01_C.ExecuteUbergraph_BP_DAT_ServerRack_01
+// (Final, UbergraphFunction)
 // Parameters:
-// bool                                    state                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    doCosmetics                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DAT_ServerRack_01_C::onStateChanged(bool state, bool doCosmetics)
+void ABP_DAT_ServerRack_01_C::ExecuteUbergraph_BP_DAT_ServerRack_01(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onStateChanged", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_DAT_ServerRack_01_C", "ExecuteUbergraph_BP_DAT_ServerRack_01", FuncInfo);
 
-	Params::BP_DAT_ServerRack_01_C_onStateChanged Parms{};
+	Params::BP_DAT_ServerRack_01_C_ExecuteUbergraph_BP_DAT_ServerRack_01 Parms{};
 
-	Parms.state = state;
-	Parms.doCosmetics = doCosmetics;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -78,31 +64,45 @@ void ABP_DAT_ServerRack_01_C::onServerPickedUp(class ABP_InteractableDataCenterS
 }
 
 
-// Function BP_DAT_ServerRack_01.BP_DAT_ServerRack_01_C.ExecuteUbergraph_BP_DAT_ServerRack_01
-// (Final, UbergraphFunction)
+// Function BP_DAT_ServerRack_01.BP_DAT_ServerRack_01_C.onStateChanged
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    state                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    doCosmetics                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DAT_ServerRack_01_C::ExecuteUbergraph_BP_DAT_ServerRack_01(int32 EntryPoint)
+void ABP_DAT_ServerRack_01_C::onStateChanged(bool state, bool doCosmetics)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_DAT_ServerRack_01_C", "ExecuteUbergraph_BP_DAT_ServerRack_01", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onStateChanged", FnName));
 
-	Params::BP_DAT_ServerRack_01_C_ExecuteUbergraph_BP_DAT_ServerRack_01 Parms{};
+	Params::BP_DAT_ServerRack_01_C_onStateChanged Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.state = state;
+	Parms.doCosmetics = doCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_DAT_ServerRack_01.BP_DAT_ServerRack_01_C.autoAddServers
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_DAT_ServerRack_01.BP_DAT_ServerRack_01_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_DAT_ServerRack_01_C::autoAddServers()
+void ABP_DAT_ServerRack_01_C::UserConstructionScript()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"autoAddServers", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_DAT_ServerRack_01.BP_DAT_ServerRack_01_C.validateServers
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_DAT_ServerRack_01_C::validateServers()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"validateServers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

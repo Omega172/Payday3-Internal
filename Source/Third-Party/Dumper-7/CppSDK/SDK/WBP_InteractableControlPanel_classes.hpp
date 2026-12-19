@@ -32,10 +32,10 @@ public:
 	class FText                                   Room_Name;                                         // 0x0330(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 
 public:
-	void SetRoom(const class FText& RoomName);
-	void SetOpen();
-	void SetClosed();
 	void ExecuteUbergraph_WBP_InteractableControlPanel(int32 EntryPoint);
+	void SetClosed();
+	void SetOpen();
+	void SetRoom(const class FText& RoomName);
 
 public:
 	static class UClass* StaticClass()

@@ -27,9 +27,9 @@ public:
 	struct FLinearColor                           Color;                                             // 0x03C8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
+	void BP_OnEnabledStateChanged(bool bEnabled, bool bDoCosmetics);
 	void ExecuteUbergraph_BP_HackingMinigameActor_DisplayCase(int32 EntryPoint);
-	void BP_OnEnabledStateChanged(bool bEnabled_BP_OnEnabledStateChanged, bool bDoCosmetics_BP_OnEnabledStateChanged);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

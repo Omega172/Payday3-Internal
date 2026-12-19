@@ -10,38 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "RigVM_structs.hpp"
-#include "RigVM_classes.hpp"
 #include "CoreUObject_structs.hpp"
 #include "ControlRig_structs.hpp"
 #include "ControlRig_classes.hpp"
+#include "RigVM_structs.hpp"
+#include "RigVM_classes.hpp"
 
 
 SDK_NAMESPACE_START
-
-// ControlRigBlueprintGeneratedClass CR_Delivery_Drone.CR_Delivery_Drone_C
-// 0x0020 (0x0B08 - 0x0AE8)
-class UCR_Delivery_Drone_C final : public UControlRig
-{
-public:
-	struct FVector                                Velocity;                                          // 0x0AE8(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        YawSpeed;                                          // 0x0B00(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-public:
-	static class UClass* StaticClass()
-	{
-		BP_STATIC_CLASS_IMPL("CR_Delivery_Drone_C")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"CR_Delivery_Drone_C")
-	}
-	static class UCR_Delivery_Drone_C* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UCR_Delivery_Drone_C>();
-	}
-};
-DUMPER7_ASSERTS_UCR_Delivery_Drone_C;
 
 // RigVMMemoryStorageGeneratorClass CR_Delivery_Drone.RigVMMemory_Work
 // 0x0350 (0x0380 - 0x0030)
@@ -88,6 +64,30 @@ public:
 	}
 };
 DUMPER7_ASSERTS_CR_Delivery_Drone__URigVMMemory_Work;
+
+// ControlRigBlueprintGeneratedClass CR_Delivery_Drone.CR_Delivery_Drone_C
+// 0x0020 (0x0B08 - 0x0AE8)
+class UCR_Delivery_Drone_C final : public UControlRig
+{
+public:
+	struct FVector                                Velocity;                                          // 0x0AE8(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        YawSpeed;                                          // 0x0B00(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+public:
+	static class UClass* StaticClass()
+	{
+		BP_STATIC_CLASS_IMPL("CR_Delivery_Drone_C")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"CR_Delivery_Drone_C")
+	}
+	static class UCR_Delivery_Drone_C* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UCR_Delivery_Drone_C>();
+	}
+};
+DUMPER7_ASSERTS_UCR_Delivery_Drone_C;
 
 // RigVMMemoryStorageGeneratorClass CR_Delivery_Drone.RigVMMemory_Literal
 // 0x00A8 (0x00D8 - 0x0030)

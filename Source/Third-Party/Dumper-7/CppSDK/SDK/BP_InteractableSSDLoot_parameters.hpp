@@ -16,27 +16,15 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_InteractableSSDLoot.BP_InteractableSSDLoot_C.setVisible
-// 0x0005 (0x0005 - 0x0000)
-struct BP_InteractableSSDLoot_C_setVisible final
+// Function BP_InteractableSSDLoot.BP_InteractableSSDLoot_C.BndEvt__BP_InteractableSSDLoot_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct BP_InteractableSSDLoot_C_BndEvt__BP_InteractableSSDLoot_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature final
 {
 public:
-	bool                                          bNewVisibility;                                    // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Variable;                                // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ECollisionEnabled                             Temp_byte_Variable;                                // 0x0002(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ECollisionEnabled                             Temp_byte_Variable_1;                              // 0x0003(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ECollisionEnabled                             K2Node_Select_Default;                             // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_InteractableSSDLoot_C_setVisible;
-
-// Function BP_InteractableSSDLoot.BP_InteractableSSDLoot_C.SetInteractable
-// 0x0001 (0x0001 - 0x0000)
-struct BP_InteractableSSDLoot_C_SetInteractable final
-{
-public:
-	bool                                          bEnabled;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_InteractableSSDLoot_C_SetInteractable;
+DUMPER7_ASSERTS_BP_InteractableSSDLoot_C_BndEvt__BP_InteractableSSDLoot_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature;
 
 // Function BP_InteractableSSDLoot.BP_InteractableSSDLoot_C.ExecuteUbergraph_BP_InteractableSSDLoot
 // 0x0018 (0x0018 - 0x0000)
@@ -51,15 +39,27 @@ public:
 };
 DUMPER7_ASSERTS_BP_InteractableSSDLoot_C_ExecuteUbergraph_BP_InteractableSSDLoot;
 
-// Function BP_InteractableSSDLoot.BP_InteractableSSDLoot_C.BndEvt__BP_InteractableSSDLoot_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct BP_InteractableSSDLoot_C_BndEvt__BP_InteractableSSDLoot_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature final
+// Function BP_InteractableSSDLoot.BP_InteractableSSDLoot_C.SetInteractable
+// 0x0001 (0x0001 - 0x0000)
+struct BP_InteractableSSDLoot_C_SetInteractable final
 {
 public:
-	const class USBZBaseInteractableComponent*    InteractableComponent;                             // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bInNewState;                                       // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bEnabled;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_InteractableSSDLoot_C_BndEvt__BP_InteractableSSDLoot_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteractableStateChangedDelegate__DelegateSignature;
+DUMPER7_ASSERTS_BP_InteractableSSDLoot_C_SetInteractable;
+
+// Function BP_InteractableSSDLoot.BP_InteractableSSDLoot_C.setVisible
+// 0x0005 (0x0005 - 0x0000)
+struct BP_InteractableSSDLoot_C_setVisible final
+{
+public:
+	bool                                          bNewVisibility;                                    // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Variable;                                // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ECollisionEnabled                             Temp_byte_Variable;                                // 0x0002(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ECollisionEnabled                             Temp_byte_Variable_1;                              // 0x0003(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ECollisionEnabled                             K2Node_Select_Default;                             // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_InteractableSSDLoot_C_setVisible;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

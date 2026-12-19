@@ -11,6 +11,8 @@
 #include "Basic.hpp"
 
 #include "Starbreeze_structs.hpp"
+#include "AkAudio_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 SDK_NAMESPACE_START

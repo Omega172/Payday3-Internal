@@ -16,33 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_NiagaraWwise_Seagull.BP_NiagaraWwise_Seagull_C.ReceiveEndPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_NiagaraWwise_Seagull.BP_NiagaraWwise_Seagull_C.ExecuteUbergraph_BP_NiagaraWwise_Seagull
+// (Final, UbergraphFunction)
 // Parameters:
-// EEndPlayReason                          EndPlayReason_ReceiveEndPlay                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_NiagaraWwise_Seagull_C::ReceiveEndPlay(EEndPlayReason EndPlayReason_ReceiveEndPlay)
+void ABP_NiagaraWwise_Seagull_C::ExecuteUbergraph_BP_NiagaraWwise_Seagull(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_NiagaraWwise_Seagull_C", "ExecuteUbergraph_BP_NiagaraWwise_Seagull", FuncInfo);
 
-	Params::BP_NiagaraWwise_Seagull_C_ReceiveEndPlay Parms{};
+	Params::BP_NiagaraWwise_Seagull_C_ExecuteUbergraph_BP_NiagaraWwise_Seagull Parms{};
 
-	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_NiagaraWwise_Seagull.BP_NiagaraWwise_Seagull_C.ReceiveDestroyed
-// (Event, Public, BlueprintEvent)
-
-void ABP_NiagaraWwise_Seagull_C::ReceiveDestroyed()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -58,19 +46,31 @@ void ABP_NiagaraWwise_Seagull_C::ReceiveBeginPlay()
 }
 
 
-// Function BP_NiagaraWwise_Seagull.BP_NiagaraWwise_Seagull_C.ExecuteUbergraph_BP_NiagaraWwise_Seagull
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_NiagaraWwise_Seagull.BP_NiagaraWwise_Seagull_C.ReceiveDestroyed
+// (Event, Public, BlueprintEvent)
 
-void ABP_NiagaraWwise_Seagull_C::ExecuteUbergraph_BP_NiagaraWwise_Seagull(int32 EntryPoint)
+void ABP_NiagaraWwise_Seagull_C::ReceiveDestroyed()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_NiagaraWwise_Seagull_C", "ExecuteUbergraph_BP_NiagaraWwise_Seagull", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
-	Params::BP_NiagaraWwise_Seagull_C_ExecuteUbergraph_BP_NiagaraWwise_Seagull Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.EntryPoint = EntryPoint;
+
+// Function BP_NiagaraWwise_Seagull.BP_NiagaraWwise_Seagull_C.ReceiveEndPlay
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// EEndPlayReason                          EndPlayReason                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_NiagaraWwise_Seagull_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
+
+	Params::BP_NiagaraWwise_Seagull_C_ReceiveEndPlay Parms{};
+
+	Parms.EndPlayReason = EndPlayReason;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

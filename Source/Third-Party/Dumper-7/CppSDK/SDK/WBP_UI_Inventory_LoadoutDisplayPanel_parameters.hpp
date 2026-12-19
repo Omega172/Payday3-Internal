@@ -107,7 +107,7 @@ public:
 DUMPER7_ASSERTS_WBP_UI_Inventory_LoadoutDisplayPanel_C_BndEvt__WBP_UI_Inventory_LoadoutDisplayPanel_Button_Tool_K2Node_ComponentBoundEvent_5_OnMenuButtonStateChanged__DelegateSignature;
 
 // Function WBP_UI_Inventory_LoadoutDisplayPanel.WBP_UI_Inventory_LoadoutDisplayPanel_C.ExecuteUbergraph_WBP_UI_Inventory_LoadoutDisplayPanel
-// 0x0138 (0x0138 - 0x0000)
+// 0x0140 (0x0140 - 0x0000)
 struct WBP_UI_Inventory_LoadoutDisplayPanel_C_ExecuteUbergraph_WBP_UI_Inventory_LoadoutDisplayPanel final
 {
 public:
@@ -135,9 +135,9 @@ public:
 	bool                                          K2Node_ComponentBoundEvent_bIsEnabled_1;           // 0x0070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_71[0x7];                                       // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USBZMenuButton*                         K2Node_ComponentBoundEvent_Button_1;               // 0x0078(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FSBZPlayerLoadoutConfig                K2Node_Event_PlayerLoadoutConfig;                  // 0x0080(0x00A8)(ConstParm)
-	class USBZMenuButton*                         K2Node_ComponentBoundEvent_Button;                 // 0x0128(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ComponentBoundEvent_bIsEnabled;             // 0x0130(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSBZPlayerLoadoutConfig                K2Node_Event_PlayerLoadoutConfig;                  // 0x0080(0x00B0)(ConstParm)
+	class USBZMenuButton*                         K2Node_ComponentBoundEvent_Button;                 // 0x0130(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ComponentBoundEvent_bIsEnabled;             // 0x0138(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_UI_Inventory_LoadoutDisplayPanel_C_ExecuteUbergraph_WBP_UI_Inventory_LoadoutDisplayPanel;
 
@@ -155,11 +155,11 @@ public:
 DUMPER7_ASSERTS_WBP_UI_Inventory_LoadoutDisplayPanel_C_NavFromSkills;
 
 // Function WBP_UI_Inventory_LoadoutDisplayPanel.WBP_UI_Inventory_LoadoutDisplayPanel_C.OnNewConfigUpdated
-// 0x00A8 (0x00A8 - 0x0000)
+// 0x00B0 (0x00B0 - 0x0000)
 struct WBP_UI_Inventory_LoadoutDisplayPanel_C_OnNewConfigUpdated final
 {
 public:
-	struct FSBZPlayerLoadoutConfig                PlayerLoadoutConfig;                               // 0x0000(0x00A8)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	struct FSBZPlayerLoadoutConfig                PlayerLoadoutConfig;                               // 0x0000(0x00B0)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 };
 DUMPER7_ASSERTS_WBP_UI_Inventory_LoadoutDisplayPanel_C_OnNewConfigUpdated;
 

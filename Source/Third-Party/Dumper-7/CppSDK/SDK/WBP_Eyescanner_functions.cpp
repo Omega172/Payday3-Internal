@@ -16,43 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_Eyescanner.WBP_Eyescanner_C.setText
-// (BlueprintCallable, BlueprintEvent)
+// Function WBP_Eyescanner.WBP_Eyescanner_C.ExecuteUbergraph_WBP_Eyescanner
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// const class FText&                      idle                                                   (BlueprintVisible, BlueprintReadOnly, Parm)
-// const class FText&                      scanning                                               (BlueprintVisible, BlueprintReadOnly, Parm)
-// const class FText&                      denied                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
-// const class FText&                      granted                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_Eyescanner_C::setText(const class FText& idle, const class FText& scanning, const class FText& denied, const class FText& granted)
+void UWBP_Eyescanner_C::ExecuteUbergraph_WBP_Eyescanner(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setText", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_Eyescanner_C", "ExecuteUbergraph_WBP_Eyescanner", FuncInfo);
 
-	Params::WBP_Eyescanner_C_setText Parms{};
+	Params::WBP_Eyescanner_C_ExecuteUbergraph_WBP_Eyescanner Parms{};
 
-	Parms.idle = std::move(idle);
-	Parms.scanning = std::move(scanning);
-	Parms.denied = std::move(denied);
-	Parms.granted = std::move(granted);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_Eyescanner.WBP_Eyescanner_C.setState
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// ESBZEyeScannerState                     Selection                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_Eyescanner_C::setState(ESBZEyeScannerState Selection)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setState", FnName));
-
-	Params::WBP_Eyescanner_C_setState Parms{};
-
-	Parms.Selection = Selection;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -80,19 +56,43 @@ void UWBP_Eyescanner_C::getContainerFromState(ESBZEyeScannerState state, class U
 }
 
 
-// Function WBP_Eyescanner.WBP_Eyescanner_C.ExecuteUbergraph_WBP_Eyescanner
-// (Final, UbergraphFunction, HasDefaults)
+// Function WBP_Eyescanner.WBP_Eyescanner_C.setState
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZEyeScannerState                     Selection                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_Eyescanner_C::ExecuteUbergraph_WBP_Eyescanner(int32 EntryPoint)
+void UWBP_Eyescanner_C::setState(ESBZEyeScannerState Selection)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_Eyescanner_C", "ExecuteUbergraph_WBP_Eyescanner", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setState", FnName));
 
-	Params::WBP_Eyescanner_C_ExecuteUbergraph_WBP_Eyescanner Parms{};
+	Params::WBP_Eyescanner_C_setState Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.Selection = Selection;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_Eyescanner.WBP_Eyescanner_C.setText
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      idle                                                   (BlueprintVisible, BlueprintReadOnly, Parm)
+// const class FText&                      scanning                                               (BlueprintVisible, BlueprintReadOnly, Parm)
+// const class FText&                      denied                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+// const class FText&                      granted                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_Eyescanner_C::setText(const class FText& idle, const class FText& scanning, const class FText& denied, const class FText& granted)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setText", FnName));
+
+	Params::WBP_Eyescanner_C_setText Parms{};
+
+	Parms.idle = std::move(idle);
+	Parms.scanning = std::move(scanning);
+	Parms.denied = std::move(denied);
+	Parms.granted = std::move(granted);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

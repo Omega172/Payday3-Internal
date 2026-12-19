@@ -43,8 +43,8 @@ public:
 	class UImage*                                 TextBlockTitle;                                    // 0x0388(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_WBP_PoliceComputerTrueActive(int32 EntryPoint);
 	void Construct();
+	void ExecuteUbergraph_WBP_PoliceComputerTrueActive(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

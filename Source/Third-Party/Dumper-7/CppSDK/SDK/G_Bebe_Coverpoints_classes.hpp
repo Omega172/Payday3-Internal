@@ -27,10 +27,10 @@ public:
 	class ASBZRoomVolume*                         SBZRoomVolume_MaintainanceRoom_ExecuteUbergraph_G_Bebe_Coverpoints_RefProperty; // 0x03E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_G_Bebe_Coverpoints(int32 EntryPoint);
-	void BranchBank_Stairs();
-	void BranchBank_Roof();
 	void BranchBank_Kitchen();
+	void BranchBank_Roof();
+	void BranchBank_Stairs();
+	void ExecuteUbergraph_G_Bebe_Coverpoints(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

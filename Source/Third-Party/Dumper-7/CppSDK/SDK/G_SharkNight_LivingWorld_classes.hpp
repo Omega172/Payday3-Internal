@@ -28,8 +28,8 @@ public:
 	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Employee7_2_ExecuteUbergraph_G_SharkNight_LivingWorld_RefProperty; // 0x03F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_G_SharkNight_LivingWorld(int32 EntryPoint);
 	void BlackScreenStarted();
+	void ExecuteUbergraph_G_SharkNight_LivingWorld(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

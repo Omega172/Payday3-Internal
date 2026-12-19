@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_Red_WallLampIndustrial_Bulb.BPL_Red_WallLampIndustrial_Bulb_C.ExecuteUbergraph_BPL_Red_WallLampIndustrial_Bulb
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPL_Red_WallLampIndustrial_Bulb_C::ExecuteUbergraph_BPL_Red_WallLampIndustrial_Bulb(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_Red_WallLampIndustrial_Bulb_C", "ExecuteUbergraph_BPL_Red_WallLampIndustrial_Bulb", FuncInfo);
-
-	Params::BPL_Red_WallLampIndustrial_Bulb_C_ExecuteUbergraph_BPL_Red_WallLampIndustrial_Bulb Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_Red_WallLampIndustrial_Bulb.BPL_Red_WallLampIndustrial_Bulb_C.BndEvt__BPL_Red_WallLampIndustrial_Bulb_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPL_Red_WallLampIndustrial_Bulb_C::BndEvt__BPL_Red_WallLampIndustrial_Bulb
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_Red_WallLampIndustrial_Bulb.BPL_Red_WallLampIndustrial_Bulb_C.ExecuteUbergraph_BPL_Red_WallLampIndustrial_Bulb
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPL_Red_WallLampIndustrial_Bulb_C::ExecuteUbergraph_BPL_Red_WallLampIndustrial_Bulb(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_Red_WallLampIndustrial_Bulb_C", "ExecuteUbergraph_BPL_Red_WallLampIndustrial_Bulb", FuncInfo);
+
+	Params::BPL_Red_WallLampIndustrial_Bulb_C_ExecuteUbergraph_BPL_Red_WallLampIndustrial_Bulb Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

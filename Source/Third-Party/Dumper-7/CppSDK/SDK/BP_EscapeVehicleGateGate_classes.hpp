@@ -35,12 +35,12 @@ public:
 	TMulticastInlineDelegate<void()>              HatchOpened;                                       // 0x0390(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void Timeline_1__UpdateFunc();
-	void Timeline_1__FinishedFunc();
-	void Timeline_0__UpdateFunc();
-	void Timeline_0__FinishedFunc();
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
 	void ExecuteUbergraph_BP_EscapeVehicleGateGate(int32 EntryPoint);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void Timeline_0__FinishedFunc();
+	void Timeline_0__UpdateFunc();
+	void Timeline_1__FinishedFunc();
+	void Timeline_1__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "AkAudio_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -35,10 +35,10 @@ public:
 	TArray<int32>                                 meshPosIndex;                                      // 0x0380(0x0010)(Edit, BlueprintVisible)
 
 public:
-	void UserConstructionScript();
-	void ReceiveBeginPlay();
-	void getWorldPositions(TArray<struct FTransform>* worldPositions);
 	void ExecuteUbergraph_BP_AmbientAudioMultiplePos_base(int32 EntryPoint);
+	void getWorldPositions(TArray<struct FTransform>* worldPositions);
+	void ReceiveBeginPlay();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

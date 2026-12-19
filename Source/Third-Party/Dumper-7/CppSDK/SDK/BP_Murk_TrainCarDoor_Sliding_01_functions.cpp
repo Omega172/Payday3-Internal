@@ -16,51 +16,33 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Murk_TrainCarDoor_Sliding_01.BP_Murk_TrainCarDoor_Sliding_01_C.setup
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_Murk_TrainCarDoor_Sliding_01.BP_Murk_TrainCarDoor_Sliding_01_C.bindPanel
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TSoftObjectPtr<class UObject>     CarLevel                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+// class ASBZHackableActor*                hackablePanel                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Murk_TrainCarDoor_Sliding_01_C::setup(const TSoftObjectPtr<class UObject> CarLevel)
+void ABP_Murk_TrainCarDoor_Sliding_01_C::bindPanel(class ASBZHackableActor* hackablePanel)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setup", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"bindPanel", FnName));
 
-	Params::BP_Murk_TrainCarDoor_Sliding_01_C_setup Parms{};
+	Params::BP_Murk_TrainCarDoor_Sliding_01_C_bindPanel Parms{};
 
-	Parms.CarLevel = CarLevel;
+	Parms.hackablePanel = hackablePanel;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_Murk_TrainCarDoor_Sliding_01.BP_Murk_TrainCarDoor_Sliding_01_C.onHackingComplete
-// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
+// Function BP_Murk_TrainCarDoor_Sliding_01.BP_Murk_TrainCarDoor_Sliding_01_C.destroyHackablePanels
+// (BlueprintCallable, BlueprintEvent)
 
-void ABP_Murk_TrainCarDoor_Sliding_01_C::onHackingComplete()
+void ABP_Murk_TrainCarDoor_Sliding_01_C::destroyHackablePanels()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onHackingComplete", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"destroyHackablePanels", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Murk_TrainCarDoor_Sliding_01.BP_Murk_TrainCarDoor_Sliding_01_C.HandleOpenDoorsPP
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bIsOpenDoor_                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Murk_TrainCarDoor_Sliding_01_C::HandleOpenDoorsPP(bool bIsOpenDoor_)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleOpenDoorsPP", FnName));
-
-	Params::BP_Murk_TrainCarDoor_Sliding_01_C_HandleOpenDoorsPP Parms{};
-
-	Parms.bIsOpenDoor_ = bIsOpenDoor_;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -82,31 +64,49 @@ void ABP_Murk_TrainCarDoor_Sliding_01_C::ExecuteUbergraph_BP_Murk_TrainCarDoor_S
 }
 
 
-// Function BP_Murk_TrainCarDoor_Sliding_01.BP_Murk_TrainCarDoor_Sliding_01_C.destroyHackablePanels
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_Murk_TrainCarDoor_Sliding_01.BP_Murk_TrainCarDoor_Sliding_01_C.HandleOpenDoorsPP
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bIsOpenDoor_                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Murk_TrainCarDoor_Sliding_01_C::destroyHackablePanels()
+void ABP_Murk_TrainCarDoor_Sliding_01_C::HandleOpenDoorsPP(bool bIsOpenDoor_)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"destroyHackablePanels", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleOpenDoorsPP", FnName));
+
+	Params::BP_Murk_TrainCarDoor_Sliding_01_C_HandleOpenDoorsPP Parms{};
+
+	Parms.bIsOpenDoor_ = bIsOpenDoor_;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Murk_TrainCarDoor_Sliding_01.BP_Murk_TrainCarDoor_Sliding_01_C.onHackingComplete
+// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
+
+void ABP_Murk_TrainCarDoor_Sliding_01_C::onHackingComplete()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onHackingComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_Murk_TrainCarDoor_Sliding_01.BP_Murk_TrainCarDoor_Sliding_01_C.bindPanel
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_Murk_TrainCarDoor_Sliding_01.BP_Murk_TrainCarDoor_Sliding_01_C.setup
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class ASBZHackableActor*                hackablePanel                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const TSoftObjectPtr<class UObject>     CarLevel                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
 
-void ABP_Murk_TrainCarDoor_Sliding_01_C::bindPanel(class ASBZHackableActor* hackablePanel)
+void ABP_Murk_TrainCarDoor_Sliding_01_C::setup(const TSoftObjectPtr<class UObject> CarLevel)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"bindPanel", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setup", FnName));
 
-	Params::BP_Murk_TrainCarDoor_Sliding_01_C_bindPanel Parms{};
+	Params::BP_Murk_TrainCarDoor_Sliding_01_C_setup Parms{};
 
-	Parms.hackablePanel = hackablePanel;
+	Parms.CarLevel = CarLevel;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

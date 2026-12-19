@@ -24,9 +24,9 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x04F0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void K2_OnEndAbility(bool bWasCancelled_K2_OnEndAbility);
-	void K2_ActivateAbility();
 	void ExecuteUbergraph_GA_Crouch(int32 EntryPoint);
+	void K2_ActivateAbility();
+	void K2_OnEndAbility(bool bWasCancelled);
 
 public:
 	static class UClass* StaticClass()

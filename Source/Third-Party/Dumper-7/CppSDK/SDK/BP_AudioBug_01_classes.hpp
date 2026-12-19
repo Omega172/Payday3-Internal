@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -33,14 +33,14 @@ public:
 	int32                                         markerID;                                          // 0x03AC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void setGhost();
-	void setDisabled();
-	void OnStateChanged(int32 OldState_OnStateChanged, int32 NewState_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void OnRep_showMarker();
-	class FText GetMarkerText();
-	void ExecuteUbergraph_BP_AudioBug_01(int32 EntryPoint);
-	void enableMarker(bool show);
 	void BndEvt__BP_AudioBug_01_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void enableMarker(bool show);
+	void ExecuteUbergraph_BP_AudioBug_01(int32 EntryPoint);
+	class FText GetMarkerText();
+	void OnRep_showMarker();
+	void OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics);
+	void setDisabled();
+	void setGhost();
 
 public:
 	static class UClass* StaticClass()

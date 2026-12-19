@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function STONK_BPL_FloodLight.STONK_BPL_FloodLight_C.ExecuteUbergraph_STONK_BPL_FloodLight
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ASTONK_BPL_FloodLight_C::ExecuteUbergraph_STONK_BPL_FloodLight(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "STONK_BPL_FloodLight_C", "ExecuteUbergraph_STONK_BPL_FloodLight", FuncInfo);
-
-	Params::STONK_BPL_FloodLight_C_ExecuteUbergraph_STONK_BPL_FloodLight Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function STONK_BPL_FloodLight.STONK_BPL_FloodLight_C.BndEvt__BPL_FloodLight_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ASTONK_BPL_FloodLight_C::BndEvt__BPL_FloodLight_SBZCosmeticDestruction_K2No
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function STONK_BPL_FloodLight.STONK_BPL_FloodLight_C.ExecuteUbergraph_STONK_BPL_FloodLight
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ASTONK_BPL_FloodLight_C::ExecuteUbergraph_STONK_BPL_FloodLight(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "STONK_BPL_FloodLight_C", "ExecuteUbergraph_STONK_BPL_FloodLight", FuncInfo);
+
+	Params::STONK_BPL_FloodLight_C_ExecuteUbergraph_STONK_BPL_FloodLight Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

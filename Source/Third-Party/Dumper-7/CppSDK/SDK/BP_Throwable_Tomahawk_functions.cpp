@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Throwable_Tomahawk.BP_Throwable_Tomahawk_C.ExecuteUbergraph_BP_Throwable_Tomahawk
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Throwable_Tomahawk_C::ExecuteUbergraph_BP_Throwable_Tomahawk(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Throwable_Tomahawk_C", "ExecuteUbergraph_BP_Throwable_Tomahawk", FuncInfo);
-
-	Params::BP_Throwable_Tomahawk_C_ExecuteUbergraph_BP_Throwable_Tomahawk Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_Throwable_Tomahawk.BP_Throwable_Tomahawk_C.BndEvt__BP_Throwable_Tomahawk_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_Throwable_Tomahawk_C::BndEvt__BP_Throwable_Tomahawk_ProjectileMovementC
 
 	Parms.ImpactResult = std::move(ImpactResult);
 	Parms.ImpactVelocity = std::move(ImpactVelocity);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Throwable_Tomahawk.BP_Throwable_Tomahawk_C.ExecuteUbergraph_BP_Throwable_Tomahawk
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Throwable_Tomahawk_C::ExecuteUbergraph_BP_Throwable_Tomahawk(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Throwable_Tomahawk_C", "ExecuteUbergraph_BP_Throwable_Tomahawk", FuncInfo);
+
+	Params::BP_Throwable_Tomahawk_C_ExecuteUbergraph_BP_Throwable_Tomahawk Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

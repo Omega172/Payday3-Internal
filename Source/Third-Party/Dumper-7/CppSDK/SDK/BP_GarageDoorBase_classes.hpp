@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Enum_Int_Garage_Door_States_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
+#include "Enum_Int_Garage_Door_States_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -31,11 +31,11 @@ public:
 	class USceneComponent*                        DefaultSceneRoot;                                  // 0x0380(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void SetStateFunction(Enum_Int_Garage_Door_States State, bool animateOpening);
-	void setBinaryState(bool state, bool doCosmetics);
-	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
 	void ExecuteUbergraph_BP_GarageDoorBase(int32 EntryPoint);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void setBinaryState(bool state, bool doCosmetics);
+	void SetStateFunction(Enum_Int_Garage_Door_States State, bool animateOpening);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

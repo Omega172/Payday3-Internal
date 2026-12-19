@@ -146,6 +146,24 @@ void UWBP_Menu_More_C::BndEvt__WBP_Menu_More_Debug_OldMods_K2Node_ComponentBound
 }
 
 
+// Function WBP_Menu_More.WBP_Menu_More_C.BndEvt__WBP_Menu_More_Debug_SkillRole_K2Node_ComponentBoundEvent_21_OnMenuButtonSelected__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_Menu_More_C::BndEvt__WBP_Menu_More_Debug_SkillRole_K2Node_ComponentBoundEvent_21_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_Menu_More_Debug_SkillRole_K2Node_ComponentBoundEvent_21_OnMenuButtonSelected__DelegateSignature", FnName));
+
+	Params::WBP_Menu_More_C_BndEvt__WBP_Menu_More_Debug_SkillRole_K2Node_ComponentBoundEvent_21_OnMenuButtonSelected__DelegateSignature Parms{};
+
+	Parms.Button = Button;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_Menu_More.WBP_Menu_More_C.BndEvt__WBP_Menu_More_Debug_SoloModeOldHeistSelect_K2Node_ComponentBoundEvent_22_OnMenuButtonStateChanged__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
@@ -660,6 +678,24 @@ void UWBP_Menu_More_C::PostPush_F6C4FB394FB5FB0EC9832F88D3A1503C(class USBZMenuS
 }
 
 
+// Function WBP_Menu_More.WBP_Menu_More_C.PostPush_FCBEAA91429FC1D16EB66FA231519377
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_Menu_More_C::PostPush_FCBEAA91429FC1D16EB66FA231519377(class USBZMenuStackScreenWidget* MenuWidget)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostPush_FCBEAA91429FC1D16EB66FA231519377", FnName));
+
+	Params::WBP_Menu_More_C_PostPush_FCBEAA91429FC1D16EB66FA231519377 Parms{};
+
+	Parms.MenuWidget = MenuWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_Menu_More.WBP_Menu_More_C.PrePush_982A004F4BB192F51C3480A6CD7EC4B9
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -689,6 +725,24 @@ void UWBP_Menu_More_C::PrePush_F6C4FB394FB5FB0EC9832F88D3A1503C(class USBZMenuSt
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrePush_F6C4FB394FB5FB0EC9832F88D3A1503C", FnName));
 
 	Params::WBP_Menu_More_C_PrePush_F6C4FB394FB5FB0EC9832F88D3A1503C Parms{};
+
+	Parms.MenuWidget = MenuWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_Menu_More.WBP_Menu_More_C.PrePush_FCBEAA91429FC1D16EB66FA231519377
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_Menu_More_C::PrePush_FCBEAA91429FC1D16EB66FA231519377(class USBZMenuStackScreenWidget* MenuWidget)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrePush_FCBEAA91429FC1D16EB66FA231519377", FnName));
+
+	Params::WBP_Menu_More_C_PrePush_FCBEAA91429FC1D16EB66FA231519377 Parms{};
 
 	Parms.MenuWidget = MenuWidget;
 

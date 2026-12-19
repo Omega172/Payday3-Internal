@@ -16,13 +16,32 @@
 
 SDK_NAMESPACE_START
 
+// Function ABP_AIArmedLinkedAnimation.ABP_AIArmedLinkedAnimation_C.AnimGraph
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FPoseLink*                       AnimGraph_0                                            (Parm, OutParm, NoDestructor)
+
+void UABP_AIArmedLinkedAnimation_C::AnimGraph(struct FPoseLink* AnimGraph_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
+
+	Params::ABP_AIArmedLinkedAnimation_C_AnimGraph Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (AnimGraph_0 != nullptr)
+		*AnimGraph_0 = std::move(Parms.AnimGraph_0);
+}
+
+
 // Function ABP_AIArmedLinkedAnimation.ABP_AIArmedLinkedAnimation_C.FullBodyAction
 // (HasOutParams, BlueprintCallable)
 // Parameters:
 // const struct FPoseLink&                 InPose                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-// struct FPoseLink*                       FullBodyAction                                         (Parm, OutParm, NoDestructor)
+// struct FPoseLink*                       FullBodyAction_0                                       (Parm, OutParm, NoDestructor)
 
-void UABP_AIArmedLinkedAnimation_C::FullBodyAction(const struct FPoseLink& InPose, struct FPoseLink* FullBodyAction)
+void UABP_AIArmedLinkedAnimation_C::FullBodyAction(const struct FPoseLink& InPose, struct FPoseLink* FullBodyAction_0)
 {
 	static ReloadableFuncInfo FuncInfo;
 	class UFunction* Func = GetStaticFunction(Class, "ABP_AIArmedLinkedAnimation_C", "FullBodyAction", FuncInfo);
@@ -33,27 +52,8 @@ void UABP_AIArmedLinkedAnimation_C::FullBodyAction(const struct FPoseLink& InPos
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	if (FullBodyAction != nullptr)
-		*FullBodyAction = std::move(Parms.FullBodyAction);
-}
-
-
-// Function ABP_AIArmedLinkedAnimation.ABP_AIArmedLinkedAnimation_C.AnimGraph
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FPoseLink*                       AnimGraph                                              (Parm, OutParm, NoDestructor)
-
-void UABP_AIArmedLinkedAnimation_C::AnimGraph(struct FPoseLink* AnimGraph)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
-
-	Params::ABP_AIArmedLinkedAnimation_C_AnimGraph Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (AnimGraph != nullptr)
-		*AnimGraph = std::move(Parms.AnimGraph);
+	if (FullBodyAction_0 != nullptr)
+		*FullBodyAction_0 = std::move(Parms.FullBodyAction_0);
 }
 
 

@@ -23,13 +23,14 @@ class UWBP_UI_Widget_PartyContainerWidget_C final : public UPD3HUDPartyContainer
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0318(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UInvalidationBox*                       InvalidationBox_0;                                 // 0x0320(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class URetainerBox*                           HUDGlitchRetainer;                                 // 0x0320(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UOverlay*                               SharedKeyItemContiainerOverlay;                    // 0x0328(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	TArray<class FText>                           PartyStrings;                                      // 0x0330(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 	bool                                          bIsDisplayingPartyString;                          // 0x0340(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_WBP_UI_Widget_PartyContainerWidget(int32 EntryPoint);
+	void OnInitialized();
 	void OnKeyItemCountChanged(class UPD3KeyItemContainer* InContainer);
 	void PreConstruct(bool IsDesignTime);
 

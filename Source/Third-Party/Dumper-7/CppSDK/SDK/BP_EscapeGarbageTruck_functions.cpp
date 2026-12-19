@@ -16,73 +16,63 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.setMarker
-// (Private, BlueprintCallable, BlueprintEvent)
+// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void ABP_EscapeGarbageTruck_C::setMarker(bool visible)
+void ABP_EscapeGarbageTruck_C::BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setMarker", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::BP_EscapeGarbageTruck_C_setMarker Parms{};
+	Params::BP_EscapeGarbageTruck_C_BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
-	Parms.visible = visible;
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.GetMarkerText
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_4_SBZBagCountChangedDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   Overlapping                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   Secured                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-class FText ABP_EscapeGarbageTruck_C::GetMarkerText()
+void ABP_EscapeGarbageTruck_C::BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_4_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerText", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_4_SBZBagCountChangedDelegate__DelegateSignature", FnName));
 
-	Params::BP_EscapeGarbageTruck_C_GetMarkerText Parms{};
+	Params::BP_EscapeGarbageTruck_C_BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_4_SBZBagCountChangedDelegate__DelegateSignature Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.ExecuteUbergraph_BP_EscapeGarbageTruck
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_EscapeGarbageTruck_C::ExecuteUbergraph_BP_EscapeGarbageTruck(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_EscapeGarbageTruck_C", "ExecuteUbergraph_BP_EscapeGarbageTruck", FuncInfo);
-
-	Params::BP_EscapeGarbageTruck_C_ExecuteUbergraph_BP_EscapeGarbageTruck Parms{};
-
-	Parms.EntryPoint = EntryPoint;
+	Parms.Volume = Volume;
+	Parms.Overlapping = Overlapping;
+	Parms.Secured = Secured;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature
+// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 // class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 // bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_EscapeGarbageTruck_C::BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
+void ABP_EscapeGarbageTruck_C::BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature", FnName));
 
-	Params::BP_EscapeGarbageTruck_C_BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature Parms{};
+	Params::BP_EscapeGarbageTruck_C_BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature Parms{};
 
 	Parms.Interactable = Interactable;
 	Parms.Interactor = Interactor;
@@ -112,19 +102,19 @@ void ABP_EscapeGarbageTruck_C::BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractab
 }
 
 
-// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
+// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 // class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 // bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_EscapeGarbageTruck_C::BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
+void ABP_EscapeGarbageTruck_C::BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature", FnName));
 
-	Params::BP_EscapeGarbageTruck_C_BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature Parms{};
+	Params::BP_EscapeGarbageTruck_C_BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractable_K2Node_ComponentBoundEvent_3_SBZOnInteraction__DelegateSignature Parms{};
 
 	Parms.Interactable = Interactable;
 	Parms.Interactor = Interactor;
@@ -134,45 +124,55 @@ void ABP_EscapeGarbageTruck_C::BndEvt__BP_EscapeGarbageTruck_lever_SBZInteractab
 }
 
 
-// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_4_SBZBagCountChangedDelegate__DelegateSignature
-// (BlueprintEvent)
+// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.ExecuteUbergraph_BP_EscapeGarbageTruck
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   Overlapping                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   Secured                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_EscapeGarbageTruck_C::BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_4_SBZBagCountChangedDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, int32 Overlapping, int32 Secured)
+void ABP_EscapeGarbageTruck_C::ExecuteUbergraph_BP_EscapeGarbageTruck(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_4_SBZBagCountChangedDelegate__DelegateSignature", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_EscapeGarbageTruck_C", "ExecuteUbergraph_BP_EscapeGarbageTruck", FuncInfo);
 
-	Params::BP_EscapeGarbageTruck_C_BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_4_SBZBagCountChangedDelegate__DelegateSignature Parms{};
+	Params::BP_EscapeGarbageTruck_C_ExecuteUbergraph_BP_EscapeGarbageTruck Parms{};
 
-	Parms.Volume = Volume;
-	Parms.Overlapping = Overlapping;
-	Parms.Secured = Secured;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
+// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.GetMarkerText
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
 
-void ABP_EscapeGarbageTruck_C::BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+class FText ABP_EscapeGarbageTruck_C::GetMarkerText()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerText", FnName));
 
-	Params::BP_EscapeGarbageTruck_C_BndEvt__BP_EscapeGarbageTruck_bagTriggerVolume_K2Node_ComponentBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature Parms{};
+	Params::BP_EscapeGarbageTruck_C_GetMarkerText Parms{};
 
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_EscapeGarbageTruck.BP_EscapeGarbageTruck_C.setMarker
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_EscapeGarbageTruck_C::setMarker(bool visible)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setMarker", FnName));
+
+	Params::BP_EscapeGarbageTruck_C_setMarker Parms{};
+
+	Parms.visible = visible;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

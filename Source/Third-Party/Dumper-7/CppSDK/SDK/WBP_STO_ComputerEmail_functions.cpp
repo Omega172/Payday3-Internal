@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function WBP_STO_ComputerEmail.WBP_STO_ComputerEmail_C.OnRep_CodePacket
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_STO_ComputerEmail_C::OnRep_CodePacket()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CodePacket", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_STO_ComputerEmail.WBP_STO_ComputerEmail_C.UpdateDisplayText
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -31,18 +43,6 @@ void UWBP_STO_ComputerEmail_C::UpdateDisplayText(const struct FSBZHackableDispla
 	Parms.DisplayText = std::move(DisplayText);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_STO_ComputerEmail.WBP_STO_ComputerEmail_C.OnRep_CodePacket
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_STO_ComputerEmail_C::OnRep_CodePacket()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CodePacket", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -46,17 +46,17 @@ void UWBP_ItemButton_C::BP_OnItemSelectionChanged(bool bIsSelected)
 }
 
 
-// Function WBP_ItemButton.WBP_ItemButton_C.ButtonFocusChanging
+// Function WBP_ItemButton.WBP_ItemButton_C.ButtonFocusedChanged
 // (Event, Protected, BlueprintEvent)
 // Parameters:
 // bool                                    bInHasFocus                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ItemButton_C::ButtonFocusChanging(bool bInHasFocus)
+void UWBP_ItemButton_C::ButtonFocusedChanged(bool bInHasFocus)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ButtonFocusChanging", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ButtonFocusedChanged", FnName));
 
-	Params::WBP_ItemButton_C_ButtonFocusChanging Parms{};
+	Params::WBP_ItemButton_C_ButtonFocusedChanged Parms{};
 
 	Parms.bInHasFocus = bInHasFocus;
 

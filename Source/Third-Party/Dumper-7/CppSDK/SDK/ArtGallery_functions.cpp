@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function ArtGallery.ArtGallery_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void AArtGallery_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function ArtGallery.ArtGallery_C.ExecuteUbergraph_ArtGallery
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void AArtGallery_C::ExecuteUbergraph_ArtGallery(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function ArtGallery.ArtGallery_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void AArtGallery_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

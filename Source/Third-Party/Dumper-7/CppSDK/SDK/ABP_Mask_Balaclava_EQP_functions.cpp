@@ -16,21 +16,22 @@
 
 SDK_NAMESPACE_START
 
-// Function ABP_Mask_Balaclava_EQP.ABP_Mask_Balaclava_EQP_C.ExecuteUbergraph_ABP_Mask_Balaclava_EQP
-// (Final, UbergraphFunction)
+// Function ABP_Mask_Balaclava_EQP.ABP_Mask_Balaclava_EQP_C.AnimGraph
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// struct FPoseLink*                       AnimGraph_0                                            (Parm, OutParm, NoDestructor)
 
-void UABP_Mask_Balaclava_EQP_C::ExecuteUbergraph_ABP_Mask_Balaclava_EQP(int32 EntryPoint)
+void UABP_Mask_Balaclava_EQP_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "ABP_Mask_Balaclava_EQP_C", "ExecuteUbergraph_ABP_Mask_Balaclava_EQP", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
 
-	Params::ABP_Mask_Balaclava_EQP_C_ExecuteUbergraph_ABP_Mask_Balaclava_EQP Parms{};
-
-	Parms.EntryPoint = EntryPoint;
+	Params::ABP_Mask_Balaclava_EQP_C_AnimGraph Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
+
+	if (AnimGraph_0 != nullptr)
+		*AnimGraph_0 = std::move(Parms.AnimGraph_0);
 }
 
 
@@ -46,22 +47,21 @@ void UABP_Mask_Balaclava_EQP_C::BlueprintInitializeAnimation()
 }
 
 
-// Function ABP_Mask_Balaclava_EQP.ABP_Mask_Balaclava_EQP_C.AnimGraph
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function ABP_Mask_Balaclava_EQP.ABP_Mask_Balaclava_EQP_C.ExecuteUbergraph_ABP_Mask_Balaclava_EQP
+// (Final, UbergraphFunction)
 // Parameters:
-// struct FPoseLink*                       AnimGraph                                              (Parm, OutParm, NoDestructor)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UABP_Mask_Balaclava_EQP_C::AnimGraph(struct FPoseLink* AnimGraph)
+void UABP_Mask_Balaclava_EQP_C::ExecuteUbergraph_ABP_Mask_Balaclava_EQP(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ABP_Mask_Balaclava_EQP_C", "ExecuteUbergraph_ABP_Mask_Balaclava_EQP", FuncInfo);
 
-	Params::ABP_Mask_Balaclava_EQP_C_AnimGraph Parms{};
+	Params::ABP_Mask_Balaclava_EQP_C_ExecuteUbergraph_ABP_Mask_Balaclava_EQP Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-
-	if (AnimGraph != nullptr)
-		*AnimGraph = std::move(Parms.AnimGraph);
 }
 
 

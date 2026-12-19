@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "BP_WheeledVehicle_Base_classes.hpp"
-#include "Engine_structs.hpp"
-#include "Starbreeze_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
+#include "BP_WheeledVehicle_Base_classes.hpp"
+#include "Starbreeze_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -33,11 +33,11 @@ public:
 	class ASBZPocketDrill*                        attachDrill;                                       // 0x0A60(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void setEngineSound(bool enabled);
-	void setBackDoors(ESBZVehicleDoorState doorState, bool breached);
-	void ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle(int32 EntryPoint);
 	void BndEvt__BP_ArmoredTransport_WheeledVehicle_engineSound_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState, bool bDoCosmetics);
+	void ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle(int32 EntryPoint);
+	void setBackDoors(ESBZVehicleDoorState doorState, bool breached);
+	void setEngineSound(bool enabled);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

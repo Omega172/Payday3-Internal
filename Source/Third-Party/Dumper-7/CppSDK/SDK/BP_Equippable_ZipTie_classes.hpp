@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_Equippable_ZipTie.BP_Equippable_ZipTie_C
-// 0x0000 (0x0580 - 0x0580)
+// 0x0000 (0x0590 - 0x0590)
 class ABP_Equippable_ZipTie_C final : public ASBZZipTieEquippable
 {
 public:

@@ -16,19 +16,37 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_CuttingTool_Line.WBP_CuttingTool_Line_C.OnWidgetInitialCut
+// Function WBP_CuttingTool_Line.WBP_CuttingTool_Line_C.ExecuteUbergraph_WBP_CuttingTool_Line
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_CuttingTool_Line_C::ExecuteUbergraph_WBP_CuttingTool_Line(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_CuttingTool_Line_C", "ExecuteUbergraph_WBP_CuttingTool_Line", FuncInfo);
+
+	Params::WBP_CuttingTool_Line_C_ExecuteUbergraph_WBP_CuttingTool_Line Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_CuttingTool_Line.WBP_CuttingTool_Line_C.OnWidgetCut
 // (Event, Public, BlueprintEvent)
 // Parameters:
-// float                                   AtSegment_OnWidgetInitialCut                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   AtSegment                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_CuttingTool_Line_C::OnWidgetInitialCut(float AtSegment_OnWidgetInitialCut)
+void UWBP_CuttingTool_Line_C::OnWidgetCut(float AtSegment)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWidgetInitialCut", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWidgetCut", FnName));
 
-	Params::WBP_CuttingTool_Line_C_OnWidgetInitialCut Parms{};
+	Params::WBP_CuttingTool_Line_C_OnWidgetCut Parms{};
 
-	Parms.AtSegment_OnWidgetInitialCut = AtSegment_OnWidgetInitialCut;
+	Parms.AtSegment = AtSegment;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -46,37 +64,19 @@ void UWBP_CuttingTool_Line_C::OnWidgetCutCompleted()
 }
 
 
-// Function WBP_CuttingTool_Line.WBP_CuttingTool_Line_C.OnWidgetCut
+// Function WBP_CuttingTool_Line.WBP_CuttingTool_Line_C.OnWidgetInitialCut
 // (Event, Public, BlueprintEvent)
 // Parameters:
-// float                                   AtSegment_OnWidgetCut                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   AtSegment                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_CuttingTool_Line_C::OnWidgetCut(float AtSegment_OnWidgetCut)
+void UWBP_CuttingTool_Line_C::OnWidgetInitialCut(float AtSegment)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWidgetCut", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWidgetInitialCut", FnName));
 
-	Params::WBP_CuttingTool_Line_C_OnWidgetCut Parms{};
+	Params::WBP_CuttingTool_Line_C_OnWidgetInitialCut Parms{};
 
-	Parms.AtSegment_OnWidgetCut = AtSegment_OnWidgetCut;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_CuttingTool_Line.WBP_CuttingTool_Line_C.ExecuteUbergraph_WBP_CuttingTool_Line
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_CuttingTool_Line_C::ExecuteUbergraph_WBP_CuttingTool_Line(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_CuttingTool_Line_C", "ExecuteUbergraph_WBP_CuttingTool_Line", FuncInfo);
-
-	Params::WBP_CuttingTool_Line_C_ExecuteUbergraph_WBP_CuttingTool_Line Parms{};
-
-	Parms.EntryPoint = EntryPoint;
+	Parms.AtSegment = AtSegment;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -30,8 +30,8 @@ public:
 	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined_Civilian_Roof5_7_ExecuteUbergraph_G_Sky_AI_RefProperty; // 0x0400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_G_Sky_AI(int32 EntryPoint);
 	void ActionPhaseStarted();
+	void ExecuteUbergraph_G_Sky_AI(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

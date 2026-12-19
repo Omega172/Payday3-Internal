@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function CH_SWAT_SMG.CH_SWAT_SMG_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ACH_SWAT_SMG_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function CH_SWAT_SMG.CH_SWAT_SMG_C.ExecuteUbergraph_CH_SWAT_SMG
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void ACH_SWAT_SMG_C::ExecuteUbergraph_CH_SWAT_SMG(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function CH_SWAT_SMG.CH_SWAT_SMG_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ACH_SWAT_SMG_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

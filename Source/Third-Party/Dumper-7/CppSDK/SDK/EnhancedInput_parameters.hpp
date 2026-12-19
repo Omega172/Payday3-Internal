@@ -10,14 +10,24 @@
 
 #include "Basic.hpp"
 
-#include "EnhancedInput_structs.hpp"
 #include "GameplayTags_structs.hpp"
 #include "InputCore_structs.hpp"
+#include "EnhancedInput_structs.hpp"
 #include "CoreUObject_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
+
+// Function EnhancedInput.EnhancedInputPlatformData.GetContextRedirect
+// 0x0010 (0x0010 - 0x0000)
+struct EnhancedInputPlatformData_GetContextRedirect final
+{
+public:
+	class UInputMappingContext*                   InContext;                                         // 0x0000(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	const class UInputMappingContext*             ReturnValue;                                       // 0x0008(0x0008)(ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_EnhancedInputPlatformData_GetContextRedirect;
 
 // Function EnhancedInput.EnhancedPlayerMappableKeyProfile.ResetMappingToDefault
 // 0x000C (0x000C - 0x0000)
@@ -131,173 +141,6 @@ public:
 	class FString                                 ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_EnhancedPlayerMappableKeyProfile_ToString;
-
-// Function EnhancedInput.EnhancedInputUserSettings.CreateNewKeyProfile
-// 0x0038 (0x0038 - 0x0000)
-struct EnhancedInputUserSettings_CreateNewKeyProfile final
-{
-public:
-	struct FPlayerMappableKeyProfileCreationArgs  InArgs;                                            // 0x0000(0x0030)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	class UEnhancedPlayerMappableKeyProfile*      ReturnValue;                                       // 0x0030(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_CreateNewKeyProfile;
-
-// Function EnhancedInput.EnhancedInputUserSettings.MapPlayerKey
-// 0x0070 (0x0070 - 0x0000)
-struct EnhancedInputUserSettings_MapPlayerKey final
-{
-public:
-	struct FMapPlayerKeyArgs                      InArgs;                                            // 0x0000(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	struct FGameplayTagContainer                  FailureReason;                                     // 0x0050(0x0020)(Parm, OutParm, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_MapPlayerKey;
-
-// Function EnhancedInput.EnhancedInputUserSettings.RegisterInputMappingContext
-// 0x0010 (0x0010 - 0x0000)
-struct EnhancedInputUserSettings_RegisterInputMappingContext final
-{
-public:
-	const class UInputMappingContext*             IMC;                                               // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0008(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_9[0x7];                                        // 0x0009(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_RegisterInputMappingContext;
-
-// Function EnhancedInput.EnhancedInputUserSettings.RegisterInputMappingContexts
-// 0x0058 (0x0058 - 0x0000)
-struct EnhancedInputUserSettings_RegisterInputMappingContexts final
-{
-public:
-	TSet<class UInputMappingContext*>             MappingContexts;                                   // 0x0000(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0050(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_RegisterInputMappingContexts;
-
-// Function EnhancedInput.EnhancedInputUserSettings.ResetAllPlayerKeysInRow
-// 0x0070 (0x0070 - 0x0000)
-struct EnhancedInputUserSettings_ResetAllPlayerKeysInRow final
-{
-public:
-	struct FMapPlayerKeyArgs                      InArgs;                                            // 0x0000(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	struct FGameplayTagContainer                  FailureReason;                                     // 0x0050(0x0020)(Parm, OutParm, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_ResetAllPlayerKeysInRow;
-
-// Function EnhancedInput.EnhancedInputUserSettings.ResetKeyProfileToDefault
-// 0x0030 (0x0030 - 0x0000)
-struct EnhancedInputUserSettings_ResetKeyProfileToDefault final
-{
-public:
-	struct FGameplayTag                           ProfileId;                                         // 0x0000(0x000C)(ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayTagContainer                  FailureReason;                                     // 0x0010(0x0020)(Parm, OutParm, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_ResetKeyProfileToDefault;
-
-// Function EnhancedInput.EnhancedInputUserSettings.SetKeyProfile
-// 0x0010 (0x0010 - 0x0000)
-struct EnhancedInputUserSettings_SetKeyProfile final
-{
-public:
-	struct FGameplayTag                           InProfileId;                                       // 0x0000(0x000C)(ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x000C(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_D[0x3];                                        // 0x000D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_SetKeyProfile;
-
-// Function EnhancedInput.EnhancedInputUserSettings.UnMapPlayerKey
-// 0x0070 (0x0070 - 0x0000)
-struct EnhancedInputUserSettings_UnMapPlayerKey final
-{
-public:
-	struct FMapPlayerKeyArgs                      InArgs;                                            // 0x0000(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	struct FGameplayTagContainer                  FailureReason;                                     // 0x0050(0x0020)(Parm, OutParm, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_UnMapPlayerKey;
-
-// Function EnhancedInput.EnhancedInputUserSettings.UnregisterInputMappingContext
-// 0x0010 (0x0010 - 0x0000)
-struct EnhancedInputUserSettings_UnregisterInputMappingContext final
-{
-public:
-	const class UInputMappingContext*             IMC;                                               // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0008(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_9[0x7];                                        // 0x0009(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_UnregisterInputMappingContext;
-
-// Function EnhancedInput.EnhancedInputUserSettings.UnregisterInputMappingContexts
-// 0x0058 (0x0058 - 0x0000)
-struct EnhancedInputUserSettings_UnregisterInputMappingContexts final
-{
-public:
-	TSet<class UInputMappingContext*>             MappingContexts;                                   // 0x0000(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0050(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_UnregisterInputMappingContexts;
-
-// Function EnhancedInput.EnhancedInputUserSettings.FindMappingsInRow
-// 0x0060 (0x0060 - 0x0000)
-struct EnhancedInputUserSettings_FindMappingsInRow final
-{
-public:
-	class FName                                   MappingName;                                       // 0x0000(0x000C)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TSet<struct FPlayerKeyMapping>                ReturnValue;                                       // 0x0010(0x0050)(ConstParm, Parm, OutParm, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_FindMappingsInRow;
-
-// Function EnhancedInput.EnhancedInputUserSettings.GetCurrentKeyProfile
-// 0x0008 (0x0008 - 0x0000)
-struct EnhancedInputUserSettings_GetCurrentKeyProfile final
-{
-public:
-	class UEnhancedPlayerMappableKeyProfile*      ReturnValue;                                       // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_GetCurrentKeyProfile;
-
-// Function EnhancedInput.EnhancedInputUserSettings.GetCurrentKeyProfileIdentifier
-// 0x000C (0x000C - 0x0000)
-struct EnhancedInputUserSettings_GetCurrentKeyProfileIdentifier final
-{
-public:
-	struct FGameplayTag                           ReturnValue;                                       // 0x0000(0x000C)(ConstParm, Parm, OutParm, ReturnParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_GetCurrentKeyProfileIdentifier;
-
-// Function EnhancedInput.EnhancedInputUserSettings.GetKeyProfileWithIdentifier
-// 0x0018 (0x0018 - 0x0000)
-struct EnhancedInputUserSettings_GetKeyProfileWithIdentifier final
-{
-public:
-	struct FGameplayTag                           ProfileId;                                         // 0x0000(0x000C)(ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UEnhancedPlayerMappableKeyProfile*      ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_GetKeyProfileWithIdentifier;
-
-// Function EnhancedInput.EnhancedInputUserSettings.IsMappingContextRegistered
-// 0x0010 (0x0010 - 0x0000)
-struct EnhancedInputUserSettings_IsMappingContextRegistered final
-{
-public:
-	const class UInputMappingContext*             IMC;                                               // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0008(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_9[0x7];                                        // 0x0009(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_EnhancedInputUserSettings_IsMappingContextRegistered;
-
-// Function EnhancedInput.EnhancedInputComponent.GetBoundActionValue
-// 0x0028 (0x0028 - 0x0000)
-struct EnhancedInputComponent_GetBoundActionValue final
-{
-public:
-	const class UInputAction*                     Action;                                            // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FInputActionValue                      ReturnValue;                                       // 0x0008(0x0020)(Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_EnhancedInputComponent_GetBoundActionValue;
 
 // Function EnhancedInput.EnhancedInputLibrary.BreakInputActionValue
 // 0x0040 (0x0040 - 0x0000)
@@ -501,15 +344,196 @@ public:
 };
 DUMPER7_ASSERTS_EnhancedInputLibrary_RequestRebuildControlMappingsUsingContext;
 
-// Function EnhancedInput.EnhancedInputPlatformData.GetContextRedirect
-// 0x0010 (0x0010 - 0x0000)
-struct EnhancedInputPlatformData_GetContextRedirect final
+// Function EnhancedInput.EnhancedInputUserSettings.CreateNewKeyProfile
+// 0x0038 (0x0038 - 0x0000)
+struct EnhancedInputUserSettings_CreateNewKeyProfile final
 {
 public:
-	class UInputMappingContext*                   InContext;                                         // 0x0000(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	const class UInputMappingContext*             ReturnValue;                                       // 0x0008(0x0008)(ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FPlayerMappableKeyProfileCreationArgs  InArgs;                                            // 0x0000(0x0030)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	class UEnhancedPlayerMappableKeyProfile*      ReturnValue;                                       // 0x0030(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
-DUMPER7_ASSERTS_EnhancedInputPlatformData_GetContextRedirect;
+DUMPER7_ASSERTS_EnhancedInputUserSettings_CreateNewKeyProfile;
+
+// Function EnhancedInput.EnhancedInputUserSettings.MapPlayerKey
+// 0x0070 (0x0070 - 0x0000)
+struct EnhancedInputUserSettings_MapPlayerKey final
+{
+public:
+	struct FMapPlayerKeyArgs                      InArgs;                                            // 0x0000(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	struct FGameplayTagContainer                  FailureReason;                                     // 0x0050(0x0020)(Parm, OutParm, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_MapPlayerKey;
+
+// Function EnhancedInput.EnhancedInputUserSettings.RegisterInputMappingContext
+// 0x0010 (0x0010 - 0x0000)
+struct EnhancedInputUserSettings_RegisterInputMappingContext final
+{
+public:
+	const class UInputMappingContext*             IMC;                                               // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0008(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_9[0x7];                                        // 0x0009(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_RegisterInputMappingContext;
+
+// Function EnhancedInput.EnhancedInputUserSettings.RegisterInputMappingContexts
+// 0x0058 (0x0058 - 0x0000)
+struct EnhancedInputUserSettings_RegisterInputMappingContexts final
+{
+public:
+	TSet<class UInputMappingContext*>             MappingContexts;                                   // 0x0000(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0050(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_RegisterInputMappingContexts;
+
+// Function EnhancedInput.EnhancedInputUserSettings.ResetAllPlayerKeysInRow
+// 0x0070 (0x0070 - 0x0000)
+struct EnhancedInputUserSettings_ResetAllPlayerKeysInRow final
+{
+public:
+	struct FMapPlayerKeyArgs                      InArgs;                                            // 0x0000(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	struct FGameplayTagContainer                  FailureReason;                                     // 0x0050(0x0020)(Parm, OutParm, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_ResetAllPlayerKeysInRow;
+
+// Function EnhancedInput.EnhancedInputUserSettings.ResetKeyProfileToDefault
+// 0x0030 (0x0030 - 0x0000)
+struct EnhancedInputUserSettings_ResetKeyProfileToDefault final
+{
+public:
+	struct FGameplayTag                           ProfileId;                                         // 0x0000(0x000C)(ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGameplayTagContainer                  FailureReason;                                     // 0x0010(0x0020)(Parm, OutParm, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_ResetKeyProfileToDefault;
+
+// Function EnhancedInput.EnhancedInputUserSettings.SetKeyProfile
+// 0x0010 (0x0010 - 0x0000)
+struct EnhancedInputUserSettings_SetKeyProfile final
+{
+public:
+	struct FGameplayTag                           InProfileId;                                       // 0x0000(0x000C)(ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x000C(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_D[0x3];                                        // 0x000D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_SetKeyProfile;
+
+// Function EnhancedInput.EnhancedInputUserSettings.UnMapPlayerKey
+// 0x0070 (0x0070 - 0x0000)
+struct EnhancedInputUserSettings_UnMapPlayerKey final
+{
+public:
+	struct FMapPlayerKeyArgs                      InArgs;                                            // 0x0000(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	struct FGameplayTagContainer                  FailureReason;                                     // 0x0050(0x0020)(Parm, OutParm, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_UnMapPlayerKey;
+
+// Function EnhancedInput.EnhancedInputUserSettings.UnregisterInputMappingContext
+// 0x0010 (0x0010 - 0x0000)
+struct EnhancedInputUserSettings_UnregisterInputMappingContext final
+{
+public:
+	const class UInputMappingContext*             IMC;                                               // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0008(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_9[0x7];                                        // 0x0009(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_UnregisterInputMappingContext;
+
+// Function EnhancedInput.EnhancedInputUserSettings.UnregisterInputMappingContexts
+// 0x0058 (0x0058 - 0x0000)
+struct EnhancedInputUserSettings_UnregisterInputMappingContexts final
+{
+public:
+	TSet<class UInputMappingContext*>             MappingContexts;                                   // 0x0000(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0050(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_UnregisterInputMappingContexts;
+
+// Function EnhancedInput.EnhancedInputUserSettings.FindMappingsInRow
+// 0x0060 (0x0060 - 0x0000)
+struct EnhancedInputUserSettings_FindMappingsInRow final
+{
+public:
+	class FName                                   MappingName;                                       // 0x0000(0x000C)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TSet<struct FPlayerKeyMapping>                ReturnValue;                                       // 0x0010(0x0050)(ConstParm, Parm, OutParm, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_FindMappingsInRow;
+
+// Function EnhancedInput.EnhancedInputUserSettings.GetCurrentKeyProfile
+// 0x0008 (0x0008 - 0x0000)
+struct EnhancedInputUserSettings_GetCurrentKeyProfile final
+{
+public:
+	class UEnhancedPlayerMappableKeyProfile*      ReturnValue;                                       // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_GetCurrentKeyProfile;
+
+// Function EnhancedInput.EnhancedInputUserSettings.GetCurrentKeyProfileIdentifier
+// 0x000C (0x000C - 0x0000)
+struct EnhancedInputUserSettings_GetCurrentKeyProfileIdentifier final
+{
+public:
+	struct FGameplayTag                           ReturnValue;                                       // 0x0000(0x000C)(ConstParm, Parm, OutParm, ReturnParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_GetCurrentKeyProfileIdentifier;
+
+// Function EnhancedInput.EnhancedInputUserSettings.GetKeyProfileWithIdentifier
+// 0x0018 (0x0018 - 0x0000)
+struct EnhancedInputUserSettings_GetKeyProfileWithIdentifier final
+{
+public:
+	struct FGameplayTag                           ProfileId;                                         // 0x0000(0x000C)(ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UEnhancedPlayerMappableKeyProfile*      ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_GetKeyProfileWithIdentifier;
+
+// Function EnhancedInput.EnhancedInputUserSettings.IsMappingContextRegistered
+// 0x0010 (0x0010 - 0x0000)
+struct EnhancedInputUserSettings_IsMappingContextRegistered final
+{
+public:
+	const class UInputMappingContext*             IMC;                                               // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0008(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_9[0x7];                                        // 0x0009(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_EnhancedInputUserSettings_IsMappingContextRegistered;
+
+// Function EnhancedInput.InputModifier.GetVisualizationColor
+// 0x0050 (0x0050 - 0x0000)
+struct InputModifier_GetVisualizationColor final
+{
+public:
+	struct FInputActionValue                      SampleValue;                                       // 0x0000(0x0020)(Parm, NoDestructor, NativeAccessSpecifierPublic)
+	struct FInputActionValue                      FinalValue;                                        // 0x0020(0x0020)(Parm, NoDestructor, NativeAccessSpecifierPublic)
+	struct FLinearColor                           ReturnValue;                                       // 0x0040(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_InputModifier_GetVisualizationColor;
+
+// Function EnhancedInput.InputModifier.ModifyRaw
+// 0x0050 (0x0050 - 0x0000)
+struct InputModifier_ModifyRaw final
+{
+public:
+	const class UEnhancedPlayerInput*             PlayerInput;                                       // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FInputActionValue                      CurrentValue;                                      // 0x0008(0x0020)(Parm, NoDestructor, NativeAccessSpecifierPublic)
+	float                                         DeltaTime;                                         // 0x0028(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FInputActionValue                      ReturnValue;                                       // 0x0030(0x0020)(Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_InputModifier_ModifyRaw;
+
+// Function EnhancedInput.EnhancedInputComponent.GetBoundActionValue
+// 0x0028 (0x0028 - 0x0000)
+struct EnhancedInputComponent_GetBoundActionValue final
+{
+public:
+	const class UInputAction*                     Action;                                            // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FInputActionValue                      ReturnValue;                                       // 0x0008(0x0020)(Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_EnhancedInputComponent_GetBoundActionValue;
 
 // Function EnhancedInput.EnhancedInputSubsystemInterface.AddMappingContext
 // 0x0010 (0x0010 - 0x0000)
@@ -805,30 +829,6 @@ public:
 	struct FKey                                   Key;                                               // 0x0008(0x0020)(Parm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_InputMappingContext_UnmapKey;
-
-// Function EnhancedInput.InputModifier.GetVisualizationColor
-// 0x0050 (0x0050 - 0x0000)
-struct InputModifier_GetVisualizationColor final
-{
-public:
-	struct FInputActionValue                      SampleValue;                                       // 0x0000(0x0020)(Parm, NoDestructor, NativeAccessSpecifierPublic)
-	struct FInputActionValue                      FinalValue;                                        // 0x0020(0x0020)(Parm, NoDestructor, NativeAccessSpecifierPublic)
-	struct FLinearColor                           ReturnValue;                                       // 0x0040(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_InputModifier_GetVisualizationColor;
-
-// Function EnhancedInput.InputModifier.ModifyRaw
-// 0x0050 (0x0050 - 0x0000)
-struct InputModifier_ModifyRaw final
-{
-public:
-	const class UEnhancedPlayerInput*             PlayerInput;                                       // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FInputActionValue                      CurrentValue;                                      // 0x0008(0x0020)(Parm, NoDestructor, NativeAccessSpecifierPublic)
-	float                                         DeltaTime;                                         // 0x0028(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FInputActionValue                      ReturnValue;                                       // 0x0030(0x0020)(Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_InputModifier_ModifyRaw;
 
 // Function EnhancedInput.InputTrigger.UpdateState
 // 0x0030 (0x0030 - 0x0000)

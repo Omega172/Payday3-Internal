@@ -62,6 +62,24 @@ void UWBP_ConfirmationPopup_InventoryItemDisplay_C::InitializeItem(const class U
 }
 
 
+// Function WBP_ConfirmationPopup_InventoryItemDisplay.WBP_ConfirmationPopup_InventoryItemDisplay_C.InitializeWithStoreItemData
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FSBZStoreItemUIData&       StoreItem                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void UWBP_ConfirmationPopup_InventoryItemDisplay_C::InitializeWithStoreItemData(const struct FSBZStoreItemUIData& StoreItem)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeWithStoreItemData", FnName));
+
+	Params::WBP_ConfirmationPopup_InventoryItemDisplay_C_InitializeWithStoreItemData Parms{};
+
+	Parms.StoreItem = std::move(StoreItem);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_ConfirmationPopup_InventoryItemDisplay.WBP_ConfirmationPopup_InventoryItemDisplay_C.SetPrice
 // (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -83,6 +101,24 @@ void UWBP_ConfirmationPopup_InventoryItemDisplay_C::SetPrice(int64 Price, ESBZCu
 	Parms.DiscountedPrice = DiscountedPrice;
 	Parms.DiscountedAmount = DiscountedAmount;
 	Parms.DiscountedPercentage = DiscountedPercentage;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ConfirmationPopup_InventoryItemDisplay.WBP_ConfirmationPopup_InventoryItemDisplay_C.SetPriceWithStoreItemData
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FSBZStoreItemUIData&       StoreItemData                                          (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void UWBP_ConfirmationPopup_InventoryItemDisplay_C::SetPriceWithStoreItemData(const struct FSBZStoreItemUIData& StoreItemData)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPriceWithStoreItemData", FnName));
+
+	Params::WBP_ConfirmationPopup_InventoryItemDisplay_C_SetPriceWithStoreItemData Parms{};
+
+	Parms.StoreItemData = std::move(StoreItemData);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

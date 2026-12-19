@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function WBP_DAT_AISystem_01_NonActive.WBP_DAT_AISystem_01_NonActive_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_DAT_AISystem_01_NonActive_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_DAT_AISystem_01_NonActive.WBP_DAT_AISystem_01_NonActive_C.ExecuteUbergraph_WBP_DAT_AISystem_01_NonActive
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void UWBP_DAT_AISystem_01_NonActive_C::ExecuteUbergraph_WBP_DAT_AISystem_01_NonA
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_DAT_AISystem_01_NonActive.WBP_DAT_AISystem_01_NonActive_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_DAT_AISystem_01_NonActive_C::Construct()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

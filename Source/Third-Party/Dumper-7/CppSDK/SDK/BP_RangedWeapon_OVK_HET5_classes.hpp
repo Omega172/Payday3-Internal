@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_RangedWeapon_OVK_HET5.BP_RangedWeapon_OVK_HET5_C
-// 0x0000 (0x0860 - 0x0860)
+// 0x0000 (0x0870 - 0x0870)
 class ABP_RangedWeapon_OVK_HET5_C final : public ASBZThermalScopeWeapon
 {
 public:

@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_RangedWeapon_Sniper_AI.BP_RangedWeapon_Sniper_AI_C
-// 0x0010 (0x0820 - 0x0810)
+// 0x0010 (0x0830 - 0x0820)
 class ABP_RangedWeapon_Sniper_AI_C final : public ASBZRangedWeapon
 {
 public:
-	class USBZLaserSightComponent*                SBZLaserSight;                                     // 0x0810(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZLaserSightComponent*                SBZLaserSight;                                     // 0x0820(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

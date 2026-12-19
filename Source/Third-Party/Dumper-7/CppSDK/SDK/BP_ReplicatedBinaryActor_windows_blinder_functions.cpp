@@ -16,99 +16,23 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_ReplicatedBinaryActor_windows_blinder_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.Set_Interactable_Enable
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_ReplicatedBinaryActor_windows_blinder_C::Set_Interactable_Enable()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set_Interactable_Enable", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.Set_Interactable_Disable
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_ReplicatedBinaryActor_windows_blinder_C::Set_Interactable_Disable()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set_Interactable_Disable", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.Play_FX
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_ReplicatedBinaryActor_windows_blinder_C::Play_FX()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play_FX", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
+// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.BndEvt__BP_ReplicatedBinaryActor_windows_blinder_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bStateToChangeTo                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ReplicatedBinaryActor_windows_blinder_C::OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics)
+void ABP_ReplicatedBinaryActor_windows_blinder_C::BndEvt__BP_ReplicatedBinaryActor_windows_blinder_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_ReplicatedBinaryActor_windows_blinder_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature", FnName));
 
-	Params::BP_ReplicatedBinaryActor_windows_blinder_C_OnStateChanged Parms{};
+	Params::BP_ReplicatedBinaryActor_windows_blinder_C_BndEvt__BP_ReplicatedBinaryActor_windows_blinder_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature Parms{};
 
-	Parms.bStateToChangeTo = bStateToChangeTo;
-	Parms.bDoCosmetics = bDoCosmetics;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.Hide
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_ReplicatedBinaryActor_windows_blinder_C::Hide()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.ExecuteUbergraph_BP_ReplicatedBinaryActor_windows_blinder
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ReplicatedBinaryActor_windows_blinder_C::ExecuteUbergraph_BP_ReplicatedBinaryActor_windows_blinder(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ReplicatedBinaryActor_windows_blinder_C", "ExecuteUbergraph_BP_ReplicatedBinaryActor_windows_blinder", FuncInfo);
-
-	Params::BP_ReplicatedBinaryActor_windows_blinder_C_ExecuteUbergraph_BP_ReplicatedBinaryActor_windows_blinder Parms{};
-
-	Parms.EntryPoint = EntryPoint;
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -138,25 +62,101 @@ void ABP_ReplicatedBinaryActor_windows_blinder_C::BndEvt__BP_ReplicatedBinaryAct
 }
 
 
-// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.BndEvt__BP_ReplicatedBinaryActor_windows_blinder_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
-// (BlueprintEvent)
+// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.ExecuteUbergraph_BP_ReplicatedBinaryActor_windows_blinder
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ReplicatedBinaryActor_windows_blinder_C::BndEvt__BP_ReplicatedBinaryActor_windows_blinder_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
+void ABP_ReplicatedBinaryActor_windows_blinder_C::ExecuteUbergraph_BP_ReplicatedBinaryActor_windows_blinder(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_ReplicatedBinaryActor_windows_blinder_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ReplicatedBinaryActor_windows_blinder_C", "ExecuteUbergraph_BP_ReplicatedBinaryActor_windows_blinder", FuncInfo);
 
-	Params::BP_ReplicatedBinaryActor_windows_blinder_C_BndEvt__BP_ReplicatedBinaryActor_windows_blinder_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature Parms{};
+	Params::BP_ReplicatedBinaryActor_windows_blinder_C_ExecuteUbergraph_BP_ReplicatedBinaryActor_windows_blinder Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.Hide
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ReplicatedBinaryActor_windows_blinder_C::Hide()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bStateToChangeTo                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ReplicatedBinaryActor_windows_blinder_C::OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+
+	Params::BP_ReplicatedBinaryActor_windows_blinder_C_OnStateChanged Parms{};
+
+	Parms.bStateToChangeTo = bStateToChangeTo;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.Play_FX
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_ReplicatedBinaryActor_windows_blinder_C::Play_FX()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play_FX", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.Set_Interactable_Disable
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ReplicatedBinaryActor_windows_blinder_C::Set_Interactable_Disable()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set_Interactable_Disable", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.Set_Interactable_Enable
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ReplicatedBinaryActor_windows_blinder_C::Set_Interactable_Enable()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set_Interactable_Enable", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ReplicatedBinaryActor_windows_blinder.BP_ReplicatedBinaryActor_windows_blinder_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ReplicatedBinaryActor_windows_blinder_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

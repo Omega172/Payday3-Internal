@@ -11,16 +11,42 @@
 #include "Basic.hpp"
 
 #include "InputCore_structs.hpp"
+#include "EnhancedInput_structs.hpp"
 #include "GameplayTags_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
-#include "EnhancedInput_structs.hpp"
 #include "Engine_classes.hpp"
 #include "DeveloperSettings_structs.hpp"
 #include "DeveloperSettings_classes.hpp"
 
 
 SDK_NAMESPACE_START
+
+// Class EnhancedInput.EnhancedInputPlatformData
+// 0x0050 (0x0080 - 0x0030)
+class UEnhancedInputPlatformData final : public UObject
+{
+public:
+	TMap<class UInputMappingContext*, class UInputMappingContext*> MappingContextRedirects;          // 0x0030(0x0050)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, Protected, UObjectWrapper, NativeAccessSpecifierProtected, TObjectPtr)
+
+public:
+	const class UInputMappingContext* GetContextRedirect(class UInputMappingContext* InContext) const;
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("EnhancedInputPlatformData")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"EnhancedInputPlatformData")
+	}
+	static class UEnhancedInputPlatformData* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UEnhancedInputPlatformData>();
+	}
+};
+DUMPER7_ASSERTS_UEnhancedInputPlatformData;
 
 // Class EnhancedInput.EnhancedPlayerMappableKeyProfile
 // 0x0070 (0x00A0 - 0x0030)
@@ -63,6 +89,47 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UEnhancedPlayerMappableKeyProfile;
+
+// Class EnhancedInput.EnhancedInputLibrary
+// 0x0000 (0x0030 - 0x0030)
+class UEnhancedInputLibrary final : public UBlueprintFunctionLibrary
+{
+public:
+	static void BreakInputActionValue(const struct FInputActionValue& InActionValue, double* X, double* Y, double* Z, EInputActionValueType* Type);
+	static double Conv_InputActionValueToAxis1D(const struct FInputActionValue& InValue);
+	static struct FVector2D Conv_InputActionValueToAxis2D(const struct FInputActionValue& InValue);
+	static struct FVector Conv_InputActionValueToAxis3D(const struct FInputActionValue& ActionValue);
+	static bool Conv_InputActionValueToBool(const struct FInputActionValue& InValue);
+	static class FString Conv_InputActionValueToString(const struct FInputActionValue& ActionValue);
+	static class FString Conv_TriggerEventValueToString(const ETriggerEvent TriggerEvent);
+	static void FlushPlayerInput(class APlayerController* PlayerController);
+	static struct FInputActionValue GetBoundActionValue(class AActor* Actor, const class UInputAction* Action);
+	static struct FPlayerMappableKeySlot GetFirstPlayerMappableKeySlot();
+	static struct FPlayerMappableKeySlot GetFourthPlayerMappableKeySlot();
+	static class FName GetMappingName(const struct FEnhancedActionKeyMapping& ActionKeyMapping);
+	static class UPlayerMappableKeySettings* GetPlayerMappableKeySettings(const struct FEnhancedActionKeyMapping& ActionKeyMapping);
+	static struct FPlayerMappableKeySlot GetSecondPlayerMappableKeySlot();
+	static struct FPlayerMappableKeySlot GetThirdPlayerMappableKeySlot();
+	static bool IsActionKeyMappingPlayerMappable(const struct FEnhancedActionKeyMapping& ActionKeyMapping);
+	static struct FInputActionValue MakeInputActionValue(double X, double Y, double Z, const struct FInputActionValue& MatchValueType);
+	static struct FInputActionValue MakeInputActionValueOfType(double X, double Y, double Z, const EInputActionValueType ValueType);
+	static void RequestRebuildControlMappingsUsingContext(const class UInputMappingContext* Context, bool bForceImmediately);
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("EnhancedInputLibrary")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"EnhancedInputLibrary")
+	}
+	static class UEnhancedInputLibrary* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UEnhancedInputLibrary>();
+	}
+};
+DUMPER7_ASSERTS_UEnhancedInputLibrary;
 
 // Class EnhancedInput.EnhancedInputUserSettings
 // 0x0100 (0x0130 - 0x0030)
@@ -116,6 +183,92 @@ public:
 };
 DUMPER7_ASSERTS_UEnhancedInputUserSettings;
 
+// Class EnhancedInput.EnhancedInputDeveloperSettings
+// 0x00C8 (0x0110 - 0x0048)
+class UEnhancedInputDeveloperSettings final : public UDeveloperSettingsBackedByCVars
+{
+public:
+	TArray<struct FDefaultContextSetting>         DefaultMappingContexts;                            // 0x0048(0x0010)(Edit, ZeroConstructor, Config, NativeAccessSpecifierPublic)
+	TArray<struct FDefaultContextSetting>         DefaultWorldSubsystemMappingContexts;              // 0x0058(0x0010)(Edit, ZeroConstructor, Config, NativeAccessSpecifierPublic)
+	struct FPerPlatformSettings                   PlatformSettings;                                  // 0x0068(0x0010)(Edit, ContainsInstancedReference, NativeAccessSpecifierPublic)
+	TSoftClassPtr<class UClass>                   UserSettingsClass;                                 // 0x0078(0x0030)(Edit, Config, NoClear, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TSoftClassPtr<class UClass>                   DefaultPlayerMappableKeyProfileClass;              // 0x00A8(0x0030)(Edit, Config, NoClear, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TSoftClassPtr<class UClass>                   DefaultWorldInputClass;                            // 0x00D8(0x0030)(Edit, Config, NoClear, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bSendTriggeredEventsWhenInputIsFlushed : 1;        // 0x0108(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bEnableUserSettings : 1;                           // 0x0108(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bEnableDefaultMappingContexts : 1;                 // 0x0108(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bShouldOnlyTriggerLastActionInChord : 1;           // 0x0108(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bLogOnDeprecatedConfigUsed : 1;                    // 0x0108(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bEnableWorldSubsystem : 1;                         // 0x0108(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bShouldLogAllWorldSubsystemInputs : 1;             // 0x0108(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_109[0x7];                                      // 0x0109(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("EnhancedInputDeveloperSettings")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"EnhancedInputDeveloperSettings")
+	}
+	static class UEnhancedInputDeveloperSettings* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UEnhancedInputDeveloperSettings>();
+	}
+};
+DUMPER7_ASSERTS_UEnhancedInputDeveloperSettings;
+
+// Class EnhancedInput.InputModifier
+// 0x0000 (0x0030 - 0x0030)
+class UInputModifier : public UObject
+{
+public:
+	struct FLinearColor GetVisualizationColor(const struct FInputActionValue& SampleValue, const struct FInputActionValue& FinalValue) const;
+	struct FInputActionValue ModifyRaw(const class UEnhancedPlayerInput* PlayerInput, const struct FInputActionValue& CurrentValue, float DeltaTime) const;
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("InputModifier")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"InputModifier")
+	}
+	static class UInputModifier* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UInputModifier>();
+	}
+};
+DUMPER7_ASSERTS_UInputModifier;
+
+// Class EnhancedInput.InputModifierNegate
+// 0x0008 (0x0038 - 0x0030)
+class UInputModifierNegate final : public UInputModifier
+{
+public:
+	bool                                          bX;                                                // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bY;                                                // 0x0031(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bZ;                                                // 0x0032(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_33[0x5];                                       // 0x0033(0x0005)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("InputModifierNegate")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"InputModifierNegate")
+	}
+	static class UInputModifierNegate* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UInputModifierNegate>();
+	}
+};
+DUMPER7_ASSERTS_UInputModifierNegate;
+
 // Class EnhancedInput.EnhancedInputActionDelegateBinding
 // 0x0010 (0x0040 - 0x0030)
 class UEnhancedInputActionDelegateBinding final : public UInputDelegateBinding
@@ -162,6 +315,30 @@ public:
 };
 DUMPER7_ASSERTS_UEnhancedInputActionValueBinding;
 
+// Class EnhancedInput.InputModifierSwizzleAxis
+// 0x0008 (0x0038 - 0x0030)
+class UInputModifierSwizzleAxis final : public UInputModifier
+{
+public:
+	EInputAxisSwizzle                             Order;                                             // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("InputModifierSwizzleAxis")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"InputModifierSwizzleAxis")
+	}
+	static class UInputModifierSwizzleAxis* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UInputModifierSwizzleAxis>();
+	}
+};
+DUMPER7_ASSERTS_UInputModifierSwizzleAxis;
+
 // Class EnhancedInput.EnhancedInputComponent
 // 0x0038 (0x0168 - 0x0130)
 class UEnhancedInputComponent final : public UInputComponent
@@ -187,109 +364,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UEnhancedInputComponent;
-
-// Class EnhancedInput.EnhancedInputDeveloperSettings
-// 0x00C8 (0x0110 - 0x0048)
-class UEnhancedInputDeveloperSettings final : public UDeveloperSettingsBackedByCVars
-{
-public:
-	TArray<struct FDefaultContextSetting>         DefaultMappingContexts;                            // 0x0048(0x0010)(Edit, ZeroConstructor, Config, NativeAccessSpecifierPublic)
-	TArray<struct FDefaultContextSetting>         DefaultWorldSubsystemMappingContexts;              // 0x0058(0x0010)(Edit, ZeroConstructor, Config, NativeAccessSpecifierPublic)
-	struct FPerPlatformSettings                   PlatformSettings;                                  // 0x0068(0x0010)(Edit, ContainsInstancedReference, NativeAccessSpecifierPublic)
-	TSoftClassPtr<class UClass>                   UserSettingsClass;                                 // 0x0078(0x0030)(Edit, Config, NoClear, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TSoftClassPtr<class UClass>                   DefaultPlayerMappableKeyProfileClass;              // 0x00A8(0x0030)(Edit, Config, NoClear, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TSoftClassPtr<class UClass>                   DefaultWorldInputClass;                            // 0x00D8(0x0030)(Edit, Config, NoClear, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         bSendTriggeredEventsWhenInputIsFlushed : 1;        // 0x0108(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bEnableUserSettings : 1;                           // 0x0108(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bEnableDefaultMappingContexts : 1;                 // 0x0108(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bShouldOnlyTriggerLastActionInChord : 1;           // 0x0108(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bLogOnDeprecatedConfigUsed : 1;                    // 0x0108(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bEnableWorldSubsystem : 1;                         // 0x0108(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bShouldLogAllWorldSubsystemInputs : 1;             // 0x0108(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, Config, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_109[0x7];                                      // 0x0109(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("EnhancedInputDeveloperSettings")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"EnhancedInputDeveloperSettings")
-	}
-	static class UEnhancedInputDeveloperSettings* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UEnhancedInputDeveloperSettings>();
-	}
-};
-DUMPER7_ASSERTS_UEnhancedInputDeveloperSettings;
-
-// Class EnhancedInput.EnhancedInputLibrary
-// 0x0000 (0x0030 - 0x0030)
-class UEnhancedInputLibrary final : public UBlueprintFunctionLibrary
-{
-public:
-	static void BreakInputActionValue(const struct FInputActionValue& InActionValue, double* X, double* Y, double* Z, EInputActionValueType* Type);
-	static double Conv_InputActionValueToAxis1D(const struct FInputActionValue& InValue);
-	static struct FVector2D Conv_InputActionValueToAxis2D(const struct FInputActionValue& InValue);
-	static struct FVector Conv_InputActionValueToAxis3D(const struct FInputActionValue& ActionValue);
-	static bool Conv_InputActionValueToBool(const struct FInputActionValue& InValue);
-	static class FString Conv_InputActionValueToString(const struct FInputActionValue& ActionValue);
-	static class FString Conv_TriggerEventValueToString(const ETriggerEvent TriggerEvent);
-	static void FlushPlayerInput(class APlayerController* PlayerController);
-	static struct FInputActionValue GetBoundActionValue(class AActor* Actor, const class UInputAction* Action);
-	static struct FPlayerMappableKeySlot GetFirstPlayerMappableKeySlot();
-	static struct FPlayerMappableKeySlot GetFourthPlayerMappableKeySlot();
-	static class FName GetMappingName(const struct FEnhancedActionKeyMapping& ActionKeyMapping);
-	static class UPlayerMappableKeySettings* GetPlayerMappableKeySettings(const struct FEnhancedActionKeyMapping& ActionKeyMapping);
-	static struct FPlayerMappableKeySlot GetSecondPlayerMappableKeySlot();
-	static struct FPlayerMappableKeySlot GetThirdPlayerMappableKeySlot();
-	static bool IsActionKeyMappingPlayerMappable(const struct FEnhancedActionKeyMapping& ActionKeyMapping);
-	static struct FInputActionValue MakeInputActionValue(double X, double Y, double Z, const struct FInputActionValue& MatchValueType);
-	static struct FInputActionValue MakeInputActionValueOfType(double X, double Y, double Z, const EInputActionValueType ValueType);
-	static void RequestRebuildControlMappingsUsingContext(const class UInputMappingContext* Context, bool bForceImmediately);
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("EnhancedInputLibrary")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"EnhancedInputLibrary")
-	}
-	static class UEnhancedInputLibrary* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UEnhancedInputLibrary>();
-	}
-};
-DUMPER7_ASSERTS_UEnhancedInputLibrary;
-
-// Class EnhancedInput.EnhancedInputPlatformData
-// 0x0050 (0x0080 - 0x0030)
-class UEnhancedInputPlatformData final : public UObject
-{
-public:
-	TMap<class UInputMappingContext*, class UInputMappingContext*> MappingContextRedirects;          // 0x0030(0x0050)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, Protected, UObjectWrapper, NativeAccessSpecifierProtected, TObjectPtr)
-
-public:
-	const class UInputMappingContext* GetContextRedirect(class UInputMappingContext* InContext) const;
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("EnhancedInputPlatformData")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"EnhancedInputPlatformData")
-	}
-	static class UEnhancedInputPlatformData* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UEnhancedInputPlatformData>();
-	}
-};
-DUMPER7_ASSERTS_UEnhancedInputPlatformData;
 
 // Class EnhancedInput.EnhancedInputPlatformSettings
 // 0x0028 (0x0078 - 0x0050)
@@ -599,30 +673,6 @@ public:
 };
 DUMPER7_ASSERTS_UInputMappingContext;
 
-// Class EnhancedInput.InputModifier
-// 0x0000 (0x0030 - 0x0030)
-class UInputModifier : public UObject
-{
-public:
-	struct FLinearColor GetVisualizationColor(const struct FInputActionValue& SampleValue, const struct FInputActionValue& FinalValue) const;
-	struct FInputActionValue ModifyRaw(const class UEnhancedPlayerInput* PlayerInput, const struct FInputActionValue& CurrentValue, float DeltaTime) const;
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("InputModifier")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"InputModifier")
-	}
-	static class UInputModifier* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UInputModifier>();
-	}
-};
-DUMPER7_ASSERTS_UInputModifier;
-
 // Class EnhancedInput.InputModifierSmoothDelta
 // 0x0040 (0x0070 - 0x0030)
 class UInputModifierSmoothDelta final : public UInputModifier
@@ -718,32 +768,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UInputModifierScaleByDeltaTime;
-
-// Class EnhancedInput.InputModifierNegate
-// 0x0008 (0x0038 - 0x0030)
-class UInputModifierNegate final : public UInputModifier
-{
-public:
-	bool                                          bX;                                                // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bY;                                                // 0x0031(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bZ;                                                // 0x0032(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_33[0x5];                                       // 0x0033(0x0005)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("InputModifierNegate")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"InputModifierNegate")
-	}
-	static class UInputModifierNegate* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UInputModifierNegate>();
-	}
-};
-DUMPER7_ASSERTS_UInputModifierNegate;
 
 // Class EnhancedInput.InputModifierSmooth
 // 0x0030 (0x0060 - 0x0030)
@@ -860,30 +884,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UInputModifierToWorldSpace;
-
-// Class EnhancedInput.InputModifierSwizzleAxis
-// 0x0008 (0x0038 - 0x0030)
-class UInputModifierSwizzleAxis final : public UInputModifier
-{
-public:
-	EInputAxisSwizzle                             Order;                                             // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("InputModifierSwizzleAxis")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"InputModifierSwizzleAxis")
-	}
-	static class UInputModifierSwizzleAxis* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UInputModifierSwizzleAxis>();
-	}
-};
-DUMPER7_ASSERTS_UInputModifierSwizzleAxis;
 
 // Class EnhancedInput.InputTrigger
 // 0x0028 (0x0058 - 0x0030)

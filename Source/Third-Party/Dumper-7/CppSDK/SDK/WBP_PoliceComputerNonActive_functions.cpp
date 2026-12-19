@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function WBP_PoliceComputerNonActive.WBP_PoliceComputerNonActive_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_PoliceComputerNonActive_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_PoliceComputerNonActive.WBP_PoliceComputerNonActive_C.ExecuteUbergraph_WBP_PoliceComputerNonActive
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void UWBP_PoliceComputerNonActive_C::ExecuteUbergraph_WBP_PoliceComputerNonActiv
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_PoliceComputerNonActive.WBP_PoliceComputerNonActive_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_PoliceComputerNonActive_C::Construct()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

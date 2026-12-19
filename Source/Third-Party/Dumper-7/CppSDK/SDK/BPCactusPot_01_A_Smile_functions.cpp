@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPCactusPot_01_A_Smile.BPCactusPot_01_A_Smile_C.ExecuteUbergraph_BPCactusPot_01_A_Smile
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPCactusPot_01_A_Smile_C::ExecuteUbergraph_BPCactusPot_01_A_Smile(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPCactusPot_01_A_Smile_C", "ExecuteUbergraph_BPCactusPot_01_A_Smile", FuncInfo);
-
-	Params::BPCactusPot_01_A_Smile_C_ExecuteUbergraph_BPCactusPot_01_A_Smile Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPCactusPot_01_A_Smile.BPCactusPot_01_A_Smile_C.BndEvt__BPCactusPot_01_B_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPCactusPot_01_A_Smile_C::BndEvt__BPCactusPot_01_B_SBZCosmeticDestruction_
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPCactusPot_01_A_Smile.BPCactusPot_01_A_Smile_C.ExecuteUbergraph_BPCactusPot_01_A_Smile
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPCactusPot_01_A_Smile_C::ExecuteUbergraph_BPCactusPot_01_A_Smile(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPCactusPot_01_A_Smile_C", "ExecuteUbergraph_BPCactusPot_01_A_Smile", FuncInfo);
+
+	Params::BPCactusPot_01_A_Smile_C_ExecuteUbergraph_BPCactusPot_01_A_Smile Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

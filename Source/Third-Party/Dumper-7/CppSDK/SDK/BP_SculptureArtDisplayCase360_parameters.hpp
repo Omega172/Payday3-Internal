@@ -11,24 +11,23 @@
 #include "Basic.hpp"
 
 #include "Starbreeze_structs.hpp"
-#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
+#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_SculptureArtDisplayCase360.BP_SculptureArtDisplayCase360_C.UserConstructionScript
-// 0x0010 (0x0010 - 0x0000)
-struct BP_SculptureArtDisplayCase360_C_UserConstructionScript final
+// Function BP_SculptureArtDisplayCase360.BP_SculptureArtDisplayCase360_C.BP_OnStateChanged
+// 0x0003 (0x0003 - 0x0000)
+struct BP_SculptureArtDisplayCase360_C_BP_OnStateChanged final
 {
 public:
-	float                                         CallFunc_BreakColor_R;                             // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_BreakColor_G;                             // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_BreakColor_B;                             // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_BreakColor_A;                             // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZDisplayCaseState                          OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZDisplayCaseState                          NewState;                                          // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0002(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_SculptureArtDisplayCase360_C_UserConstructionScript;
+DUMPER7_ASSERTS_BP_SculptureArtDisplayCase360_C_BP_OnStateChanged;
 
 // Function BP_SculptureArtDisplayCase360.BP_SculptureArtDisplayCase360_C.ExecuteUbergraph_BP_SculptureArtDisplayCase360
 // 0x0160 (0x0160 - 0x0000)
@@ -52,16 +51,17 @@ public:
 };
 DUMPER7_ASSERTS_BP_SculptureArtDisplayCase360_C_ExecuteUbergraph_BP_SculptureArtDisplayCase360;
 
-// Function BP_SculptureArtDisplayCase360.BP_SculptureArtDisplayCase360_C.BP_OnStateChanged
-// 0x0003 (0x0003 - 0x0000)
-struct BP_SculptureArtDisplayCase360_C_BP_OnStateChanged final
+// Function BP_SculptureArtDisplayCase360.BP_SculptureArtDisplayCase360_C.UserConstructionScript
+// 0x0010 (0x0010 - 0x0000)
+struct BP_SculptureArtDisplayCase360_C_UserConstructionScript final
 {
 public:
-	ESBZDisplayCaseState                          OldState_BP_OnStateChanged;                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZDisplayCaseState                          NewState_BP_OnStateChanged;                        // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics_BP_OnStateChanged;                    // 0x0002(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_BreakColor_R;                             // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_BreakColor_G;                             // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_BreakColor_B;                             // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_BreakColor_A;                             // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_SculptureArtDisplayCase360_C_BP_OnStateChanged;
+DUMPER7_ASSERTS_BP_SculptureArtDisplayCase360_C_UserConstructionScript;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

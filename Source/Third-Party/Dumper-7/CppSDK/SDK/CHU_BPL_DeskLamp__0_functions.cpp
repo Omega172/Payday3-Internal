@@ -17,24 +17,6 @@
 
 SDK_NAMESPACE_START
 
-// Function CHU_BPL_DeskLamp_.CHU_BPL_DeskLamp__C.ExecuteUbergraph_CHU_BPL_DeskLamp_
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void CHU_BPL_DeskLamp__0::ACHU_BPL_DeskLamp__C::ExecuteUbergraph_CHU_BPL_DeskLamp_(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "CHU_BPL_DeskLamp__C", "ExecuteUbergraph_CHU_BPL_DeskLamp_", FuncInfo);
-
-	Params::CHU_BPL_DeskLamp__C_ExecuteUbergraph_CHU_BPL_DeskLamp_ Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function CHU_BPL_DeskLamp_.CHU_BPL_DeskLamp__C.BndEvt__BPL_DeskLamp_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -50,6 +32,24 @@ void CHU_BPL_DeskLamp__0::ACHU_BPL_DeskLamp__C::BndEvt__BPL_DeskLamp_SBZCosmetic
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function CHU_BPL_DeskLamp_.CHU_BPL_DeskLamp__C.ExecuteUbergraph_CHU_BPL_DeskLamp_
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void CHU_BPL_DeskLamp__0::ACHU_BPL_DeskLamp__C::ExecuteUbergraph_CHU_BPL_DeskLamp_(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "CHU_BPL_DeskLamp__C", "ExecuteUbergraph_CHU_BPL_DeskLamp_", FuncInfo);
+
+	Params::CHU_BPL_DeskLamp__C_ExecuteUbergraph_CHU_BPL_DeskLamp_ Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

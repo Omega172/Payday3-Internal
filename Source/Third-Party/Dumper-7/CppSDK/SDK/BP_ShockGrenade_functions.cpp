@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ShockGrenade.BP_ShockGrenade_C.OnThrow
-// (Event, Protected, BlueprintEvent)
-
-void ABP_ShockGrenade_C::OnThrow()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnThrow", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ShockGrenade.BP_ShockGrenade_C.OnArmed
-// (Event, Protected, BlueprintEvent)
-
-void ABP_ShockGrenade_C::OnArmed()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnArmed", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_ShockGrenade.BP_ShockGrenade_C.ExecuteUbergraph_BP_ShockGrenade
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -55,6 +31,30 @@ void ABP_ShockGrenade_C::ExecuteUbergraph_BP_ShockGrenade(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ShockGrenade.BP_ShockGrenade_C.OnArmed
+// (Event, Protected, BlueprintEvent)
+
+void ABP_ShockGrenade_C::OnArmed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnArmed", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ShockGrenade.BP_ShockGrenade_C.OnThrow
+// (Event, Protected, BlueprintEvent)
+
+void ABP_ShockGrenade_C::OnThrow()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnThrow", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

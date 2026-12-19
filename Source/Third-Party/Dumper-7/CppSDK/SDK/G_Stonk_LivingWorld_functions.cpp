@@ -16,548 +16,42 @@
 
 SDK_NAMESPACE_START
 
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkRedFinal
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.AUDIO_Alarms_Triggered
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Stonk_LivingWorld_C::StonkRedFinal()
+void AG_Stonk_LivingWorld_C::AUDIO_Alarms_Triggered()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkRedFinal", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AUDIO_Alarms_Triggered", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkRedB
-// (BlueprintCallable, BlueprintEvent)
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BlackScreenStarted
+// (Event, Public, BlueprintEvent)
 
-void AG_Stonk_LivingWorld_C::StonkRedB()
+void AG_Stonk_LivingWorld_C::BlackScreenStarted()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkRedB", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkRedA
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::StonkRedA()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkRedA", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkEMPTriggered
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::StonkEMPTriggered()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkEMPTriggered", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkControllRoom2
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::StonkControllRoom2()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkControllRoom2", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkControllRoom1
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::StonkControllRoom1()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkControllRoom1", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.RandomCivisOffice2
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::RandomCivisOffice2()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomCivisOffice2", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.RandomCivisOffice1
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::RandomCivisOffice1()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomCivisOffice1", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.PPSpawnCivilliansPressMeeting
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::PPSpawnCivilliansPressMeeting()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PPSpawnCivilliansPressMeeting", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.Confrance
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::Confrance()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Confrance", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.OutsideControllRooms
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::OutsideControllRooms()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OutsideControllRooms", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.ExecuteUbergraph_G_Stonk_LivingWorld
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::ExecuteUbergraph_G_Stonk_LivingWorld(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "G_Stonk_LivingWorld_C", "ExecuteUbergraph_G_Stonk_LivingWorld", FuncInfo);
-
-	Params::G_Stonk_LivingWorld_C_ExecuteUbergraph_G_Stonk_LivingWorld Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.ExchangeFloorCivSpawns
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::ExchangeFloorCivSpawns()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExchangeFloorCivSpawns", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.DebugPPANim
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::DebugPPANim()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugPPANim", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction_2_K2Node_ActorBoundEvent_42_TV_distraction_ active__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction_2_K2Node_ActorBoundEvent_42_TV_distraction__active__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction_2_K2Node_ActorBoundEvent_42_TV_distraction_ active__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction3_K2Node_ActorBoundEvent_13_TV_distraction_ active__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction3_K2Node_ActorBoundEvent_13_TV_distraction__active__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction3_K2Node_ActorBoundEvent_13_TV_distraction_ active__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction2_K2Node_ActorBoundEvent_43_TV_distraction_ active__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction2_K2Node_ActorBoundEvent_43_TV_distraction__active__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction2_K2Node_ActorBoundEvent_43_TV_distraction_ active__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_9_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner20_K2Node_ActorBoundEvent_12_SBZSpawnRequestCompletedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_9_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner20_K2Node_ActorBoundEvent_12_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_9_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner20_K2Node_ActorBoundEvent_12_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
 
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_9_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_8_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_8_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_8_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_8_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_7_K2Node_ActorBoundEvent_1_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_7_K2Node_ActorBoundEvent_1_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_7_K2Node_ActorBoundEvent_1_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_7_K2Node_ActorBoundEvent_1_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_6_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_6_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_6_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_6_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_5_K2Node_ActorBoundEvent_5_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_5_K2Node_ActorBoundEvent_5_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_5_K2Node_ActorBoundEvent_5_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_5_K2Node_ActorBoundEvent_5_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_4_K2Node_ActorBoundEvent_9_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_4_K2Node_ActorBoundEvent_9_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_4_K2Node_ActorBoundEvent_9_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_4_K2Node_ActorBoundEvent_9_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_3_K2Node_ActorBoundEvent_6_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_3_K2Node_ActorBoundEvent_6_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_3_K2Node_ActorBoundEvent_6_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_3_K2Node_ActorBoundEvent_6_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_2_K2Node_ActorBoundEvent_15_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_2_K2Node_ActorBoundEvent_15_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_2_K2Node_ActorBoundEvent_15_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_2_K2Node_ActorBoundEvent_15_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_1_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_1_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_1_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_1_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_13_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_13_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_13_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_13_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_0_K2Node_ActorBoundEvent_3_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_0_K2Node_ActorBoundEvent_3_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_0_K2Node_ActorBoundEvent_3_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_0_K2Node_ActorBoundEvent_3_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner34_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner34_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner34_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner34_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner33_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner33_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner33_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner33_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner32_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner32_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner32_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner32_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner30_K2Node_ActorBoundEvent_19_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner30_K2Node_ActorBoundEvent_19_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner30_K2Node_ActorBoundEvent_19_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner30_K2Node_ActorBoundEvent_19_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner29_22_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner29_22_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner29_22_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner29_22_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner28_K2Node_ActorBoundEvent_11_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner28_K2Node_ActorBoundEvent_11_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner28_K2Node_ActorBoundEvent_11_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner28_K2Node_ActorBoundEvent_11_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner20_K2Node_ActorBoundEvent_12_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
 
 	Parms.SpawnedPawn = SpawnedPawn;
 	Parms.Spawnedloot = Spawnedloot;
@@ -586,18 +80,18 @@ void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSp
 }
 
 
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner20_K2Node_ActorBoundEvent_12_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner28_K2Node_ActorBoundEvent_11_SBZSpawnRequestCompletedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner20_K2Node_ActorBoundEvent_12_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner28_K2Node_ActorBoundEvent_11_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner20_K2Node_ActorBoundEvent_12_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner28_K2Node_ActorBoundEvent_11_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
 
-	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner20_K2Node_ActorBoundEvent_12_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner28_K2Node_ActorBoundEvent_11_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
 
 	Parms.SpawnedPawn = SpawnedPawn;
 	Parms.Spawnedloot = Spawnedloot;
@@ -606,25 +100,531 @@ void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSp
 }
 
 
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BlackScreenStarted
-// (Event, Public, BlueprintEvent)
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner29_22_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_Stonk_LivingWorld_C::BlackScreenStarted()
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner29_22_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner29_22_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner29_22_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner30_K2Node_ActorBoundEvent_19_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner30_K2Node_ActorBoundEvent_19_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner30_K2Node_ActorBoundEvent_19_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner30_K2Node_ActorBoundEvent_19_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner32_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner32_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner32_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner32_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner33_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner33_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner33_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner33_K2Node_ActorBoundEvent_8_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner34_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner34_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner34_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner34_K2Node_ActorBoundEvent_18_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_0_K2Node_ActorBoundEvent_3_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_0_K2Node_ActorBoundEvent_3_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_0_K2Node_ActorBoundEvent_3_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_0_K2Node_ActorBoundEvent_3_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_13_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_13_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_13_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_13_K2Node_ActorBoundEvent_0_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_1_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_1_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_1_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_1_K2Node_ActorBoundEvent_14_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_2_K2Node_ActorBoundEvent_15_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_2_K2Node_ActorBoundEvent_15_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_2_K2Node_ActorBoundEvent_15_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_2_K2Node_ActorBoundEvent_15_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_3_K2Node_ActorBoundEvent_6_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_3_K2Node_ActorBoundEvent_6_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_3_K2Node_ActorBoundEvent_6_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_3_K2Node_ActorBoundEvent_6_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_4_K2Node_ActorBoundEvent_9_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_4_K2Node_ActorBoundEvent_9_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_4_K2Node_ActorBoundEvent_9_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_4_K2Node_ActorBoundEvent_9_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_5_K2Node_ActorBoundEvent_5_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_5_K2Node_ActorBoundEvent_5_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_5_K2Node_ActorBoundEvent_5_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_5_K2Node_ActorBoundEvent_5_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_6_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_6_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_6_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_6_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_7_K2Node_ActorBoundEvent_1_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_7_K2Node_ActorBoundEvent_1_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_7_K2Node_ActorBoundEvent_1_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_7_K2Node_ActorBoundEvent_1_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_8_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_8_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_8_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_8_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_9_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_9_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_9_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Stonk_LivingWorld_C_BndEvt__G_Stonk_LivingWorld_BP_ScriptedLifeActionSpawner_C_9_K2Node_ActorBoundEvent_7_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction2_K2Node_ActorBoundEvent_43_TV_distraction_ active__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction2_K2Node_ActorBoundEvent_43_TV_distraction__active__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction2_K2Node_ActorBoundEvent_43_TV_distraction_ active__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.AUDIO_Alarms_Triggered
-// (BlueprintCallable, BlueprintEvent)
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction3_K2Node_ActorBoundEvent_13_TV_distraction_ active__DelegateSignature
+// (BlueprintEvent)
 
-void AG_Stonk_LivingWorld_C::AUDIO_Alarms_Triggered()
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction3_K2Node_ActorBoundEvent_13_TV_distraction__active__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AUDIO_Alarms_Triggered", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction3_K2Node_ActorBoundEvent_13_TV_distraction_ active__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction_2_K2Node_ActorBoundEvent_42_TV_distraction_ active__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction_2_K2Node_ActorBoundEvent_42_TV_distraction__active__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Stonk_LivingWorld_BP_STO_TV_Distraction_2_K2Node_ActorBoundEvent_42_TV_distraction_ active__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.DebugPPANim
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::DebugPPANim()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugPPANim", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.ExchangeFloorCivSpawns
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::ExchangeFloorCivSpawns()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExchangeFloorCivSpawns", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.ExecuteUbergraph_G_Stonk_LivingWorld
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Stonk_LivingWorld_C::ExecuteUbergraph_G_Stonk_LivingWorld(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "G_Stonk_LivingWorld_C", "ExecuteUbergraph_G_Stonk_LivingWorld", FuncInfo);
+
+	Params::G_Stonk_LivingWorld_C_ExecuteUbergraph_G_Stonk_LivingWorld Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.OutsideControllRooms
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::OutsideControllRooms()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OutsideControllRooms", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.Confrance
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::Confrance()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Confrance", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.PPSpawnCivilliansPressMeeting
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::PPSpawnCivilliansPressMeeting()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PPSpawnCivilliansPressMeeting", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.RandomCivisOffice1
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::RandomCivisOffice1()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomCivisOffice1", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.RandomCivisOffice2
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::RandomCivisOffice2()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomCivisOffice2", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkControllRoom1
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::StonkControllRoom1()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkControllRoom1", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkControllRoom2
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::StonkControllRoom2()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkControllRoom2", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkEMPTriggered
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::StonkEMPTriggered()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkEMPTriggered", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkRedA
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::StonkRedA()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkRedA", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkRedB
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::StonkRedB()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkRedB", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Stonk_LivingWorld.G_Stonk_LivingWorld_C.StonkRedFinal
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Stonk_LivingWorld_C::StonkRedFinal()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StonkRedFinal", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

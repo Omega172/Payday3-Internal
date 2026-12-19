@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_BeerTap_01_Triple.BP_BeerTap_01_Triple_C.ExecuteUbergraph_BP_BeerTap_01_Triple
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_BeerTap_01_Triple_C::ExecuteUbergraph_BP_BeerTap_01_Triple(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_BeerTap_01_Triple_C", "ExecuteUbergraph_BP_BeerTap_01_Triple", FuncInfo);
-
-	Params::BP_BeerTap_01_Triple_C_ExecuteUbergraph_BP_BeerTap_01_Triple Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_BeerTap_01_Triple.BP_BeerTap_01_Triple_C.BndEvt__BP_CoffeeMachine_03_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_BeerTap_01_Triple_C::BndEvt__BP_CoffeeMachine_03_SBZCosmeticDestruction
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_BeerTap_01_Triple.BP_BeerTap_01_Triple_C.ExecuteUbergraph_BP_BeerTap_01_Triple
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_BeerTap_01_Triple_C::ExecuteUbergraph_BP_BeerTap_01_Triple(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_BeerTap_01_Triple_C", "ExecuteUbergraph_BP_BeerTap_01_Triple", FuncInfo);
+
+	Params::BP_BeerTap_01_Triple_C_ExecuteUbergraph_BP_BeerTap_01_Triple Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

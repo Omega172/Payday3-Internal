@@ -16,33 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_InteractableControlPanel.WBP_InteractableControlPanel_C.SetRoom
-// (BlueprintCallable, BlueprintEvent)
+// Function WBP_InteractableControlPanel.WBP_InteractableControlPanel_C.ExecuteUbergraph_WBP_InteractableControlPanel
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// const class FText&                      RoomName                                               (BlueprintVisible, BlueprintReadOnly, Parm)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_InteractableControlPanel_C::SetRoom(const class FText& RoomName)
+void UWBP_InteractableControlPanel_C::ExecuteUbergraph_WBP_InteractableControlPanel(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRoom", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_InteractableControlPanel_C", "ExecuteUbergraph_WBP_InteractableControlPanel", FuncInfo);
 
-	Params::WBP_InteractableControlPanel_C_SetRoom Parms{};
+	Params::WBP_InteractableControlPanel_C_ExecuteUbergraph_WBP_InteractableControlPanel Parms{};
 
-	Parms.RoomName = std::move(RoomName);
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_InteractableControlPanel.WBP_InteractableControlPanel_C.SetOpen
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_InteractableControlPanel_C::SetOpen()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetOpen", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -58,19 +46,31 @@ void UWBP_InteractableControlPanel_C::SetClosed()
 }
 
 
-// Function WBP_InteractableControlPanel.WBP_InteractableControlPanel_C.ExecuteUbergraph_WBP_InteractableControlPanel
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function WBP_InteractableControlPanel.WBP_InteractableControlPanel_C.SetOpen
+// (BlueprintCallable, BlueprintEvent)
 
-void UWBP_InteractableControlPanel_C::ExecuteUbergraph_WBP_InteractableControlPanel(int32 EntryPoint)
+void UWBP_InteractableControlPanel_C::SetOpen()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_InteractableControlPanel_C", "ExecuteUbergraph_WBP_InteractableControlPanel", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetOpen", FnName));
 
-	Params::WBP_InteractableControlPanel_C_ExecuteUbergraph_WBP_InteractableControlPanel Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.EntryPoint = EntryPoint;
+
+// Function WBP_InteractableControlPanel.WBP_InteractableControlPanel_C.SetRoom
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      RoomName                                               (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_InteractableControlPanel_C::SetRoom(const class FText& RoomName)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRoom", FnName));
+
+	Params::WBP_InteractableControlPanel_C_SetRoom Parms{};
+
+	Parms.RoomName = std::move(RoomName);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

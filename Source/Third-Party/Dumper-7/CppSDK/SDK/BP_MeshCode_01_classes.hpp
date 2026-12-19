@@ -29,12 +29,12 @@ public:
 	int32                                         queueLastIndex;                                    // 0x0360(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void setImageOrder(const TArray<int32>& order);
-	void OnLoaded_A566666B470BD3B8C78498AAD4ED15AA(class UObject* Loaded);
-	void onAllMeshesAdded();
-	void getMeshesFromOrder(TArray<int32>& order, TArray<TSoftObjectPtr<class UStaticMesh>>* orderedMeshes);
-	void ExecuteUbergraph_BP_MeshCode_01(int32 EntryPoint);
 	void addMesh();
+	void ExecuteUbergraph_BP_MeshCode_01(int32 EntryPoint);
+	void getMeshesFromOrder(TArray<int32>& order, TArray<TSoftObjectPtr<class UStaticMesh>>* orderedMeshes);
+	void onAllMeshesAdded();
+	void OnLoaded_A566666B470BD3B8C78498AAD4ED15AA(class UObject* Loaded);
+	void setImageOrder(const TArray<int32>& order);
 
 public:
 	static class UClass* StaticClass()

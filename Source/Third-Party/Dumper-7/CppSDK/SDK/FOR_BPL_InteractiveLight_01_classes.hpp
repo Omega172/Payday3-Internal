@@ -35,8 +35,8 @@ public:
 	bool                                          IsDestructible;                                    // 0x036A(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_FOR_BPL_InteractiveLight_01(int32 EntryPoint);
 	void BndEvt__BP_CactusPot_01_A_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext);
+	void ExecuteUbergraph_FOR_BPL_InteractiveLight_01(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

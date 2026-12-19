@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "AkAudio_structs.hpp"
-#include "BP_BaseShutterDisplayCase_classes.hpp"
 #include "Starbreeze_structs.hpp"
+#include "BP_BaseShutterDisplayCase_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -41,11 +41,11 @@ public:
 	bool                                          Lockdown;                                          // 0x0580(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void Timeline_0__UpdateFunc();
-	void Timeline_0__FinishedFunc();
+	void BP_OnStateChanged(ESBZDisplayCaseState OldState, ESBZDisplayCaseState NewState, bool bDoCosmetics);
 	void ExecuteUbergraph_BP_SculptureArtDisplayCase360(int32 EntryPoint);
-	void BP_OnStateChanged(ESBZDisplayCaseState OldState_BP_OnStateChanged, ESBZDisplayCaseState NewState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged);
+	void Timeline_0__FinishedFunc();
+	void Timeline_0__UpdateFunc();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -58,6 +58,30 @@ void UWBP_UI_Widget_ActionInput_Hold_C::ExecuteUbergraph_WBP_UI_Widget_ActionInp
 }
 
 
+// Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.OnActionSet
+// (Event, Protected, BlueprintEvent)
+
+void UWBP_UI_Widget_ActionInput_Hold_C::OnActionSet()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActionSet", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.OnCompleted
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_Widget_ActionInput_Hold_C::OnCompleted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCompleted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.OnInitialized
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
@@ -88,6 +112,30 @@ void UWBP_UI_Widget_ActionInput_Hold_C::PreConstruct(bool IsDesignTime)
 }
 
 
+// Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.Reset
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_Widget_ActionInput_Hold_C::Reset()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Reset", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.SequenceEvent__ENTRYPOINTWBP_UI_Widget_ActionInput_Hold
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_Widget_ActionInput_Hold_C::SequenceEvent__ENTRYPOINTWBP_UI_Widget_ActionInput_Hold()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SequenceEvent__ENTRYPOINTWBP_UI_Widget_ActionInput_Hold", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.SetColourOnPress
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -115,6 +163,24 @@ void UWBP_UI_Widget_ActionInput_Hold_C::SetInvertOnPress()
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInvertOnPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_Widget_ActionInput_Hold.WBP_UI_Widget_ActionInput_Hold_C.SetIsHoldAction
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    IsHoldAction                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_UI_Widget_ActionInput_Hold_C::SetIsHoldAction(bool IsHoldAction)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsHoldAction", FnName));
+
+	Params::WBP_UI_Widget_ActionInput_Hold_C_SetIsHoldAction Parms{};
+
+	Parms.IsHoldAction = IsHoldAction;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

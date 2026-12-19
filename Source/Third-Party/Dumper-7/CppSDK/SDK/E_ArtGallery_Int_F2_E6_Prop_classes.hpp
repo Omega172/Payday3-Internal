@@ -28,8 +28,8 @@ public:
 	class APrefabHSMIActor*                       HSMI_F2_Exhibition_E6_Platform_01_Round_03_31_ExecuteUbergraph_E_ArtGallery_Int_F2_E6_Prop_RefProperty; // 0x03F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_E_ArtGallery_Int_F2_E6_Prop(int32 EntryPoint);
 	void DisableFloorVisualsE6();
+	void ExecuteUbergraph_E_ArtGallery_Int_F2_E6_Prop(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

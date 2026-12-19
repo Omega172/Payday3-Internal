@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_BundleStrategy.BP_BundleStrategy_C
-// 0x0000 (0x0458 - 0x0458)
+// 0x0000 (0x0460 - 0x0460)
 class UBP_BundleStrategy_C final : public USBZBundleItemStrategy
 {
 public:

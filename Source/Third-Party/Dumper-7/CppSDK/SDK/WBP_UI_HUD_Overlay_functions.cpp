@@ -29,7 +29,7 @@ void UWBP_UI_HUD_Overlay_C::Construct()
 
 
 // Function WBP_UI_HUD_Overlay.WBP_UI_HUD_Overlay_C.ExecuteUbergraph_WBP_UI_HUD_Overlay
-// (Final, UbergraphFunction)
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
@@ -76,6 +76,24 @@ void UWBP_UI_HUD_Overlay_C::OnAnimationFinished(const class UWidgetAnimation* An
 }
 
 
+// Function WBP_UI_HUD_Overlay.WBP_UI_HUD_Overlay_C.PreConstruct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+// Parameters:
+// bool                                    IsDesignTime                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_UI_HUD_Overlay_C::PreConstruct(bool IsDesignTime)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
+
+	Params::WBP_UI_HUD_Overlay_C_PreConstruct Parms{};
+
+	Parms.IsDesignTime = IsDesignTime;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_UI_HUD_Overlay.WBP_UI_HUD_Overlay_C.Show
 // (BlueprintCallable, BlueprintEvent)
 
@@ -83,6 +101,54 @@ void UWBP_UI_HUD_Overlay_C::Show()
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_HUD_Overlay.WBP_UI_HUD_Overlay_C.Update Favor Buttons
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_HUD_Overlay_C::Update_Favor_Buttons()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Favor Buttons", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_HUD_Overlay.WBP_UI_HUD_Overlay_C.Update Heist Difficulty
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_HUD_Overlay_C::Update_Heist_Difficulty()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Heist Difficulty", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_HUD_Overlay.WBP_UI_HUD_Overlay_C.Update Heist Title
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_HUD_Overlay_C::Update_Heist_Title()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Heist Title", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_UI_HUD_Overlay.WBP_UI_HUD_Overlay_C.UpdateRisks
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_UI_HUD_Overlay_C::UpdateRisks()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateRisks", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

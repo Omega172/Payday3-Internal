@@ -31,8 +31,8 @@ public:
 	class AStaticMeshActor*                       F2_Exhibition_E5_Platform_4_ExecuteUbergraph_E_ArtGallery_Int_F2_E5_Prop_RefProperty; // 0x0408(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_E_ArtGallery_Int_F2_E5_Prop(int32 EntryPoint);
 	void DisableFloorVisualsE5();
+	void ExecuteUbergraph_E_ArtGallery_Int_F2_E5_Prop(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

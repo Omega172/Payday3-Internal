@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_BP_CactusPot_01_A_SmallDestruction.BP_BP_CactusPot_01_A_SmallDestruction_C.ExecuteUbergraph_BP_BP_CactusPot_01_A_SmallDestruction
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_BP_CactusPot_01_A_SmallDestruction_C::ExecuteUbergraph_BP_BP_CactusPot_01_A_SmallDestruction(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_BP_CactusPot_01_A_SmallDestruction_C", "ExecuteUbergraph_BP_BP_CactusPot_01_A_SmallDestruction", FuncInfo);
-
-	Params::BP_BP_CactusPot_01_A_SmallDestruction_C_ExecuteUbergraph_BP_BP_CactusPot_01_A_SmallDestruction Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_BP_CactusPot_01_A_SmallDestruction.BP_BP_CactusPot_01_A_SmallDestruction_C.BndEvt__BP_PlantPot_01_SmallDestruction_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_BP_CactusPot_01_A_SmallDestruction_C::BndEvt__BP_PlantPot_01_SmallDestr
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_BP_CactusPot_01_A_SmallDestruction.BP_BP_CactusPot_01_A_SmallDestruction_C.ExecuteUbergraph_BP_BP_CactusPot_01_A_SmallDestruction
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_BP_CactusPot_01_A_SmallDestruction_C::ExecuteUbergraph_BP_BP_CactusPot_01_A_SmallDestruction(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_BP_CactusPot_01_A_SmallDestruction_C", "ExecuteUbergraph_BP_BP_CactusPot_01_A_SmallDestruction", FuncInfo);
+
+	Params::BP_BP_CactusPot_01_A_SmallDestruction_C_ExecuteUbergraph_BP_BP_CactusPot_01_A_SmallDestruction Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

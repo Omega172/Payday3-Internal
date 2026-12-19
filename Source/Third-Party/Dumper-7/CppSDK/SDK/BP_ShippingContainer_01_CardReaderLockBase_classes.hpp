@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "BP_KeycardReaderBase_classes.hpp"
 #include "Starbreeze_structs.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -28,8 +28,8 @@ public:
 	class UNiagaraComponent*                      Niagara;                                           // 0x0438(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_ShippingContainer_01_CardReaderLockBase(int32 EntryPoint);
 	void BP_OnStateChanged(ESBZModuleActorState NewState, bool bDoCosmetics);
+	void ExecuteUbergraph_BP_ShippingContainer_01_CardReaderLockBase(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

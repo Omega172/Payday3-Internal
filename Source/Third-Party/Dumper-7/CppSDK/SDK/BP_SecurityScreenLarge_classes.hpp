@@ -35,8 +35,8 @@ public:
 	TArray<class UStaticMeshComponent*>           screenMeshes;                                      // 0x0398(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
 
 public:
-	void UserConstructionScript();
 	void setInteraction(bool bEnabled);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function G_SharkNight_Coverpoints.G_SharkNight_Coverpoints_C.EnableRoomConnectorSewer
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_SharkNight_Coverpoints_C::EnableRoomConnectorSewer()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableRoomConnectorSewer", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function G_SharkNight_Coverpoints.G_SharkNight_Coverpoints_C.ExecuteUbergraph_G_SharkNight_Coverpoints
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void AG_SharkNight_Coverpoints_C::ExecuteUbergraph_G_SharkNight_Coverpoints(int3
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_SharkNight_Coverpoints.G_SharkNight_Coverpoints_C.EnableRoomConnectorSewer
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_SharkNight_Coverpoints_C::EnableRoomConnectorSewer()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableRoomConnectorSewer", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

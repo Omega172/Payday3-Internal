@@ -28,10 +28,10 @@ public:
 	class UStaticMeshComponent*                   Table;                                             // 0x0508(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
+	void BP_OnGlassBroken(bool bDoCosmetics);
+	void BP_OnStateChanged(ESBZDisplayCaseState OldState, ESBZDisplayCaseState NewState, bool bDoCosmetics);
 	void ExecuteUbergraph_BP_JewelryDisplay_128(int32 EntryPoint);
-	void BP_OnStateChanged(ESBZDisplayCaseState OldState_BP_OnStateChanged, ESBZDisplayCaseState NewState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged);
-	void BP_OnGlassBroken(bool bDoCosmetics_BP_OnGlassBroken);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

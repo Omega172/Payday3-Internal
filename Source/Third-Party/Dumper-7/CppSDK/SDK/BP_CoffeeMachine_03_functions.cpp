@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_CoffeeMachine_03.BP_CoffeeMachine_03_C.ExecuteUbergraph_BP_CoffeeMachine_03
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_CoffeeMachine_03_C::ExecuteUbergraph_BP_CoffeeMachine_03(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_CoffeeMachine_03_C", "ExecuteUbergraph_BP_CoffeeMachine_03", FuncInfo);
-
-	Params::BP_CoffeeMachine_03_C_ExecuteUbergraph_BP_CoffeeMachine_03 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_CoffeeMachine_03.BP_CoffeeMachine_03_C.BndEvt__BP_CoffeeMachine_03_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_CoffeeMachine_03_C::BndEvt__BP_CoffeeMachine_03_SBZCosmeticDestruction_
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_CoffeeMachine_03.BP_CoffeeMachine_03_C.ExecuteUbergraph_BP_CoffeeMachine_03
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_CoffeeMachine_03_C::ExecuteUbergraph_BP_CoffeeMachine_03(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_CoffeeMachine_03_C", "ExecuteUbergraph_BP_CoffeeMachine_03", FuncInfo);
+
+	Params::BP_CoffeeMachine_03_C_ExecuteUbergraph_BP_CoffeeMachine_03 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

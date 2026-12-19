@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function E_ArtGallery_Int_F1_E3_Prop.E_ArtGallery_Int_F1_E3_Prop_C.DisableFloorVisualsE3
+// (BlueprintCallable, BlueprintEvent)
+
+void AE_ArtGallery_Int_F1_E3_Prop_C::DisableFloorVisualsE3()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableFloorVisualsE3", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function E_ArtGallery_Int_F1_E3_Prop.E_ArtGallery_Int_F1_E3_Prop_C.ExecuteUbergraph_E_ArtGallery_Int_F1_E3_Prop
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void AE_ArtGallery_Int_F1_E3_Prop_C::ExecuteUbergraph_E_ArtGallery_Int_F1_E3_Pro
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function E_ArtGallery_Int_F1_E3_Prop.E_ArtGallery_Int_F1_E3_Prop_C.DisableFloorVisualsE3
-// (BlueprintCallable, BlueprintEvent)
-
-void AE_ArtGallery_Int_F1_E3_Prop_C::DisableFloorVisualsE3()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableFloorVisualsE3", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

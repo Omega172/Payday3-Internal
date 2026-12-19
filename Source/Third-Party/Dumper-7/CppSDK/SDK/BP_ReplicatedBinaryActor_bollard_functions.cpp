@@ -16,35 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ReplicatedBinaryActor_bollard.BP_ReplicatedBinaryActor_bollard_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
+// Function BP_ReplicatedBinaryActor_bollard.BP_ReplicatedBinaryActor_bollard_C.ExecuteUbergraph_BP_ReplicatedBinaryActor_bollard
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// bool                                    bStateToChangeTo_OnStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ReplicatedBinaryActor_bollard_C::OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged)
+void ABP_ReplicatedBinaryActor_bollard_C::ExecuteUbergraph_BP_ReplicatedBinaryActor_bollard(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ReplicatedBinaryActor_bollard_C", "ExecuteUbergraph_BP_ReplicatedBinaryActor_bollard", FuncInfo);
 
-	Params::BP_ReplicatedBinaryActor_bollard_C_OnStateChanged Parms{};
+	Params::BP_ReplicatedBinaryActor_bollard_C_ExecuteUbergraph_BP_ReplicatedBinaryActor_bollard Parms{};
 
-	Parms.bStateToChangeTo_OnStateChanged = bStateToChangeTo_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ReplicatedBinaryActor_bollard.BP_ReplicatedBinaryActor_bollard_C.MoveBollard__UpdateFunc
-// (BlueprintEvent)
-
-void ABP_ReplicatedBinaryActor_bollard_C::MoveBollard__UpdateFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MoveBollard__UpdateFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -60,19 +46,33 @@ void ABP_ReplicatedBinaryActor_bollard_C::MoveBollard__FinishedFunc()
 }
 
 
-// Function BP_ReplicatedBinaryActor_bollard.BP_ReplicatedBinaryActor_bollard_C.ExecuteUbergraph_BP_ReplicatedBinaryActor_bollard
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_ReplicatedBinaryActor_bollard.BP_ReplicatedBinaryActor_bollard_C.MoveBollard__UpdateFunc
+// (BlueprintEvent)
 
-void ABP_ReplicatedBinaryActor_bollard_C::ExecuteUbergraph_BP_ReplicatedBinaryActor_bollard(int32 EntryPoint)
+void ABP_ReplicatedBinaryActor_bollard_C::MoveBollard__UpdateFunc()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ReplicatedBinaryActor_bollard_C", "ExecuteUbergraph_BP_ReplicatedBinaryActor_bollard", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MoveBollard__UpdateFunc", FnName));
 
-	Params::BP_ReplicatedBinaryActor_bollard_C_ExecuteUbergraph_BP_ReplicatedBinaryActor_bollard Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.EntryPoint = EntryPoint;
+
+// Function BP_ReplicatedBinaryActor_bollard.BP_ReplicatedBinaryActor_bollard_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bStateToChangeTo                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ReplicatedBinaryActor_bollard_C::OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+
+	Params::BP_ReplicatedBinaryActor_bollard_C_OnStateChanged Parms{};
+
+	Parms.bStateToChangeTo = bStateToChangeTo;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

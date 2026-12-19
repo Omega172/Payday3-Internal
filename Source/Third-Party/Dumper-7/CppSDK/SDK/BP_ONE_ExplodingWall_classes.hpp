@@ -10,31 +10,31 @@
 
 #include "Basic.hpp"
 
-#include "BP_BaseExplodingWall_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_BaseExplodingWall_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_ONE_ExplodingWall.BP_ONE_ExplodingWall_C
-// 0x0040 (0x0600 - 0x05C0)
+// 0x0040 (0x0608 - 0x05C8)
 class ABP_ONE_ExplodingWall_C final : public ABP_BaseExplodingWall_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BP_ONE_ExplodingWall_C;             // 0x05C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UBoxComponent*                          navBlock_02;                                       // 0x05C8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UBoxComponent*                          navBlock_01;                                       // 0x05D0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UBoxComponent*                          Box_1;                                             // 0x05D8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      FX_FallingDirt_DustDebris;                         // 0x05E0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      FX_Exp_HighPressure_Fort;                          // 0x05E8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USBZAIObjectiveComponent*               SBZAIObjective;                                    // 0x05F0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USBZRoomConnectorComponent*             SBZRoomConnector;                                  // 0x05F8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BP_ONE_ExplodingWall_C;             // 0x05C8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UBoxComponent*                          navBlock_02;                                       // 0x05D0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBoxComponent*                          navBlock_01;                                       // 0x05D8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBoxComponent*                          Box_1;                                             // 0x05E0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      FX_FallingDirt_DustDebris;                         // 0x05E8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      FX_Exp_HighPressure_Fort;                          // 0x05F0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZAIObjectiveComponent*               SBZAIObjective;                                    // 0x05F8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZRoomConnectorComponent*             SBZRoomConnector;                                  // 0x0600(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void spawnExplosionVFX(bool doCosmetics_spawnExplosionVFX);
-	void ReceiveBeginPlay();
+	void BP_OnExplosion(bool bDoCosmetics);
 	void ExecuteUbergraph_BP_ONE_ExplodingWall(int32 EntryPoint);
-	void BP_OnExplosion(bool bDoCosmetics_BP_OnExplosion);
+	void ReceiveBeginPlay();
+	void spawnExplosionVFX(bool doCosmetics);
 
 public:
 	static class UClass* StaticClass()

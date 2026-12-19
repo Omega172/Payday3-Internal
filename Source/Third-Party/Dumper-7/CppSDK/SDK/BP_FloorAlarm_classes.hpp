@@ -30,10 +30,10 @@ public:
 	class ATriggerVolume*                         TriggerVolumeReference;                            // 0x0398(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void SetTemporarilyDisable();
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void ExecuteUbergraph_BP_FloorAlarm(int32 EntryPoint);
 	void BndEvt__BP_FloorAlarm_TriggerVolume_K2Node_ComponentBoundEvent_0_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
+	void ExecuteUbergraph_BP_FloorAlarm(int32 EntryPoint);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void SetTemporarilyDisable();
 
 public:
 	static class UClass* StaticClass()

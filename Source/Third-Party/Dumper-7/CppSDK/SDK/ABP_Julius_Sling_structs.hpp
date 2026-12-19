@@ -15,13 +15,6 @@
 
 SDK_NAMESPACE_START
 
-// ScriptStruct ABP_Julius_Sling.ABP_Julius_Sling_C.AnimBlueprintGeneratedMutableData
-// 0x0000 (0x0001 - 0x0001)
-struct ABP_Julius_Sling::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
-{
-};
-DUMPER7_ASSERTS_ABP_Julius_Sling__FAnimBlueprintGeneratedMutableData;
-
 // ScriptStruct ABP_Julius_Sling.ABP_Julius_Sling_C.AnimBlueprintGeneratedConstantData
 // 0x0187 (0x0188 - 0x0001)
 struct ABP_Julius_Sling::FAnimBlueprintGeneratedConstantData final : public FAnimBlueprintConstantData
@@ -39,5 +32,12 @@ public:
 	struct FAnimNodeExposedValueHandler_PropertyAccess AnimGraphNode_ComponentToLocalSpace;          // 0x0150(0x0038)()
 };
 DUMPER7_ASSERTS_ABP_Julius_Sling__FAnimBlueprintGeneratedConstantData;
+
+// ScriptStruct ABP_Julius_Sling.ABP_Julius_Sling_C.AnimBlueprintGeneratedMutableData
+// 0x0000 (0x0001 - 0x0001)
+struct ABP_Julius_Sling::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
+{
+};
+DUMPER7_ASSERTS_ABP_Julius_Sling__FAnimBlueprintGeneratedMutableData;
 
 SDK_NAMESPACE_END

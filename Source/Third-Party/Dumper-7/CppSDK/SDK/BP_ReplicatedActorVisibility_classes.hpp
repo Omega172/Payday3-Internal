@@ -27,10 +27,10 @@ public:
 	TArray<class AActor*>                         actors;                                            // 0x0370(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate)
 
 public:
-	void UserConstructionScript();
-	void setActorVisibility(bool visible);
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
 	void ExecuteUbergraph_BP_ReplicatedActorVisibility(int32 EntryPoint);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void setActorVisibility(bool visible);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

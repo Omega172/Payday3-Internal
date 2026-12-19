@@ -17,15 +17,15 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_BaseEquipmentBag.BP_BaseEquipmentBag_C
-// 0x0008 (0x03E0 - 0x03D8)
+// 0x0008 (0x03F0 - 0x03E8)
 class ABP_BaseEquipmentBag_C : public ASBZBagItem
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03E8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void ExecuteUbergraph_BP_BaseEquipmentBag(int32 EntryPoint);
 	void BP_OnZiplineAttachmentChanged(bool bIsAttached);
+	void ExecuteUbergraph_BP_BaseEquipmentBag(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

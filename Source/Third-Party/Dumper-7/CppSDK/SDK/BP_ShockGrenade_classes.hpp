@@ -18,19 +18,19 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_ShockGrenade.BP_ShockGrenade_C
-// 0x0030 (0x0850 - 0x0820)
+// 0x0030 (0x0870 - 0x0840)
 class ABP_ShockGrenade_C final : public ASBZShockGrenade
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0820(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UNiagaraComponent*                      FX_GrenadeTrail;                                   // 0x0828(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UStaticMeshComponent*                   Lever;                                             // 0x0830(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                OwnerVelocity;                                     // 0x0838(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0840(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UNiagaraComponent*                      FX_GrenadeTrail;                                   // 0x0848(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UStaticMeshComponent*                   Lever;                                             // 0x0850(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                OwnerVelocity;                                     // 0x0858(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnThrow();
-	void OnArmed();
 	void ExecuteUbergraph_BP_ShockGrenade(int32 EntryPoint);
+	void OnArmed();
+	void OnThrow();
 
 public:
 	static class UClass* StaticClass()

@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -45,17 +45,17 @@ public:
 	struct FRotator                               Open;                                              // 0x0410(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
-	void setNav(bool open);
-	void Set_Relative_Position_Interp(class USceneComponent* Component, const struct FRotator& Original, const struct FRotator& Offset, double Alpha);
-	void ReactToCloset(bool bActorsInCloset, bool bDoCosmetics);
-	void OpenTimeline__UpdateFunc();
-	void OpenTimeline__SwitchDoor__EventFunc();
-	void OpenTimeline__FinishedFunc();
-	void OpenDoors_Internal(bool bOpen);
-	void Open_Doors_No_Cosmetics(bool bOpen);
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void ExecuteUbergraph_BP_SpawnCloset_SingleDoor(int32 EntryPoint);
 	struct FRotator DoorPositionInterp(const struct FRotator& Original, const struct FRotator& Offset, double Alpha);
+	void ExecuteUbergraph_BP_SpawnCloset_SingleDoor(int32 EntryPoint);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void Open_Doors_No_Cosmetics(bool bOpen);
+	void OpenDoors_Internal(bool bOpen);
+	void OpenTimeline__FinishedFunc();
+	void OpenTimeline__SwitchDoor__EventFunc();
+	void OpenTimeline__UpdateFunc();
+	void ReactToCloset(bool bActorsInCloset, bool bDoCosmetics);
+	void Set_Relative_Position_Interp(class USceneComponent* Component, const struct FRotator& Original, const struct FRotator& Offset, double Alpha);
+	void setNav(bool open);
 
 public:
 	static class UClass* StaticClass()

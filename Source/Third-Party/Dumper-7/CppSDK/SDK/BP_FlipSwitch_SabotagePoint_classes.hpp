@@ -10,28 +10,28 @@
 
 #include "Basic.hpp"
 
+#include "BP_UniversalSabotagePointBase_classes.hpp"
 #include "Engine_structs.hpp"
-#include "BP_BaseSabotagePoint_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_FlipSwitch_SabotagePoint.BP_FlipSwitch_SabotagePoint_C
-// 0x0018 (0x0450 - 0x0438)
-class ABP_FlipSwitch_SabotagePoint_C final : public ABP_BaseSabotagePoint_C
+// 0x0018 (0x0488 - 0x0470)
+class ABP_FlipSwitch_SabotagePoint_C final : public ABP_UniversalSabotagePointBase_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BP_FlipSwitch_SabotagePoint_C;      // 0x0438(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UAkComponent*                           Ak;                                                // 0x0440(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UStaticMeshComponent*                   Mesh;                                              // 0x0448(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BP_FlipSwitch_SabotagePoint_C;      // 0x0470(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UAkComponent*                           Ak;                                                // 0x0478(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UStaticMeshComponent*                   Mesh;                                              // 0x0480(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void PlayTurnOn();
-	void PlayTurnOff();
+	void BndEvt__BP_ElevatorDoor_ControlPanel_InteractableComponent_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent_0, bool bInNewState);
+	void BndEvt__BP_FlipSwitch_SabotagePoint_player_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
 	void ExecuteUbergraph_BP_FlipSwitch_SabotagePoint(int32 EntryPoint);
-	void BndEvt__BP_FlipSwitch_SabotagePoint_initial_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
-	void BndEvt__BP_ElevatorDoor_ControlPanel_InteractableComponent_K2Node_ComponentBoundEvent_2_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
+	void PlayTurnOff();
+	void PlayTurnOn();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

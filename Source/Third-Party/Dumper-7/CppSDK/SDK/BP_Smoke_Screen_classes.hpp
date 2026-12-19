@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -27,13 +27,13 @@ public:
 	class UNiagaraComponent*                      FX_NightClub_Smoke;                                // 0x0358(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void Stop_Sound();
-	void ReceiveBeginPlay();
-	void Play_Sound();
-	void OnActiveStateChanged(bool bSetActive_OnActiveStateChanged, bool bDoCosmetics_OnActiveStateChanged);
-	void ExecuteUbergraph_BP_Smoke_Screen(int32 EntryPoint);
-	void Deactivate();
 	void Activate();
+	void Deactivate();
+	void ExecuteUbergraph_BP_Smoke_Screen(int32 EntryPoint);
+	void OnActiveStateChanged(bool bSetActive, bool bDoCosmetics);
+	void Play_Sound();
+	void ReceiveBeginPlay();
+	void Stop_Sound();
 
 public:
 	static class UClass* StaticClass()

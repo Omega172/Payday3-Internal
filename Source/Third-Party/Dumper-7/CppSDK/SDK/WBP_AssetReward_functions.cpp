@@ -35,7 +35,7 @@ void UWBP_AssetReward_C::AddToAssetCount(int32 AddAmount)
 
 
 // Function WBP_AssetReward.WBP_AssetReward_C.ExecuteUbergraph_WBP_AssetReward
-// (Final, UbergraphFunction)
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

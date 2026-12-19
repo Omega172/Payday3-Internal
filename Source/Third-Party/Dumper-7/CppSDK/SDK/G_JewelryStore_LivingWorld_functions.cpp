@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function G_JewelryStore_LivingWorld.G_JewelryStore_LivingWorld_C.ActionPhaseStarted
+// (Event, Public, BlueprintEvent)
+
+void AG_JewelryStore_LivingWorld_C::ActionPhaseStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function G_JewelryStore_LivingWorld.G_JewelryStore_LivingWorld_C.ExecuteUbergraph_G_JewelryStore_LivingWorld
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void AG_JewelryStore_LivingWorld_C::ExecuteUbergraph_G_JewelryStore_LivingWorld(
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_JewelryStore_LivingWorld.G_JewelryStore_LivingWorld_C.ActionPhaseStarted
-// (Event, Public, BlueprintEvent)
-
-void AG_JewelryStore_LivingWorld_C::ActionPhaseStarted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -26,9 +26,9 @@ public:
 	class FText                                   secondaryText;                                     // 0x06F8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 
 public:
-	void updateWidget();
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_dynamicSignComponent(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void updateWidget();
 
 public:
 	static class UClass* StaticClass()

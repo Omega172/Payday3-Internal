@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
 #include "BP_BaseSkylight_classes.hpp"
 
 
@@ -39,10 +39,10 @@ public:
 	class UNiagaraSystem*                         RainImpactFX;                                      // 0x04A0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void ReceiveBeginPlay();
-	void ExecuteUbergraph_BP_Chus_RectangularSkylight(int32 EntryPoint);
 	void BndEvt__BP_Chus_RectangularSkylight_PropDamage_K2Node_ComponentBoundEvent_1_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
+	void ExecuteUbergraph_BP_Chus_RectangularSkylight(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

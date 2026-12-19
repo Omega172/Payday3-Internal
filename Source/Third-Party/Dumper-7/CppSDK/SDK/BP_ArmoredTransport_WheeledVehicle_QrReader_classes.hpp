@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "BP_ArmoredTransport_WheeledVehicle_classes.hpp"
 #include "Starbreeze_structs.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -33,13 +33,13 @@ public:
 	class ABP_HackableTabletPanel_C*              hackableTablet;                                    // 0x0AA8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void setVisibility(bool visible);
-	void setEnabled(bool enabled);
-	void setBackDoors(ESBZVehicleDoorState doorState, bool breached);
-	void ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle_QrReader(int32 EntryPoint);
-	void BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
 	void BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_QR_SBZIntState_K2Node_ComponentBoundEvent_1_SBZIntStateChangedSignature__DelegateSignature(int32 OldState, int32 NewState, bool bDoCosmetics);
+	void BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_SBZInteractable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle_QrReader(int32 EntryPoint);
+	void setBackDoors(ESBZVehicleDoorState doorState, bool breached);
+	void setEnabled(bool enabled);
+	void setVisibility(bool visible);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

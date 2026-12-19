@@ -57,12 +57,12 @@ public:
 	class UMaterialInterface*                     secondaryMaterial;                                 // 0x0408(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void SetIsTraversable();
-	void setBinaryState(bool state, bool doCosmetics);
-	void SetAsLootContainer();
-	void Set_Doors_Open();
 	void ExecuteUbergraph_BP_Container_Objective(int32 EntryPoint);
+	void Set_Doors_Open();
+	void SetAsLootContainer();
+	void setBinaryState(bool state, bool doCosmetics);
+	void SetIsTraversable();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

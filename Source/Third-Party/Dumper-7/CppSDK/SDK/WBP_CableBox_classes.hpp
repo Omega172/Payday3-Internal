@@ -26,8 +26,8 @@ public:
 	class UTextBlock*                             STATE;                                             // 0x0308(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void SetState(const class FText& InText);
 	void SetCodeText(const class FText& InText);
+	void SetState(const class FText& InText);
 
 public:
 	static class UClass* StaticClass()

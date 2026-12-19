@@ -10,19 +10,62 @@
 
 #include "Basic.hpp"
 
-#include "MovieScene_structs.hpp"
-#include "MovieScene_classes.hpp"
-#include "SlateCore_structs.hpp"
-#include "AkAudio_structs.hpp"
-#include "WwiseResourceLoader_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
+#include "AkAudio_structs.hpp"
 #include "UMG_classes.hpp"
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
+#include "MovieScene_structs.hpp"
+#include "MovieScene_classes.hpp"
+#include "SlateCore_structs.hpp"
+#include "WwiseResourceLoader_structs.hpp"
 
 
 SDK_NAMESPACE_START
+
+// Class AkAudio.AkPlatformInfo
+// 0x0048 (0x0078 - 0x0030)
+class UAkPlatformInfo : public UObject
+{
+public:
+	uint8                                         Pad_30[0x48];                                      // 0x0030(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkPlatformInfo")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkPlatformInfo")
+	}
+	static class UAkPlatformInfo* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UAkPlatformInfo>();
+	}
+};
+DUMPER7_ASSERTS_UAkPlatformInfo;
+
+// Class AkAudio.AkMacPlatformInfo
+// 0x0000 (0x0078 - 0x0078)
+class UAkMacPlatformInfo final : public UAkPlatformInfo
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkMacPlatformInfo")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkMacPlatformInfo")
+	}
+	static class UAkMacPlatformInfo* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UAkMacPlatformInfo>();
+	}
+};
+DUMPER7_ASSERTS_UAkMacPlatformInfo;
 
 // Class AkAudio.AkPortalComponent
 // 0x01F0 (0x0440 - 0x0250)
@@ -95,6 +138,101 @@ public:
 	}
 };
 DUMPER7_ASSERTS_AAkAcousticPortal;
+
+// Class AkAudio.AkGameObject
+// 0x0020 (0x0270 - 0x0250)
+#pragma pack(push, 0x1)
+class SDK_ALIGN(0x10) UAkGameObject : public USceneComponent
+{
+public:
+	float                                         AttenuationScalingFactor;                          // 0x0250(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_254[0x4];                                      // 0x0254(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAkAudioEvent*                          AkAudioEvent;                                      // 0x0258(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_260[0x2];                                      // 0x0260(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          bAttenuationScalingMigrated;                       // 0x0262(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_263[0x5];                                      // 0x0263(0x0005)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	int32 PostAkEvent(class UAkAudioEvent* AkEvent, int32 CallbackMask, const TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)>& PostEventCallback);
+	void PostAkEventAsync(const class UObject* WorldContextObject, class UAkAudioEvent* AkEvent, int32* PlayingID, int32 CallbackMask, const TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)>& PostEventCallback, const struct FLatentActionInfo& LatentInfo);
+	int32 PostAssociatedAkEvent(int32 CallbackMask, const TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)>& PostEventCallback);
+	void PostAssociatedAkEventAsync(const class UObject* WorldContextObject, int32 CallbackMask, const TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)>& PostEventCallback, const struct FLatentActionInfo& LatentInfo, int32* PlayingID);
+	void SetAttenuationScalingFactor(float InAttenuationScalingFactor);
+	void Stop();
+
+	float GetAttenuationScalingFactor() const;
+	void GetRTPCValue(class UAkRtpc* RTPCValue, ERTPCValueType InputValueType, float* Value, ERTPCValueType* OutputValueType, const class FString& RTPC, int32 PlayingID) const;
+	void SetRTPCValue(class UAkRtpc* RTPCValue, float Value, int32 InterpolationTimeMs, const class FString& RTPC) const;
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkGameObject")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkGameObject")
+	}
+	static class UAkGameObject* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UAkGameObject>();
+	}
+};
+#pragma pack(pop)
+DUMPER7_ASSERTS_UAkGameObject;
+
+// Class AkAudio.AkRoomComponent
+// 0x00B0 (0x0320 - 0x0270)
+class UAkRoomComponent final : public UAkGameObject
+{
+public:
+	bool                                          bEnable;                                           // 0x0268(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bDynamic;                                          // 0x0269(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_26A[0x2];                                      // 0x026A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         Priority;                                          // 0x026C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         WallOcclusion;                                     // 0x0270(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         AuxSendLevel;                                      // 0x0274(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          AutoPost;                                          // 0x0278(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, SimpleDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bEnableReverbZone;                                 // 0x0279(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_27A[0x6];                                      // 0x027A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 ParentRoomActor;                                   // 0x0280(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 ParentRoomName;                                    // 0x0288(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, EditConst, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         TransitionRegionWidth;                             // 0x0298(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_29C[0xC];                                      // 0x029C(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAkAcousticTextureSetComponent*         GeometryComponent;                                 // 0x02A8(0x0008)(ExportObject, ZeroConstructor, Transient, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_2B0[0x58];                                     // 0x02B0(0x0058)(Fixing Size After Last Property [ Dumper-7 ])
+	TWeakObjectPtr<class UAkRoomComponent>        ParentRoom;                                        // 0x0308(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_310[0x10];                                     // 0x0310(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	void RemoveReverbZone();
+	void SetAuxSendLevel(float InAuxSendLevel);
+	void SetDynamic(bool bInDynamic);
+	void SetEnable(bool bInEnable);
+	void SetEnableReverbZone(bool bInEnableReverbZone);
+	void SetGeometryComponent(class UAkAcousticTextureSetComponent* textureSetComponent);
+	void SetReverbZone(const class UAkRoomComponent* InParentRoom, float InTransitionRegionWidth);
+	void SetTransmissionLoss(float InTransmissionLoss);
+	void UpdateParentRoomActor(class AActor* InParentRoomActor);
+	void UpdateTransitionRegionWidth(float InTransitionRegionWidth);
+
+	class UPrimitiveComponent* GetPrimitiveParent() const;
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkRoomComponent")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkRoomComponent")
+	}
+	static class UAkRoomComponent* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UAkRoomComponent>();
+	}
+};
+DUMPER7_ASSERTS_UAkRoomComponent;
 
 // Class AkAudio.AkAudioType
 // 0x0028 (0x0058 - 0x0030)
@@ -207,6 +345,62 @@ public:
 };
 DUMPER7_ASSERTS_AAkAmbientSound;
 
+// Class AkAudio.AkSlider
+// 0x0590 (0x0710 - 0x0180)
+class UAkSlider final : public UWidget
+{
+public:
+	float                                         Value;                                             // 0x0180(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void()>                             ValueDelegate;                                     // 0x0184(0x0014)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_198[0x8];                                      // 0x0198(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSliderStyle                           WidgetStyle;                                       // 0x01A0(0x04A0)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	EOrientation                                  Orientation;                                       // 0x0640(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_641[0x3];                                      // 0x0641(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FLinearColor                           SliderBarColor;                                    // 0x0644(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FLinearColor                           SliderHandleColor;                                 // 0x0654(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          IndentHandle;                                      // 0x0664(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          Locked;                                            // 0x0665(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_666[0x2];                                      // 0x0666(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         StepSize;                                          // 0x0668(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          IsFocusable;                                       // 0x066C(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_66D[0x3];                                      // 0x066D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FAkPropertyToControl                   ThePropertyToControl;                              // 0x0670(0x0010)(Edit, EditConst, NativeAccessSpecifierPublic)
+	struct FAkWwiseItemToControl                  ItemToControl;                                     // 0x0680(0x0040)(Edit, Config, EditConst, NativeAccessSpecifierPublic)
+	TMulticastInlineDelegate<void(float Value)>   OnValueChanged;                                    // 0x06C0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	TMulticastInlineDelegate<void(const struct FGuid& ItemDroppedID)> OnItemDropped;                 // 0x06D0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	TMulticastInlineDelegate<void(const class FString& PropertyDropped)> OnPropertyDropped;          // 0x06E0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	uint8                                         Pad_6F0[0x20];                                     // 0x06F0(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	void SetAkSliderItemId(const struct FGuid& ItemId);
+	void SetAkSliderItemProperty(const class FString& ItemProperty);
+	void SetIndentHandle(bool InValue);
+	void SetLocked(bool InValue);
+	void SetSliderBarColor(const struct FLinearColor& InValue);
+	void SetSliderHandleColor(const struct FLinearColor& InValue);
+	void SetStepSize(float InValue);
+	void SetValue(float InValue);
+
+	const struct FGuid GetAkSliderItemId() const;
+	const class FString GetAkSliderItemProperty() const;
+	float GetValue() const;
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkSlider")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkSlider")
+	}
+	static class UAkSlider* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UAkSlider>();
+	}
+};
+DUMPER7_ASSERTS_UAkSlider;
+
 // Class AkAudio.AkPlatformInitialisationSettingsBase
 // 0x0008 (0x0008 - 0x0000)
 class IAkPlatformInitialisationSettingsBase
@@ -268,28 +462,30 @@ public:
 };
 DUMPER7_ASSERTS_UAkAndroidInitializationSettings;
 
-// Class AkAudio.AkPlatformInfo
-// 0x0048 (0x0078 - 0x0030)
-class UAkPlatformInfo : public UObject
+// Class AkAudio.AkSpatialAudioVolume
+// 0x0018 (0x03B0 - 0x0398)
+class AAkSpatialAudioVolume : public AVolume
 {
 public:
-	uint8                                         Pad_30[0x48];                                      // 0x0030(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	class UAkSurfaceReflectorSetComponent*        SurfaceReflectorSet;                               // 0x0398(0x0008)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, EditConst, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UAkLateReverbComponent*                 LateReverb;                                        // 0x03A0(0x0008)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, EditConst, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UAkRoomComponent*                       Room;                                              // 0x03A8(0x0008)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, EditConst, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
 	{
-		STATIC_CLASS_IMPL("AkPlatformInfo")
+		STATIC_CLASS_IMPL("AkSpatialAudioVolume")
 	}
 	static const class FName& StaticName()
 	{
-		STATIC_NAME_IMPL(L"AkPlatformInfo")
+		STATIC_NAME_IMPL(L"AkSpatialAudioVolume")
 	}
-	static class UAkPlatformInfo* GetDefaultObj()
+	static class AAkSpatialAudioVolume* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UAkPlatformInfo>();
+		return GetDefaultObjImpl<AAkSpatialAudioVolume>();
 	}
 };
-DUMPER7_ASSERTS_UAkPlatformInfo;
+DUMPER7_ASSERTS_AAkSpatialAudioVolume;
 
 // Class AkAudio.AkAndroidPlatformInfo
 // 0x0000 (0x0078 - 0x0078)
@@ -397,48 +593,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UAkAudioEvent;
-
-// Class AkAudio.AkGameObject
-// 0x0020 (0x0270 - 0x0250)
-#pragma pack(push, 0x1)
-class SDK_ALIGN(0x10) UAkGameObject : public USceneComponent
-{
-public:
-	float                                         AttenuationScalingFactor;                          // 0x0250(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_254[0x4];                                      // 0x0254(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAkAudioEvent*                          AkAudioEvent;                                      // 0x0258(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_260[0x2];                                      // 0x0260(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	bool                                          bAttenuationScalingMigrated;                       // 0x0262(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_263[0x5];                                      // 0x0263(0x0005)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	int32 PostAkEvent(class UAkAudioEvent* AkEvent, int32 CallbackMask, const TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)>& PostEventCallback);
-	void PostAkEventAsync(const class UObject* WorldContextObject, class UAkAudioEvent* AkEvent, int32* PlayingID, int32 CallbackMask, const TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)>& PostEventCallback, const struct FLatentActionInfo& LatentInfo);
-	int32 PostAssociatedAkEvent(int32 CallbackMask, const TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)>& PostEventCallback);
-	void PostAssociatedAkEventAsync(const class UObject* WorldContextObject, int32 CallbackMask, const TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)>& PostEventCallback, const struct FLatentActionInfo& LatentInfo, int32* PlayingID);
-	void SetAttenuationScalingFactor(float InAttenuationScalingFactor);
-	void Stop();
-
-	float GetAttenuationScalingFactor() const;
-	void GetRTPCValue(class UAkRtpc* RTPCValue, ERTPCValueType InputValueType, float* Value, ERTPCValueType* OutputValueType, const class FString& RTPC, int32 PlayingID) const;
-	void SetRTPCValue(class UAkRtpc* RTPCValue, float Value, int32 InterpolationTimeMs, const class FString& RTPC) const;
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkGameObject")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkGameObject")
-	}
-	static class UAkGameObject* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UAkGameObject>();
-	}
-};
-#pragma pack(pop)
-DUMPER7_ASSERTS_UAkGameObject;
 
 // Class AkAudio.AkComponent
 // 0x01F0 (0x0460 - 0x0270)
@@ -632,6 +786,30 @@ public:
 };
 DUMPER7_ASSERTS_UAkAssetData;
 
+// Class AkAudio.AkWaapiUriConv
+// 0x0000 (0x0030 - 0x0030)
+class UAkWaapiUriConv final : public UBlueprintFunctionLibrary
+{
+public:
+	static class FString Conv_FAkWaapiUriToString(const struct FAkWaapiUri& INAkWaapiUri);
+	static class FText Conv_FAkWaapiUriToText(const struct FAkWaapiUri& INAkWaapiUri);
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkWaapiUriConv")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkWaapiUriConv")
+	}
+	static class UAkWaapiUriConv* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UAkWaapiUriConv>();
+	}
+};
+DUMPER7_ASSERTS_UAkWaapiUriConv;
+
 // Class AkAudio.AkAssetPlatformData
 // 0x0008 (0x0038 - 0x0030)
 class UAkAssetPlatformData final : public UObject
@@ -721,6 +899,46 @@ public:
 };
 DUMPER7_ASSERTS_UAkLocalizedMediaAsset;
 
+// Class AkAudio.AkWin64PlatformInfo
+// 0x0000 (0x0078 - 0x0078)
+class UAkWin64PlatformInfo : public UAkPlatformInfo
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkWin64PlatformInfo")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkWin64PlatformInfo")
+	}
+	static class UAkWin64PlatformInfo* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UAkWin64PlatformInfo>();
+	}
+};
+DUMPER7_ASSERTS_UAkWin64PlatformInfo;
+
+// Class AkAudio.AkWindowsPlatformInfo
+// 0x0000 (0x0078 - 0x0078)
+class UAkWindowsPlatformInfo final : public UAkWin64PlatformInfo
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkWindowsPlatformInfo")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkWindowsPlatformInfo")
+	}
+	static class UAkWindowsPlatformInfo* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UAkWindowsPlatformInfo>();
+	}
+};
+DUMPER7_ASSERTS_UAkWindowsPlatformInfo;
+
 // Class AkAudio.AkExternalMediaAsset
 // 0x0000 (0x0080 - 0x0080)
 class UAkExternalMediaAsset final : public UAkMediaAsset
@@ -760,6 +978,30 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UAkFolder;
+
+// Class AkAudio.SAkWaapiFieldNamesConv
+// 0x0000 (0x0030 - 0x0030)
+class USAkWaapiFieldNamesConv final : public UBlueprintFunctionLibrary
+{
+public:
+	static class FString Conv_FAkWaapiFieldNamesToString(const struct FAkWaapiFieldNames& INAkWaapiFieldNames);
+	static class FText Conv_FAkWaapiFieldNamesToText(const struct FAkWaapiFieldNames& INAkWaapiFieldNames);
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("SAkWaapiFieldNamesConv")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"SAkWaapiFieldNamesConv")
+	}
+	static class USAkWaapiFieldNamesConv* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<USAkWaapiFieldNamesConv>();
+	}
+};
+DUMPER7_ASSERTS_USAkWaapiFieldNamesConv;
 
 // Class AkAudio.DrawPortalComponent
 // 0x0000 (0x0560 - 0x0560)
@@ -1274,6 +1516,37 @@ public:
 };
 DUMPER7_ASSERTS_UAkItemBoolProperties;
 
+// Class AkAudio.AkReverbVolume
+// 0x0038 (0x03D0 - 0x0398)
+class AAkReverbVolume final : public AVolume
+{
+public:
+	bool                                          bEnabled;                                          // 0x0398(0x0001)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_399[0x7];                                      // 0x0399(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAkAuxBus*                              AuxBus;                                            // 0x03A0(0x0008)(ZeroConstructor, Deprecated, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 AuxBusName;                                        // 0x03A8(0x0010)(ZeroConstructor, Deprecated, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SendLevel;                                         // 0x03B8(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         FadeRate;                                          // 0x03BC(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Priority;                                          // 0x03C0(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_3C4[0x4];                                      // 0x03C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAkLateReverbComponent*                 LateReverbComponent;                               // 0x03C8(0x0008)(Edit, BlueprintVisible, ExportObject, ZeroConstructor, EditConst, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkReverbVolume")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkReverbVolume")
+	}
+	static class AAkReverbVolume* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<AAkReverbVolume>();
+	}
+};
+DUMPER7_ASSERTS_AAkReverbVolume;
+
 // Class AkAudio.AkItemPropertiesConv
 // 0x0000 (0x0030 - 0x0030)
 class UAkItemPropertiesConv final : public UBlueprintFunctionLibrary
@@ -1445,6 +1718,51 @@ public:
 };
 DUMPER7_ASSERTS_UAkLinuxInitializationSettings;
 
+// Class AkAudio.AkPS5InitializationSettings
+// 0x00E8 (0x0118 - 0x0030)
+class UAkPS5InitializationSettings : public UObject, public IAkPlatformInitialisationSettingsBase
+{
+public:
+	struct FAkCommonInitializationSettings        CommonSettings;                                    // 0x0038(0x0070)(Edit, Config, NativeAccessSpecifierPublic)
+	struct FAkCommunicationSettingsWithSystemInitialization CommunicationSettings;                   // 0x00A8(0x0020)(Edit, Config, NativeAccessSpecifierPublic)
+	struct FAkPS5AdvancedInitializationSettings   AdvancedSettings;                                  // 0x00C8(0x0050)(Edit, Config, NoDestructor, AdvancedDisplay, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkPS5InitializationSettings")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkPS5InitializationSettings")
+	}
+	static class UAkPS5InitializationSettings* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UAkPS5InitializationSettings>();
+	}
+};
+DUMPER7_ASSERTS_UAkPS5InitializationSettings;
+
+// Class AkAudio.AkDPXInitializationSettings
+// 0x0000 (0x0118 - 0x0118)
+class UAkDPXInitializationSettings final : public UAkPS5InitializationSettings
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("AkDPXInitializationSettings")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"AkDPXInitializationSettings")
+	}
+	static class UAkDPXInitializationSettings* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UAkDPXInitializationSettings>();
+	}
+};
+DUMPER7_ASSERTS_UAkDPXInitializationSettings;
+
 // Class AkAudio.AkLinuxPlatformInfo
 // 0x0000 (0x0078 - 0x0078)
 class UAkLinuxPlatformInfo final : public UAkPlatformInfo
@@ -1493,26 +1811,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UAkMacInitializationSettings;
-
-// Class AkAudio.AkMacPlatformInfo
-// 0x0000 (0x0078 - 0x0078)
-class UAkMacPlatformInfo final : public UAkPlatformInfo
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkMacPlatformInfo")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkMacPlatformInfo")
-	}
-	static class UAkMacPlatformInfo* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UAkMacPlatformInfo>();
-	}
-};
-DUMPER7_ASSERTS_UAkMacPlatformInfo;
 
 // Class AkAudio.AkPS4InitializationSettings
 // 0x00E0 (0x0110 - 0x0030)
@@ -1563,51 +1861,6 @@ public:
 };
 DUMPER7_ASSERTS_UAkPS4PlatformInfo;
 
-// Class AkAudio.AkPS5InitializationSettings
-// 0x00E8 (0x0118 - 0x0030)
-class UAkPS5InitializationSettings : public UObject, public IAkPlatformInitialisationSettingsBase
-{
-public:
-	struct FAkCommonInitializationSettings        CommonSettings;                                    // 0x0038(0x0070)(Edit, Config, NativeAccessSpecifierPublic)
-	struct FAkCommunicationSettingsWithSystemInitialization CommunicationSettings;                   // 0x00A8(0x0020)(Edit, Config, NativeAccessSpecifierPublic)
-	struct FAkPS5AdvancedInitializationSettings   AdvancedSettings;                                  // 0x00C8(0x0050)(Edit, Config, NoDestructor, AdvancedDisplay, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkPS5InitializationSettings")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkPS5InitializationSettings")
-	}
-	static class UAkPS5InitializationSettings* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UAkPS5InitializationSettings>();
-	}
-};
-DUMPER7_ASSERTS_UAkPS5InitializationSettings;
-
-// Class AkAudio.AkDPXInitializationSettings
-// 0x0000 (0x0118 - 0x0118)
-class UAkDPXInitializationSettings final : public UAkPS5InitializationSettings
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkDPXInitializationSettings")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkDPXInitializationSettings")
-	}
-	static class UAkDPXInitializationSettings* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UAkDPXInitializationSettings>();
-	}
-};
-DUMPER7_ASSERTS_UAkDPXInitializationSettings;
-
 // Class AkAudio.AkPS5PlatformInfo
 // 0x0000 (0x0078 - 0x0078)
 class UAkPS5PlatformInfo final : public UAkPlatformInfo
@@ -1628,62 +1881,6 @@ public:
 };
 DUMPER7_ASSERTS_UAkPS5PlatformInfo;
 
-// Class AkAudio.AkReverbVolume
-// 0x0038 (0x03D0 - 0x0398)
-class AAkReverbVolume final : public AVolume
-{
-public:
-	bool                                          bEnabled;                                          // 0x0398(0x0001)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_399[0x7];                                      // 0x0399(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAkAuxBus*                              AuxBus;                                            // 0x03A0(0x0008)(ZeroConstructor, Deprecated, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 AuxBusName;                                        // 0x03A8(0x0010)(ZeroConstructor, Deprecated, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SendLevel;                                         // 0x03B8(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         FadeRate;                                          // 0x03BC(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Priority;                                          // 0x03C0(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_3C4[0x4];                                      // 0x03C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAkLateReverbComponent*                 LateReverbComponent;                               // 0x03C8(0x0008)(Edit, BlueprintVisible, ExportObject, ZeroConstructor, EditConst, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkReverbVolume")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkReverbVolume")
-	}
-	static class AAkReverbVolume* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<AAkReverbVolume>();
-	}
-};
-DUMPER7_ASSERTS_AAkReverbVolume;
-
-// Class AkAudio.AkSpatialAudioVolume
-// 0x0018 (0x03B0 - 0x0398)
-class AAkSpatialAudioVolume : public AVolume
-{
-public:
-	class UAkSurfaceReflectorSetComponent*        SurfaceReflectorSet;                               // 0x0398(0x0008)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, EditConst, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UAkLateReverbComponent*                 LateReverb;                                        // 0x03A0(0x0008)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, EditConst, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UAkRoomComponent*                       Room;                                              // 0x03A8(0x0008)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, EditConst, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkSpatialAudioVolume")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkSpatialAudioVolume")
-	}
-	static class AAkSpatialAudioVolume* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<AAkSpatialAudioVolume>();
-	}
-};
-DUMPER7_ASSERTS_AAkSpatialAudioVolume;
-
 // Class AkAudio.AkReverbZone
 // 0x0000 (0x03B0 - 0x03B0)
 class AAkReverbZone final : public AAkSpatialAudioVolume
@@ -1703,59 +1900,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_AAkReverbZone;
-
-// Class AkAudio.AkRoomComponent
-// 0x00B0 (0x0320 - 0x0270)
-class UAkRoomComponent final : public UAkGameObject
-{
-public:
-	bool                                          bEnable;                                           // 0x0268(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bDynamic;                                          // 0x0269(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_26A[0x2];                                      // 0x026A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         Priority;                                          // 0x026C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         WallOcclusion;                                     // 0x0270(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         AuxSendLevel;                                      // 0x0274(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          AutoPost;                                          // 0x0278(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, SimpleDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bEnableReverbZone;                                 // 0x0279(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_27A[0x6];                                      // 0x027A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 ParentRoomActor;                                   // 0x0280(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 ParentRoomName;                                    // 0x0288(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, EditConst, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         TransitionRegionWidth;                             // 0x0298(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_29C[0xC];                                      // 0x029C(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAkAcousticTextureSetComponent*         GeometryComponent;                                 // 0x02A8(0x0008)(ExportObject, ZeroConstructor, Transient, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_2B0[0x58];                                     // 0x02B0(0x0058)(Fixing Size After Last Property [ Dumper-7 ])
-	TWeakObjectPtr<class UAkRoomComponent>        ParentRoom;                                        // 0x0308(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_310[0x10];                                     // 0x0310(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	void RemoveReverbZone();
-	void SetAuxSendLevel(float InAuxSendLevel);
-	void SetDynamic(bool bInDynamic);
-	void SetEnable(bool bInEnable);
-	void SetEnableReverbZone(bool bInEnableReverbZone);
-	void SetGeometryComponent(class UAkAcousticTextureSetComponent* textureSetComponent);
-	void SetReverbZone(const class UAkRoomComponent* InParentRoom, float InTransitionRegionWidth);
-	void SetTransmissionLoss(float InTransmissionLoss);
-	void UpdateParentRoomActor(class AActor* InParentRoomActor);
-	void UpdateTransitionRegionWidth(float InTransitionRegionWidth);
-
-	class UPrimitiveComponent* GetPrimitiveParent() const;
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkRoomComponent")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkRoomComponent")
-	}
-	static class UAkRoomComponent* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UAkRoomComponent>();
-	}
-};
-DUMPER7_ASSERTS_UAkRoomComponent;
 
 // Class AkAudio.AkRtpc
 // 0x0010 (0x0068 - 0x0058)
@@ -1894,62 +2038,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UAkSettingsPerUser;
-
-// Class AkAudio.AkSlider
-// 0x0590 (0x0710 - 0x0180)
-class UAkSlider final : public UWidget
-{
-public:
-	float                                         Value;                                             // 0x0180(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void()>                             ValueDelegate;                                     // 0x0184(0x0014)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_198[0x8];                                      // 0x0198(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSliderStyle                           WidgetStyle;                                       // 0x01A0(0x04A0)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
-	EOrientation                                  Orientation;                                       // 0x0640(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_641[0x3];                                      // 0x0641(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FLinearColor                           SliderBarColor;                                    // 0x0644(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           SliderHandleColor;                                 // 0x0654(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          IndentHandle;                                      // 0x0664(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          Locked;                                            // 0x0665(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_666[0x2];                                      // 0x0666(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         StepSize;                                          // 0x0668(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          IsFocusable;                                       // 0x066C(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_66D[0x3];                                      // 0x066D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FAkPropertyToControl                   ThePropertyToControl;                              // 0x0670(0x0010)(Edit, EditConst, NativeAccessSpecifierPublic)
-	struct FAkWwiseItemToControl                  ItemToControl;                                     // 0x0680(0x0040)(Edit, Config, EditConst, NativeAccessSpecifierPublic)
-	TMulticastInlineDelegate<void(float Value)>   OnValueChanged;                                    // 0x06C0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	TMulticastInlineDelegate<void(const struct FGuid& ItemDroppedID)> OnItemDropped;                 // 0x06D0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	TMulticastInlineDelegate<void(const class FString& PropertyDropped)> OnPropertyDropped;          // 0x06E0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	uint8                                         Pad_6F0[0x20];                                     // 0x06F0(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	void SetAkSliderItemId(const struct FGuid& ItemId);
-	void SetAkSliderItemProperty(const class FString& ItemProperty);
-	void SetIndentHandle(bool InValue);
-	void SetLocked(bool InValue);
-	void SetSliderBarColor(const struct FLinearColor& InValue);
-	void SetSliderHandleColor(const struct FLinearColor& InValue);
-	void SetStepSize(float InValue);
-	void SetValue(float InValue);
-
-	const struct FGuid GetAkSliderItemId() const;
-	const class FString GetAkSliderItemProperty() const;
-	float GetValue() const;
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkSlider")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkSlider")
-	}
-	static class UAkSlider* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UAkSlider>();
-	}
-};
-DUMPER7_ASSERTS_UAkSlider;
 
 // Class AkAudio.AkSpotReflector
 // 0x0038 (0x0360 - 0x0328)
@@ -2190,30 +2278,6 @@ public:
 };
 DUMPER7_ASSERTS_UAkWaapiCalls;
 
-// Class AkAudio.SAkWaapiFieldNamesConv
-// 0x0000 (0x0030 - 0x0030)
-class USAkWaapiFieldNamesConv final : public UBlueprintFunctionLibrary
-{
-public:
-	static class FString Conv_FAkWaapiFieldNamesToString(const struct FAkWaapiFieldNames& INAkWaapiFieldNames);
-	static class FText Conv_FAkWaapiFieldNamesToText(const struct FAkWaapiFieldNames& INAkWaapiFieldNames);
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("SAkWaapiFieldNamesConv")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"SAkWaapiFieldNamesConv")
-	}
-	static class USAkWaapiFieldNamesConv* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<USAkWaapiFieldNamesConv>();
-	}
-};
-DUMPER7_ASSERTS_USAkWaapiFieldNamesConv;
-
 // Class AkAudio.AkWaapiJsonManager
 // 0x0000 (0x0030 - 0x0030)
 class UAkWaapiJsonManager final : public UBlueprintFunctionLibrary
@@ -2249,30 +2313,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UAkWaapiJsonManager;
-
-// Class AkAudio.AkWaapiUriConv
-// 0x0000 (0x0030 - 0x0030)
-class UAkWaapiUriConv final : public UBlueprintFunctionLibrary
-{
-public:
-	static class FString Conv_FAkWaapiUriToString(const struct FAkWaapiUri& INAkWaapiUri);
-	static class FText Conv_FAkWaapiUriToText(const struct FAkWaapiUri& INAkWaapiUri);
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkWaapiUriConv")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkWaapiUriConv")
-	}
-	static class UAkWaapiUriConv* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UAkWaapiUriConv>();
-	}
-};
-DUMPER7_ASSERTS_UAkWaapiUriConv;
 
 // Class AkAudio.AkWindowsInitializationSettings
 // 0x00E8 (0x0118 - 0x0030)
@@ -2322,46 +2362,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UAkWin32PlatformInfo;
-
-// Class AkAudio.AkWin64PlatformInfo
-// 0x0000 (0x0078 - 0x0078)
-class UAkWin64PlatformInfo : public UAkPlatformInfo
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkWin64PlatformInfo")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkWin64PlatformInfo")
-	}
-	static class UAkWin64PlatformInfo* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UAkWin64PlatformInfo>();
-	}
-};
-DUMPER7_ASSERTS_UAkWin64PlatformInfo;
-
-// Class AkAudio.AkWindowsPlatformInfo
-// 0x0000 (0x0078 - 0x0078)
-class UAkWindowsPlatformInfo final : public UAkWin64PlatformInfo
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("AkWindowsPlatformInfo")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"AkWindowsPlatformInfo")
-	}
-	static class UAkWindowsPlatformInfo* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UAkWindowsPlatformInfo>();
-	}
-};
-DUMPER7_ASSERTS_UAkWindowsPlatformInfo;
 
 // Class AkAudio.AkWinGDKInitializationSettings
 // 0x00E8 (0x0118 - 0x0030)

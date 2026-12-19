@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 class UBP_Order_TouchReaction_C final : public USBZAIOrder
 {
 public:
-	bool ExecPredicate(const class UObject* Owner_ExecPredicate) const;
+	bool ExecPredicate(const class UObject* Owner) const;
 
 public:
 	static class UClass* StaticClass()

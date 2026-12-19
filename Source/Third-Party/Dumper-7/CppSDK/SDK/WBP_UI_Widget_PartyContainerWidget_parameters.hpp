@@ -17,7 +17,7 @@ SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function WBP_UI_Widget_PartyContainerWidget.WBP_UI_Widget_PartyContainerWidget_C.ExecuteUbergraph_WBP_UI_Widget_PartyContainerWidget
-// 0x0068 (0x0068 - 0x0000)
+// 0x0070 (0x0070 - 0x0000)
 struct WBP_UI_Widget_PartyContainerWidget_C_ExecuteUbergraph_WBP_UI_Widget_PartyContainerWidget final
 {
 public:
@@ -40,6 +40,7 @@ public:
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UPanelSlot*                             CallFunc_AddChild_ReturnValue_1;                   // 0x0058(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 	class UPanelSlot*                             CallFunc_AddChild_ReturnValue_2;                   // 0x0060(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class UPD3GameIntensityAnalyzer*              CallFunc_GetGameIntensityAnalyzer_ReturnValue;     // 0x0068(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_UI_Widget_PartyContainerWidget_C_ExecuteUbergraph_WBP_UI_Widget_PartyContainerWidget;
 

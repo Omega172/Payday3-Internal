@@ -14,15 +14,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function WBP_InteractableControlPanelOpen.WBP_InteractableControlPanelOpen_C.SetRoom
-// 0x0010 (0x0010 - 0x0000)
-struct WBP_InteractableControlPanelOpen_C_SetRoom final
-{
-public:
-	class FText                                   RoomName;                                          // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm)
-};
-DUMPER7_ASSERTS_WBP_InteractableControlPanelOpen_C_SetRoom;
-
 // Function WBP_InteractableControlPanelOpen.WBP_InteractableControlPanelOpen_C.ExecuteUbergraph_WBP_InteractableControlPanelOpen
 // 0x0018 (0x0018 - 0x0000)
 struct WBP_InteractableControlPanelOpen_C_ExecuteUbergraph_WBP_InteractableControlPanelOpen final
@@ -33,6 +24,15 @@ public:
 	class FText                                   K2Node_CustomEvent_RoomName;                       // 0x0008(0x0010)()
 };
 DUMPER7_ASSERTS_WBP_InteractableControlPanelOpen_C_ExecuteUbergraph_WBP_InteractableControlPanelOpen;
+
+// Function WBP_InteractableControlPanelOpen.WBP_InteractableControlPanelOpen_C.SetRoom
+// 0x0010 (0x0010 - 0x0000)
+struct WBP_InteractableControlPanelOpen_C_SetRoom final
+{
+public:
+	class FText                                   RoomName;                                          // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm)
+};
+DUMPER7_ASSERTS_WBP_InteractableControlPanelOpen_C_SetRoom;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

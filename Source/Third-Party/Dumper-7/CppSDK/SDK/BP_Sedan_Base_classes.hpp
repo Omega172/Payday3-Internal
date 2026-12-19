@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "BP_WheeledVehicle_Base_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_WheeledVehicle_Base_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -24,8 +24,8 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0A28(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_Sedan_Base(int32 EntryPoint);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

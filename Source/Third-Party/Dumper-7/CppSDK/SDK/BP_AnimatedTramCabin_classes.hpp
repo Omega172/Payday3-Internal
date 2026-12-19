@@ -37,11 +37,11 @@ public:
 	struct FRotator                               Rotation;                                          // 0x0370(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 public:
-	void ReceiveBeginPlay();
-	void MoveObjectT__UpdateFunc();
-	void MoveObjectT__FinishedFunc();
-	void MoveObject();
 	void ExecuteUbergraph_BP_AnimatedTramCabin(int32 EntryPoint);
+	void MoveObject();
+	void MoveObjectT__FinishedFunc();
+	void MoveObjectT__UpdateFunc();
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

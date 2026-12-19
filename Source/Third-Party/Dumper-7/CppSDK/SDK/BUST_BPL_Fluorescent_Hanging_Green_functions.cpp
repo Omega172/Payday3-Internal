@@ -19,16 +19,16 @@ SDK_NAMESPACE_START
 // Function BUST_BPL_Fluorescent_Hanging_Green.BUST_BPL_Fluorescent_Hanging_Green_C.SetStateFunction
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// Enum_LampStages                         State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Enum_LampStages                         State_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABUST_BPL_Fluorescent_Hanging_Green_C::SetStateFunction(Enum_LampStages State)
+void ABUST_BPL_Fluorescent_Hanging_Green_C::SetStateFunction(Enum_LampStages State_0)
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateFunction", FnName));
 
 	Params::BUST_BPL_Fluorescent_Hanging_Green_C_SetStateFunction Parms{};
 
-	Parms.State = State;
+	Parms.State_0 = State_0;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

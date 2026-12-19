@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "GameplayTags_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
+#include "GameplayTags_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -30,11 +30,11 @@ public:
 	bool                                          AutoRegisterToProxy;                               // 0x0460(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void ReceiveBeginPlay();
-	void OnPawnSpawn(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void ExecuteUbergraph_BP_LifeActionSpawner_Base(int32 EntryPoint);
 	void EventTagAction(const struct FGameplayTag& EventTag, double DelayMin, double DelayMax);
+	void ExecuteUbergraph_BP_LifeActionSpawner_Base(int32 EntryPoint);
+	void OnPawnSpawn(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void ReceiveBeginPlay();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

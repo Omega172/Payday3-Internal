@@ -16,19 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function C_Dema_Outro.C_Dema_Outro_C.OutroSequenceStarted
-// (Event, Public, BlueprintEvent)
+// Function C_Dema_Outro.C_Dema_Outro_C.ExecuteUbergraph_C_Dema_Outro
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// const int32                             OutroVariation_OutroSequenceStarted                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AC_Dema_Outro_C::OutroSequenceStarted(const int32 OutroVariation_OutroSequenceStarted)
+void AC_Dema_Outro_C::ExecuteUbergraph_C_Dema_Outro(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OutroSequenceStarted", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "C_Dema_Outro_C", "ExecuteUbergraph_C_Dema_Outro", FuncInfo);
 
-	Params::C_Dema_Outro_C_OutroSequenceStarted Parms{};
+	Params::C_Dema_Outro_C_ExecuteUbergraph_C_Dema_Outro Parms{};
 
-	Parms.OutroVariation_OutroSequenceStarted = OutroVariation_OutroSequenceStarted;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -46,19 +46,19 @@ void AC_Dema_Outro_C::OnOutroFinished()
 }
 
 
-// Function C_Dema_Outro.C_Dema_Outro_C.ExecuteUbergraph_C_Dema_Outro
-// (Final, UbergraphFunction, HasDefaults)
+// Function C_Dema_Outro.C_Dema_Outro_C.OutroSequenceStarted
+// (Event, Public, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const int32                             OutroVariation                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AC_Dema_Outro_C::ExecuteUbergraph_C_Dema_Outro(int32 EntryPoint)
+void AC_Dema_Outro_C::OutroSequenceStarted(const int32 OutroVariation)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "C_Dema_Outro_C", "ExecuteUbergraph_C_Dema_Outro", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OutroSequenceStarted", FnName));
 
-	Params::C_Dema_Outro_C_ExecuteUbergraph_C_Dema_Outro Parms{};
+	Params::C_Dema_Outro_C_OutroSequenceStarted Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.OutroVariation = OutroVariation;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

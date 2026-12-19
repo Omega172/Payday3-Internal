@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass GA_AI_Fire.GA_AI_Fire_C
-// 0x0000 (0x0548 - 0x0548)
+// 0x0000 (0x0570 - 0x0570)
 class UGA_AI_Fire_C final : public USBZAIFireRangedWeaponAbility
 {
 public:

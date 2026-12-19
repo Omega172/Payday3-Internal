@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_SWAT_Shotgun_HEAVY.CH_SWAT_Shotgun_HEAVY_C
-// 0x0000 (0x2260 - 0x2260)
+// 0x0000 (0x22E0 - 0x22E0)
 class ACH_SWAT_Shotgun_HEAVY_C final : public ACH_BaseCommonSwat_C
 {
 public:
-	class UStaticMeshComponent*                   Helmet;                                            // 0x2258(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UStaticMeshComponent*                   Helmet;                                            // 0x22D8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

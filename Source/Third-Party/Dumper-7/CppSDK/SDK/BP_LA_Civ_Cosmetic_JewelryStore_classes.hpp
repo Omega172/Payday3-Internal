@@ -43,13 +43,13 @@ public:
 	class ASBZCharacter*                          Seller;                                            // 0x03B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void SellerGoBackWaiting();
-	void IsSellerWaiting(bool* Waiting);
-	void FindOccupiedBuyInstance(class USBZLifeActionInstance** BuyInstance);
-	void ExecuteUbergraph_BP_LA_Civ_Cosmetic_JewelryStore(int32 EntryPoint);
-	void BndEvt__BP_LA_Civ_Cosmetic_JewelryStore_SBZLifeAction_K2Node_ComponentBoundEvent_2_SBZLifeActionStopEventDelegate__DelegateSignature(class ASBZCharacter* Character, class USBZLifeActionInstance* ActionInstance, class USBZLifeActionSlot* ActionSlot, ESBZLifeActionStopReason Result);
-	void BndEvt__BP_LA_Civ_Cosmetic_JewelryStore_SBZLifeAction_K2Node_ComponentBoundEvent_1_SBZLifeActionEventDelegate__DelegateSignature(class ASBZCharacter* Character, class USBZLifeActionInstance* ActionInstance, class USBZLifeActionSlot* ActionSlot);
 	void BndEvt__BP_LA_Civ_Cosmetic_JewelryStore_SBZLifeAction_K2Node_ComponentBoundEvent_0_SBZLifeActionEventDelegate__DelegateSignature(class ASBZCharacter* Character, class USBZLifeActionInstance* ActionInstance, class USBZLifeActionSlot* ActionSlot);
+	void BndEvt__BP_LA_Civ_Cosmetic_JewelryStore_SBZLifeAction_K2Node_ComponentBoundEvent_1_SBZLifeActionEventDelegate__DelegateSignature(class ASBZCharacter* Character, class USBZLifeActionInstance* ActionInstance, class USBZLifeActionSlot* ActionSlot);
+	void BndEvt__BP_LA_Civ_Cosmetic_JewelryStore_SBZLifeAction_K2Node_ComponentBoundEvent_2_SBZLifeActionStopEventDelegate__DelegateSignature(class ASBZCharacter* Character, class USBZLifeActionInstance* ActionInstance, class USBZLifeActionSlot* ActionSlot, ESBZLifeActionStopReason Result);
+	void ExecuteUbergraph_BP_LA_Civ_Cosmetic_JewelryStore(int32 EntryPoint);
+	void FindOccupiedBuyInstance(class USBZLifeActionInstance** BuyInstance);
+	void IsSellerWaiting(bool* Waiting);
+	void SellerGoBackWaiting();
 
 public:
 	static class UClass* StaticClass()

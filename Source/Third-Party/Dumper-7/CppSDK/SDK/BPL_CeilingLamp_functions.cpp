@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_CeilingLamp.BPL_CeilingLamp_C.ExecuteUbergraph_BPL_CeilingLamp
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPL_CeilingLamp_C::ExecuteUbergraph_BPL_CeilingLamp(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_CeilingLamp_C", "ExecuteUbergraph_BPL_CeilingLamp", FuncInfo);
-
-	Params::BPL_CeilingLamp_C_ExecuteUbergraph_BPL_CeilingLamp Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_CeilingLamp.BPL_CeilingLamp_C.BndEvt__BPL_CeilingLamp_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPL_CeilingLamp_C::BndEvt__BPL_CeilingLamp_SBZCosmeticDestruction_K2Node_C
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_CeilingLamp.BPL_CeilingLamp_C.ExecuteUbergraph_BPL_CeilingLamp
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPL_CeilingLamp_C::ExecuteUbergraph_BPL_CeilingLamp(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_CeilingLamp_C", "ExecuteUbergraph_BPL_CeilingLamp", FuncInfo);
+
+	Params::BPL_CeilingLamp_C_ExecuteUbergraph_BPL_CeilingLamp Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

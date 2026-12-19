@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "UniversalObjectLocator_structs.hpp"
+#include "Chaos_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "Chaos_structs.hpp"
+#include "UniversalObjectLocator_structs.hpp"
 #include "ImageCore_structs.hpp"
 #include "AudioExtensions_structs.hpp"
 #include "AudioExtensions_parameters.hpp"

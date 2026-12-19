@@ -16,30 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function L_Box_Lighting.L_Box_Lighting_C.RemoveYardContainerLights
-// (BlueprintCallable, BlueprintEvent)
-
-void AL_Box_Lighting_C::RemoveYardContainerLights()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveYardContainerLights", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function L_Box_Lighting.L_Box_Lighting_C.RemoveWarehouseContainerLights
-// (BlueprintCallable, BlueprintEvent)
-
-void AL_Box_Lighting_C::RemoveWarehouseContainerLights()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveWarehouseContainerLights", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function L_Box_Lighting.L_Box_Lighting_C.ExecuteUbergraph_L_Box_Lighting
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -55,6 +31,30 @@ void AL_Box_Lighting_C::ExecuteUbergraph_L_Box_Lighting(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function L_Box_Lighting.L_Box_Lighting_C.RemoveWarehouseContainerLights
+// (BlueprintCallable, BlueprintEvent)
+
+void AL_Box_Lighting_C::RemoveWarehouseContainerLights()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveWarehouseContainerLights", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function L_Box_Lighting.L_Box_Lighting_C.RemoveYardContainerLights
+// (BlueprintCallable, BlueprintEvent)
+
+void AL_Box_Lighting_C::RemoveYardContainerLights()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveYardContainerLights", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -29,7 +29,7 @@ public:
 	Enum_LampStages                               States;                                            // 0x0398(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void SetStateFunction(Enum_LampStages State);
+	void SetStateFunction(Enum_LampStages State_0);
 
 public:
 	static class UClass* StaticClass()

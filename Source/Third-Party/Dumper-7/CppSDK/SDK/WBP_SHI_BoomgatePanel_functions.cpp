@@ -16,37 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_SHI_BoomgatePanel.WBP_SHI_BoomgatePanel_C.setTitle
-// (BlueprintCallable, BlueprintEvent)
+// Function WBP_SHI_BoomgatePanel.WBP_SHI_BoomgatePanel_C.ExecuteUbergraph_WBP_SHI_BoomgatePanel
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// const class FText&                      RoomName                                               (BlueprintVisible, BlueprintReadOnly, Parm)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_SHI_BoomgatePanel_C::setTitle(const class FText& RoomName)
+void UWBP_SHI_BoomgatePanel_C::ExecuteUbergraph_WBP_SHI_BoomgatePanel(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setTitle", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_SHI_BoomgatePanel_C", "ExecuteUbergraph_WBP_SHI_BoomgatePanel", FuncInfo);
 
-	Params::WBP_SHI_BoomgatePanel_C_setTitle Parms{};
+	Params::WBP_SHI_BoomgatePanel_C_ExecuteUbergraph_WBP_SHI_BoomgatePanel Parms{};
 
-	Parms.RoomName = std::move(RoomName);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_SHI_BoomgatePanel.WBP_SHI_BoomgatePanel_C.setState
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    open                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_SHI_BoomgatePanel_C::setState(bool open)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setState", FnName));
-
-	Params::WBP_SHI_BoomgatePanel_C_setState Parms{};
-
-	Parms.open = open;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -70,19 +52,37 @@ void UWBP_SHI_BoomgatePanel_C::setLogo(class UTexture2D* Texture)
 }
 
 
-// Function WBP_SHI_BoomgatePanel.WBP_SHI_BoomgatePanel_C.ExecuteUbergraph_WBP_SHI_BoomgatePanel
-// (Final, UbergraphFunction, HasDefaults)
+// Function WBP_SHI_BoomgatePanel.WBP_SHI_BoomgatePanel_C.setState
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    open                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_SHI_BoomgatePanel_C::ExecuteUbergraph_WBP_SHI_BoomgatePanel(int32 EntryPoint)
+void UWBP_SHI_BoomgatePanel_C::setState(bool open)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_SHI_BoomgatePanel_C", "ExecuteUbergraph_WBP_SHI_BoomgatePanel", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setState", FnName));
 
-	Params::WBP_SHI_BoomgatePanel_C_ExecuteUbergraph_WBP_SHI_BoomgatePanel Parms{};
+	Params::WBP_SHI_BoomgatePanel_C_setState Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.open = open;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_SHI_BoomgatePanel.WBP_SHI_BoomgatePanel_C.setTitle
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      RoomName                                               (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_SHI_BoomgatePanel_C::setTitle(const class FText& RoomName)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setTitle", FnName));
+
+	Params::WBP_SHI_BoomgatePanel_C_setTitle Parms{};
+
+	Parms.RoomName = std::move(RoomName);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

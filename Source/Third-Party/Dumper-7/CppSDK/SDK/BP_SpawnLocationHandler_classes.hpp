@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_SpawnLocationHandler.BP_SpawnLocationHandler_C
-// 0x0000 (0x0490 - 0x0490)
+// 0x0000 (0x0520 - 0x0520)
 class ABP_SpawnLocationHandler_C final : public ASBZSpawnLocationHandler
 {
 public:

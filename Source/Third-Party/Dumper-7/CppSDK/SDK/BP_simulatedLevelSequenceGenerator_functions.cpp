@@ -16,47 +16,15 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_simulatedLevelSequenceGenerator.BP_simulatedLevelSequenceGenerator_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_simulatedLevelSequenceGenerator.BP_simulatedLevelSequenceGenerator_C.activate
+// (BlueprintCallable, BlueprintEvent)
 
-void ABP_simulatedLevelSequenceGenerator_C::UserConstructionScript()
+void ABP_simulatedLevelSequenceGenerator_C::activate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"activate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_simulatedLevelSequenceGenerator.BP_simulatedLevelSequenceGenerator_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_simulatedLevelSequenceGenerator_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_simulatedLevelSequenceGenerator.BP_simulatedLevelSequenceGenerator_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bStateToChangeTo_OnStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_simulatedLevelSequenceGenerator_C::OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
-
-	Params::BP_simulatedLevelSequenceGenerator_C_OnStateChanged Parms{};
-
-	Parms.bStateToChangeTo_OnStateChanged = bStateToChangeTo_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -78,13 +46,45 @@ void ABP_simulatedLevelSequenceGenerator_C::ExecuteUbergraph_BP_simulatedLevelSe
 }
 
 
-// Function BP_simulatedLevelSequenceGenerator.BP_simulatedLevelSequenceGenerator_C.activate
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_simulatedLevelSequenceGenerator.BP_simulatedLevelSequenceGenerator_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bStateToChangeTo                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_simulatedLevelSequenceGenerator_C::activate()
+void ABP_simulatedLevelSequenceGenerator_C::OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"activate", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+
+	Params::BP_simulatedLevelSequenceGenerator_C_OnStateChanged Parms{};
+
+	Parms.bStateToChangeTo = bStateToChangeTo;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_simulatedLevelSequenceGenerator.BP_simulatedLevelSequenceGenerator_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_simulatedLevelSequenceGenerator_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_simulatedLevelSequenceGenerator.BP_simulatedLevelSequenceGenerator_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_simulatedLevelSequenceGenerator_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

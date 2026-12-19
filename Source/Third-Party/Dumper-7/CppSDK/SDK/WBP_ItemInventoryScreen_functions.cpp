@@ -16,171 +16,39 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_ItemInventoryScreen_Button_Cosmetics_K2Node_ComponentBoundEvent_0_SBZOnActionChanged__DelegateSignature
-// (BlueprintEvent)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_ItemInventoryScreen_Button_Cosmetics_K2Node_ComponentBoundEvent_0_SBZOnActionChanged__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ItemInventoryScreen_Button_Cosmetics_K2Node_ComponentBoundEvent_0_SBZOnActionChanged__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_ItemInventoryScreen_NewButton_Cosmetics_K2Node_ComponentBoundEvent_14_OnMenuButtonSelected__DelegateSignature
-// (BlueprintEvent)
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.ActionPressed
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class FName                             ActionName                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_ItemInventoryScreen_NewButton_Cosmetics_K2Node_ComponentBoundEvent_14_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
+void UWBP_ItemInventoryScreen_C::ActionPressed(class FName ActionName)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ItemInventoryScreen_NewButton_Cosmetics_K2Node_ComponentBoundEvent_14_OnMenuButtonSelected__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPressed", FnName));
 
-	Params::WBP_ItemInventoryScreen_C_BndEvt__WBP_ItemInventoryScreen_NewButton_Cosmetics_K2Node_ComponentBoundEvent_14_OnMenuButtonSelected__DelegateSignature Parms{};
+	Params::WBP_ItemInventoryScreen_C_ActionPressed Parms{};
 
-	Parms.Button = Button;
+	Parms.ActionName = ActionName;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_ItemInventoryScreen_NewButton_Customize_K2Node_ComponentBoundEvent_11_OnMenuButtonSelected__DelegateSignature
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_ItemInventoryScreen_ListView_K2Node_ComponentBoundEvent_0_SimpleListItemEventDynamic__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class UObject*                          Item                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_ItemInventoryScreen_NewButton_Customize_K2Node_ComponentBoundEvent_11_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
+void UWBP_ItemInventoryScreen_C::BndEvt__WBP_ItemInventoryScreen_ListView_K2Node_ComponentBoundEvent_0_SimpleListItemEventDynamic__DelegateSignature(class UObject* Item)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ItemInventoryScreen_NewButton_Customize_K2Node_ComponentBoundEvent_11_OnMenuButtonSelected__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ItemInventoryScreen_ListView_K2Node_ComponentBoundEvent_0_SimpleListItemEventDynamic__DelegateSignature", FnName));
 
-	Params::WBP_ItemInventoryScreen_C_BndEvt__WBP_ItemInventoryScreen_NewButton_Customize_K2Node_ComponentBoundEvent_11_OnMenuButtonSelected__DelegateSignature Parms{};
+	Params::WBP_ItemInventoryScreen_C_BndEvt__WBP_ItemInventoryScreen_ListView_K2Node_ComponentBoundEvent_0_SimpleListItemEventDynamic__DelegateSignature Parms{};
 
-	Parms.Button = Button;
+	Parms.Item = Item;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_ItemInventoryScreen_NewButton_Purchase_K2Node_ComponentBoundEvent_13_OnMenuButtonSelected__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_ItemInventoryScreen_NewButton_Purchase_K2Node_ComponentBoundEvent_13_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ItemInventoryScreen_NewButton_Purchase_K2Node_ComponentBoundEvent_13_OnMenuButtonSelected__DelegateSignature", FnName));
-
-	Params::WBP_ItemInventoryScreen_C_BndEvt__WBP_ItemInventoryScreen_NewButton_Purchase_K2Node_ComponentBoundEvent_13_OnMenuButtonSelected__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_ItemInventoryScreen_NewButton_Variant_K2Node_ComponentBoundEvent_12_OnMenuButtonSelected__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_ItemInventoryScreen_NewButton_Variant_K2Node_ComponentBoundEvent_12_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ItemInventoryScreen_NewButton_Variant_K2Node_ComponentBoundEvent_12_OnMenuButtonSelected__DelegateSignature", FnName));
-
-	Params::WBP_ItemInventoryScreen_C_BndEvt__WBP_ItemInventoryScreen_NewButton_Variant_K2Node_ComponentBoundEvent_12_OnMenuButtonSelected__DelegateSignature Parms{};
-
-	Parms.Button = Button;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Customize_K2Node_ComponentBoundEvent_5_OnButtonClicked__DelegateSignature
-// (BlueprintEvent)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Customize_K2Node_ComponentBoundEvent_5_OnButtonClicked__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Customize_K2Node_ComponentBoundEvent_5_OnButtonClicked__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Customize_K2Node_ComponentBoundEvent_8_SBZOnActionChanged__DelegateSignature
-// (BlueprintEvent)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Customize_K2Node_ComponentBoundEvent_8_SBZOnActionChanged__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Customize_K2Node_ComponentBoundEvent_8_SBZOnActionChanged__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Equip_K2Node_ComponentBoundEvent_7_SBZOnActionChanged__DelegateSignature
-// (BlueprintEvent)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Equip_K2Node_ComponentBoundEvent_7_SBZOnActionChanged__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Equip_K2Node_ComponentBoundEvent_7_SBZOnActionChanged__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Purchase_K2Node_ComponentBoundEvent_4_OnButtonClicked__DelegateSignature
-// (BlueprintEvent)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Purchase_K2Node_ComponentBoundEvent_4_OnButtonClicked__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Purchase_K2Node_ComponentBoundEvent_4_OnButtonClicked__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Purchase_K2Node_ComponentBoundEvent_9_SBZOnActionChanged__DelegateSignature
-// (BlueprintEvent)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Purchase_K2Node_ComponentBoundEvent_9_SBZOnActionChanged__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Purchase_K2Node_ComponentBoundEvent_9_SBZOnActionChanged__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Variant_K2Node_ComponentBoundEvent_10_SBZOnActionChanged__DelegateSignature
-// (BlueprintEvent)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Variant_K2Node_ComponentBoundEvent_10_SBZOnActionChanged__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Variant_K2Node_ComponentBoundEvent_10_SBZOnActionChanged__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Variant_K2Node_ComponentBoundEvent_6_OnButtonClicked__DelegateSignature
-// (BlueprintEvent)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Variant_K2Node_ComponentBoundEvent_6_OnButtonClicked__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_ItemInventoryScreen_NEW_Button_Variant_K2Node_ComponentBoundEvent_6_OnButtonClicked__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -222,36 +90,6 @@ void UWBP_ItemInventoryScreen_C::BndEvt__WBP_UI_ItemInventoryScreen_NEW_Navbar_S
 }
 
 
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BndEvt__WBP_UI_ItemInventoryScreen_NEW_WBP_UI_Menu_ActionInputButton_K2Node_ComponentBoundEvent_2_OnButtonClicked__DelegateSignature
-// (BlueprintEvent)
-
-void UWBP_ItemInventoryScreen_C::BndEvt__WBP_UI_ItemInventoryScreen_NEW_WBP_UI_Menu_ActionInputButton_K2Node_ComponentBoundEvent_2_OnButtonClicked__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_UI_ItemInventoryScreen_NEW_WBP_UI_Menu_ActionInputButton_K2Node_ComponentBoundEvent_2_OnButtonClicked__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.BP_OnItemDoubleClicked
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Item                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ItemInventoryScreen_C::BP_OnItemDoubleClicked(class UObject* Item)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemDoubleClicked", FnName));
-
-	Params::WBP_ItemInventoryScreen_C_BP_OnItemDoubleClicked Parms{};
-
-	Parms.Item = Item;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.CategoryFromIndex
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -285,24 +123,6 @@ void UWBP_ItemInventoryScreen_C::CheatPurchase()
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheatPurchase", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.CustomEvent_1
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class FName                             ActionName                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ItemInventoryScreen_C::CustomEvent_1(class FName ActionName)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent_1", FnName));
-
-	Params::WBP_ItemInventoryScreen_C_CustomEvent_1 Parms{};
-
-	Parms.ActionName = ActionName;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -346,13 +166,53 @@ void UWBP_ItemInventoryScreen_C::FetchCategoryTexts(class USBZInventoryCategoryD
 }
 
 
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.Force Preview
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_ItemInventoryScreen_C::Force_Preview()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Force Preview", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.GetMenuControlAction
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// class FName                             ActionName                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UObject*                          Item                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// ESBZItemAction*                         Action                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool*                                   bFound                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ItemInventoryScreen_C::GetMenuControlAction(class FName ActionName, class UObject* Item, ESBZItemAction* Action, bool* bFound)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMenuControlAction", FnName));
+
+	Params::WBP_ItemInventoryScreen_C_GetMenuControlAction Parms{};
+
+	Parms.ActionName = ActionName;
+	Parms.Item = Item;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (Action != nullptr)
+		*Action = Parms.Action;
+
+	if (bFound != nullptr)
+		*bFound = Parms.bFound;
+}
+
+
 // Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.GetSelectedItem
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class UObject**                         ReturnValue1                                           (Parm, OutParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UObject**                         SelectedItemObject                                     (Parm, OutParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32*                                  Index_0                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-int32 UWBP_ItemInventoryScreen_C::GetSelectedItem(class UObject** ReturnValue1)
+void UWBP_ItemInventoryScreen_C::GetSelectedItem(class UObject** SelectedItemObject, int32* Index_0)
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSelectedItem", FnName));
@@ -361,10 +221,11 @@ int32 UWBP_ItemInventoryScreen_C::GetSelectedItem(class UObject** ReturnValue1)
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	if (ReturnValue1 != nullptr)
-		*ReturnValue1 = Parms.ReturnValue1;
+	if (SelectedItemObject != nullptr)
+		*SelectedItemObject = Parms.SelectedItemObject;
 
-	return Parms.ReturnValue;
+	if (Index_0 != nullptr)
+		*Index_0 = Parms.Index_0;
 }
 
 
@@ -536,15 +397,21 @@ void UWBP_ItemInventoryScreen_C::OnGainedStackFocused(const class FName& Previou
 }
 
 
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.OnInitialized
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.OnItemActionExecuted
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// ESBZItemAction                          Action                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ItemInventoryScreen_C::OnInitialized()
+void UWBP_ItemInventoryScreen_C::OnItemActionExecuted(ESBZItemAction Action)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialized", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemActionExecuted", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::WBP_ItemInventoryScreen_C_OnItemActionExecuted Parms{};
+
+	Parms.Action = Action;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -571,6 +438,24 @@ void UWBP_ItemInventoryScreen_C::PostPush_0BF9C64F40F297435FEF5984772AF24E(class
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostPush_0BF9C64F40F297435FEF5984772AF24E", FnName));
 
 	Params::WBP_ItemInventoryScreen_C_PostPush_0BF9C64F40F297435FEF5984772AF24E Parms{};
+
+	Parms.MenuWidget = MenuWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PostPush_2D88010C4B21A906B41D56845326A3B2
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ItemInventoryScreen_C::PostPush_2D88010C4B21A906B41D56845326A3B2(class USBZMenuStackScreenWidget* MenuWidget)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostPush_2D88010C4B21A906B41D56845326A3B2", FnName));
+
+	Params::WBP_ItemInventoryScreen_C_PostPush_2D88010C4B21A906B41D56845326A3B2 Parms{};
 
 	Parms.MenuWidget = MenuWidget;
 
@@ -614,6 +499,24 @@ void UWBP_ItemInventoryScreen_C::PostPush_B62CADED4AA4FB28ACE0E0995E3E65DE(class
 }
 
 
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PostPush_B78C6D19499C91674E07B0AD5C7691F4
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ItemInventoryScreen_C::PostPush_B78C6D19499C91674E07B0AD5C7691F4(class USBZMenuStackScreenWidget* MenuWidget)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostPush_B78C6D19499C91674E07B0AD5C7691F4", FnName));
+
+	Params::WBP_ItemInventoryScreen_C_PostPush_B78C6D19499C91674E07B0AD5C7691F4 Parms{};
+
+	Parms.MenuWidget = MenuWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PostPush_B78C6D19499C91674E07B0ADD5D3ABB0
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -650,24 +553,6 @@ void UWBP_ItemInventoryScreen_C::PostPush_BF69DD8640C11BCDD33B9684CE63FBA7(class
 }
 
 
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PostPush_E95DE80C48FA87786EF5048D085FED4C
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ItemInventoryScreen_C::PostPush_E95DE80C48FA87786EF5048D085FED4C(class USBZMenuStackScreenWidget* MenuWidget)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostPush_E95DE80C48FA87786EF5048D085FED4C", FnName));
-
-	Params::WBP_ItemInventoryScreen_C_PostPush_E95DE80C48FA87786EF5048D085FED4C Parms{};
-
-	Parms.MenuWidget = MenuWidget;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PostPush_EB4572904A1FF447AB18B0B97620150E
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -686,6 +571,24 @@ void UWBP_ItemInventoryScreen_C::PostPush_EB4572904A1FF447AB18B0B97620150E(class
 }
 
 
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PostPush_EB4572904A1FF447AB18B0B9FF852F4A
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ItemInventoryScreen_C::PostPush_EB4572904A1FF447AB18B0B9FF852F4A(class USBZMenuStackScreenWidget* MenuWidget)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostPush_EB4572904A1FF447AB18B0B9FF852F4A", FnName));
+
+	Params::WBP_ItemInventoryScreen_C_PostPush_EB4572904A1FF447AB18B0B9FF852F4A Parms{};
+
+	Parms.MenuWidget = MenuWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PrePush_0BF9C64F40F297435FEF5984772AF24E
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -697,6 +600,24 @@ void UWBP_ItemInventoryScreen_C::PrePush_0BF9C64F40F297435FEF5984772AF24E(class 
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrePush_0BF9C64F40F297435FEF5984772AF24E", FnName));
 
 	Params::WBP_ItemInventoryScreen_C_PrePush_0BF9C64F40F297435FEF5984772AF24E Parms{};
+
+	Parms.MenuWidget = MenuWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PrePush_2D88010C4B21A906B41D56845326A3B2
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ItemInventoryScreen_C::PrePush_2D88010C4B21A906B41D56845326A3B2(class USBZMenuStackScreenWidget* MenuWidget)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrePush_2D88010C4B21A906B41D56845326A3B2", FnName));
+
+	Params::WBP_ItemInventoryScreen_C_PrePush_2D88010C4B21A906B41D56845326A3B2 Parms{};
 
 	Parms.MenuWidget = MenuWidget;
 
@@ -740,6 +661,24 @@ void UWBP_ItemInventoryScreen_C::PrePush_B62CADED4AA4FB28ACE0E0995E3E65DE(class 
 }
 
 
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PrePush_B78C6D19499C91674E07B0AD5C7691F4
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ItemInventoryScreen_C::PrePush_B78C6D19499C91674E07B0AD5C7691F4(class USBZMenuStackScreenWidget* MenuWidget)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrePush_B78C6D19499C91674E07B0AD5C7691F4", FnName));
+
+	Params::WBP_ItemInventoryScreen_C_PrePush_B78C6D19499C91674E07B0AD5C7691F4 Parms{};
+
+	Parms.MenuWidget = MenuWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PrePush_B78C6D19499C91674E07B0ADD5D3ABB0
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -776,24 +715,6 @@ void UWBP_ItemInventoryScreen_C::PrePush_BF69DD8640C11BCDD33B9684CE63FBA7(class 
 }
 
 
-// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PrePush_E95DE80C48FA87786EF5048D085FED4C
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ItemInventoryScreen_C::PrePush_E95DE80C48FA87786EF5048D085FED4C(class USBZMenuStackScreenWidget* MenuWidget)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrePush_E95DE80C48FA87786EF5048D085FED4C", FnName));
-
-	Params::WBP_ItemInventoryScreen_C_PrePush_E95DE80C48FA87786EF5048D085FED4C Parms{};
-
-	Parms.MenuWidget = MenuWidget;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PrePush_EB4572904A1FF447AB18B0B97620150E
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -812,6 +733,24 @@ void UWBP_ItemInventoryScreen_C::PrePush_EB4572904A1FF447AB18B0B97620150E(class 
 }
 
 
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.PrePush_EB4572904A1FF447AB18B0B9FF852F4A
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ItemInventoryScreen_C::PrePush_EB4572904A1FF447AB18B0B9FF852F4A(class USBZMenuStackScreenWidget* MenuWidget)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrePush_EB4572904A1FF447AB18B0B9FF852F4A", FnName));
+
+	Params::WBP_ItemInventoryScreen_C_PrePush_EB4572904A1FF447AB18B0B9FF852F4A Parms{};
+
+	Parms.MenuWidget = MenuWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.UpdateCategories
 // (BlueprintCallable, BlueprintEvent)
 
@@ -819,6 +758,18 @@ void UWBP_ItemInventoryScreen_C::UpdateCategories()
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCategories", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_ItemInventoryScreen.WBP_ItemInventoryScreen_C.UpdateMenuControls
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_ItemInventoryScreen_C::UpdateMenuControls()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMenuControls", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

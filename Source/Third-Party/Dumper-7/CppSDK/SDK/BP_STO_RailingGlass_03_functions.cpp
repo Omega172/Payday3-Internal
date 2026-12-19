@@ -16,42 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_STO_RailingGlass_03.BP_STO_RailingGlass_03_C.GetTraversalDestructibleMeshComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UStaticMeshComponent*             ReturnValue_GetTraversalDestructibleMeshComponent      (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class UStaticMeshComponent* ABP_STO_RailingGlass_03_C::GetTraversalDestructibleMeshComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTraversalDestructibleMeshComponent", FnName));
-
-	Params::BP_STO_RailingGlass_03_C_GetTraversalDestructibleMeshComponent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_STO_RailingGlass_03.BP_STO_RailingGlass_03_C.ExecuteUbergraph_BP_STO_RailingGlass_03
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_STO_RailingGlass_03_C::ExecuteUbergraph_BP_STO_RailingGlass_03(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_STO_RailingGlass_03_C", "ExecuteUbergraph_BP_STO_RailingGlass_03", FuncInfo);
-
-	Params::BP_STO_RailingGlass_03_C_ExecuteUbergraph_BP_STO_RailingGlass_03 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_STO_RailingGlass_03.BP_STO_RailingGlass_03_C.BndEvt__NewBlueprint_PropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -73,6 +37,42 @@ void ABP_STO_RailingGlass_03_C::BndEvt__NewBlueprint_PropDamage_K2Node_Component
 	Parms.DamageContext = std::move(DamageContext);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_STO_RailingGlass_03.BP_STO_RailingGlass_03_C.ExecuteUbergraph_BP_STO_RailingGlass_03
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_STO_RailingGlass_03_C::ExecuteUbergraph_BP_STO_RailingGlass_03(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_STO_RailingGlass_03_C", "ExecuteUbergraph_BP_STO_RailingGlass_03", FuncInfo);
+
+	Params::BP_STO_RailingGlass_03_C_ExecuteUbergraph_BP_STO_RailingGlass_03 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_STO_RailingGlass_03.BP_STO_RailingGlass_03_C.GetTraversalDestructibleMeshComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UStaticMeshComponent*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class UStaticMeshComponent* ABP_STO_RailingGlass_03_C::GetTraversalDestructibleMeshComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTraversalDestructibleMeshComponent", FnName));
+
+	Params::BP_STO_RailingGlass_03_C_GetTraversalDestructibleMeshComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 

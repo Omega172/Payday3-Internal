@@ -17,17 +17,17 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_Throwable_Tomahawk.BP_Throwable_Tomahawk_C
-// 0x0020 (0x0790 - 0x0770)
+// 0x0020 (0x07B0 - 0x0790)
 class ABP_Throwable_Tomahawk_C final : public ASBZThrowableTomahawk
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0770(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class USBZNiagaraWwiseComponentNonOpt*        SBZNiagaraWwiseComponentNonOpt_RegularEffect;      // 0x0778(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USBZNiagaraWwiseComponentNonOpt*        SBZNiagaraWwiseComponentNonOpt;                    // 0x0780(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0790(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class USBZNiagaraWwiseComponentNonOpt*        SBZNiagaraWwiseComponentNonOpt_RegularEffect;      // 0x0798(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZNiagaraWwiseComponentNonOpt*        SBZNiagaraWwiseComponentNonOpt;                    // 0x07A0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_Throwable_Tomahawk(int32 EntryPoint);
 	void BndEvt__BP_Throwable_Tomahawk_ProjectileMovementComponent_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature(const struct FHitResult& ImpactResult, const struct FVector& ImpactVelocity);
+	void ExecuteUbergraph_BP_Throwable_Tomahawk(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

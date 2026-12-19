@@ -31,8 +31,8 @@ public:
 	class USceneComponent*                        DefaultSceneRoot;                                  // 0x0358(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_DIM_BPL_WallLampIndustrial(int32 EntryPoint);
 	void BndEvt__BPL_WallLampIndustrial_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature(ESBZCosmeticDestructionType Type, const struct FSBZCosmeticDestructionContext& HitContext);
+	void ExecuteUbergraph_DIM_BPL_WallLampIndustrial(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

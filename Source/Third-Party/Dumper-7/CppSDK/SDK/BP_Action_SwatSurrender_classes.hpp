@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_Action_SwatSurrender.BP_Action_SwatSurrender_C
-// 0x0000 (0x0118 - 0x0118)
+// 0x0000 (0x0120 - 0x0120)
 class UBP_Action_SwatSurrender_C final : public USBZAIAction_DelayedSurrender
 {
 public:

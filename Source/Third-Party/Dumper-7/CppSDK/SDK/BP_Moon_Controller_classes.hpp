@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_Moon_Controller.BP_Moon_Controller_C
-// 0x0000 (0x04D8 - 0x04D8)
+// 0x0000 (0x0538 - 0x0538)
 class ABP_Moon_Controller_C final : public ASBZAIDroneController
 {
 public:

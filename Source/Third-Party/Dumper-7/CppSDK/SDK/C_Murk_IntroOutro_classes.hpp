@@ -25,9 +25,9 @@ public:
 	class ALevelSequenceActor*                    C_Murk_Master_8_ExecuteUbergraph_C_Murk_IntroOutro_RefProperty; // 0x03D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnIntroFinished();
-	void IntroSequenceChanged(bool bIsStarted_IntroSequenceChanged);
 	void ExecuteUbergraph_C_Murk_IntroOutro(int32 EntryPoint);
+	void IntroSequenceChanged(bool bIsStarted);
+	void OnIntroFinished();
 
 public:
 	static class UClass* StaticClass()

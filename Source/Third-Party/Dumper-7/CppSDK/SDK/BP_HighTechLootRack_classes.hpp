@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -33,15 +33,15 @@ public:
 	class UTimelineComponent*                     Moving;                                            // 0x0388(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void SetInteractionEnabled(bool State);
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void Moving__UpdateFunc();
-	void Moving__FinishedFunc();
-	void ExecuteUbergraph_BP_HighTechLootRack(int32 EntryPoint);
-	void DegradableLootInside(bool State);
-	void BndEvt__BP_LiquidNitrogen_SBZInteractable_K2Node_ComponentBoundEvent_5_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
 	void BndEvt__BP_LiquidNitrogen_SBZInteractable_K2Node_ComponentBoundEvent_4_SBZOnInteractableStateChangedDelegate__DelegateSignature(const class USBZBaseInteractableComponent* InteractableComponent, bool bInNewState);
+	void BndEvt__BP_LiquidNitrogen_SBZInteractable_K2Node_ComponentBoundEvent_5_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void DegradableLootInside(bool State);
+	void ExecuteUbergraph_BP_HighTechLootRack(int32 EntryPoint);
+	void Moving__FinishedFunc();
+	void Moving__UpdateFunc();
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void SetInteractionEnabled(bool State);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

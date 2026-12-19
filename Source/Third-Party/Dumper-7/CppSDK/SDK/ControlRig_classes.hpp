@@ -10,15 +10,15 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "CoreUObject_classes.hpp"
 #include "RigVM_structs.hpp"
 #include "RigVM_classes.hpp"
-#include "ControlRig_structs.hpp"
 #include "Constraints_structs.hpp"
 #include "Constraints_classes.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
+#include "ControlRig_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "CoreUObject_classes.hpp"
 #include "AnimationCore_structs.hpp"
 #include "MovieSceneTracks_structs.hpp"
 #include "MovieSceneTracks_classes.hpp"
@@ -29,36 +29,6 @@
 
 
 SDK_NAMESPACE_START
-
-// Class ControlRig.ControlRigShapeLibraryLink
-// 0x0048 (0x0150 - 0x0108)
-class UControlRigShapeLibraryLink final : public UNameSpacedUserData
-{
-public:
-	TSoftObjectPtr<class UControlRigShapeLibrary> ShapeLibrary;                                      // 0x0108(0x0030)(Edit, BlueprintVisible, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class FName>                           ShapeNames;                                        // 0x0138(0x0010)(ZeroConstructor, Transient, Protected, NativeAccessSpecifierProtected)
-	class UControlRigShapeLibrary*                ShapeLibraryCached;                                // 0x0148(0x0008)(ZeroConstructor, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected, TObjectPtr)
-
-public:
-	void SetShapeLibrary(TSoftObjectPtr<class UControlRigShapeLibrary> InShapeLibrary);
-
-	TSoftObjectPtr<class UControlRigShapeLibrary> GetShapeLibrary() const;
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("ControlRigShapeLibraryLink")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"ControlRigShapeLibraryLink")
-	}
-	static class UControlRigShapeLibraryLink* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UControlRigShapeLibraryLink>();
-	}
-};
-DUMPER7_ASSERTS_UControlRigShapeLibraryLink;
 
 // Class ControlRig.RigHierarchyProvider
 // 0x0008 (0x0008 - 0x0000)
@@ -155,6 +125,36 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UControlRig;
+
+// Class ControlRig.ControlRigShapeLibraryLink
+// 0x0048 (0x0150 - 0x0108)
+class UControlRigShapeLibraryLink final : public UNameSpacedUserData
+{
+public:
+	TSoftObjectPtr<class UControlRigShapeLibrary> ShapeLibrary;                                      // 0x0108(0x0030)(Edit, BlueprintVisible, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class FName>                           ShapeNames;                                        // 0x0138(0x0010)(ZeroConstructor, Transient, Protected, NativeAccessSpecifierProtected)
+	class UControlRigShapeLibrary*                ShapeLibraryCached;                                // 0x0148(0x0008)(ZeroConstructor, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected, TObjectPtr)
+
+public:
+	void SetShapeLibrary(TSoftObjectPtr<class UControlRigShapeLibrary> InShapeLibrary);
+
+	TSoftObjectPtr<class UControlRigShapeLibrary> GetShapeLibrary() const;
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("ControlRigShapeLibraryLink")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"ControlRigShapeLibraryLink")
+	}
+	static class UControlRigShapeLibraryLink* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UControlRigShapeLibraryLink>();
+	}
+};
+DUMPER7_ASSERTS_UControlRigShapeLibraryLink;
 
 // Class ControlRig.ModularRig
 // 0x01A0 (0x0C88 - 0x0AE8)

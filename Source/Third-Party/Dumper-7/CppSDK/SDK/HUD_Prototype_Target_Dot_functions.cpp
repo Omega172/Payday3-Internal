@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function HUD_Prototype_Target_Dot.HUD_Prototype_Target_Dot_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UHUD_Prototype_Target_Dot_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function HUD_Prototype_Target_Dot.HUD_Prototype_Target_Dot_C.ExecuteUbergraph_HUD_Prototype_Target_Dot
 // (Final, UbergraphFunction)
 // Parameters:
@@ -31,18 +43,6 @@ void UHUD_Prototype_Target_Dot_C::ExecuteUbergraph_HUD_Prototype_Target_Dot(int3
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function HUD_Prototype_Target_Dot.HUD_Prototype_Target_Dot_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UHUD_Prototype_Target_Dot_C::Construct()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

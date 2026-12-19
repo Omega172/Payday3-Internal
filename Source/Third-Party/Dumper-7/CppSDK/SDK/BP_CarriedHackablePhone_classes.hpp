@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -38,14 +38,14 @@ public:
 	class UMaterialInstanceDynamic*               DisTexture;                                        // 0x0448(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void Timeline_InRange__UpdateFunc();
-	void Timeline_InRange__FinishedFunc();
-	void ExecuteUbergraph_BP_CarriedHackablePhone(int32 EntryPoint);
-	void BP_OnPlayerInRangeChecked(const bool bInRange_BP_OnPlayerInRangeChecked, const bool bWasInRange_BP_OnPlayerInRangeChecked, const float Progress_BP_OnPlayerInRangeChecked);
-	void BP_OnHackStarted(bool bIsLocallyControlled_BP_OnHackStarted);
-	void BP_OnHackComplete();
 	void BP_OnHackAborted();
+	void BP_OnHackComplete();
+	void BP_OnHackStarted(bool bIsLocallyControlled);
+	void BP_OnPlayerInRangeChecked(const bool bInRange, const bool bWasInRange, const float Progress);
+	void ExecuteUbergraph_BP_CarriedHackablePhone(int32 EntryPoint);
+	void Timeline_InRange__FinishedFunc();
+	void Timeline_InRange__UpdateFunc();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

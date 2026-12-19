@@ -16,573 +16,179 @@
 
 SDK_NAMESPACE_START
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.VaultHint
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// ESBZDialogEndedReason                   Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.ActionPhaseStarted
+// (Event, Public, BlueprintEvent)
 
-void AG_Murk_Scripting_C::VaultHint(ESBZDialogEndedReason Reason)
+void AG_Murk_Scripting_C::ActionPhaseStarted()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VaultHint", FnName));
-
-	Params::G_Murk_Scripting_C_VaultHint Parms{};
-
-	Parms.Reason = Reason;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.VaultGateFollowUp
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::VaultGateFollowUp()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VaultGateFollowUp", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.UpdateSecureMainLootObjective
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const struct FSBZBagHandle&             SecuredBagHandle                                       (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_Murk_Scripting_C::UpdateSecureMainLootObjective(const struct FSBZBagHandle& SecuredBagHandle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSecureMainLootObjective", FnName));
-
-	Params::G_Murk_Scripting_C_UpdateSecureMainLootObjective Parms{};
-
-	Parms.SecuredBagHandle = std::move(SecuredBagHandle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.TryActivateSecureZone
+// Function G_Murk_Scripting.G_Murk_Scripting_C.ActivateFirstObjective
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::TryActivateSecureZone()
+void AG_Murk_Scripting_C::ActivateFirstObjective()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryActivateSecureZone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateFirstObjective", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.TryActivateEscapeZone
+// Function G_Murk_Scripting.G_Murk_Scripting_C.ActivateOBJWaitforEscape
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::TryActivateEscapeZone()
+void AG_Murk_Scripting_C::ActivateOBJWaitforEscape()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryActivateEscapeZone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateOBJWaitforEscape", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.TryActivateChopperEscape
+// Function G_Murk_Scripting.G_Murk_Scripting_C.AddDigitalKeyWP
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::TryActivateChopperEscape()
+void AG_Murk_Scripting_C::AddDigitalKeyWP()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryActivateChopperEscape", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddDigitalKeyWP", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.SSDFound
+// Function G_Murk_Scripting.G_Murk_Scripting_C.AddKeycardWP
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::SSDFound()
+void AG_Murk_Scripting_C::AddKeycardWP()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SSDFound", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddKeycardWP", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Should Add Train Hack Panel WP
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.AddSSDWaypoint
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::AddSSDWaypoint()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddSSDWaypoint", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.AddWhiteboardHintObjective
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32                                   TrainIndex                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool*                                   ShouldAddWP                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_Murk_Scripting_C::Should_Add_Train_Hack_Panel_WP(int32 TrainIndex, bool* ShouldAddWP)
+void AG_Murk_Scripting_C::AddWhiteboardHintObjective(int32 TrainIndex)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Should Add Train Hack Panel WP", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddWhiteboardHintObjective", FnName));
 
-	Params::G_Murk_Scripting_C_Should_Add_Train_Hack_Panel_WP Parms{};
+	Params::G_Murk_Scripting_C_AddWhiteboardHintObjective Parms{};
 
 	Parms.TrainIndex = TrainIndex;
 
 	UObject::ProcessEvent(Func, &Parms);
-
-	if (ShouldAddWP != nullptr)
-		*ShouldAddWP = Parms.ShouldAddWP;
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.SetupWhiteboard
+// Function G_Murk_Scripting.G_Murk_Scripting_C.AttemptActivateSecureObjective
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::SetupWhiteboard()
+void AG_Murk_Scripting_C::AttemptActivateSecureObjective()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupWhiteboard", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AttemptActivateSecureObjective", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.setupTrainDoors
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ASBZRandomizedRoom*               room                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const TSoftObjectPtr<class UObject>     CarLevel                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::setupTrainDoors(class ASBZRandomizedRoom* room, const TSoftObjectPtr<class UObject> CarLevel)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setupTrainDoors", FnName));
-
-	Params::G_Murk_Scripting_C_setupTrainDoors Parms{};
-
-	Parms.room = room;
-	Parms.CarLevel = CarLevel;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.SetupEscapeVan
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BindSabotagePoints
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::SetupEscapeVan()
+void AG_Murk_Scripting_C::BindSabotagePoints()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupEscapeVan", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BindSabotagePoints", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.SetPONRTimer
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::SetPONRTimer()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPONRTimer", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.RestoreSecureObjectives
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::RestoreSecureObjectives()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RestoreSecureObjectives", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.ResetSecureLoot
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::ResetSecureLoot()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetSecureLoot", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.RemoteGateFollowUp
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::RemoteGateFollowUp()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoteGateFollowUp", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.RandomizeTrainCars
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::RandomizeTrainCars()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeTrainCars", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.RandomizeSecureRoom
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::RandomizeSecureRoom()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeSecureRoom", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.RandomizeEscape
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::RandomizeEscape()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeEscape", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.RandomizeDigitalKey
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::RandomizeDigitalKey()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeDigitalKey", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.RandomizeAmmo
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::RandomizeAmmo()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeAmmo", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.PlayVOCountLootBags
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::PlayVOCountLootBags()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayVOCountLootBags", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.PlayScoutVO
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::PlayScoutVO()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayScoutVO", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.PlaceKeypad
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::PlaceKeypad()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaceKeypad", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.PlaceInterruptPoint_Keycard
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::PlaceInterruptPoint_Keycard()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaceInterruptPoint_Keycard", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.PlaceInterruptPoint_Digital
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::PlaceInterruptPoint_Digital()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaceInterruptPoint_Digital", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.PhoneWorkerFound
-// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ASBZCharacter*                    FoundBy                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::PhoneWorkerFound(class ASBZCharacter* FoundBy)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PhoneWorkerFound", FnName));
-
-	Params::G_Murk_Scripting_C_PhoneWorkerFound Parms{};
-
-	Parms.FoundBy = FoundBy;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OptionalInternalSecurityBypassedForXP
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   Amount                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::OptionalInternalSecurityBypassedForXP(int32 Amount)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OptionalInternalSecurityBypassedForXP", FnName));
-
-	Params::G_Murk_Scripting_C_OptionalInternalSecurityBypassedForXP Parms{};
-
-	Parms.Amount = Amount;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OnWhiteboardInteracted
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::OnWhiteboardInteracted(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWhiteboardInteracted", FnName));
-
-	Params::G_Murk_Scripting_C_OnWhiteboardInteracted Parms{};
-
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OnSabotaged_Keycard
-// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::OnSabotaged_Keycard(bool bSabotaged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSabotaged_Keycard", FnName));
-
-	Params::G_Murk_Scripting_C_OnSabotaged_Keycard Parms{};
-
-	Parms.bSabotaged = bSabotaged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OnSabotaged_Digital
-// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::OnSabotaged_Digital(bool bSabotaged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSabotaged_Digital", FnName));
-
-	Params::G_Murk_Scripting_C_OnSabotaged_Digital Parms{};
-
-	Parms.bSabotaged = bSabotaged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OnRandomPlacementStarted
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BlackScreenStarted
 // (Event, Public, BlueprintEvent)
 
-void AG_Murk_Scripting_C::OnRandomPlacementStarted()
+void AG_Murk_Scripting_C::BlackScreenStarted()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomPlacementStarted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OnPreplanningAssetsTagsApplied
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FGameplayTagContainer&     PreplanningTagContainer_OnPreplanningAssetsTagsApplied (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_117_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_Murk_Scripting_C::OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer_OnPreplanningAssetsTagsApplied)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_117_SBZHackableActorDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreplanningAssetsTagsApplied", FnName));
-
-	Params::G_Murk_Scripting_C_OnPreplanningAssetsTagsApplied Parms{};
-
-	Parms.PreplanningTagContainer_OnPreplanningAssetsTagsApplied = std::move(PreplanningTagContainer_OnPreplanningAssetsTagsApplied);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OnPlayerPickedUpBag
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// const struct FSBZBagHandle&             BagHandle_OnPlayerPickedUpBag                          (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_Murk_Scripting_C::OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle_OnPlayerPickedUpBag)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerPickedUpBag", FnName));
-
-	Params::G_Murk_Scripting_C_OnPlayerPickedUpBag Parms{};
-
-	Parms.BagHandle_OnPlayerPickedUpBag = std::move(BagHandle_OnPlayerPickedUpBag);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OnLevelModifiersApplied
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// ESBZDifficulty                          InDifficulty_OnLevelModifiersApplied                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TArray<ESBZSecurityCompany>&      InCompanies_OnLevelModifiersApplied                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_Murk_Scripting_C::OnLevelModifiersApplied(ESBZDifficulty InDifficulty_OnLevelModifiersApplied, const TArray<ESBZSecurityCompany>& InCompanies_OnLevelModifiersApplied)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLevelModifiersApplied", FnName));
-
-	Params::G_Murk_Scripting_C_OnLevelModifiersApplied Parms{};
-
-	Parms.InDifficulty_OnLevelModifiersApplied = InDifficulty_OnLevelModifiersApplied;
-	Parms.InCompanies_OnLevelModifiersApplied = std::move(InCompanies_OnLevelModifiersApplied);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OnAllRandomizedRoomsPlaced
-// (Event, Public, BlueprintEvent)
-
-void AG_Murk_Scripting_C::OnAllRandomizedRoomsPlaced()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAllRandomizedRoomsPlaced", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_117_SBZHackableActorDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OnAckCompleteInteraction_Event_0
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_124_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_Murk_Scripting_C::OnAckCompleteInteraction_Event_0(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_124_SBZHackableActorDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAckCompleteInteraction_Event_0", FnName));
-
-	Params::G_Murk_Scripting_C_OnAckCompleteInteraction_Event_0 Parms{};
-
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
-	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.OBJActivateFlare
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::OBJActivateFlare()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OBJActivateFlare", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_124_SBZHackableActorDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.KeyItemCountChangedEvent
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const struct FSBZKeyItemCountChangedEvent&KeyItemCountChangedEventData                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_70_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_Murk_Scripting_C::KeyItemCountChangedEvent(const struct FSBZKeyItemCountChangedEvent& KeyItemCountChangedEventData)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_70_SBZHackableActorDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"KeyItemCountChangedEvent", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_70_SBZHackableActorDelegate__DelegateSignature", FnName));
 
-	Params::G_Murk_Scripting_C_KeyItemCountChangedEvent Parms{};
-
-	Parms.KeyItemCountChangedEventData = std::move(KeyItemCountChangedEventData);
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.KeycardHint
-// (BlueprintCallable, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_83_SBZHackableActorInterruptedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 // Parameters:
-// ESBZDialogEndedReason                   Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZHackableActorInterruptReason        Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_Murk_Scripting_C::KeycardHint(ESBZDialogEndedReason Reason)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_83_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"KeycardHint", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_83_SBZHackableActorInterruptedDelegate__DelegateSignature", FnName));
 
-	Params::G_Murk_Scripting_C_KeycardHint Parms{};
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_83_SBZHackableActorInterruptedDelegate__DelegateSignature Parms{};
 
 	Parms.Reason = Reason;
 
@@ -590,433 +196,77 @@ void AG_Murk_Scripting_C::KeycardHint(ESBZDialogEndedReason Reason)
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.KeycardGateFollowUp
-// (BlueprintCallable, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_97_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_Murk_Scripting_C::KeycardGateFollowUp()
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_97_SBZHackableActorDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"KeycardGateFollowUp", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_97_SBZHackableActorDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.KeycardFound
-// (BlueprintCallable, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_137_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_Murk_Scripting_C::KeycardFound()
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_137_SBZHackableActorDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"KeycardFound", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_137_SBZHackableActorDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.InternalSecurityBypassedForXP
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_146_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_146_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_146_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_77_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_77_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_77_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_90_SBZHackableActorInterruptedDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 // Parameters:
-// int32                                   Amount                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZHackableActorInterruptReason        Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_Murk_Scripting_C::InternalSecurityBypassedForXP(int32 Amount)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_90_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalSecurityBypassedForXP", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_90_SBZHackableActorInterruptedDelegate__DelegateSignature", FnName));
 
-	Params::G_Murk_Scripting_C_InternalSecurityBypassedForXP Parms{};
-
-	Parms.Amount = Amount;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.HelicopterHasArrived
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::HelicopterHasArrived()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HelicopterHasArrived", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.HeistStateChanged
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// EPD3HeistState                          OldHeistState_HeistStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EPD3HeistState                          CurrentHeistState_HeistStateChanged                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeistStateChanged", FnName));
-
-	Params::G_Murk_Scripting_C_HeistStateChanged Parms{};
-
-	Parms.OldHeistState_HeistStateChanged = OldHeistState_HeistStateChanged;
-	Parms.CurrentHeistState_HeistStateChanged = CurrentHeistState_HeistStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.HandleOpenDoorsPP
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::HandleOpenDoorsPP()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleOpenDoorsPP", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.HandleLoudObjectiveActivation
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::HandleLoudObjectiveActivation()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleLoudObjectiveActivation", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.HandleDisableSecureObjectives
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::HandleDisableSecureObjectives()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleDisableSecureObjectives", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.ExecuteUbergraph_G_Murk_Scripting
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::ExecuteUbergraph_G_Murk_Scripting(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "G_Murk_Scripting_C", "ExecuteUbergraph_G_Murk_Scripting", FuncInfo);
-
-	Params::G_Murk_Scripting_C_ExecuteUbergraph_G_Murk_Scripting Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_VaultUnlocked
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_VaultUnlocked()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_VaultUnlocked", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_SetKeycardHackSabotageEnabled
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bIsEnabled                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::Event_SetKeycardHackSabotageEnabled(bool bIsEnabled)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_SetKeycardHackSabotageEnabled", FnName));
-
-	Params::G_Murk_Scripting_C_Event_SetKeycardHackSabotageEnabled Parms{};
-
-	Parms.bIsEnabled = bIsEnabled;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_SetDigitalHackSabotageEnabled
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bIsEnabled                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::Event_SetDigitalHackSabotageEnabled(bool bIsEnabled)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_SetDigitalHackSabotageEnabled", FnName));
-
-	Params::G_Murk_Scripting_C_Event_SetDigitalHackSabotageEnabled Parms{};
-
-	Parms.bIsEnabled = bIsEnabled;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_PlayerInsideRemote
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_PlayerInsideRemote()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_PlayerInsideRemote", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_PlayerAccessedControlRoom
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_PlayerAccessedControlRoom()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_PlayerAccessedControlRoom", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_MainLootBaggedRemote
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_MainLootBaggedRemote()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_MainLootBaggedRemote", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_MainLootBagged
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_MainLootBagged()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_MainLootBagged", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_KeycardGateUnlocked
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_KeycardGateUnlocked()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_KeycardGateUnlocked", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_HackDoneReadyToUnlock
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_HackDoneReadyToUnlock()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_HackDoneReadyToUnlock", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_FoundOptionalLoot
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_FoundOptionalLoot()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_FoundOptionalLoot", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_FoundMainLootVault
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_FoundMainLootVault()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_FoundMainLootVault", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_FoundMainLootRemote
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_FoundMainLootRemote()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_FoundMainLootRemote", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_FoundMainLootKeycard
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_FoundMainLootKeycard()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_FoundMainLootKeycard", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_FoundMainLootDigital
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_FoundMainLootDigital()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_FoundMainLootDigital", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_DigitalGateUnlocked
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_DigitalGateUnlocked()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_DigitalGateUnlocked", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_AccessedMainLootVault
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_AccessedMainLootVault()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_AccessedMainLootVault", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_AccessedMainLootKeycard
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_AccessedMainLootKeycard()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_AccessedMainLootKeycard", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_AccessedMainLootDigital
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::Event_AccessedMainLootDigital()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_AccessedMainLootDigital", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.DroneHint
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::DroneHint()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DroneHint", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.DriveInLoudGetaway
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::DriveInLoudGetaway()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DriveInLoudGetaway", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.DisableStealthSecureAndEscape
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::DisableStealthSecureAndEscape()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableStealthSecureAndEscape", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.DisableKeyItemsWaypointsAndOutlines
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::DisableKeyItemsWaypointsAndOutlines()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableKeyItemsWaypointsAndOutlines", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.DisableBoardsLoud
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::DisableBoardsLoud()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableBoardsLoud", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.DigitalKeyHint
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// ESBZDialogEndedReason                   Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::DigitalKeyHint(ESBZDialogEndedReason Reason)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DigitalKeyHint", FnName));
-
-	Params::G_Murk_Scripting_C_DigitalKeyHint Parms{};
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_90_SBZHackableActorInterruptedDelegate__DelegateSignature Parms{};
 
 	Parms.Reason = Reason;
 
@@ -1024,833 +274,679 @@ void AG_Murk_Scripting_C::DigitalKeyHint(ESBZDialogEndedReason Reason)
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.DigitalKeyHackingDone
-// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::DigitalKeyHackingDone()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DigitalKeyHackingDone", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.DigitalGateFollowUp
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::DigitalGateFollowUp()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DigitalGateFollowUp", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.DestroyMainAndOptionalLoot
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::DestroyMainAndOptionalLoot()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyMainAndOptionalLoot", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.DefineVaultCarLocationVariables
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::DefineVaultCarLocationVariables()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DefineVaultCarLocationVariables", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.CountMaxLoot
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::CountMaxLoot()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CountMaxLoot", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.CompleteInfiltrateObjective
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_Murk_Scripting_C::CompleteInfiltrateObjective()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CompleteInfiltrateObjective", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_4_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_4_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_4_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_4_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_3_K2Node_ActorBoundEvent_17_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_3_K2Node_ActorBoundEvent_17_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_3_K2Node_ActorBoundEvent_17_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_3_K2Node_ActorBoundEvent_17_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_2_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_2_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_2_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_2_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_1_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_1_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_1_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_1_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_PlayerInsideYard_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_PlayerInsideYard_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_PlayerInsideYard_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_PlayerInsideYard_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerEscapeVolume_Escape_Stealth_Boat_K2Node_ActorBoundEvent_38_SBZEscapeTimerDelegate__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerEscapeVolume_Escape_Stealth_Boat_K2Node_ActorBoundEvent_38_SBZEscapeTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerEscapeVolume_Escape_Stealth_Boat_K2Node_ActorBoundEvent_38_SBZEscapeTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_44_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_44_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_44_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_44_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
-
-	Parms.DeadPawn = DeadPawn;
-	Parms.Spawner = Spawner;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_23_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_23_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_23_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_23_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_43_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_43_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_43_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_43_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
-
-	Parms.DeadPawn = DeadPawn;
-	Parms.Spawner = Spawner;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_40_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_40_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_40_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_40_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
-
-	Parms.DeadPawn = DeadPawn;
-	Parms.Spawner = Spawner;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZDestroyGroup_ServerRack_K2Node_ActorBoundEvent_7_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature
-// (HasOutParams, BlueprintEvent)
-// Parameters:
-// const TArray<class AActor*>&            KeptActors                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const TArray<class AActor*>&            DestroyedActors                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZDestroyGroup_ServerRack_K2Node_ActorBoundEvent_7_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature(const TArray<class AActor*>& KeptActors, const TArray<class AActor*>& DestroyedActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZDestroyGroup_ServerRack_K2Node_ActorBoundEvent_7_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZDestroyGroup_ServerRack_K2Node_ActorBoundEvent_7_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.KeptActors = std::move(KeptActors);
-	Parms.DestroyedActors = std::move(DestroyedActors);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZDestroyGroup_KeycardRack_K2Node_ActorBoundEvent_1_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature
-// (HasOutParams, BlueprintEvent)
-// Parameters:
-// const TArray<class AActor*>&            KeptActors                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const TArray<class AActor*>&            DestroyedActors                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZDestroyGroup_KeycardRack_K2Node_ActorBoundEvent_1_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature(const TArray<class AActor*>& KeptActors, const TArray<class AActor*>& DestroyedActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZDestroyGroup_KeycardRack_K2Node_ActorBoundEvent_1_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZDestroyGroup_KeycardRack_K2Node_ActorBoundEvent_1_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.KeptActors = std::move(KeptActors);
-	Parms.DestroyedActors = std::move(DestroyedActors);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_Boat_K2Node_ActorBoundEvent_36_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_Boat_K2Node_ActorBoundEvent_36_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_Boat_K2Node_ActorBoundEvent_36_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_Boat_K2Node_ActorBoundEvent_36_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZBagTriggerVolume_MainLoot_Boat_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZBagTriggerVolume_MainLoot_Boat_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZBagTriggerVolume_MainLoot_Boat_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZBagTriggerVolume_MainLoot_Boat_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Sky_Scripting_SBZPlayerStart_7_K2Node_ActorBoundEvent_62_SBZOnPlayerStartUsedSignature__DelegateSignature
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_13_SBZHackableActorDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// class ASBZCharacter*                    SBZCharacter                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsPlayer                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_Murk_Scripting_C::BndEvt__G_Sky_Scripting_SBZPlayerStart_7_K2Node_ActorBoundEvent_62_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_13_SBZHackableActorDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Sky_Scripting_SBZPlayerStart_7_K2Node_ActorBoundEvent_62_SBZOnPlayerStartUsedSignature__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Sky_Scripting_SBZPlayerStart_7_K2Node_ActorBoundEvent_62_SBZOnPlayerStartUsedSignature__DelegateSignature Parms{};
-
-	Parms.SBZCharacter = SBZCharacter;
-	Parms.bIsPlayer = bIsPlayer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Sky_Scripting_SBZPlayerStart_5_K2Node_ActorBoundEvent_57_SBZOnPlayerStartUsedSignature__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// class ASBZCharacter*                    SBZCharacter                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsPlayer                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Sky_Scripting_SBZPlayerStart_5_K2Node_ActorBoundEvent_57_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Sky_Scripting_SBZPlayerStart_5_K2Node_ActorBoundEvent_57_SBZOnPlayerStartUsedSignature__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Sky_Scripting_SBZPlayerStart_5_K2Node_ActorBoundEvent_57_SBZOnPlayerStartUsedSignature__DelegateSignature Parms{};
-
-	Parms.SBZCharacter = SBZCharacter;
-	Parms.bIsPlayer = bIsPlayer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Sky_Scripting_SBZPlayerStart_3_K2Node_ActorBoundEvent_51_SBZOnPlayerStartUsedSignature__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// class ASBZCharacter*                    SBZCharacter                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsPlayer                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Sky_Scripting_SBZPlayerStart_3_K2Node_ActorBoundEvent_51_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Sky_Scripting_SBZPlayerStart_3_K2Node_ActorBoundEvent_51_SBZOnPlayerStartUsedSignature__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Sky_Scripting_SBZPlayerStart_3_K2Node_ActorBoundEvent_51_SBZOnPlayerStartUsedSignature__DelegateSignature Parms{};
-
-	Parms.SBZCharacter = SBZCharacter;
-	Parms.bIsPlayer = bIsPlayer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature Parms{};
-
-	Parms.Spline = Spline;
-	Parms.Actor = Actor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_13_SBZHackableActorDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_4_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_4_SBZHackableActorDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_4_SBZHackableActorDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_71_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_71_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_71_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_27_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_27_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_27_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_28_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_28_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_28_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_48_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_48_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_48_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_50_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_50_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_50_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_74_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_74_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_74_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_30_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_30_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_30_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_52_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_52_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_52_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_75_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_75_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_75_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_31_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_31_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_31_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_53_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_53_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_53_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_32_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_32_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_32_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_78_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_78_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_78_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_33_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_33_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_33_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_55_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_55_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_55_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_79_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_79_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_79_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_34_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_34_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_34_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_56_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_56_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_56_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_80_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_80_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_80_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_37_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_37_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_37_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_58_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_58_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_58_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_81_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_81_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_81_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_39_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_39_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_39_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_59_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_59_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_59_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_82_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_82_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_82_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_41_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_41_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_41_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_60_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_60_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_60_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_84_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_84_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_84_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_42_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_42_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_42_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_61_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_61_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_61_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_85_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_85_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_85_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_45_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_45_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_45_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_63_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_63_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_63_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_86_SBZHackableActorDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_86_SBZHackableActorDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_86_SBZHackableActorDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room2_1_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room2_1_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room2_1_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_1_K2Node_ActorBoundEvent_108_SBZOnCodeEntered__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_1_K2Node_ActorBoundEvent_108_SBZOnCodeEntered__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_1_K2Node_ActorBoundEvent_108_SBZOnCodeEntered__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_2_K2Node_ActorBoundEvent_109_SBZOnCodeEntered__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_2_K2Node_ActorBoundEvent_109_SBZOnCodeEntered__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_2_K2Node_ActorBoundEvent_109_SBZOnCodeEntered__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_3_K2Node_ActorBoundEvent_110_SBZOnCodeEntered__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_3_K2Node_ActorBoundEvent_110_SBZOnCodeEntered__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_3_K2Node_ActorBoundEvent_110_SBZOnCodeEntered__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_4_K2Node_ActorBoundEvent_111_SBZOnCodeEntered__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_4_K2Node_ActorBoundEvent_111_SBZOnCodeEntered__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_4_K2Node_ActorBoundEvent_111_SBZOnCodeEntered__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_5_K2Node_ActorBoundEvent_112_SBZOnCodeEntered__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_5_K2Node_ActorBoundEvent_112_SBZOnCodeEntered__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_5_K2Node_ActorBoundEvent_112_SBZOnCodeEntered__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_6_K2Node_ActorBoundEvent_113_SBZOnCodeEntered__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_6_K2Node_ActorBoundEvent_113_SBZOnCodeEntered__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_6_K2Node_ActorBoundEvent_113_SBZOnCodeEntered__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_7_K2Node_ActorBoundEvent_114_SBZOnCodeEntered__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_7_K2Node_ActorBoundEvent_114_SBZOnCodeEntered__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_7_K2Node_ActorBoundEvent_114_SBZOnCodeEntered__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Signalflare2_K2Node_ActorBoundEvent_69_OnInteracted__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Signalflare2_K2Node_ActorBoundEvent_69_OnInteracted__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Signalflare2_K2Node_ActorBoundEvent_69_OnInteracted__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Signalflare_2_K2Node_ActorBoundEvent_19_OnInteracted__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Signalflare_2_K2Node_ActorBoundEvent_19_OnInteracted__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Signalflare_2_K2Node_ActorBoundEvent_19_OnInteracted__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_MainLoot_Chopper2_K2Node_ActorBoundEvent_67_SBZBagEnteredDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_MainLoot_Chopper2_K2Node_ActorBoundEvent_67_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_MainLoot_Chopper2_K2Node_ActorBoundEvent_67_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_Murk_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn_K2Node_ActorBoundEvent_3_SBZSplineOnEndReached__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn_K2Node_ActorBoundEvent_3_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn_K2Node_ActorBoundEvent_3_SBZSplineOnEndReached__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn_K2Node_ActorBoundEvent_3_SBZSplineOnEndReached__DelegateSignature Parms{};
-
-	Parms.Spline = Spline;
-	Parms.Actor = Actor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn2_K2Node_ActorBoundEvent_64_SBZSplineOnEndReached__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn2_K2Node_ActorBoundEvent_64_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn2_K2Node_ActorBoundEvent_64_SBZSplineOnEndReached__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn2_K2Node_ActorBoundEvent_64_SBZSplineOnEndReached__DelegateSignature Parms{};
-
-	Parms.Spline = Spline;
-	Parms.Actor = Actor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_StealthAddSuspense_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_StealthAddSuspense_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_StealthAddSuspense_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_StealthAddSuspense_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_Scout_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_Scout_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_Scout_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_Scout_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerStart1_K2Node_ActorBoundEvent_49_SBZOnPlayerStartUsedSignature__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-// Parameters:
-// class ASBZCharacter*                    SBZCharacter                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsPlayer                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerStart1_K2Node_ActorBoundEvent_49_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerStart1_K2Node_ActorBoundEvent_49_SBZOnPlayerStartUsedSignature__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZPlayerStart1_K2Node_ActorBoundEvent_49_SBZOnPlayerStartUsedSignature__DelegateSignature Parms{};
-
-	Parms.SBZCharacter = SBZCharacter;
-	Parms.bIsPlayer = bIsPlayer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice_1_K2Node_ActorBoundEvent_105_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice_1_K2Node_ActorBoundEvent_105_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice_1_K2Node_ActorBoundEvent_105_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice_1_K2Node_ActorBoundEvent_105_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice2_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice2_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice2_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice2_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper_K2Node_ActorBoundEvent_11_SBZEscapeTimerDelegate__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper_K2Node_ActorBoundEvent_11_SBZEscapeTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper_K2Node_ActorBoundEvent_11_SBZEscapeTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper2_K2Node_ActorBoundEvent_68_SBZEscapeTimerDelegate__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper2_K2Node_ActorBoundEvent_68_SBZEscapeTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper2_K2Node_ActorBoundEvent_68_SBZEscapeTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_8_Escape_K2Node_ActorBoundEvent_65_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_8_Escape_K2Node_ActorBoundEvent_65_SBZOnObjective__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_8_Escape_K2Node_ActorBoundEvent_65_SBZOnObjective__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_82_SecureAllOpt_Fewer_K2Node_ActorBoundEvent_87_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_82_SecureAllOpt_Fewer_K2Node_ActorBoundEvent_87_SBZOnObjective__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_82_SecureAllOpt_Fewer_K2Node_ActorBoundEvent_87_SBZOnObjective__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_81_SecureAllOpt_K2Node_ActorBoundEvent_88_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_81_SecureAllOpt_K2Node_ActorBoundEvent_88_SBZOnObjective__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_81_SecureAllOpt_K2Node_ActorBoundEvent_88_SBZOnObjective__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_334_BreachGamma_K2Node_ActorBoundEvent_4_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_334_BreachGamma_K2Node_ActorBoundEvent_4_SBZOnObjective__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_334_BreachGamma_K2Node_ActorBoundEvent_4_SBZOnObjective__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_324_BreachBeta_K2Node_ActorBoundEvent_21_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_324_BreachBeta_K2Node_ActorBoundEvent_21_SBZOnObjective__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_324_BreachBeta_K2Node_ActorBoundEvent_21_SBZOnObjective__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_314_BreachAlpha_K2Node_ActorBoundEvent_12_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_314_BreachAlpha_K2Node_ActorBoundEvent_12_SBZOnObjective__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_314_BreachAlpha_K2Node_ActorBoundEvent_12_SBZOnObjective__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper2_K2Node_ActorBoundEvent_66_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper2_K2Node_ActorBoundEvent_66_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper2_K2Node_ActorBoundEvent_66_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper2_K2Node_ActorBoundEvent_66_SBZBagEnteredDelegate__DelegateSignature Parms{};
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_MainLoot_Chopper2_K2Node_ActorBoundEvent_67_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
 	Parms.Volume = Volume;
 	Parms.Bag = Bag;
@@ -1882,19 +978,19 @@ void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_MainLoot_
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_MainLoot_Chopper2_K2Node_ActorBoundEvent_67_SBZBagEnteredDelegate__DelegateSignature
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper2_K2Node_ActorBoundEvent_66_SBZBagEnteredDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_MainLoot_Chopper2_K2Node_ActorBoundEvent_67_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper2_K2Node_ActorBoundEvent_66_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_MainLoot_Chopper2_K2Node_ActorBoundEvent_67_SBZBagEnteredDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper2_K2Node_ActorBoundEvent_66_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_MainLoot_Chopper2_K2Node_ActorBoundEvent_67_SBZBagEnteredDelegate__DelegateSignature Parms{};
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper2_K2Node_ActorBoundEvent_66_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
 	Parms.Volume = Volume;
 	Parms.Bag = Bag;
@@ -1904,921 +1000,1825 @@ void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_MainLoot_
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Signalflare_2_K2Node_ActorBoundEvent_19_OnInteracted__DelegateSignature
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature
 // (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Signalflare_2_K2Node_ActorBoundEvent_19_OnInteracted__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Signalflare_2_K2Node_ActorBoundEvent_19_OnInteracted__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Signalflare2_K2Node_ActorBoundEvent_69_OnInteracted__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Signalflare2_K2Node_ActorBoundEvent_69_OnInteracted__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Signalflare2_K2Node_ActorBoundEvent_69_OnInteracted__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_7_K2Node_ActorBoundEvent_114_SBZOnCodeEntered__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_7_K2Node_ActorBoundEvent_114_SBZOnCodeEntered__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_7_K2Node_ActorBoundEvent_114_SBZOnCodeEntered__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_6_K2Node_ActorBoundEvent_113_SBZOnCodeEntered__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_6_K2Node_ActorBoundEvent_113_SBZOnCodeEntered__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_6_K2Node_ActorBoundEvent_113_SBZOnCodeEntered__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_5_K2Node_ActorBoundEvent_112_SBZOnCodeEntered__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_5_K2Node_ActorBoundEvent_112_SBZOnCodeEntered__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_5_K2Node_ActorBoundEvent_112_SBZOnCodeEntered__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_4_K2Node_ActorBoundEvent_111_SBZOnCodeEntered__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_4_K2Node_ActorBoundEvent_111_SBZOnCodeEntered__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_4_K2Node_ActorBoundEvent_111_SBZOnCodeEntered__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_3_K2Node_ActorBoundEvent_110_SBZOnCodeEntered__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_3_K2Node_ActorBoundEvent_110_SBZOnCodeEntered__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_3_K2Node_ActorBoundEvent_110_SBZOnCodeEntered__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_2_K2Node_ActorBoundEvent_109_SBZOnCodeEntered__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_2_K2Node_ActorBoundEvent_109_SBZOnCodeEntered__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_2_K2Node_ActorBoundEvent_109_SBZOnCodeEntered__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_Keypad_1_K2Node_ActorBoundEvent_108_SBZOnCodeEntered__DelegateSignature
-// (BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_Keypad_1_K2Node_ActorBoundEvent_108_SBZOnCodeEntered__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_Keypad_1_K2Node_ActorBoundEvent_108_SBZOnCodeEntered__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room2_1_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room2_1_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room2_1_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackingZoneController_Room1_1_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_86_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_86_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_86_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_63_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_63_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_63_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_45_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_45_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_B_K2Node_ActorBoundEvent_45_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_85_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_85_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_85_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_61_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_61_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_61_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_42_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_42_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_07_A_K2Node_ActorBoundEvent_42_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_84_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_84_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_84_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_60_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_60_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_60_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_41_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_41_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_B_K2Node_ActorBoundEvent_41_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_82_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_82_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_82_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_59_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_59_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_59_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_39_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_39_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_06_A_K2Node_ActorBoundEvent_39_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_81_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_81_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_81_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_58_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_58_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_58_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_37_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_37_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_B_K2Node_ActorBoundEvent_37_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_80_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_80_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_80_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_56_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_56_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_56_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_34_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_34_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_05_A_K2Node_ActorBoundEvent_34_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_79_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_79_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_79_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_55_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_55_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_55_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_33_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_33_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_B_K2Node_ActorBoundEvent_33_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_78_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_78_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_78_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_54_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_32_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_32_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_04_A_K2Node_ActorBoundEvent_32_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_76_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_53_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_53_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_53_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_31_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_31_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_B_K2Node_ActorBoundEvent_31_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_75_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_75_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_75_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_52_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_52_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_52_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_30_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_30_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_03_A_K2Node_ActorBoundEvent_30_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_74_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_74_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_74_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_50_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_50_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_50_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_73_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_48_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_48_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_48_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_28_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_28_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_02_A_K2Node_ActorBoundEvent_28_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_72_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_29_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_27_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_27_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_B_K2Node_ActorBoundEvent_27_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_71_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_71_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_71_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_4_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_4_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_4_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_13_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_13_SBZHackableActorDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_HackableTrainDoor_Panel_01_A_K2Node_ActorBoundEvent_13_SBZHackableActorDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_90_SBZHackableActorInterruptedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
 // Parameters:
-// ESBZHackableActorInterruptReason        Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_90_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_90_SBZHackableActorInterruptedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_90_SBZHackableActorInterruptedDelegate__DelegateSignature Parms{};
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZBagTriggerVolume_OptionalLoot_Chopper_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
-	Parms.Reason = Reason;
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_77_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_314_BreachAlpha_K2Node_ActorBoundEvent_12_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_77_SBZHackableActorDelegate__DelegateSignature()
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_314_BreachAlpha_K2Node_ActorBoundEvent_12_SBZOnObjective__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_77_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_314_BreachAlpha_K2Node_ActorBoundEvent_12_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_146_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_324_BreachBeta_K2Node_ActorBoundEvent_21_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_146_SBZHackableActorDelegate__DelegateSignature()
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_324_BreachBeta_K2Node_ActorBoundEvent_21_SBZOnObjective__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_146_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_324_BreachBeta_K2Node_ActorBoundEvent_21_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_334_BreachGamma_K2Node_ActorBoundEvent_4_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature()
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_334_BreachGamma_K2Node_ActorBoundEvent_4_SBZOnObjective__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_139_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_334_BreachGamma_K2Node_ActorBoundEvent_4_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_137_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_81_SecureAllOpt_K2Node_ActorBoundEvent_88_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_137_SBZHackableActorDelegate__DelegateSignature()
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_81_SecureAllOpt_K2Node_ActorBoundEvent_88_SBZOnObjective__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_2_01_K2Node_ActorBoundEvent_137_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_81_SecureAllOpt_K2Node_ActorBoundEvent_88_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_97_SBZHackableActorDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_82_SecureAllOpt_Fewer_K2Node_ActorBoundEvent_87_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_97_SBZHackableActorDelegate__DelegateSignature()
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_82_SecureAllOpt_Fewer_K2Node_ActorBoundEvent_87_SBZOnObjective__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_97_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_82_SecureAllOpt_Fewer_K2Node_ActorBoundEvent_87_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_83_SBZHackableActorInterruptedDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZObjective_8_Escape_K2Node_ActorBoundEvent_65_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZObjective_8_Escape_K2Node_ActorBoundEvent_65_SBZOnObjective__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZObjective_8_Escape_K2Node_ActorBoundEvent_65_SBZOnObjective__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper2_K2Node_ActorBoundEvent_68_SBZEscapeTimerDelegate__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper2_K2Node_ActorBoundEvent_68_SBZEscapeTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper2_K2Node_ActorBoundEvent_68_SBZEscapeTimerDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper_K2Node_ActorBoundEvent_11_SBZEscapeTimerDelegate__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper_K2Node_ActorBoundEvent_11_SBZEscapeTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_Chopper_K2Node_ActorBoundEvent_11_SBZEscapeTimerDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice2_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// ESBZHackableActorInterruptReason        Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_83_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason)
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice2_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_83_SBZHackableActorInterruptedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice2_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_83_SBZHackableActorInterruptedDelegate__DelegateSignature Parms{};
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice2_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.Reason = Reason;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_70_SBZHackableActorDelegate__DelegateSignature
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice_1_K2Node_ActorBoundEvent_105_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice_1_K2Node_ActorBoundEvent_105_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice_1_K2Node_ActorBoundEvent_105_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZPlayerLookAtTriggeredVoice_1_K2Node_ActorBoundEvent_105_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerStart1_K2Node_ActorBoundEvent_49_SBZOnPlayerStartUsedSignature__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// class ASBZCharacter*                    SBZCharacter                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsPlayer                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_70_SBZHackableActorDelegate__DelegateSignature()
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerStart1_K2Node_ActorBoundEvent_49_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_70_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerStart1_K2Node_ActorBoundEvent_49_SBZOnPlayerStartUsedSignature__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZPlayerStart1_K2Node_ActorBoundEvent_49_SBZOnPlayerStartUsedSignature__DelegateSignature Parms{};
+
+	Parms.SBZCharacter = SBZCharacter;
+	Parms.bIsPlayer = bIsPlayer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_Scout_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_Scout_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_Scout_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_Scout_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_StealthAddSuspense_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_StealthAddSuspense_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_StealthAddSuspense_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZPlayerTriggerVolume_StealthAddSuspense_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn2_K2Node_ActorBoundEvent_64_SBZSplineOnEndReached__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn2_K2Node_ActorBoundEvent_64_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn2_K2Node_ActorBoundEvent_64_SBZSplineOnEndReached__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn2_K2Node_ActorBoundEvent_64_SBZSplineOnEndReached__DelegateSignature Parms{};
+
+	Parms.Spline = Spline;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn_K2Node_ActorBoundEvent_3_SBZSplineOnEndReached__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn_K2Node_ActorBoundEvent_3_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn_K2Node_ActorBoundEvent_3_SBZSplineOnEndReached__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Murk_Scripting_SBZTrafficSpline_Escape_FlyIn_K2Node_ActorBoundEvent_3_SBZSplineOnEndReached__DelegateSignature Parms{};
+
+	Parms.Spline = Spline;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_124_SBZHackableActorDelegate__DelegateSignature
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature Parms{};
+
+	Parms.Spline = Spline;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Sky_Scripting_SBZPlayerStart_3_K2Node_ActorBoundEvent_51_SBZOnPlayerStartUsedSignature__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// class ASBZCharacter*                    SBZCharacter                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsPlayer                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_124_SBZHackableActorDelegate__DelegateSignature()
+void AG_Murk_Scripting_C::BndEvt__G_Sky_Scripting_SBZPlayerStart_3_K2Node_ActorBoundEvent_51_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_124_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Sky_Scripting_SBZPlayerStart_3_K2Node_ActorBoundEvent_51_SBZOnPlayerStartUsedSignature__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::G_Murk_Scripting_C_BndEvt__G_Sky_Scripting_SBZPlayerStart_3_K2Node_ActorBoundEvent_51_SBZOnPlayerStartUsedSignature__DelegateSignature Parms{};
+
+	Parms.SBZCharacter = SBZCharacter;
+	Parms.bIsPlayer = bIsPlayer;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_117_SBZHackableActorDelegate__DelegateSignature
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Sky_Scripting_SBZPlayerStart_5_K2Node_ActorBoundEvent_57_SBZOnPlayerStartUsedSignature__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// class ASBZCharacter*                    SBZCharacter                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsPlayer                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_Murk_Scripting_C::BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_117_SBZHackableActorDelegate__DelegateSignature()
+void AG_Murk_Scripting_C::BndEvt__G_Sky_Scripting_SBZPlayerStart_5_K2Node_ActorBoundEvent_57_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Murk_Scripting_BP_GenericHackableComputer_ControlRoom_1_01_K2Node_ActorBoundEvent_117_SBZHackableActorDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Sky_Scripting_SBZPlayerStart_5_K2Node_ActorBoundEvent_57_SBZOnPlayerStartUsedSignature__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Sky_Scripting_SBZPlayerStart_5_K2Node_ActorBoundEvent_57_SBZOnPlayerStartUsedSignature__DelegateSignature Parms{};
+
+	Parms.SBZCharacter = SBZCharacter;
+	Parms.bIsPlayer = bIsPlayer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Sky_Scripting_SBZPlayerStart_7_K2Node_ActorBoundEvent_62_SBZOnPlayerStartUsedSignature__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// class ASBZCharacter*                    SBZCharacter                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsPlayer                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Sky_Scripting_SBZPlayerStart_7_K2Node_ActorBoundEvent_62_SBZOnPlayerStartUsedSignature__DelegateSignature(class ASBZCharacter* SBZCharacter, bool bIsPlayer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Sky_Scripting_SBZPlayerStart_7_K2Node_ActorBoundEvent_62_SBZOnPlayerStartUsedSignature__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Sky_Scripting_SBZPlayerStart_7_K2Node_ActorBoundEvent_62_SBZOnPlayerStartUsedSignature__DelegateSignature Parms{};
+
+	Parms.SBZCharacter = SBZCharacter;
+	Parms.bIsPlayer = bIsPlayer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZBagTriggerVolume_MainLoot_Boat_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZBagTriggerVolume_MainLoot_Boat_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZBagTriggerVolume_MainLoot_Boat_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZBagTriggerVolume_MainLoot_Boat_K2Node_ActorBoundEvent_35_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_Boat_K2Node_ActorBoundEvent_36_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_Boat_K2Node_ActorBoundEvent_36_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_Boat_K2Node_ActorBoundEvent_36_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_Boat_K2Node_ActorBoundEvent_36_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZBagTriggerVolume_OptionalLoot_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZDestroyGroup_KeycardRack_K2Node_ActorBoundEvent_1_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature
+// (HasOutParams, BlueprintEvent)
+// Parameters:
+// const TArray<class AActor*>&            KeptActors                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const TArray<class AActor*>&            DestroyedActors                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZDestroyGroup_KeycardRack_K2Node_ActorBoundEvent_1_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature(const TArray<class AActor*>& KeptActors, const TArray<class AActor*>& DestroyedActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZDestroyGroup_KeycardRack_K2Node_ActorBoundEvent_1_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZDestroyGroup_KeycardRack_K2Node_ActorBoundEvent_1_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.KeptActors = std::move(KeptActors);
+	Parms.DestroyedActors = std::move(DestroyedActors);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZDestroyGroup_ServerRack_K2Node_ActorBoundEvent_7_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature
+// (HasOutParams, BlueprintEvent)
+// Parameters:
+// const TArray<class AActor*>&            KeptActors                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const TArray<class AActor*>&            DestroyedActors                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZDestroyGroup_ServerRack_K2Node_ActorBoundEvent_7_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature(const TArray<class AActor*>& KeptActors, const TArray<class AActor*>& DestroyedActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZDestroyGroup_ServerRack_K2Node_ActorBoundEvent_7_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZDestroyGroup_ServerRack_K2Node_ActorBoundEvent_7_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.KeptActors = std::move(KeptActors);
+	Parms.DestroyedActors = std::move(DestroyedActors);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_2_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_40_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_40_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_40_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey1_K2Node_ActorBoundEvent_40_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
+
+	Parms.DeadPawn = DeadPawn;
+	Parms.Spawner = Spawner;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_43_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_43_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_43_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey2_7_K2Node_ActorBoundEvent_43_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
+
+	Parms.DeadPawn = DeadPawn;
+	Parms.Spawner = Spawner;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_23_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_23_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_23_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_23_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_44_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            DeadPawn                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPawnSpawnPredefined*          Spawner                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_44_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature(class APawn* DeadPawn, class ASBZPawnSpawnPredefined* Spawner)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_44_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPawnSpawnPredefined_DigitalKey3_9_K2Node_ActorBoundEvent_44_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature Parms{};
+
+	Parms.DeadPawn = DeadPawn;
+	Parms.Spawner = Spawner;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerEscapeVolume_Escape_Stealth_Boat_K2Node_ActorBoundEvent_38_SBZEscapeTimerDelegate__DelegateSignature
+// (BlueprintEvent)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerEscapeVolume_Escape_Stealth_Boat_K2Node_ActorBoundEvent_38_SBZEscapeTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerEscapeVolume_Escape_Stealth_Boat_K2Node_ActorBoundEvent_38_SBZEscapeTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BlackScreenStarted
-// (Event, Public, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_PlayerInsideYard_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_Murk_Scripting_C::BlackScreenStarted()
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_PlayerInsideYard_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_PlayerInsideYard_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_PlayerInsideYard_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.BindSabotagePoints
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_1_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_1_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_1_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_1_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_2_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_2_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_2_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_2_K2Node_ActorBoundEvent_16_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_3_K2Node_ActorBoundEvent_17_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_3_K2Node_ActorBoundEvent_17_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_3_K2Node_ActorBoundEvent_17_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_3_K2Node_ActorBoundEvent_17_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_4_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_4_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_4_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_Murk_Scripting_C_BndEvt__G_Station_Scripting_SBZPlayerTriggerVolume_VentHint_4_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.CompleteInfiltrateObjective
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::BindSabotagePoints()
+void AG_Murk_Scripting_C::CompleteInfiltrateObjective()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BindSabotagePoints", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CompleteInfiltrateObjective", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.AttemptActivateSecureObjective
+// Function G_Murk_Scripting.G_Murk_Scripting_C.CountMaxLoot
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::CountMaxLoot()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CountMaxLoot", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.DefineVaultCarLocationVariables
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::AttemptActivateSecureObjective()
+void AG_Murk_Scripting_C::DefineVaultCarLocationVariables()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AttemptActivateSecureObjective", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DefineVaultCarLocationVariables", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.AddWhiteboardHintObjective
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   TrainIndex                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.DestroyMainAndOptionalLoot
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::AddWhiteboardHintObjective(int32 TrainIndex)
+void AG_Murk_Scripting_C::DestroyMainAndOptionalLoot()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddWhiteboardHintObjective", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyMainAndOptionalLoot", FnName));
 
-	Params::G_Murk_Scripting_C_AddWhiteboardHintObjective Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.DigitalGateFollowUp
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::DigitalGateFollowUp()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DigitalGateFollowUp", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.DigitalKeyHackingDone
+// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::DigitalKeyHackingDone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DigitalKeyHackingDone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.DigitalKeyHint
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESBZDialogEndedReason                   Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::DigitalKeyHint(ESBZDialogEndedReason Reason)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DigitalKeyHint", FnName));
+
+	Params::G_Murk_Scripting_C_DigitalKeyHint Parms{};
+
+	Parms.Reason = Reason;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.DisableBoardsLoud
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::DisableBoardsLoud()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableBoardsLoud", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.DisableKeyItemsWaypointsAndOutlines
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::DisableKeyItemsWaypointsAndOutlines()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableKeyItemsWaypointsAndOutlines", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.DisableStealthSecureAndEscape
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::DisableStealthSecureAndEscape()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableStealthSecureAndEscape", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.DriveInLoudGetaway
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::DriveInLoudGetaway()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DriveInLoudGetaway", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.DroneHint
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::DroneHint()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DroneHint", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_AccessedMainLootDigital
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_AccessedMainLootDigital()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_AccessedMainLootDigital", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_AccessedMainLootKeycard
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_AccessedMainLootKeycard()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_AccessedMainLootKeycard", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_AccessedMainLootVault
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_AccessedMainLootVault()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_AccessedMainLootVault", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_DigitalGateUnlocked
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_DigitalGateUnlocked()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_DigitalGateUnlocked", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_FoundMainLootDigital
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_FoundMainLootDigital()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_FoundMainLootDigital", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_FoundMainLootKeycard
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_FoundMainLootKeycard()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_FoundMainLootKeycard", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_FoundMainLootRemote
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_FoundMainLootRemote()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_FoundMainLootRemote", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_FoundMainLootVault
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_FoundMainLootVault()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_FoundMainLootVault", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_FoundOptionalLoot
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_FoundOptionalLoot()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_FoundOptionalLoot", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_HackDoneReadyToUnlock
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_HackDoneReadyToUnlock()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_HackDoneReadyToUnlock", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_KeycardGateUnlocked
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_KeycardGateUnlocked()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_KeycardGateUnlocked", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_MainLootBagged
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_MainLootBagged()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_MainLootBagged", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_MainLootBaggedRemote
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_MainLootBaggedRemote()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_MainLootBaggedRemote", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_PlayerAccessedControlRoom
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_PlayerAccessedControlRoom()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_PlayerAccessedControlRoom", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_PlayerInsideRemote
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_PlayerInsideRemote()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_PlayerInsideRemote", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_SetDigitalHackSabotageEnabled
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bIsEnabled                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::Event_SetDigitalHackSabotageEnabled(bool bIsEnabled)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_SetDigitalHackSabotageEnabled", FnName));
+
+	Params::G_Murk_Scripting_C_Event_SetDigitalHackSabotageEnabled Parms{};
+
+	Parms.bIsEnabled = bIsEnabled;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_SetKeycardHackSabotageEnabled
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bIsEnabled                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::Event_SetKeycardHackSabotageEnabled(bool bIsEnabled)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_SetKeycardHackSabotageEnabled", FnName));
+
+	Params::G_Murk_Scripting_C_Event_SetKeycardHackSabotageEnabled Parms{};
+
+	Parms.bIsEnabled = bIsEnabled;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Event_VaultUnlocked
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::Event_VaultUnlocked()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_VaultUnlocked", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.ExecuteUbergraph_G_Murk_Scripting
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::ExecuteUbergraph_G_Murk_Scripting(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "G_Murk_Scripting_C", "ExecuteUbergraph_G_Murk_Scripting", FuncInfo);
+
+	Params::G_Murk_Scripting_C_ExecuteUbergraph_G_Murk_Scripting Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.HandleDisableSecureObjectives
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::HandleDisableSecureObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleDisableSecureObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.HandleLoudObjectiveActivation
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::HandleLoudObjectiveActivation()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleLoudObjectiveActivation", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.HandleOpenDoorsPP
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::HandleOpenDoorsPP()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleOpenDoorsPP", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.HeistStateChanged
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// EPD3HeistState                          OldHeistState                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPD3HeistState                          CurrentHeistState                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeistStateChanged", FnName));
+
+	Params::G_Murk_Scripting_C_HeistStateChanged Parms{};
+
+	Parms.OldHeistState = OldHeistState;
+	Parms.CurrentHeistState = CurrentHeistState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.HelicopterHasArrived
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::HelicopterHasArrived()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HelicopterHasArrived", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.InternalSecurityBypassedForXP
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Amount                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::InternalSecurityBypassedForXP(int32 Amount)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalSecurityBypassedForXP", FnName));
+
+	Params::G_Murk_Scripting_C_InternalSecurityBypassedForXP Parms{};
+
+	Parms.Amount = Amount;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.KeycardFound
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::KeycardFound()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"KeycardFound", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.KeycardGateFollowUp
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::KeycardGateFollowUp()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"KeycardGateFollowUp", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.KeycardHint
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESBZDialogEndedReason                   Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::KeycardHint(ESBZDialogEndedReason Reason)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"KeycardHint", FnName));
+
+	Params::G_Murk_Scripting_C_KeycardHint Parms{};
+
+	Parms.Reason = Reason;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.KeyItemCountChangedEvent
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FSBZKeyItemCountChangedEvent&KeyItemCountChangedEventData                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+
+void AG_Murk_Scripting_C::KeyItemCountChangedEvent(const struct FSBZKeyItemCountChangedEvent& KeyItemCountChangedEventData)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"KeyItemCountChangedEvent", FnName));
+
+	Params::G_Murk_Scripting_C_KeyItemCountChangedEvent Parms{};
+
+	Parms.KeyItemCountChangedEventData = std::move(KeyItemCountChangedEventData);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OBJActivateFlare
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::OBJActivateFlare()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OBJActivateFlare", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OnAckCompleteInteraction_Event_0
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::OnAckCompleteInteraction_Event_0(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAckCompleteInteraction_Event_0", FnName));
+
+	Params::G_Murk_Scripting_C_OnAckCompleteInteraction_Event_0 Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OnAllRandomizedRoomsPlaced
+// (Event, Public, BlueprintEvent)
+
+void AG_Murk_Scripting_C::OnAllRandomizedRoomsPlaced()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAllRandomizedRoomsPlaced", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OnLevelModifiersApplied
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// ESBZDifficulty                          InDifficulty                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const TArray<ESBZSecurityCompany>&      InCompanies                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void AG_Murk_Scripting_C::OnLevelModifiersApplied(ESBZDifficulty InDifficulty, const TArray<ESBZSecurityCompany>& InCompanies)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLevelModifiersApplied", FnName));
+
+	Params::G_Murk_Scripting_C_OnLevelModifiersApplied Parms{};
+
+	Parms.InDifficulty = InDifficulty;
+	Parms.InCompanies = std::move(InCompanies);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OnPlayerPickedUpBag
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// const struct FSBZBagHandle&             BagHandle                                              (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_Murk_Scripting_C::OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerPickedUpBag", FnName));
+
+	Params::G_Murk_Scripting_C_OnPlayerPickedUpBag Parms{};
+
+	Parms.BagHandle = std::move(BagHandle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OnPreplanningAssetsTagsApplied
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FGameplayTagContainer&     PreplanningTagContainer                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void AG_Murk_Scripting_C::OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreplanningAssetsTagsApplied", FnName));
+
+	Params::G_Murk_Scripting_C_OnPreplanningAssetsTagsApplied Parms{};
+
+	Parms.PreplanningTagContainer = std::move(PreplanningTagContainer);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OnRandomPlacementStarted
+// (Event, Public, BlueprintEvent)
+
+void AG_Murk_Scripting_C::OnRandomPlacementStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomPlacementStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OnSabotaged_Digital
+// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::OnSabotaged_Digital(bool bSabotaged)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSabotaged_Digital", FnName));
+
+	Params::G_Murk_Scripting_C_OnSabotaged_Digital Parms{};
+
+	Parms.bSabotaged = bSabotaged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OnSabotaged_Keycard
+// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::OnSabotaged_Keycard(bool bSabotaged)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSabotaged_Keycard", FnName));
+
+	Params::G_Murk_Scripting_C_OnSabotaged_Keycard Parms{};
+
+	Parms.bSabotaged = bSabotaged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OnWhiteboardInteracted
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZBaseInteractableComponent*    Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsLocallyControlledInteractor                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::OnWhiteboardInteracted(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWhiteboardInteracted", FnName));
+
+	Params::G_Murk_Scripting_C_OnWhiteboardInteracted Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.OptionalInternalSecurityBypassedForXP
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Amount                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::OptionalInternalSecurityBypassedForXP(int32 Amount)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OptionalInternalSecurityBypassedForXP", FnName));
+
+	Params::G_Murk_Scripting_C_OptionalInternalSecurityBypassedForXP Parms{};
+
+	Parms.Amount = Amount;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.PhoneWorkerFound
+// (BlueprintAuthorityOnly, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ASBZCharacter*                    FoundBy                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::PhoneWorkerFound(class ASBZCharacter* FoundBy)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PhoneWorkerFound", FnName));
+
+	Params::G_Murk_Scripting_C_PhoneWorkerFound Parms{};
+
+	Parms.FoundBy = FoundBy;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.PlaceInterruptPoint_Digital
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::PlaceInterruptPoint_Digital()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaceInterruptPoint_Digital", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.PlaceInterruptPoint_Keycard
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::PlaceInterruptPoint_Keycard()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaceInterruptPoint_Keycard", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.PlaceKeypad
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::PlaceKeypad()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaceKeypad", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.PlayScoutVO
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::PlayScoutVO()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayScoutVO", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.PlayVOCountLootBags
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::PlayVOCountLootBags()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayVOCountLootBags", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.RandomizeAmmo
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::RandomizeAmmo()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeAmmo", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.RandomizeDigitalKey
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::RandomizeDigitalKey()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeDigitalKey", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.RandomizeEscape
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::RandomizeEscape()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeEscape", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.RandomizeSecureRoom
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::RandomizeSecureRoom()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeSecureRoom", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.RandomizeTrainCars
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::RandomizeTrainCars()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeTrainCars", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.RemoteGateFollowUp
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::RemoteGateFollowUp()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoteGateFollowUp", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.ResetSecureLoot
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::ResetSecureLoot()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetSecureLoot", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.RestoreSecureObjectives
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::RestoreSecureObjectives()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RestoreSecureObjectives", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.SetPONRTimer
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::SetPONRTimer()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPONRTimer", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.SetupEscapeVan
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::SetupEscapeVan()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupEscapeVan", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.setupTrainDoors
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ASBZRandomizedRoom*               room                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const TSoftObjectPtr<class UObject>     CarLevel                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::setupTrainDoors(class ASBZRandomizedRoom* room, const TSoftObjectPtr<class UObject> CarLevel)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setupTrainDoors", FnName));
+
+	Params::G_Murk_Scripting_C_setupTrainDoors Parms{};
+
+	Parms.room = room;
+	Parms.CarLevel = CarLevel;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.SetupWhiteboard
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void AG_Murk_Scripting_C::SetupWhiteboard()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupWhiteboard", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.Should Add Train Hack Panel WP
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// int32                                   TrainIndex                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool*                                   ShouldAddWP                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_Murk_Scripting_C::Should_Add_Train_Hack_Panel_WP(int32 TrainIndex, bool* ShouldAddWP)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Should Add Train Hack Panel WP", FnName));
+
+	Params::G_Murk_Scripting_C_Should_Add_Train_Hack_Panel_WP Parms{};
 
 	Parms.TrainIndex = TrainIndex;
 
 	UObject::ProcessEvent(Func, &Parms);
+
+	if (ShouldAddWP != nullptr)
+		*ShouldAddWP = Parms.ShouldAddWP;
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.AddSSDWaypoint
+// Function G_Murk_Scripting.G_Murk_Scripting_C.SSDFound
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::AddSSDWaypoint()
+void AG_Murk_Scripting_C::SSDFound()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddSSDWaypoint", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SSDFound", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.AddKeycardWP
+// Function G_Murk_Scripting.G_Murk_Scripting_C.TryActivateChopperEscape
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::AddKeycardWP()
+void AG_Murk_Scripting_C::TryActivateChopperEscape()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddKeycardWP", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryActivateChopperEscape", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.AddDigitalKeyWP
+// Function G_Murk_Scripting.G_Murk_Scripting_C.TryActivateEscapeZone
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::AddDigitalKeyWP()
+void AG_Murk_Scripting_C::TryActivateEscapeZone()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddDigitalKeyWP", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryActivateEscapeZone", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.ActivateOBJWaitforEscape
+// Function G_Murk_Scripting.G_Murk_Scripting_C.TryActivateSecureZone
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::ActivateOBJWaitforEscape()
+void AG_Murk_Scripting_C::TryActivateSecureZone()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateOBJWaitforEscape", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryActivateSecureZone", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.ActivateFirstObjective
+// Function G_Murk_Scripting.G_Murk_Scripting_C.UpdateSecureMainLootObjective
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FSBZBagHandle&             SecuredBagHandle                                       (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_Murk_Scripting_C::UpdateSecureMainLootObjective(const struct FSBZBagHandle& SecuredBagHandle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSecureMainLootObjective", FnName));
+
+	Params::G_Murk_Scripting_C_UpdateSecureMainLootObjective Parms{};
+
+	Parms.SecuredBagHandle = std::move(SecuredBagHandle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_Murk_Scripting.G_Murk_Scripting_C.VaultGateFollowUp
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_Murk_Scripting_C::ActivateFirstObjective()
+void AG_Murk_Scripting_C::VaultGateFollowUp()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateFirstObjective", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VaultGateFollowUp", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_Murk_Scripting.G_Murk_Scripting_C.ActionPhaseStarted
-// (Event, Public, BlueprintEvent)
+// Function G_Murk_Scripting.G_Murk_Scripting_C.VaultHint
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESBZDialogEndedReason                   Reason                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_Murk_Scripting_C::ActionPhaseStarted()
+void AG_Murk_Scripting_C::VaultHint(ESBZDialogEndedReason Reason)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VaultHint", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::G_Murk_Scripting_C_VaultHint Parms{};
+
+	Parms.Reason = Reason;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

@@ -16,21 +16,15 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_LoadoutMannequinScreen.WBP_LoadoutMannequinScreen_C.setText
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+// Function WBP_LoadoutMannequinScreen.WBP_LoadoutMannequinScreen_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
-void UWBP_LoadoutMannequinScreen_C::setText(const class FText& InText)
+void UWBP_LoadoutMannequinScreen_C::Construct()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setText", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	Params::WBP_LoadoutMannequinScreen_C_setText Parms{};
-
-	Parms.InText = std::move(InText);
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -52,15 +46,21 @@ void UWBP_LoadoutMannequinScreen_C::ExecuteUbergraph_WBP_LoadoutMannequinScreen(
 }
 
 
-// Function WBP_LoadoutMannequinScreen.WBP_LoadoutMannequinScreen_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+// Function WBP_LoadoutMannequinScreen.WBP_LoadoutMannequinScreen_C.setText
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
 
-void UWBP_LoadoutMannequinScreen_C::Construct()
+void UWBP_LoadoutMannequinScreen_C::setText(const class FText& InText)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setText", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::WBP_LoadoutMannequinScreen_C_setText Parms{};
+
+	Parms.InText = std::move(InText);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

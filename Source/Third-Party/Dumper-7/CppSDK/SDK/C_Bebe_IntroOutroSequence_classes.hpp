@@ -25,9 +25,9 @@ public:
 	class ALevelSequenceActor*                    C_Bebe_Master_2_ExecuteUbergraph_C_Bebe_IntroOutroSequence_RefProperty; // 0x03D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void OnIntroFinished();
-	void IntroSequenceChanged(bool bIsStarted_IntroSequenceChanged);
 	void ExecuteUbergraph_C_Bebe_IntroOutroSequence(int32 EntryPoint);
+	void IntroSequenceChanged(bool bIsStarted);
+	void OnIntroFinished();
 
 public:
 	static class UClass* StaticClass()

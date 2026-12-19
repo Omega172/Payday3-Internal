@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_LGT_SpotEmbedded_02_No_IES.BP_LGT_SpotEmbedded_02_No_IES_C.ExecuteUbergraph_BP_LGT_SpotEmbedded_02_No_IES
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LGT_SpotEmbedded_02_No_IES_C::ExecuteUbergraph_BP_LGT_SpotEmbedded_02_No_IES(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_LGT_SpotEmbedded_02_No_IES_C", "ExecuteUbergraph_BP_LGT_SpotEmbedded_02_No_IES", FuncInfo);
-
-	Params::BP_LGT_SpotEmbedded_02_No_IES_C_ExecuteUbergraph_BP_LGT_SpotEmbedded_02_No_IES Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_LGT_SpotEmbedded_02_No_IES.BP_LGT_SpotEmbedded_02_No_IES_C.BndEvt__BP_LGT_SpotEmbedded_02_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_LGT_SpotEmbedded_02_No_IES_C::BndEvt__BP_LGT_SpotEmbedded_02_SBZCosmeti
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LGT_SpotEmbedded_02_No_IES.BP_LGT_SpotEmbedded_02_No_IES_C.ExecuteUbergraph_BP_LGT_SpotEmbedded_02_No_IES
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LGT_SpotEmbedded_02_No_IES_C::ExecuteUbergraph_BP_LGT_SpotEmbedded_02_No_IES(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_LGT_SpotEmbedded_02_No_IES_C", "ExecuteUbergraph_BP_LGT_SpotEmbedded_02_No_IES", FuncInfo);
+
+	Params::BP_LGT_SpotEmbedded_02_No_IES_C_ExecuteUbergraph_BP_LGT_SpotEmbedded_02_No_IES Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

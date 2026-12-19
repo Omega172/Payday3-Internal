@@ -31,30 +31,30 @@ public:
 	class UWBP_ComputerTrueActive_C*              WBP_ComputerTrueActive;                            // 0x0330(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_ComputerUnlocked_C*                WBP_ComputerUnlocked;                              // 0x0338(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_Failed_C*                          WBP_Failed;                                        // 0x0340(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class WBP_HackingTimer_0::UWBP_HackingTimer_C* WBP_HackingTimer;                                 // 0x0348(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class WBP_HackingTimer::UWBP_HackingTimer_C*  WBP_HackingTimer;                                  // 0x0348(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_Interupted_C*                      WBP_Interupted;                                    // 0x0350(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 	class UWBP_StonkComplete_C*                   WBP_StonkComplete;                                 // 0x0358(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void UpdateUnlockDisplayText(const struct FSBZHackableDisplayText& NewDisplayText_UpdateUnlockDisplayText);
-	void UpdateSuccessText(const class FText& InText_UpdateSuccessText);
-	void updateKeypadPossibleCodes(const TArray<int32>& codes_updateKeypadPossibleCodes);
-	void updateInformation(const class FText& main_updateInformation, const class FText& secondary_updateInformation, const class FText& additional_updateInformation);
-	void updateHackingTimerProcessName(const class FText& InText_updateHackingTimerProcessName);
-	void updateHackingProgress(int32 progress_updateHackingProgress);
-	void UpdateEmailDisplayText(const struct FSBZHackableDisplayText& DisplayText_UpdateEmailDisplayText);
-	void Unlocked();
-	void Progressing();
-	void NotActive();
-	void Names();
-	void Interupted();
-	void HideAllWidgetsButOne(class UWidget* WidgetToShow);
-	void Failed();
-	void ExecuteUbergraph_WBP_StonkBase(int32 EntryPoint);
-	void Email();
-	void Done();
-	void Code();
 	void Active();
+	void Code();
+	void Done();
+	void Email();
+	void ExecuteUbergraph_WBP_StonkBase(int32 EntryPoint);
+	void Failed();
+	void HideAllWidgetsButOne(class UWidget* WidgetToShow);
+	void Interupted();
+	void Names();
+	void NotActive();
+	void Progressing();
+	void Unlocked();
+	void UpdateEmailDisplayText(const struct FSBZHackableDisplayText& DisplayText);
+	void updateHackingProgress(int32 progress);
+	void updateHackingTimerProcessName(const class FText& InText);
+	void updateInformation(const class FText& main, const class FText& secondary, const class FText& additional);
+	void updateKeypadPossibleCodes(const TArray<int32>& codes);
+	void UpdateSuccessText(const class FText& InText);
+	void UpdateUnlockDisplayText(const struct FSBZHackableDisplayText& NewDisplayText);
 
 public:
 	static class UClass* StaticClass()

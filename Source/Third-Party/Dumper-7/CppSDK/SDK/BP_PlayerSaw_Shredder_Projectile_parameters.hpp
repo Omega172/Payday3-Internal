@@ -10,22 +10,46 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_PlayerSaw_Shredder_Projectile.BP_PlayerSaw_Shredder_Projectile_C.ReceiveTick
-// 0x0004 (0x0004 - 0x0000)
-struct BP_PlayerSaw_Shredder_Projectile_C_ReceiveTick final
+// Function BP_PlayerSaw_Shredder_Projectile.BP_PlayerSaw_Shredder_Projectile_C.BndEvt__BP_PlayerSaw_Shredder_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Shredder_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature final
 {
 public:
-	float                                         DeltaSeconds_ReceiveTick;                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UActorComponent*                        Component;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bReset;                                            // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_PlayerSaw_Shredder_Projectile_C_ReceiveTick;
+DUMPER7_ASSERTS_BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Shredder_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature;
+
+// Function BP_PlayerSaw_Shredder_Projectile.BP_PlayerSaw_Shredder_Projectile_C.BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature
+// 0x0120 (0x0120 - 0x0000)
+struct BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature final
+{
+public:
+	struct FHitResult                             ImpactResult;                                      // 0x0000(0x0108)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
+	struct FVector                                ImpactVelocity;                                    // 0x0108(0x0018)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature;
+
+// Function BP_PlayerSaw_Shredder_Projectile.BP_PlayerSaw_Shredder_Projectile_C.BndEvt__BP_PlayerSaw_Silent_Projectile_SphereCollision_K2Node_ComponentBoundEvent_3_ComponentHitSignature__DelegateSignature
+// 0x0138 (0x0138 - 0x0000)
+struct BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Silent_Projectile_SphereCollision_K2Node_ComponentBoundEvent_3_ComponentHitSignature__DelegateSignature final
+{
+public:
+	class UPrimitiveComponent*                    HitComponent;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 OtherActor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UPrimitiveComponent*                    OtherComp;                                         // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                NormalImpulse;                                     // 0x0018(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FHitResult                             Hit;                                               // 0x0030(0x0108)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
+};
+DUMPER7_ASSERTS_BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Silent_Projectile_SphereCollision_K2Node_ComponentBoundEvent_3_ComponentHitSignature__DelegateSignature;
 
 // Function BP_PlayerSaw_Shredder_Projectile.BP_PlayerSaw_Shredder_Projectile_C.ExecuteUbergraph_BP_PlayerSaw_Shredder_Projectile
 // 0x03F8 (0x03F8 - 0x0000)
@@ -60,38 +84,14 @@ public:
 };
 DUMPER7_ASSERTS_BP_PlayerSaw_Shredder_Projectile_C_ExecuteUbergraph_BP_PlayerSaw_Shredder_Projectile;
 
-// Function BP_PlayerSaw_Shredder_Projectile.BP_PlayerSaw_Shredder_Projectile_C.BndEvt__BP_PlayerSaw_Silent_Projectile_SphereCollision_K2Node_ComponentBoundEvent_3_ComponentHitSignature__DelegateSignature
-// 0x0138 (0x0138 - 0x0000)
-struct BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Silent_Projectile_SphereCollision_K2Node_ComponentBoundEvent_3_ComponentHitSignature__DelegateSignature final
+// Function BP_PlayerSaw_Shredder_Projectile.BP_PlayerSaw_Shredder_Projectile_C.ReceiveTick
+// 0x0004 (0x0004 - 0x0000)
+struct BP_PlayerSaw_Shredder_Projectile_C_ReceiveTick final
 {
 public:
-	class UPrimitiveComponent*                    HitComponent;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 OtherActor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UPrimitiveComponent*                    OtherComp;                                         // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                NormalImpulse;                                     // 0x0018(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FHitResult                             Hit;                                               // 0x0030(0x0108)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
+	float                                         DeltaSeconds;                                      // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Silent_Projectile_SphereCollision_K2Node_ComponentBoundEvent_3_ComponentHitSignature__DelegateSignature;
-
-// Function BP_PlayerSaw_Shredder_Projectile.BP_PlayerSaw_Shredder_Projectile_C.BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature
-// 0x0120 (0x0120 - 0x0000)
-struct BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature final
-{
-public:
-	struct FHitResult                             ImpactResult;                                      // 0x0000(0x0108)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
-	struct FVector                                ImpactVelocity;                                    // 0x0108(0x0018)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Silent_Projectile_ProjectileMovementComponent_K2Node_ComponentBoundEvent_2_OnProjectileBounceDelegate__DelegateSignature;
-
-// Function BP_PlayerSaw_Shredder_Projectile.BP_PlayerSaw_Shredder_Projectile_C.BndEvt__BP_PlayerSaw_Shredder_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Shredder_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature final
-{
-public:
-	class UActorComponent*                        Component;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bReset;                                            // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_PlayerSaw_Shredder_Projectile_C_BndEvt__BP_PlayerSaw_Shredder_Projectile_TrailEffectComponent_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature;
+DUMPER7_ASSERTS_BP_PlayerSaw_Shredder_Projectile_C_ReceiveTick;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

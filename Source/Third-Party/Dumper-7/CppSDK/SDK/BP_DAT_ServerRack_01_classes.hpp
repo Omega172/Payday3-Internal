@@ -28,12 +28,12 @@ public:
 	TArray<class ABP_InteractableDataCenterServer_C*> servers;                                       // 0x0358(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, ExposeOnSpawn)
 
 public:
-	void validateServers();
-	void UserConstructionScript();
-	void onStateChanged(bool state, bool doCosmetics);
-	void onServerPickedUp(class ABP_InteractableDataCenterServer_C* server);
-	void ExecuteUbergraph_BP_DAT_ServerRack_01(int32 EntryPoint);
 	void autoAddServers();
+	void ExecuteUbergraph_BP_DAT_ServerRack_01(int32 EntryPoint);
+	void onServerPickedUp(class ABP_InteractableDataCenterServer_C* server);
+	void onStateChanged(bool state, bool doCosmetics);
+	void UserConstructionScript();
+	void validateServers();
 
 public:
 	static class UClass* StaticClass()

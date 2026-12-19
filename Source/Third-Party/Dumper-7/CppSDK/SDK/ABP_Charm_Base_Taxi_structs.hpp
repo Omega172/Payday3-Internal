@@ -33,4 +33,11 @@ public:
 };
 DUMPER7_ASSERTS_ABP_Charm_Base_Taxi__FAnimBlueprintGeneratedConstantData;
 
+// ScriptStruct ABP_Charm_Base_Taxi.ABP_Charm_Base_Taxi_C.AnimBlueprintGeneratedMutableData
+// 0x0000 (0x0001 - 0x0001)
+struct ABP_Charm_Base_Taxi::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
+{
+};
+DUMPER7_ASSERTS_ABP_Charm_Base_Taxi__FAnimBlueprintGeneratedMutableData;
+
 SDK_NAMESPACE_END

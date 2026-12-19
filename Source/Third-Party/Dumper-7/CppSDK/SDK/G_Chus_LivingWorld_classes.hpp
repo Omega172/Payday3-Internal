@@ -35,9 +35,9 @@ public:
 	class ASBZPawnSpawnPredefined*                SBZPawnSpawnPredefined1_Clerk2_ExecuteUbergraph_G_Chus_LivingWorld_RefProperty; // 0x0428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void Randomize_CivsClerks();
-	void ExecuteUbergraph_G_Chus_LivingWorld(int32 EntryPoint);
 	void ActionPhaseStarted();
+	void ExecuteUbergraph_G_Chus_LivingWorld(int32 EntryPoint);
+	void Randomize_CivsClerks();
 
 public:
 	static class UClass* StaticClass()

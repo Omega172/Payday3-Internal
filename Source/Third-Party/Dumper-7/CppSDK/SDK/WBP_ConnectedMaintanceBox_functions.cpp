@@ -16,167 +16,35 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.showScreenMain
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_ConnectedMaintanceBox_C::showScreenMain()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"showScreenMain", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.showScreenIntro
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_ConnectedMaintanceBox_C::showScreenIntro()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"showScreenIntro", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.showScreenError
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_ConnectedMaintanceBox_C::showScreenError()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"showScreenError", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.showScreenDisabled
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_ConnectedMaintanceBox_C::showScreenDisabled()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"showScreenDisabled", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.showScreenCompleted
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_ConnectedMaintanceBox_C::showScreenCompleted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"showScreenCompleted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetSymbol
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.ExecuteUbergraph_WBP_ConnectedMaintanceBox
+// (Final, UbergraphFunction)
 // Parameters:
-// int32                                   Index_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ConnectedMaintanceBox_C::SetSymbol(int32 Index_0)
+void UWBP_ConnectedMaintanceBox_C::ExecuteUbergraph_WBP_ConnectedMaintanceBox(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSymbol", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_ConnectedMaintanceBox_C", "ExecuteUbergraph_WBP_ConnectedMaintanceBox", FuncInfo);
 
-	Params::WBP_ConnectedMaintanceBox_C_SetSymbol Parms{};
+	Params::WBP_ConnectedMaintanceBox_C_ExecuteUbergraph_WBP_ConnectedMaintanceBox Parms{};
 
-	Parms.Index_0 = Index_0;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetModelNumber
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_ConnectedMaintanceBox_C::SetModelNumber(const class FText& InText)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetModelNumber", FnName));
-
-	Params::WBP_ConnectedMaintanceBox_C_SetModelNumber Parms{};
-
-	Parms.InText = std::move(InText);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetLastConnection
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_ConnectedMaintanceBox_C::SetLastConnection(const class FText& InText)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLastConnection", FnName));
-
-	Params::WBP_ConnectedMaintanceBox_C_SetLastConnection Parms{};
-
-	Parms.InText = std::move(InText);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetIntroText
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetCompetedText
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const class FText&                      In                                                     (BlueprintVisible, BlueprintReadOnly, Parm)
 
-void UWBP_ConnectedMaintanceBox_C::SetIntroText(const class FText& In)
+void UWBP_ConnectedMaintanceBox_C::SetCompetedText(const class FText& In)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIntroText", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCompetedText", FnName));
 
-	Params::WBP_ConnectedMaintanceBox_C_SetIntroText Parms{};
-
-	Parms.In = std::move(In);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetFirstConnection
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_ConnectedMaintanceBox_C::SetFirstConnection(const class FText& InText)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFirstConnection", FnName));
-
-	Params::WBP_ConnectedMaintanceBox_C_SetFirstConnection Parms{};
-
-	Parms.InText = std::move(InText);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetErrorText
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      In                                                     (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_ConnectedMaintanceBox_C::SetErrorText(const class FText& In)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetErrorText", FnName));
-
-	Params::WBP_ConnectedMaintanceBox_C_SetErrorText Parms{};
+	Params::WBP_ConnectedMaintanceBox_C_SetCompetedText Parms{};
 
 	Parms.In = std::move(In);
 
@@ -202,17 +70,17 @@ void UWBP_ConnectedMaintanceBox_C::SetDisabledText(const class FText& In)
 }
 
 
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetCompetedText
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetErrorText
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const class FText&                      In                                                     (BlueprintVisible, BlueprintReadOnly, Parm)
 
-void UWBP_ConnectedMaintanceBox_C::SetCompetedText(const class FText& In)
+void UWBP_ConnectedMaintanceBox_C::SetErrorText(const class FText& In)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCompetedText", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetErrorText", FnName));
 
-	Params::WBP_ConnectedMaintanceBox_C_SetCompetedText Parms{};
+	Params::WBP_ConnectedMaintanceBox_C_SetErrorText Parms{};
 
 	Parms.In = std::move(In);
 
@@ -220,21 +88,153 @@ void UWBP_ConnectedMaintanceBox_C::SetCompetedText(const class FText& In)
 }
 
 
-// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.ExecuteUbergraph_WBP_ConnectedMaintanceBox
-// (Final, UbergraphFunction)
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetFirstConnection
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
 
-void UWBP_ConnectedMaintanceBox_C::ExecuteUbergraph_WBP_ConnectedMaintanceBox(int32 EntryPoint)
+void UWBP_ConnectedMaintanceBox_C::SetFirstConnection(const class FText& InText)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_ConnectedMaintanceBox_C", "ExecuteUbergraph_WBP_ConnectedMaintanceBox", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFirstConnection", FnName));
 
-	Params::WBP_ConnectedMaintanceBox_C_ExecuteUbergraph_WBP_ConnectedMaintanceBox Parms{};
+	Params::WBP_ConnectedMaintanceBox_C_SetFirstConnection Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.InText = std::move(InText);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetIntroText
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      In                                                     (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_ConnectedMaintanceBox_C::SetIntroText(const class FText& In)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIntroText", FnName));
+
+	Params::WBP_ConnectedMaintanceBox_C_SetIntroText Parms{};
+
+	Parms.In = std::move(In);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetLastConnection
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_ConnectedMaintanceBox_C::SetLastConnection(const class FText& InText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLastConnection", FnName));
+
+	Params::WBP_ConnectedMaintanceBox_C_SetLastConnection Parms{};
+
+	Parms.InText = std::move(InText);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetModelNumber
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      InText                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_ConnectedMaintanceBox_C::SetModelNumber(const class FText& InText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetModelNumber", FnName));
+
+	Params::WBP_ConnectedMaintanceBox_C_SetModelNumber Parms{};
+
+	Parms.InText = std::move(InText);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.SetSymbol
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Index_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ConnectedMaintanceBox_C::SetSymbol(int32 Index_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSymbol", FnName));
+
+	Params::WBP_ConnectedMaintanceBox_C_SetSymbol Parms{};
+
+	Parms.Index_0 = Index_0;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.showScreenCompleted
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_ConnectedMaintanceBox_C::showScreenCompleted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"showScreenCompleted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.showScreenDisabled
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_ConnectedMaintanceBox_C::showScreenDisabled()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"showScreenDisabled", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.showScreenError
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_ConnectedMaintanceBox_C::showScreenError()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"showScreenError", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.showScreenIntro
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_ConnectedMaintanceBox_C::showScreenIntro()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"showScreenIntro", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_ConnectedMaintanceBox.WBP_ConnectedMaintanceBox_C.showScreenMain
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_ConnectedMaintanceBox_C::showScreenMain()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"showScreenMain", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

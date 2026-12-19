@@ -14,15 +14,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_StarEscortedController.BP_StarEscortedController_C.ReceivePossess
-// 0x0008 (0x0008 - 0x0000)
-struct BP_StarEscortedController_C_ReceivePossess final
-{
-public:
-	class APawn*                                  PossessedPawn_ReceivePossess;                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_StarEscortedController_C_ReceivePossess;
-
 // Function BP_StarEscortedController.BP_StarEscortedController_C.ExecuteUbergraph_BP_StarEscortedController
 // 0x0010 (0x0010 - 0x0000)
 struct BP_StarEscortedController_C_ExecuteUbergraph_BP_StarEscortedController final
@@ -33,6 +24,15 @@ public:
 	class APawn*                                  K2Node_Event_PossessedPawn;                        // 0x0008(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_StarEscortedController_C_ExecuteUbergraph_BP_StarEscortedController;
+
+// Function BP_StarEscortedController.BP_StarEscortedController_C.ReceivePossess
+// 0x0008 (0x0008 - 0x0000)
+struct BP_StarEscortedController_C_ReceivePossess final
+{
+public:
+	class APawn*                                  PossessedPawn;                                     // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_StarEscortedController_C_ReceivePossess;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

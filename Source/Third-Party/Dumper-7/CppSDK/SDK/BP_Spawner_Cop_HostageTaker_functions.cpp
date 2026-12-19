@@ -16,15 +16,23 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Spawner_Cop_HostageTaker.BP_Spawner_Cop_HostageTaker_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_Spawner_Cop_HostageTaker.BP_Spawner_Cop_HostageTaker_C.CustomEvent_0
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Spawner_Cop_HostageTaker_C::ReceiveBeginPlay()
+void ABP_Spawner_Cop_HostageTaker_C::CustomEvent_0(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent_0", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_Spawner_Cop_HostageTaker_C_CustomEvent_0 Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -46,23 +54,15 @@ void ABP_Spawner_Cop_HostageTaker_C::ExecuteUbergraph_BP_Spawner_Cop_HostageTake
 }
 
 
-// Function BP_Spawner_Cop_HostageTaker.BP_Spawner_Cop_HostageTaker_C.CustomEvent_0
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// Function BP_Spawner_Cop_HostageTaker.BP_Spawner_Cop_HostageTaker_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_Spawner_Cop_HostageTaker_C::CustomEvent_0(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void ABP_Spawner_Cop_HostageTaker_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent_0", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_Spawner_Cop_HostageTaker_C_CustomEvent_0 Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

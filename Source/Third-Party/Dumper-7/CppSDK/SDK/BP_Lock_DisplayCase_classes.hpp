@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Enum_LockCollisionSize_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Starbreeze_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
+#include "Enum_LockCollisionSize_structs.hpp"
+#include "Starbreeze_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -28,9 +28,9 @@ public:
 	Enum_LockCollisionSize                        Interaction_Collision_Size;                        // 0x03A0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
+	void BP_OnMiniGameSuccess(bool bDoCosmetics);
 	void ExecuteUbergraph_BP_Lock_DisplayCase(int32 EntryPoint);
-	void BP_OnMiniGameSuccess(bool bDoCosmetics_BP_OnMiniGameSuccess);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -29,11 +29,11 @@ public:
 	class UMaterialInstanceDynamic*               DynMat;                                            // 0x03F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void Timeline__UpdateFunc();
-	void Timeline__FinishedFunc();
-	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_PaPo_Mask(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void Timeline__FinishedFunc();
+	void Timeline__UpdateFunc();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

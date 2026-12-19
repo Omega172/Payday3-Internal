@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_EquipmentHelicopter.BP_EquipmentHelicopter_C
-// 0x0000 (0x09A0 - 0x09A0)
+// 0x0000 (0x0BC0 - 0x0BC0)
 class ABP_EquipmentHelicopter_C final : public ABP_EscapeHelicopter_C
 {
 public:

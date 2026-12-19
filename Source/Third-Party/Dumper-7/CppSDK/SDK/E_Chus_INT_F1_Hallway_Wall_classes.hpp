@@ -25,8 +25,8 @@ public:
 	class ASBZDestroyGroup*                       SBZDestroyGroup_ElevatorShaft_2_ExecuteUbergraph_E_Chus_INT_F1_Hallway_Wall_RefProperty; // 0x03D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_E_Chus_INT_F1_Hallway_Wall(int32 EntryPoint);
 	void ElevatorShaftPP();
+	void ExecuteUbergraph_E_Chus_INT_F1_Hallway_Wall(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

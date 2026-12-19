@@ -17,26 +17,16 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_ShootingRangeAccuracyManager.BP_ShootingRangeAccuracyManager_C.UserConstructionScript
-// 0x0040 (0x0040 - 0x0000)
-struct BP_ShootingRangeAccuracyManager_C_UserConstructionScript final
+// Function BP_ShootingRangeAccuracyManager.BP_ShootingRangeAccuracyManager_C.BndEvt__BP_ShootingRangeAccuracyManager_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_ShootingRangeAccuracyManager_C_BndEvt__BP_ShootingRangeAccuracyManager_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature final
 {
 public:
-	class FString                                 CallFunc_BuildString_Int_ReturnValue;              // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0010(0x0010)()
-	class FString                                 CallFunc_BuildString_Int_ReturnValue_1;            // 0x0020(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x0030(0x0010)()
+	class USBZBaseInteractableComponent*          Interactable_0;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_ShootingRangeAccuracyManager_C_UserConstructionScript;
-
-// Function BP_ShootingRangeAccuracyManager.BP_ShootingRangeAccuracyManager_C.MULTI_AddScore
-// 0x0004 (0x0004 - 0x0000)
-struct BP_ShootingRangeAccuracyManager_C_MULTI_AddScore final
-{
-public:
-	int32                                         Score;                                             // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_ShootingRangeAccuracyManager_C_MULTI_AddScore;
+DUMPER7_ASSERTS_BP_ShootingRangeAccuracyManager_C_BndEvt__BP_ShootingRangeAccuracyManager_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature;
 
 // Function BP_ShootingRangeAccuracyManager.BP_ShootingRangeAccuracyManager_C.ExecuteUbergraph_BP_ShootingRangeAccuracyManager
 // 0x0558 (0x0558 - 0x0000)
@@ -125,16 +115,26 @@ public:
 };
 DUMPER7_ASSERTS_BP_ShootingRangeAccuracyManager_C_ExecuteUbergraph_BP_ShootingRangeAccuracyManager;
 
-// Function BP_ShootingRangeAccuracyManager.BP_ShootingRangeAccuracyManager_C.BndEvt__BP_ShootingRangeAccuracyManager_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_ShootingRangeAccuracyManager_C_BndEvt__BP_ShootingRangeAccuracyManager_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature final
+// Function BP_ShootingRangeAccuracyManager.BP_ShootingRangeAccuracyManager_C.MULTI_AddScore
+// 0x0004 (0x0004 - 0x0000)
+struct BP_ShootingRangeAccuracyManager_C_MULTI_AddScore final
 {
 public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Score_0;                                           // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_ShootingRangeAccuracyManager_C_BndEvt__BP_ShootingRangeAccuracyManager_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature;
+DUMPER7_ASSERTS_BP_ShootingRangeAccuracyManager_C_MULTI_AddScore;
+
+// Function BP_ShootingRangeAccuracyManager.BP_ShootingRangeAccuracyManager_C.UserConstructionScript
+// 0x0040 (0x0040 - 0x0000)
+struct BP_ShootingRangeAccuracyManager_C_UserConstructionScript final
+{
+public:
+	class FString                                 CallFunc_BuildString_Int_ReturnValue;              // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0010(0x0010)()
+	class FString                                 CallFunc_BuildString_Int_ReturnValue_1;            // 0x0020(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x0030(0x0010)()
+};
+DUMPER7_ASSERTS_BP_ShootingRangeAccuracyManager_C_UserConstructionScript;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

@@ -16,36 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_UI_SharedHUD.WBP_UI_SharedHUD_C.ExecuteUbergraph_WBP_UI_SharedHUD
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_UI_SharedHUD_C::ExecuteUbergraph_WBP_UI_SharedHUD(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_UI_SharedHUD_C", "ExecuteUbergraph_WBP_UI_SharedHUD", FuncInfo);
-
-	Params::WBP_UI_SharedHUD_C_ExecuteUbergraph_WBP_UI_SharedHUD Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_UI_SharedHUD.WBP_UI_SharedHUD_C.OnInitialized
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_UI_SharedHUD_C::OnInitialized()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialized", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function WBP_UI_SharedHUD.WBP_UI_SharedHUD_C.SetFullHUD
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:

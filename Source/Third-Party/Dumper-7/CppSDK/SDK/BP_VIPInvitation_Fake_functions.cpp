@@ -16,21 +16,57 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_VIPInvitation_Fake.BP_VIPInvitation_Fake_C.ReceiveEndPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_VIPInvitation_Fake.BP_VIPInvitation_Fake_C.ExecuteUbergraph_BP_VIPInvitation_Fake
+// (Final, UbergraphFunction)
 // Parameters:
-// EEndPlayReason                          EndPlayReason_ReceiveEndPlay                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_VIPInvitation_Fake_C::ReceiveEndPlay(EEndPlayReason EndPlayReason_ReceiveEndPlay)
+void ABP_VIPInvitation_Fake_C::ExecuteUbergraph_BP_VIPInvitation_Fake(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_VIPInvitation_Fake_C", "ExecuteUbergraph_BP_VIPInvitation_Fake", FuncInfo);
 
-	Params::BP_VIPInvitation_Fake_C_ReceiveEndPlay Parms{};
+	Params::BP_VIPInvitation_Fake_C_ExecuteUbergraph_BP_VIPInvitation_Fake Parms{};
 
-	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_VIPInvitation_Fake.BP_VIPInvitation_Fake_C.GetSensorComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZSensorComponent*              ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class USBZSensorComponent* ABP_VIPInvitation_Fake_C::GetSensorComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSensorComponent", FnName));
+
+	Params::BP_VIPInvitation_Fake_C_GetSensorComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_VIPInvitation_Fake.BP_VIPInvitation_Fake_C.GetSensorOutlineComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZOutlineComponent*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class USBZOutlineComponent* ABP_VIPInvitation_Fake_C::GetSensorOutlineComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSensorOutlineComponent", FnName));
+
+	Params::BP_VIPInvitation_Fake_C_GetSensorOutlineComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 
@@ -46,55 +82,19 @@ void ABP_VIPInvitation_Fake_C::ReceiveBeginPlay()
 }
 
 
-// Function BP_VIPInvitation_Fake.BP_VIPInvitation_Fake_C.GetSensorOutlineComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function BP_VIPInvitation_Fake.BP_VIPInvitation_Fake_C.ReceiveEndPlay
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// class USBZOutlineComponent*             ReturnValue_GetSensorOutlineComponent                  (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// EEndPlayReason                          EndPlayReason                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-class USBZOutlineComponent* ABP_VIPInvitation_Fake_C::GetSensorOutlineComponent()
+void ABP_VIPInvitation_Fake_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSensorOutlineComponent", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
-	Params::BP_VIPInvitation_Fake_C_GetSensorOutlineComponent Parms{};
+	Params::BP_VIPInvitation_Fake_C_ReceiveEndPlay Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_VIPInvitation_Fake.BP_VIPInvitation_Fake_C.GetSensorComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZSensorComponent*              ReturnValue_GetSensorComponent                         (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class USBZSensorComponent* ABP_VIPInvitation_Fake_C::GetSensorComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSensorComponent", FnName));
-
-	Params::BP_VIPInvitation_Fake_C_GetSensorComponent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_VIPInvitation_Fake.BP_VIPInvitation_Fake_C.ExecuteUbergraph_BP_VIPInvitation_Fake
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_VIPInvitation_Fake_C::ExecuteUbergraph_BP_VIPInvitation_Fake(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_VIPInvitation_Fake_C", "ExecuteUbergraph_BP_VIPInvitation_Fake", FuncInfo);
-
-	Params::BP_VIPInvitation_Fake_C_ExecuteUbergraph_BP_VIPInvitation_Fake Parms{};
-
-	Parms.EntryPoint = EntryPoint;
+	Parms.EndPlayReason = EndPlayReason;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

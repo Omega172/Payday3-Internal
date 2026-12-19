@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_PlantPot_01_B_SmallDestruction1.BP_PlantPot_01_B_SmallDestruction1_C.ExecuteUbergraph_BP_PlantPot_01_B_SmallDestruction1
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_PlantPot_01_B_SmallDestruction1_C::ExecuteUbergraph_BP_PlantPot_01_B_SmallDestruction1(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_PlantPot_01_B_SmallDestruction1_C", "ExecuteUbergraph_BP_PlantPot_01_B_SmallDestruction1", FuncInfo);
-
-	Params::BP_PlantPot_01_B_SmallDestruction1_C_ExecuteUbergraph_BP_PlantPot_01_B_SmallDestruction1 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_PlantPot_01_B_SmallDestruction1.BP_PlantPot_01_B_SmallDestruction1_C.BndEvt__BP_PlantPot_01_SmallDestruction_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_PlantPot_01_B_SmallDestruction1_C::BndEvt__BP_PlantPot_01_SmallDestruct
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_PlantPot_01_B_SmallDestruction1.BP_PlantPot_01_B_SmallDestruction1_C.ExecuteUbergraph_BP_PlantPot_01_B_SmallDestruction1
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_PlantPot_01_B_SmallDestruction1_C::ExecuteUbergraph_BP_PlantPot_01_B_SmallDestruction1(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_PlantPot_01_B_SmallDestruction1_C", "ExecuteUbergraph_BP_PlantPot_01_B_SmallDestruction1", FuncInfo);
+
+	Params::BP_PlantPot_01_B_SmallDestruction1_C_ExecuteUbergraph_BP_PlantPot_01_B_SmallDestruction1 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

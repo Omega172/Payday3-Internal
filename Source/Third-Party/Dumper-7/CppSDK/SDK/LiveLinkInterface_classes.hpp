@@ -17,26 +17,6 @@
 
 SDK_NAMESPACE_START
 
-// Class LiveLinkInterface.LiveLinkFrameInterpolationProcessor
-// 0x0000 (0x0030 - 0x0030)
-class ULiveLinkFrameInterpolationProcessor : public UObject
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("LiveLinkFrameInterpolationProcessor")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"LiveLinkFrameInterpolationProcessor")
-	}
-	static class ULiveLinkFrameInterpolationProcessor* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<ULiveLinkFrameInterpolationProcessor>();
-	}
-};
-DUMPER7_ASSERTS_ULiveLinkFrameInterpolationProcessor;
-
 // Class LiveLinkInterface.LiveLinkController
 // 0x0000 (0x0030 - 0x0030)
 class ULiveLinkController final : public UObject
@@ -56,6 +36,26 @@ public:
 	}
 };
 DUMPER7_ASSERTS_ULiveLinkController;
+
+// Class LiveLinkInterface.LiveLinkFrameInterpolationProcessor
+// 0x0000 (0x0030 - 0x0030)
+class ULiveLinkFrameInterpolationProcessor : public UObject
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("LiveLinkFrameInterpolationProcessor")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"LiveLinkFrameInterpolationProcessor")
+	}
+	static class ULiveLinkFrameInterpolationProcessor* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<ULiveLinkFrameInterpolationProcessor>();
+	}
+};
+DUMPER7_ASSERTS_ULiveLinkFrameInterpolationProcessor;
 
 // Class LiveLinkInterface.LiveLinkFramePreProcessor
 // 0x0000 (0x0030 - 0x0030)

@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -63,13 +63,13 @@ public:
 	int32                                         MarkerID;                                          // 0x0520(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ShowMarker();
-	void SetPlatformLocation();
-	void ReceiveTick(float DeltaSeconds_ReceiveTick);
-	class FText GetMarkerText();
-	void ExecuteUbergraph_BP_WindowCleaningCradle(int32 EntryPoint);
-	void BP_OnStateChanged(ESBZTimerState NewState_BP_OnStateChanged, ESBZTimerState OldState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged);
 	void BndEvt__BP_EscapeVan_SBZSecuredBagVisualize_K2Node_ComponentBoundEvent_0_SBZSecuredBagVisualizeBagAddedSignature__DelegateSignature(const class USBZBagType* BagType);
+	void BP_OnStateChanged(ESBZTimerState NewState, ESBZTimerState OldState, bool bDoCosmetics);
+	void ExecuteUbergraph_BP_WindowCleaningCradle(int32 EntryPoint);
+	class FText GetMarkerText();
+	void ReceiveTick(float DeltaSeconds);
+	void SetPlatformLocation();
+	void ShowMarker();
 
 public:
 	static class UClass* StaticClass()

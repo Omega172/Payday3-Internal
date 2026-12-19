@@ -16,33 +16,23 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_MovingMotionSensor_Drone.BP_MovingMotionSensor_Drone_C.ReceiveBeginPlay
+// Function BP_MovingMotionSensor_Drone.BP_MovingMotionSensor_Drone_C.BP_OnStateChanged
 // (Event, Protected, BlueprintEvent)
-
-void ABP_MovingMotionSensor_Drone_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_MovingMotionSensor_Drone.BP_MovingMotionSensor_Drone_C.onHeistsStateChanged
-// (Private, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// EPD3HeistState                          OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EPD3HeistState                          NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZCameraState                         OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZCameraState                         NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_MovingMotionSensor_Drone_C::onHeistsStateChanged(EPD3HeistState OldState, EPD3HeistState NewState)
+void ABP_MovingMotionSensor_Drone_C::BP_OnStateChanged(ESBZCameraState OldState, ESBZCameraState NewState, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onHeistsStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
 
-	Params::BP_MovingMotionSensor_Drone_C_onHeistsStateChanged Parms{};
+	Params::BP_MovingMotionSensor_Drone_C_BP_OnStateChanged Parms{};
 
 	Parms.OldState = OldState;
 	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -66,25 +56,35 @@ void ABP_MovingMotionSensor_Drone_C::ExecuteUbergraph_BP_MovingMotionSensor_Dron
 }
 
 
-// Function BP_MovingMotionSensor_Drone.BP_MovingMotionSensor_Drone_C.BP_OnStateChanged
-// (Event, Protected, BlueprintEvent)
+// Function BP_MovingMotionSensor_Drone.BP_MovingMotionSensor_Drone_C.onHeistsStateChanged
+// (Private, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// ESBZCameraState                         OldState_BP_OnStateChanged                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZCameraState                         NewState_BP_OnStateChanged                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_BP_OnStateChanged                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPD3HeistState                          OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPD3HeistState                          NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_MovingMotionSensor_Drone_C::BP_OnStateChanged(ESBZCameraState OldState_BP_OnStateChanged, ESBZCameraState NewState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged)
+void ABP_MovingMotionSensor_Drone_C::onHeistsStateChanged(EPD3HeistState OldState, EPD3HeistState NewState)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onHeistsStateChanged", FnName));
 
-	Params::BP_MovingMotionSensor_Drone_C_BP_OnStateChanged Parms{};
+	Params::BP_MovingMotionSensor_Drone_C_onHeistsStateChanged Parms{};
 
-	Parms.OldState_BP_OnStateChanged = OldState_BP_OnStateChanged;
-	Parms.NewState_BP_OnStateChanged = NewState_BP_OnStateChanged;
-	Parms.bDoCosmetics_BP_OnStateChanged = bDoCosmetics_BP_OnStateChanged;
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_MovingMotionSensor_Drone.BP_MovingMotionSensor_Drone_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_MovingMotionSensor_Drone_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

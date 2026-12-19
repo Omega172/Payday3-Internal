@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_EscapeHelicopter_Cinematic_Child.BP_EscapeHelicopter_Cinematic_Child_C
-// 0x0000 (0x09A0 - 0x09A0)
+// 0x0000 (0x0BC0 - 0x0BC0)
 class ABP_EscapeHelicopter_Cinematic_Child_C final : public ABP_EscapeHelicopter_C
 {
 public:

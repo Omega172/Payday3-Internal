@@ -25,8 +25,8 @@ public:
 	class ASBZRoomConnectorVolume*                SBZRoomConnectorVolume_16_ExecuteUbergraph_G_SharkNight_Coverpoints_RefProperty; // 0x03D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_G_SharkNight_Coverpoints(int32 EntryPoint);
 	void EnableRoomConnectorSewer();
+	void ExecuteUbergraph_G_SharkNight_Coverpoints(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

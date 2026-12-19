@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Starbreeze_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "Starbreeze_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -41,18 +41,18 @@ public:
 	double                                        spawnAreaRadius;                                   // 0x0438(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void SpawnItemInContainer(class UClass* WhatShould_Spawn, class ABP_RoomSpawnController_C* RoomControllerRef, class AActor** SpawnedActor);
-	void setNumber(int32 number);
-	void ReceiveBeginPlay();
-	void randomizeSpawnedActorTransform(class AActor* spawnedActor, bool* valid, struct FTransform* transform);
-	void PopulateSpawnInformationMap(TMap<class USceneComponent*, struct FTransform>* InOutSpawnDataMap);
-	void Open__UpdateFunc();
-	void Open__FinishedFunc();
-	void OnActorSpawned(class AActor* SpawnedActor, class USceneComponent* AttachParent);
-	void ExecuteUbergraph_BP_Locker_02(int32 EntryPoint);
-	void BP_OnMiniGameSuccess(bool bDoCosmetics_BP_OnMiniGameSuccess);
 	void BndEvt__BP_Locker_02_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext);
+	void BP_OnMiniGameSuccess(bool bDoCosmetics);
+	void ExecuteUbergraph_BP_Locker_02(int32 EntryPoint);
+	void OnActorSpawned(class AActor* SpawnedActor, class USceneComponent* AttachParent);
+	void Open__FinishedFunc();
+	void Open__UpdateFunc();
+	void PopulateSpawnInformationMap(TMap<class USceneComponent*, struct FTransform>* InOutSpawnDataMap);
+	void randomizeSpawnedActorTransform(class AActor* spawnedActor, bool* valid, struct FTransform* transform);
+	void ReceiveBeginPlay();
+	void setNumber(int32 number);
+	void SpawnItemInContainer(class UClass* WhatShould_Spawn, class ABP_RoomSpawnController_C* RoomControllerRef, class AActor** SpawnedActor);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

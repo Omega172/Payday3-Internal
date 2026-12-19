@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_SecurityGuard_Lead.CH_SecurityGuard_Lead_C
-// 0x0010 (0x22B0 - 0x22A0)
+// 0x0010 (0x2330 - 0x2320)
 class ACH_SecurityGuard_Lead_C final : public ACH_SecurityGuard_C
 {
 public:
-	class UStaticMeshComponent*                   Hat;                                               // 0x22A0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UStaticMeshComponent*                   Hat;                                               // 0x2320(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_IGl_BRE_ATT_2HIT_Office_Glass_01.BP_IGl_BRE_ATT_2HIT_Office_Glass_01_C.ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT_Office_Glass_01
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_IGl_BRE_ATT_2HIT_Office_Glass_01_C::ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT_Office_Glass_01(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_IGl_BRE_ATT_2HIT_Office_Glass_01_C", "ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT_Office_Glass_01", FuncInfo);
-
-	Params::BP_IGl_BRE_ATT_2HIT_Office_Glass_01_C_ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT_Office_Glass_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_IGl_BRE_ATT_2HIT_Office_Glass_01.BP_IGl_BRE_ATT_2HIT_Office_Glass_01_C.BndEvt__NewBlueprint_PropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -53,6 +35,24 @@ void ABP_IGl_BRE_ATT_2HIT_Office_Glass_01_C::BndEvt__NewBlueprint_PropDamage_K2N
 	Parms.Hits = Hits;
 	Parms.bDoCosmetics = bDoCosmetics;
 	Parms.DamageContext = std::move(DamageContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_IGl_BRE_ATT_2HIT_Office_Glass_01.BP_IGl_BRE_ATT_2HIT_Office_Glass_01_C.ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT_Office_Glass_01
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_IGl_BRE_ATT_2HIT_Office_Glass_01_C::ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT_Office_Glass_01(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_IGl_BRE_ATT_2HIT_Office_Glass_01_C", "ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT_Office_Glass_01", FuncInfo);
+
+	Params::BP_IGl_BRE_ATT_2HIT_Office_Glass_01_C_ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT_Office_Glass_01 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

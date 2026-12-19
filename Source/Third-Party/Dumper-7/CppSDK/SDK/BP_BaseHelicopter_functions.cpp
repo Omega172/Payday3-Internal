@@ -16,59 +16,73 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_BaseHelicopter.BP_BaseHelicopter_C.ReceiveBeginPlay
+// Function BP_BaseHelicopter.BP_BaseHelicopter_C.BP_OnExplode
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bIsPredicted                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_BaseHelicopter_C::BP_OnExplode(bool bIsPredicted)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnExplode", FnName));
+
+	Params::BP_BaseHelicopter_C_BP_OnExplode Parms{};
+
+	Parms.bIsPredicted = bIsPredicted;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_BaseHelicopter.BP_BaseHelicopter_C.BP_OnHealthChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// float                                   Health                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   MaxHealth                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_BaseHelicopter_C::BP_OnHealthChanged(float Health, float MaxHealth)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHealthChanged", FnName));
+
+	Params::BP_BaseHelicopter_C_BP_OnHealthChanged Parms{};
+
+	Parms.Health = Health;
+	Parms.MaxHealth = MaxHealth;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_BaseHelicopter.BP_BaseHelicopter_C.BP_OnHealthThresholdCrossed
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// int32                                   ThresholdIndex                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   ThresholdFraction                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_BaseHelicopter_C::BP_OnHealthThresholdCrossed(int32 ThresholdIndex, float ThresholdFraction)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHealthThresholdCrossed", FnName));
+
+	Params::BP_BaseHelicopter_C_BP_OnHealthThresholdCrossed Parms{};
+
+	Parms.ThresholdIndex = ThresholdIndex;
+	Parms.ThresholdFraction = ThresholdFraction;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_BaseHelicopter.BP_BaseHelicopter_C.BP_OnKill
 // (Event, Protected, BlueprintEvent)
 
-void ABP_BaseHelicopter_C::ReceiveBeginPlay()
+void ABP_BaseHelicopter_C::BP_OnKill()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnKill", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_BaseHelicopter.BP_BaseHelicopter_C.ExecuteUbergraph_BP_BaseHelicopter
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_BaseHelicopter_C::ExecuteUbergraph_BP_BaseHelicopter(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_BaseHelicopter_C", "ExecuteUbergraph_BP_BaseHelicopter", FuncInfo);
-
-	Params::BP_BaseHelicopter_C_ExecuteUbergraph_BP_BaseHelicopter Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_BaseHelicopter.BP_BaseHelicopter_C.CustomEvent
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UPrimitiveComponent*              HitComponent                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           OtherActor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class UPrimitiveComponent*              OtherComp                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// const struct FVector&                   NormalImpulse                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct FHitResult&                Hit                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
-
-void ABP_BaseHelicopter_C::CustomEvent(class UPrimitiveComponent* HitComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, const struct FVector& NormalImpulse, const struct FHitResult& Hit)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent", FnName));
-
-	Params::BP_BaseHelicopter_C_CustomEvent Parms{};
-
-	Parms.HitComponent = HitComponent;
-	Parms.OtherActor = OtherActor;
-	Parms.OtherComp = OtherComp;
-	Parms.NormalImpulse = std::move(NormalImpulse);
-	Parms.Hit = std::move(Hit);
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -98,35 +112,33 @@ void ABP_BaseHelicopter_C::CheckDistanceToGround(class USceneComponent* GeoTrack
 }
 
 
-// Function BP_BaseHelicopter.BP_BaseHelicopter_C.BP_OnKill
-// (Event, Protected, BlueprintEvent)
+// Function BP_BaseHelicopter.BP_BaseHelicopter_C.ExecuteUbergraph_BP_BaseHelicopter
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_BaseHelicopter_C::BP_OnKill()
+void ABP_BaseHelicopter_C::ExecuteUbergraph_BP_BaseHelicopter(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnKill", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_BaseHelicopter_C", "ExecuteUbergraph_BP_BaseHelicopter", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_BaseHelicopter_C_ExecuteUbergraph_BP_BaseHelicopter Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_BaseHelicopter.BP_BaseHelicopter_C.BP_OnHealthChanged
+// Function BP_BaseHelicopter.BP_BaseHelicopter_C.ReceiveBeginPlay
 // (Event, Protected, BlueprintEvent)
-// Parameters:
-// float                                   Health                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float                                   MaxHealth                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_BaseHelicopter_C::BP_OnHealthChanged(float Health, float MaxHealth)
+void ABP_BaseHelicopter_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHealthChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_BaseHelicopter_C_BP_OnHealthChanged Parms{};
-
-	Parms.Health = Health;
-	Parms.MaxHealth = MaxHealth;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

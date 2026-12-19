@@ -13,10 +13,10 @@
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
 #include "USDClasses_structs.hpp"
-#include "InterchangeCore_classes.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "InterchangeImport_structs.hpp"
+#include "InterchangeCore_classes.hpp"
 #include "UnrealUSDWrapper_structs.hpp"
 
 
@@ -77,6 +77,29 @@ public:
 };
 DUMPER7_ASSERTS_UInterchangeAssetUserData;
 
+// Class InterchangeImport.InterchangeMaterialFunctionFactory
+// 0x0008 (0x0040 - 0x0038)
+class UInterchangeMaterialFunctionFactory final : public UInterchangeFactoryBase
+{
+public:
+	uint8                                         Pad_38[0x8];                                       // 0x0038(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("InterchangeMaterialFunctionFactory")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"InterchangeMaterialFunctionFactory")
+	}
+	static class UInterchangeMaterialFunctionFactory* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UInterchangeMaterialFunctionFactory>();
+	}
+};
+DUMPER7_ASSERTS_UInterchangeMaterialFunctionFactory;
+
 // Class InterchangeImport.InterchangeBlockedTexturePayloadInterface
 // 0x0008 (0x0008 - 0x0000)
 class IInterchangeBlockedTexturePayloadInterface
@@ -128,6 +151,26 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UInterchangeActorFactory;
+
+// Class InterchangeImport.InterchangeStaticMeshActorFactory
+// 0x0000 (0x0038 - 0x0038)
+class UInterchangeStaticMeshActorFactory final : public UInterchangeActorFactory
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("InterchangeStaticMeshActorFactory")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"InterchangeStaticMeshActorFactory")
+	}
+	static class UInterchangeStaticMeshActorFactory* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UInterchangeStaticMeshActorFactory>();
+	}
+};
+DUMPER7_ASSERTS_UInterchangeStaticMeshActorFactory;
 
 // Class InterchangeImport.InterchangeDecalActorFactory
 // 0x0000 (0x0038 - 0x0038)
@@ -243,6 +286,26 @@ public:
 	}
 };
 DUMPER7_ASSERTS_IInterchangeMeshPayloadInterface;
+
+// Class InterchangeImport.InterchangeLevelInstanceActorFactory
+// 0x0000 (0x0038 - 0x0038)
+class UInterchangeLevelInstanceActorFactory final : public UInterchangeActorFactory
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("InterchangeLevelInstanceActorFactory")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"InterchangeLevelInstanceActorFactory")
+	}
+	static class UInterchangeLevelInstanceActorFactory* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UInterchangeLevelInstanceActorFactory>();
+	}
+};
+DUMPER7_ASSERTS_UInterchangeLevelInstanceActorFactory;
 
 // Class InterchangeImport.InterchangeSceneImportAssetFactory
 // 0x0000 (0x0038 - 0x0038)
@@ -494,6 +557,33 @@ public:
 };
 DUMPER7_ASSERTS_UInterchangeFbxTranslatorSettings;
 
+// Class InterchangeImport.MaterialExpressionMaterialXOut
+// 0x0098 (0x0150 - 0x00B8)
+class UMaterialExpressionMaterialXOut final : public UMaterialExpression
+{
+public:
+	struct FExpressionInput                       A;                                                 // 0x00B8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	struct FExpressionInput                       B;                                                 // 0x00E8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	struct FExpressionInput                       Alpha;                                             // 0x0118(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	float                                         ConstAlpha;                                        // 0x0148(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_14C[0x4];                                      // 0x014C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("MaterialExpressionMaterialXOut")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"MaterialExpressionMaterialXOut")
+	}
+	static class UMaterialExpressionMaterialXOut* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UMaterialExpressionMaterialXOut>();
+	}
+};
+DUMPER7_ASSERTS_UMaterialExpressionMaterialXOut;
+
 // Class InterchangeImport.InterchangeFbxTranslator
 // 0x0040 (0x0080 - 0x0040)
 class UInterchangeFbxTranslator final : public UInterchangeTranslatorBase, public IInterchangeTexturePayloadInterface, public IInterchangeMeshPayloadInterface, public IInterchangeAnimationPayloadInterface
@@ -541,6 +631,46 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UInterchangeGLTFTranslator;
+
+// Class InterchangeImport.MaterialExpressionMaterialXFractal3D
+// 0x0120 (0x01D8 - 0x00B8)
+class UMaterialExpressionMaterialXFractal3D final : public UMaterialExpression
+{
+public:
+	struct FExpressionInput                       Position;                                          // 0x00B8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	struct FExpressionInput                       Amplitude;                                         // 0x00E8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	float                                         ConstAmplitude;                                    // 0x0118(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_11C[0x4];                                      // 0x011C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FExpressionInput                       Octaves;                                           // 0x0120(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	int32                                         ConstOctaves;                                      // 0x0150(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_154[0x4];                                      // 0x0154(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FExpressionInput                       Lacunarity;                                        // 0x0158(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	float                                         ConstLacunarity;                                   // 0x0188(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_18C[0x4];                                      // 0x018C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FExpressionInput                       Diminish;                                          // 0x0190(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	float                                         ConstDiminish;                                     // 0x01C0(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Scale;                                             // 0x01C4(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bTurbulence;                                       // 0x01C8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1C9[0x3];                                      // 0x01C9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         Levels;                                            // 0x01CC(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         OutputMin;                                         // 0x01D0(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         OutputMax;                                         // 0x01D4(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("MaterialExpressionMaterialXFractal3D")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"MaterialExpressionMaterialXFractal3D")
+	}
+	static class UMaterialExpressionMaterialXFractal3D* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UMaterialExpressionMaterialXFractal3D>();
+	}
+};
+DUMPER7_ASSERTS_UMaterialExpressionMaterialXFractal3D;
 
 // Class InterchangeImport.InterchangeMaterialXTranslator
 // 0x0008 (0x0048 - 0x0040)
@@ -642,6 +772,33 @@ public:
 };
 DUMPER7_ASSERTS_UMaterialExpressionMaterialXBurn;
 
+// Class InterchangeImport.MaterialExpressionMaterialXMatte
+// 0x0098 (0x0150 - 0x00B8)
+class UMaterialExpressionMaterialXMatte final : public UMaterialExpression
+{
+public:
+	struct FExpressionInput                       A;                                                 // 0x00B8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	struct FExpressionInput                       B;                                                 // 0x00E8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	struct FExpressionInput                       Alpha;                                             // 0x0118(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
+	float                                         ConstAlpha;                                        // 0x0148(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_14C[0x4];                                      // 0x014C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("MaterialExpressionMaterialXMatte")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"MaterialExpressionMaterialXMatte")
+	}
+	static class UMaterialExpressionMaterialXMatte* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UMaterialExpressionMaterialXMatte>();
+	}
+};
+DUMPER7_ASSERTS_UMaterialExpressionMaterialXMatte;
+
 // Class InterchangeImport.MaterialExpressionMaterialXDifference
 // 0x0098 (0x0150 - 0x00B8)
 class UMaterialExpressionMaterialXDifference final : public UMaterialExpression
@@ -723,46 +880,6 @@ public:
 };
 DUMPER7_ASSERTS_UMaterialExpressionMaterialXDodge;
 
-// Class InterchangeImport.MaterialExpressionMaterialXFractal3D
-// 0x0120 (0x01D8 - 0x00B8)
-class UMaterialExpressionMaterialXFractal3D final : public UMaterialExpression
-{
-public:
-	struct FExpressionInput                       Position;                                          // 0x00B8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	struct FExpressionInput                       Amplitude;                                         // 0x00E8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	float                                         ConstAmplitude;                                    // 0x0118(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_11C[0x4];                                      // 0x011C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FExpressionInput                       Octaves;                                           // 0x0120(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	int32                                         ConstOctaves;                                      // 0x0150(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_154[0x4];                                      // 0x0154(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FExpressionInput                       Lacunarity;                                        // 0x0158(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	float                                         ConstLacunarity;                                   // 0x0188(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18C[0x4];                                      // 0x018C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FExpressionInput                       Diminish;                                          // 0x0190(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	float                                         ConstDiminish;                                     // 0x01C0(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Scale;                                             // 0x01C4(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bTurbulence;                                       // 0x01C8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1C9[0x3];                                      // 0x01C9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Levels;                                            // 0x01CC(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         OutputMin;                                         // 0x01D0(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         OutputMax;                                         // 0x01D4(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("MaterialExpressionMaterialXFractal3D")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"MaterialExpressionMaterialXFractal3D")
-	}
-	static class UMaterialExpressionMaterialXFractal3D* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMaterialExpressionMaterialXFractal3D>();
-	}
-};
-DUMPER7_ASSERTS_UMaterialExpressionMaterialXFractal3D;
-
 // Class InterchangeImport.MaterialExpressionMaterialXIn
 // 0x0098 (0x0150 - 0x00B8)
 class UMaterialExpressionMaterialXIn final : public UMaterialExpression
@@ -843,33 +960,6 @@ public:
 };
 DUMPER7_ASSERTS_UMaterialExpressionMaterialXMask;
 
-// Class InterchangeImport.MaterialExpressionMaterialXMatte
-// 0x0098 (0x0150 - 0x00B8)
-class UMaterialExpressionMaterialXMatte final : public UMaterialExpression
-{
-public:
-	struct FExpressionInput                       A;                                                 // 0x00B8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	struct FExpressionInput                       B;                                                 // 0x00E8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	struct FExpressionInput                       Alpha;                                             // 0x0118(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	float                                         ConstAlpha;                                        // 0x0148(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_14C[0x4];                                      // 0x014C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("MaterialExpressionMaterialXMatte")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"MaterialExpressionMaterialXMatte")
-	}
-	static class UMaterialExpressionMaterialXMatte* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMaterialExpressionMaterialXMatte>();
-	}
-};
-DUMPER7_ASSERTS_UMaterialExpressionMaterialXMatte;
-
 // Class InterchangeImport.MaterialExpressionMaterialXMinus
 // 0x0098 (0x0150 - 0x00B8)
 class UMaterialExpressionMaterialXMinus final : public UMaterialExpression
@@ -896,33 +986,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UMaterialExpressionMaterialXMinus;
-
-// Class InterchangeImport.MaterialExpressionMaterialXOut
-// 0x0098 (0x0150 - 0x00B8)
-class UMaterialExpressionMaterialXOut final : public UMaterialExpression
-{
-public:
-	struct FExpressionInput                       A;                                                 // 0x00B8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	struct FExpressionInput                       B;                                                 // 0x00E8(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	struct FExpressionInput                       Alpha;                                             // 0x0118(0x0030)(NoDestructor, NativeAccessSpecifierPublic)
-	float                                         ConstAlpha;                                        // 0x0148(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_14C[0x4];                                      // 0x014C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("MaterialExpressionMaterialXOut")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"MaterialExpressionMaterialXOut")
-	}
-	static class UMaterialExpressionMaterialXOut* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMaterialExpressionMaterialXOut>();
-	}
-};
-DUMPER7_ASSERTS_UMaterialExpressionMaterialXOut;
 
 // Class InterchangeImport.MaterialExpressionMaterialXOver
 // 0x0098 (0x0150 - 0x00B8)
@@ -1351,29 +1414,6 @@ public:
 };
 DUMPER7_ASSERTS_UInterchangeMaterialFactory;
 
-// Class InterchangeImport.InterchangeMaterialFunctionFactory
-// 0x0008 (0x0040 - 0x0038)
-class UInterchangeMaterialFunctionFactory final : public UInterchangeFactoryBase
-{
-public:
-	uint8                                         Pad_38[0x8];                                       // 0x0038(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("InterchangeMaterialFunctionFactory")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"InterchangeMaterialFunctionFactory")
-	}
-	static class UInterchangeMaterialFunctionFactory* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UInterchangeMaterialFunctionFactory>();
-	}
-};
-DUMPER7_ASSERTS_UInterchangeMaterialFunctionFactory;
-
 // Class InterchangeImport.InterchangeOBJTranslator
 // 0x0018 (0x0058 - 0x0040)
 class UInterchangeOBJTranslator final : public UInterchangeTranslatorBase, public IInterchangeMeshPayloadInterface, public IInterchangeTexturePayloadInterface
@@ -1523,26 +1563,6 @@ public:
 };
 DUMPER7_ASSERTS_UInterchangeCameraActorFactory;
 
-// Class InterchangeImport.InterchangeLevelInstanceActorFactory
-// 0x0000 (0x0038 - 0x0038)
-class UInterchangeLevelInstanceActorFactory final : public UInterchangeActorFactory
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("InterchangeLevelInstanceActorFactory")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"InterchangeLevelInstanceActorFactory")
-	}
-	static class UInterchangeLevelInstanceActorFactory* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UInterchangeLevelInstanceActorFactory>();
-	}
-};
-DUMPER7_ASSERTS_UInterchangeLevelInstanceActorFactory;
-
 // Class InterchangeImport.InterchangeSkeletalMeshActorFactory
 // 0x0000 (0x0038 - 0x0038)
 class UInterchangeSkeletalMeshActorFactory final : public UInterchangeActorFactory
@@ -1562,26 +1582,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UInterchangeSkeletalMeshActorFactory;
-
-// Class InterchangeImport.InterchangeStaticMeshActorFactory
-// 0x0000 (0x0038 - 0x0038)
-class UInterchangeStaticMeshActorFactory final : public UInterchangeActorFactory
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("InterchangeStaticMeshActorFactory")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"InterchangeStaticMeshActorFactory")
-	}
-	static class UInterchangeStaticMeshActorFactory* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UInterchangeStaticMeshActorFactory>();
-	}
-};
-DUMPER7_ASSERTS_UInterchangeStaticMeshActorFactory;
 
 // Class InterchangeImport.InterchangeDDSTranslator
 // 0x0010 (0x0050 - 0x0040)

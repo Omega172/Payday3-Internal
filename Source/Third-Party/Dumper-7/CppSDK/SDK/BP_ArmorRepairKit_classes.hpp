@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -28,12 +28,12 @@ public:
 	TArray<class UStaticMeshComponent*>           chargeMeshes;                                      // 0x06B8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
 
 public:
-	void UserConstructionScript();
-	void ReceiveBeginPlay();
-	void OnThrown();
-	void OnChargesChanged(float ChargesChangeTo, bool bDoCosmetics);
-	void ExecuteUbergraph_BP_ArmorRepairKit(int32 EntryPoint);
 	void createChargeMeshes(bool outline);
+	void ExecuteUbergraph_BP_ArmorRepairKit(int32 EntryPoint);
+	void OnChargesChanged(float ChargesChangeTo, bool bDoCosmetics);
+	void OnThrown();
+	void ReceiveBeginPlay();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

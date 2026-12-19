@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "SlateCore_structs.hpp"
-#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "SlateCore_structs.hpp"
 #include "WwiseObjectUtils_structs.hpp"
 
 
@@ -83,6 +83,198 @@ public:
 };
 DUMPER7_ASSERTS_AkAcousticPortal_GetCurrentState;
 
+// Function AkAudio.AkGameObject.PostAkEvent
+// 0x0028 (0x0028 - 0x0000)
+struct AkGameObject_PostAkEvent final
+{
+public:
+	class UAkAudioEvent*                          AkEvent;                                           // 0x0000(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         CallbackMask;                                      // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> PostEventCallback; // 0x000C(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         ReturnValue;                                       // 0x0020(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_AkGameObject_PostAkEvent;
+
+// Function AkAudio.AkGameObject.PostAkEventAsync
+// 0x0050 (0x0050 - 0x0000)
+struct AkGameObject_PostAkEventAsync final
+{
+public:
+	const class UObject*                          WorldContextObject;                                // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UAkAudioEvent*                          AkEvent;                                           // 0x0008(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         PlayingID;                                         // 0x0010(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         CallbackMask;                                      // 0x0014(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> PostEventCallback; // 0x0018(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FLatentActionInfo                      LatentInfo;                                        // 0x0030(0x0020)(Parm, NoDestructor, AdvancedDisplay, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkGameObject_PostAkEventAsync;
+
+// Function AkAudio.AkGameObject.PostAssociatedAkEvent
+// 0x001C (0x001C - 0x0000)
+struct AkGameObject_PostAssociatedAkEvent final
+{
+public:
+	int32                                         CallbackMask;                                      // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> PostEventCallback; // 0x0004(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         ReturnValue;                                       // 0x0018(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkGameObject_PostAssociatedAkEvent;
+
+// Function AkAudio.AkGameObject.PostAssociatedAkEventAsync
+// 0x0048 (0x0048 - 0x0000)
+struct AkGameObject_PostAssociatedAkEventAsync final
+{
+public:
+	const class UObject*                          WorldContextObject;                                // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         CallbackMask;                                      // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> PostEventCallback; // 0x000C(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FLatentActionInfo                      LatentInfo;                                        // 0x0020(0x0020)(Parm, NoDestructor, NativeAccessSpecifierPublic)
+	int32                                         PlayingID;                                         // 0x0040(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_AkGameObject_PostAssociatedAkEventAsync;
+
+// Function AkAudio.AkGameObject.SetAttenuationScalingFactor
+// 0x0004 (0x0004 - 0x0000)
+struct AkGameObject_SetAttenuationScalingFactor final
+{
+public:
+	float                                         InAttenuationScalingFactor;                        // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkGameObject_SetAttenuationScalingFactor;
+
+// Function AkAudio.AkGameObject.GetAttenuationScalingFactor
+// 0x0004 (0x0004 - 0x0000)
+struct AkGameObject_GetAttenuationScalingFactor final
+{
+public:
+	float                                         ReturnValue;                                       // 0x0000(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkGameObject_GetAttenuationScalingFactor;
+
+// Function AkAudio.AkGameObject.GetRTPCValue
+// 0x0030 (0x0030 - 0x0000)
+struct AkGameObject_GetRTPCValue final
+{
+public:
+	class UAkRtpc*                                RTPCValue;                                         // 0x0000(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ERTPCValueType                                InputValueType;                                    // 0x0008(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_9[0x3];                                        // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         Value;                                             // 0x000C(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ERTPCValueType                                OutputValueType;                                   // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 RTPC;                                              // 0x0018(0x0010)(Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         PlayingID;                                         // 0x0028(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_AkGameObject_GetRTPCValue;
+
+// Function AkAudio.AkGameObject.SetRTPCValue
+// 0x0020 (0x0020 - 0x0000)
+struct AkGameObject_SetRTPCValue final
+{
+public:
+	class UAkRtpc*                                RTPCValue;                                         // 0x0000(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Value;                                             // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         InterpolationTimeMs;                               // 0x000C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 RTPC;                                              // 0x0010(0x0010)(Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkGameObject_SetRTPCValue;
+
+// Function AkAudio.AkRoomComponent.SetAuxSendLevel
+// 0x0004 (0x0004 - 0x0000)
+struct AkRoomComponent_SetAuxSendLevel final
+{
+public:
+	float                                         InAuxSendLevel;                                    // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkRoomComponent_SetAuxSendLevel;
+
+// Function AkAudio.AkRoomComponent.SetDynamic
+// 0x0001 (0x0001 - 0x0000)
+struct AkRoomComponent_SetDynamic final
+{
+public:
+	bool                                          bInDynamic;                                        // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkRoomComponent_SetDynamic;
+
+// Function AkAudio.AkRoomComponent.SetEnable
+// 0x0001 (0x0001 - 0x0000)
+struct AkRoomComponent_SetEnable final
+{
+public:
+	bool                                          bInEnable;                                         // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkRoomComponent_SetEnable;
+
+// Function AkAudio.AkRoomComponent.SetEnableReverbZone
+// 0x0001 (0x0001 - 0x0000)
+struct AkRoomComponent_SetEnableReverbZone final
+{
+public:
+	bool                                          bInEnableReverbZone;                               // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkRoomComponent_SetEnableReverbZone;
+
+// Function AkAudio.AkRoomComponent.SetGeometryComponent
+// 0x0008 (0x0008 - 0x0000)
+struct AkRoomComponent_SetGeometryComponent final
+{
+public:
+	class UAkAcousticTextureSetComponent*         textureSetComponent;                               // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkRoomComponent_SetGeometryComponent;
+
+// Function AkAudio.AkRoomComponent.SetReverbZone
+// 0x0010 (0x0010 - 0x0000)
+struct AkRoomComponent_SetReverbZone final
+{
+public:
+	const class UAkRoomComponent*                 InParentRoom;                                      // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         InTransitionRegionWidth;                           // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_AkRoomComponent_SetReverbZone;
+
+// Function AkAudio.AkRoomComponent.SetTransmissionLoss
+// 0x0004 (0x0004 - 0x0000)
+struct AkRoomComponent_SetTransmissionLoss final
+{
+public:
+	float                                         InTransmissionLoss;                                // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkRoomComponent_SetTransmissionLoss;
+
+// Function AkAudio.AkRoomComponent.UpdateParentRoomActor
+// 0x0008 (0x0008 - 0x0000)
+struct AkRoomComponent_UpdateParentRoomActor final
+{
+public:
+	class AActor*                                 InParentRoomActor;                                 // 0x0000(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkRoomComponent_UpdateParentRoomActor;
+
+// Function AkAudio.AkRoomComponent.UpdateTransitionRegionWidth
+// 0x0004 (0x0004 - 0x0000)
+struct AkRoomComponent_UpdateTransitionRegionWidth final
+{
+public:
+	float                                         InTransitionRegionWidth;                           // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkRoomComponent_UpdateTransitionRegionWidth;
+
+// Function AkAudio.AkRoomComponent.GetPrimitiveParent
+// 0x0008 (0x0008 - 0x0000)
+struct AkRoomComponent_GetPrimitiveParent final
+{
+public:
+	class UPrimitiveComponent*                    ReturnValue;                                       // 0x0000(0x0008)(ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkRoomComponent_GetPrimitiveParent;
+
 // Function AkAudio.AkAudioType.UnloadData
 // 0x0001 (0x0001 - 0x0000)
 struct AkAudioType_UnloadData final
@@ -100,6 +292,105 @@ public:
 	int32                                         ReturnValue;                                       // 0x0000(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_AkAudioType_GetWwiseShortID;
+
+// Function AkAudio.AkSlider.SetAkSliderItemId
+// 0x0010 (0x0010 - 0x0000)
+struct AkSlider_SetAkSliderItemId final
+{
+public:
+	struct FGuid                                  ItemId;                                            // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_SetAkSliderItemId;
+
+// Function AkAudio.AkSlider.SetAkSliderItemProperty
+// 0x0010 (0x0010 - 0x0000)
+struct AkSlider_SetAkSliderItemProperty final
+{
+public:
+	class FString                                 ItemProperty;                                      // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_SetAkSliderItemProperty;
+
+// Function AkAudio.AkSlider.SetIndentHandle
+// 0x0001 (0x0001 - 0x0000)
+struct AkSlider_SetIndentHandle final
+{
+public:
+	bool                                          InValue;                                           // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_SetIndentHandle;
+
+// Function AkAudio.AkSlider.SetLocked
+// 0x0001 (0x0001 - 0x0000)
+struct AkSlider_SetLocked final
+{
+public:
+	bool                                          InValue;                                           // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_SetLocked;
+
+// Function AkAudio.AkSlider.SetSliderBarColor
+// 0x0010 (0x0010 - 0x0000)
+struct AkSlider_SetSliderBarColor final
+{
+public:
+	struct FLinearColor                           InValue;                                           // 0x0000(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_SetSliderBarColor;
+
+// Function AkAudio.AkSlider.SetSliderHandleColor
+// 0x0010 (0x0010 - 0x0000)
+struct AkSlider_SetSliderHandleColor final
+{
+public:
+	struct FLinearColor                           InValue;                                           // 0x0000(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_SetSliderHandleColor;
+
+// Function AkAudio.AkSlider.SetStepSize
+// 0x0004 (0x0004 - 0x0000)
+struct AkSlider_SetStepSize final
+{
+public:
+	float                                         InValue;                                           // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_SetStepSize;
+
+// Function AkAudio.AkSlider.SetValue
+// 0x0004 (0x0004 - 0x0000)
+struct AkSlider_SetValue final
+{
+public:
+	float                                         InValue;                                           // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_SetValue;
+
+// Function AkAudio.AkSlider.GetAkSliderItemId
+// 0x0010 (0x0010 - 0x0000)
+struct AkSlider_GetAkSliderItemId final
+{
+public:
+	struct FGuid                                  ReturnValue;                                       // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_GetAkSliderItemId;
+
+// Function AkAudio.AkSlider.GetAkSliderItemProperty
+// 0x0010 (0x0010 - 0x0000)
+struct AkSlider_GetAkSliderItemProperty final
+{
+public:
+	class FString                                 ReturnValue;                                       // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_GetAkSliderItemProperty;
+
+// Function AkAudio.AkSlider.GetValue
+// 0x0004 (0x0004 - 0x0000)
+struct AkSlider_GetValue final
+{
+public:
+	float                                         ReturnValue;                                       // 0x0000(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkSlider_GetValue;
 
 // Function AkAudio.AkAndroidInitializationSettings.MigrateMultiCoreRendering
 // 0x0001 (0x0001 - 0x0000)
@@ -221,106 +512,6 @@ public:
 	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_AkAudioEvent_PostOnGameObjectAndWait;
-
-// Function AkAudio.AkGameObject.PostAkEvent
-// 0x0028 (0x0028 - 0x0000)
-struct AkGameObject_PostAkEvent final
-{
-public:
-	class UAkAudioEvent*                          AkEvent;                                           // 0x0000(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         CallbackMask;                                      // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> PostEventCallback; // 0x000C(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         ReturnValue;                                       // 0x0020(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_AkGameObject_PostAkEvent;
-
-// Function AkAudio.AkGameObject.PostAkEventAsync
-// 0x0050 (0x0050 - 0x0000)
-struct AkGameObject_PostAkEventAsync final
-{
-public:
-	const class UObject*                          WorldContextObject;                                // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UAkAudioEvent*                          AkEvent;                                           // 0x0008(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         PlayingID;                                         // 0x0010(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         CallbackMask;                                      // 0x0014(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> PostEventCallback; // 0x0018(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FLatentActionInfo                      LatentInfo;                                        // 0x0030(0x0020)(Parm, NoDestructor, AdvancedDisplay, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkGameObject_PostAkEventAsync;
-
-// Function AkAudio.AkGameObject.PostAssociatedAkEvent
-// 0x001C (0x001C - 0x0000)
-struct AkGameObject_PostAssociatedAkEvent final
-{
-public:
-	int32                                         CallbackMask;                                      // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> PostEventCallback; // 0x0004(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         ReturnValue;                                       // 0x0018(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkGameObject_PostAssociatedAkEvent;
-
-// Function AkAudio.AkGameObject.PostAssociatedAkEventAsync
-// 0x0048 (0x0048 - 0x0000)
-struct AkGameObject_PostAssociatedAkEventAsync final
-{
-public:
-	const class UObject*                          WorldContextObject;                                // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         CallbackMask;                                      // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> PostEventCallback; // 0x000C(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLatentActionInfo                      LatentInfo;                                        // 0x0020(0x0020)(Parm, NoDestructor, NativeAccessSpecifierPublic)
-	int32                                         PlayingID;                                         // 0x0040(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_AkGameObject_PostAssociatedAkEventAsync;
-
-// Function AkAudio.AkGameObject.SetAttenuationScalingFactor
-// 0x0004 (0x0004 - 0x0000)
-struct AkGameObject_SetAttenuationScalingFactor final
-{
-public:
-	float                                         InAttenuationScalingFactor;                        // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkGameObject_SetAttenuationScalingFactor;
-
-// Function AkAudio.AkGameObject.GetAttenuationScalingFactor
-// 0x0004 (0x0004 - 0x0000)
-struct AkGameObject_GetAttenuationScalingFactor final
-{
-public:
-	float                                         ReturnValue;                                       // 0x0000(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkGameObject_GetAttenuationScalingFactor;
-
-// Function AkAudio.AkGameObject.GetRTPCValue
-// 0x0030 (0x0030 - 0x0000)
-struct AkGameObject_GetRTPCValue final
-{
-public:
-	class UAkRtpc*                                RTPCValue;                                         // 0x0000(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ERTPCValueType                                InputValueType;                                    // 0x0008(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_9[0x3];                                        // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         Value;                                             // 0x000C(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ERTPCValueType                                OutputValueType;                                   // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 RTPC;                                              // 0x0018(0x0010)(Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         PlayingID;                                         // 0x0028(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_AkGameObject_GetRTPCValue;
-
-// Function AkAudio.AkGameObject.SetRTPCValue
-// 0x0020 (0x0020 - 0x0000)
-struct AkGameObject_SetRTPCValue final
-{
-public:
-	class UAkRtpc*                                RTPCValue;                                         // 0x0000(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Value;                                             // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         InterpolationTimeMs;                               // 0x000C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 RTPC;                                              // 0x0010(0x0010)(Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkGameObject_SetRTPCValue;
 
 // Function AkAudio.AkComponent.EnableSoundSourceFilter
 // 0x0001 (0x0001 - 0x0000)
@@ -619,6 +810,46 @@ public:
 	bool                                          ReturnValue;                                       // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_AkCheckBox_IsPressed;
+
+// Function AkAudio.AkWaapiUriConv.Conv_FAkWaapiUriToString
+// 0x0020 (0x0020 - 0x0000)
+struct AkWaapiUriConv_Conv_FAkWaapiUriToString final
+{
+public:
+	struct FAkWaapiUri                            INAkWaapiUri;                                      // 0x0000(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	class FString                                 ReturnValue;                                       // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkWaapiUriConv_Conv_FAkWaapiUriToString;
+
+// Function AkAudio.AkWaapiUriConv.Conv_FAkWaapiUriToText
+// 0x0020 (0x0020 - 0x0000)
+struct AkWaapiUriConv_Conv_FAkWaapiUriToText final
+{
+public:
+	struct FAkWaapiUri                            INAkWaapiUri;                                      // 0x0000(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	class FText                                   ReturnValue;                                       // 0x0010(0x0010)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_AkWaapiUriConv_Conv_FAkWaapiUriToText;
+
+// Function AkAudio.SAkWaapiFieldNamesConv.Conv_FAkWaapiFieldNamesToString
+// 0x0020 (0x0020 - 0x0000)
+struct SAkWaapiFieldNamesConv_Conv_FAkWaapiFieldNamesToString final
+{
+public:
+	struct FAkWaapiFieldNames                     INAkWaapiFieldNames;                               // 0x0000(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	class FString                                 ReturnValue;                                       // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_SAkWaapiFieldNamesConv_Conv_FAkWaapiFieldNamesToString;
+
+// Function AkAudio.SAkWaapiFieldNamesConv.Conv_FAkWaapiFieldNamesToText
+// 0x0020 (0x0020 - 0x0000)
+struct SAkWaapiFieldNamesConv_Conv_FAkWaapiFieldNamesToText final
+{
+public:
+	struct FAkWaapiFieldNames                     INAkWaapiFieldNames;                               // 0x0000(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	class FText                                   ReturnValue;                                       // 0x0010(0x0010)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_SAkWaapiFieldNamesConv_Conv_FAkWaapiFieldNamesToText;
 
 // Function AkAudio.AkGameplayStatics.AddOutput
 // 0x0030 (0x0030 - 0x0000)
@@ -1588,197 +1819,6 @@ public:
 };
 DUMPER7_ASSERTS_AkPS4InitializationSettings_MigrateMultiCoreRendering;
 
-// Function AkAudio.AkRoomComponent.SetAuxSendLevel
-// 0x0004 (0x0004 - 0x0000)
-struct AkRoomComponent_SetAuxSendLevel final
-{
-public:
-	float                                         InAuxSendLevel;                                    // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkRoomComponent_SetAuxSendLevel;
-
-// Function AkAudio.AkRoomComponent.SetDynamic
-// 0x0001 (0x0001 - 0x0000)
-struct AkRoomComponent_SetDynamic final
-{
-public:
-	bool                                          bInDynamic;                                        // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkRoomComponent_SetDynamic;
-
-// Function AkAudio.AkRoomComponent.SetEnable
-// 0x0001 (0x0001 - 0x0000)
-struct AkRoomComponent_SetEnable final
-{
-public:
-	bool                                          bInEnable;                                         // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkRoomComponent_SetEnable;
-
-// Function AkAudio.AkRoomComponent.SetEnableReverbZone
-// 0x0001 (0x0001 - 0x0000)
-struct AkRoomComponent_SetEnableReverbZone final
-{
-public:
-	bool                                          bInEnableReverbZone;                               // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkRoomComponent_SetEnableReverbZone;
-
-// Function AkAudio.AkRoomComponent.SetGeometryComponent
-// 0x0008 (0x0008 - 0x0000)
-struct AkRoomComponent_SetGeometryComponent final
-{
-public:
-	class UAkAcousticTextureSetComponent*         textureSetComponent;                               // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkRoomComponent_SetGeometryComponent;
-
-// Function AkAudio.AkRoomComponent.SetReverbZone
-// 0x0010 (0x0010 - 0x0000)
-struct AkRoomComponent_SetReverbZone final
-{
-public:
-	const class UAkRoomComponent*                 InParentRoom;                                      // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         InTransitionRegionWidth;                           // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_AkRoomComponent_SetReverbZone;
-
-// Function AkAudio.AkRoomComponent.SetTransmissionLoss
-// 0x0004 (0x0004 - 0x0000)
-struct AkRoomComponent_SetTransmissionLoss final
-{
-public:
-	float                                         InTransmissionLoss;                                // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkRoomComponent_SetTransmissionLoss;
-
-// Function AkAudio.AkRoomComponent.UpdateParentRoomActor
-// 0x0008 (0x0008 - 0x0000)
-struct AkRoomComponent_UpdateParentRoomActor final
-{
-public:
-	class AActor*                                 InParentRoomActor;                                 // 0x0000(0x0008)(Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkRoomComponent_UpdateParentRoomActor;
-
-// Function AkAudio.AkRoomComponent.UpdateTransitionRegionWidth
-// 0x0004 (0x0004 - 0x0000)
-struct AkRoomComponent_UpdateTransitionRegionWidth final
-{
-public:
-	float                                         InTransitionRegionWidth;                           // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkRoomComponent_UpdateTransitionRegionWidth;
-
-// Function AkAudio.AkRoomComponent.GetPrimitiveParent
-// 0x0008 (0x0008 - 0x0000)
-struct AkRoomComponent_GetPrimitiveParent final
-{
-public:
-	class UPrimitiveComponent*                    ReturnValue;                                       // 0x0000(0x0008)(ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkRoomComponent_GetPrimitiveParent;
-
-// Function AkAudio.AkSlider.SetAkSliderItemId
-// 0x0010 (0x0010 - 0x0000)
-struct AkSlider_SetAkSliderItemId final
-{
-public:
-	struct FGuid                                  ItemId;                                            // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_SetAkSliderItemId;
-
-// Function AkAudio.AkSlider.SetAkSliderItemProperty
-// 0x0010 (0x0010 - 0x0000)
-struct AkSlider_SetAkSliderItemProperty final
-{
-public:
-	class FString                                 ItemProperty;                                      // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_SetAkSliderItemProperty;
-
-// Function AkAudio.AkSlider.SetIndentHandle
-// 0x0001 (0x0001 - 0x0000)
-struct AkSlider_SetIndentHandle final
-{
-public:
-	bool                                          InValue;                                           // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_SetIndentHandle;
-
-// Function AkAudio.AkSlider.SetLocked
-// 0x0001 (0x0001 - 0x0000)
-struct AkSlider_SetLocked final
-{
-public:
-	bool                                          InValue;                                           // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_SetLocked;
-
-// Function AkAudio.AkSlider.SetSliderBarColor
-// 0x0010 (0x0010 - 0x0000)
-struct AkSlider_SetSliderBarColor final
-{
-public:
-	struct FLinearColor                           InValue;                                           // 0x0000(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_SetSliderBarColor;
-
-// Function AkAudio.AkSlider.SetSliderHandleColor
-// 0x0010 (0x0010 - 0x0000)
-struct AkSlider_SetSliderHandleColor final
-{
-public:
-	struct FLinearColor                           InValue;                                           // 0x0000(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_SetSliderHandleColor;
-
-// Function AkAudio.AkSlider.SetStepSize
-// 0x0004 (0x0004 - 0x0000)
-struct AkSlider_SetStepSize final
-{
-public:
-	float                                         InValue;                                           // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_SetStepSize;
-
-// Function AkAudio.AkSlider.SetValue
-// 0x0004 (0x0004 - 0x0000)
-struct AkSlider_SetValue final
-{
-public:
-	float                                         InValue;                                           // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_SetValue;
-
-// Function AkAudio.AkSlider.GetAkSliderItemId
-// 0x0010 (0x0010 - 0x0000)
-struct AkSlider_GetAkSliderItemId final
-{
-public:
-	struct FGuid                                  ReturnValue;                                       // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_GetAkSliderItemId;
-
-// Function AkAudio.AkSlider.GetAkSliderItemProperty
-// 0x0010 (0x0010 - 0x0000)
-struct AkSlider_GetAkSliderItemProperty final
-{
-public:
-	class FString                                 ReturnValue;                                       // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_GetAkSliderItemProperty;
-
-// Function AkAudio.AkSlider.GetValue
-// 0x0004 (0x0004 - 0x0000)
-struct AkSlider_GetValue final
-{
-public:
-	float                                         ReturnValue;                                       // 0x0000(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkSlider_GetValue;
-
 // Function AkAudio.AkSurfaceReflectorSetComponent.SetAcousticTexture
 // 0x0020 (0x0020 - 0x0000)
 struct AkSurfaceReflectorSetComponent_SetAcousticTexture final
@@ -1956,26 +1996,6 @@ public:
 };
 DUMPER7_ASSERTS_AkWaapiCalls_Unsubscribe;
 
-// Function AkAudio.SAkWaapiFieldNamesConv.Conv_FAkWaapiFieldNamesToString
-// 0x0020 (0x0020 - 0x0000)
-struct SAkWaapiFieldNamesConv_Conv_FAkWaapiFieldNamesToString final
-{
-public:
-	struct FAkWaapiFieldNames                     INAkWaapiFieldNames;                               // 0x0000(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	class FString                                 ReturnValue;                                       // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_SAkWaapiFieldNamesConv_Conv_FAkWaapiFieldNamesToString;
-
-// Function AkAudio.SAkWaapiFieldNamesConv.Conv_FAkWaapiFieldNamesToText
-// 0x0020 (0x0020 - 0x0000)
-struct SAkWaapiFieldNamesConv_Conv_FAkWaapiFieldNamesToText final
-{
-public:
-	struct FAkWaapiFieldNames                     INAkWaapiFieldNames;                               // 0x0000(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	class FText                                   ReturnValue;                                       // 0x0010(0x0010)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_SAkWaapiFieldNamesConv_Conv_FAkWaapiFieldNamesToText;
-
 // Function AkAudio.AkWaapiJsonManager.Conv_FAKWaapiJsonObjectToString
 // 0x0020 (0x0020 - 0x0000)
 struct AkWaapiJsonManager_Conv_FAKWaapiJsonObjectToString final
@@ -2138,26 +2158,6 @@ public:
 	struct FAKWaapiJsonObject                     ReturnValue;                                       // 0x0030(0x0010)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_AkWaapiJsonManager_SetStringField;
-
-// Function AkAudio.AkWaapiUriConv.Conv_FAkWaapiUriToString
-// 0x0020 (0x0020 - 0x0000)
-struct AkWaapiUriConv_Conv_FAkWaapiUriToString final
-{
-public:
-	struct FAkWaapiUri                            INAkWaapiUri;                                      // 0x0000(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	class FString                                 ReturnValue;                                       // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkWaapiUriConv_Conv_FAkWaapiUriToString;
-
-// Function AkAudio.AkWaapiUriConv.Conv_FAkWaapiUriToText
-// 0x0020 (0x0020 - 0x0000)
-struct AkWaapiUriConv_Conv_FAkWaapiUriToText final
-{
-public:
-	struct FAkWaapiUri                            INAkWaapiUri;                                      // 0x0000(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	class FText                                   ReturnValue;                                       // 0x0010(0x0010)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_AkWaapiUriConv_Conv_FAkWaapiUriToText;
 
 // Function AkAudio.AkWindowsInitializationSettings.MigrateMultiCoreRendering
 // 0x0001 (0x0001 - 0x0000)

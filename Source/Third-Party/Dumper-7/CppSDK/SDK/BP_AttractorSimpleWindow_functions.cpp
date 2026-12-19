@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_AttractorSimpleWindow.BP_AttractorSimpleWindow_C.ExecuteUbergraph_BP_AttractorSimpleWindow
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_AttractorSimpleWindow_C::ExecuteUbergraph_BP_AttractorSimpleWindow(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_AttractorSimpleWindow_C", "ExecuteUbergraph_BP_AttractorSimpleWindow", FuncInfo);
-
-	Params::BP_AttractorSimpleWindow_C_ExecuteUbergraph_BP_AttractorSimpleWindow Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_AttractorSimpleWindow.BP_AttractorSimpleWindow_C.BndEvt__NewBlueprint_PropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -53,6 +35,24 @@ void ABP_AttractorSimpleWindow_C::BndEvt__NewBlueprint_PropDamage_K2Node_Compone
 	Parms.Hits = Hits;
 	Parms.bDoCosmetics = bDoCosmetics;
 	Parms.DamageContext = std::move(DamageContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_AttractorSimpleWindow.BP_AttractorSimpleWindow_C.ExecuteUbergraph_BP_AttractorSimpleWindow
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_AttractorSimpleWindow_C::ExecuteUbergraph_BP_AttractorSimpleWindow(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_AttractorSimpleWindow_C", "ExecuteUbergraph_BP_AttractorSimpleWindow", FuncInfo);
+
+	Params::BP_AttractorSimpleWindow_C_ExecuteUbergraph_BP_AttractorSimpleWindow Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function A_Bust.A_Bust_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void AA_Bust_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function A_Bust.A_Bust_C.ExecuteUbergraph_A_Bust
 // (Final, UbergraphFunction)
 // Parameters:
@@ -43,6 +31,18 @@ void AA_Bust_C::ExecuteUbergraph_A_Bust(int32 EntryPoint)
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function A_Bust.A_Bust_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void AA_Bust_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

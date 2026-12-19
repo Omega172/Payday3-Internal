@@ -11,10 +11,10 @@
 #include "Basic.hpp"
 
 #include "Starbreeze_structs.hpp"
+#include "LowEntryExtendedStandardLibrary_structs.hpp"
 #include "GameplayTags_structs.hpp"
 #include "InputCore_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "LowEntryExtendedStandardLibrary_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
 
@@ -22,2150 +22,1337 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.TurnOffLasers
-// 0x0030 (0x0030 - 0x0000)
-struct G_Pharaoh_Scripting_C_TurnOffLasers final
-{
-public:
-	TArray<class ASBZLaserGrid*>                  Array;                                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Array_Index_Variable;                     // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZLaserGrid*                          CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_TurnOffLasers;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.StartLaserPatterns
-// 0x0038 (0x0038 - 0x0000)
-struct G_Pharaoh_Scripting_C_StartLaserPatterns final
-{
-public:
-	TArray<class ASBZLaserGrid*>                  self2;                                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Array_Index_Variable;                     // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZLaserGrid*                          CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_AddUnique_ReturnValue;              // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_StartLaserPatterns;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.SecureLootLoud
-// 0x0004 (0x0004 - 0x0000)
-struct G_Pharaoh_Scripting_C_SecureLootLoud final
-{
-public:
-	int32                                         Progress;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_SecureLootLoud;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.SecureLoot
-// 0x0004 (0x0004 - 0x0000)
-struct G_Pharaoh_Scripting_C_SecureLoot final
-{
-public:
-	int32                                         Progress;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_SecureLoot;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.RemoveThrowBagPopup
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_RemoveThrowBagPopup final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_RemoveThrowBagPopup;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.RemoveOverkillWeaponPopup
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_RemoveOverkillWeaponPopup final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_RemoveOverkillWeaponPopup;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnVaultEmployeeHogtied
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnVaultEmployeeHogtied final
-{
-public:
-	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bHogTied;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnVaultEmployeeHogtied;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnServerKeyItemTagAdded
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_OnServerKeyItemTagAdded final
-{
-public:
-	struct FGameplayTag                           KeyTag_OnServerKeyItemTagAdded;                    // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnServerKeyItemTagAdded;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnSecurityRoomPagerAnswered
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.ActivateTieUpPopUp
 // 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnSecurityRoomPagerAnswered final
+struct G_Pharaoh_Scripting_C_ActivateTieUpPopUp final
 {
 public:
-	int32                                         AnswerValue;                                       // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         MaxPagerAnswerValue;                               // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnSecurityRoomPagerAnswered;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_ActivateTieUpPopUp;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnPreplanningAssetsTagsApplied
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_ONE_Scripting_SBZBagTriggerVolume_Globe_K2Node_ActorBoundEvent_151_SBZBagEnteredDelegate__DelegateSignature
 // 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnPreplanningAssetsTagsApplied final
-{
-public:
-	struct FGameplayTagContainer                  PreplanningTagContainer_OnPreplanningAssetsTagsApplied; // 0x0000(0x0020)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnPreplanningAssetsTagsApplied;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnPlayerInstantLootTaken
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnPlayerInstantLootTaken final
-{
-public:
-	class ASBZInstantLoot*                        InstantLoot_OnPlayerInstantLootTaken;              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerCharacter*                    TakenByPlayer_OnPlayerInstantLootTaken;            // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnPlayerInstantLootTaken;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnPlayerDefeatStateChanged
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnPlayerDefeatStateChanged final
-{
-public:
-	class ASBZPlayerState*                        PlayerState_OnPlayerDefeatStateChanged;            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	EPD3DefeatState                               OldDefeatState_OnPlayerDefeatStateChanged;         // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3DefeatState                               DefeatState_OnPlayerDefeatStateChanged;            // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnPlayerDefeatStateChanged;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnMatrixHumanShield
-// 0x0018 (0x0018 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnMatrixHumanShield final
-{
-public:
-	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCharacter*                          Instigator;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bHumanShield;                                      // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnMatrixHumanShield;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnMatrixEmployeeHogtied
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnMatrixEmployeeHogtied final
-{
-public:
-	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bHogTied;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnMatrixEmployeeHogtied;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnLocalPlayerCarryChanged
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnLocalPlayerCarryChanged final
-{
-public:
-	bool                                          bIsCarrying;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsHumanShield;                                    // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnLocalPlayerCarryChanged;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnKillGuardRadioAnswered
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnKillGuardRadioAnswered final
-{
-public:
-	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsEnabled;                                        // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsFailed;                                         // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnKillGuardRadioAnswered;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnItGuyHumanShield
-// 0x0018 (0x0018 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnItGuyHumanShield final
-{
-public:
-	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCharacter*                          Instigator;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bHumanShield;                                      // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnItGuyHumanShield;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnIrisHumanShield
-// 0x0018 (0x0018 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnIrisHumanShield final
-{
-public:
-	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCharacter*                          Instigator;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bHumanShield;                                      // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnIrisHumanShield;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnHostage2Released
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnHostage2Released final
-{
-public:
-	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnHostage2Released;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnHostage1Released
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnHostage1Released final
-{
-public:
-	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnHostage1Released;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnEscortGuardInCombat
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnEscortGuardInCombat final
-{
-public:
-	ESBZAIBehaviorCategory                        OldCategory;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZAIBehaviorCategory                        NewCategory;                                       // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnEscortGuardInCombat;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnCivillianHogtied
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_OnCivillianHogtied final
-{
-public:
-	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bHogTied;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnCivillianHogtied;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.MoneyCartBagSecured
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_MoneyCartBagSecured final
+struct G_Pharaoh_Scripting_C_BndEvt__G_ONE_Scripting_SBZBagTriggerVolume_Globe_K2Node_ActorBoundEvent_151_SBZBagEnteredDelegate__DelegateSignature final
 {
 public:
 	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_MoneyCartBagSecured;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_ONE_Scripting_SBZBagTriggerVolume_Globe_K2Node_ActorBoundEvent_151_SBZBagEnteredDelegate__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.MaskOnChanged
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_MaskOnChanged final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_BodyDisposerDumpster_2_K2Node_ActorBoundEvent_4_onInteracted__DelegateSignature
+// 0x0004 (0x0004 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_BodyDisposerDumpster_2_K2Node_ActorBoundEvent_4_onInteracted__DelegateSignature final
 {
 public:
-	const class ASBZPlayerCharacter*              PlayerCharacter;                                   // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsMaskOn;                                         // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         numBodies;                                         // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_MaskOnChanged;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_BodyDisposerDumpster_2_K2Node_ActorBoundEvent_4_onInteracted__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.LootValueFilter
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_24_SBZModuleActorStateChangedDelegate__DelegateSignature
+// 0x0001 (0x0001 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_24_SBZModuleActorStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZModuleActorState                          NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_24_SBZModuleActorStateChangedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_EyeScanner2_K2Node_ActorBoundEvent_12_SBZOnEyeScannerStateChanged__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_EyeScanner2_K2Node_ActorBoundEvent_12_SBZOnEyeScannerStateChanged__DelegateSignature final
+{
+public:
+	ESBZEyeScannerState                           Oldstate;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZEyeScannerState                           NewState;                                          // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_EyeScanner2_K2Node_ActorBoundEvent_12_SBZOnEyeScannerStateChanged__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_Int_DoubleDoor_Reinforced_Industrial_1_K2Node_ActorBoundEvent_208_SBZGateStateChangedDelegate__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_DoubleDoor_Reinforced_Industrial_1_K2Node_ActorBoundEvent_208_SBZGateStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_DoubleDoor_Reinforced_Industrial_1_K2Node_ActorBoundEvent_208_SBZGateStateChangedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_01_2_K2Node_ActorBoundEvent_196_SBZGateStateChangedDelegate__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_01_2_K2Node_ActorBoundEvent_196_SBZGateStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_01_2_K2Node_ActorBoundEvent_196_SBZGateStateChangedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_200_SBZGateStateChangedDelegate__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_200_SBZGateStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_200_SBZGateStateChangedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_202_SBZGateStateChangedDelegate__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_202_SBZGateStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_202_SBZGateStateChangedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_InteractableBreachableDoor_Wood_Office5_0_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_InteractableBreachableDoor_Wood_Office5_0_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_InteractableBreachableDoor_Wood_Office5_0_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_InteractableUnBreachableSingleDoor8_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_InteractableUnBreachableSingleDoor8_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature final
+{
+public:
+	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_InteractableUnBreachableSingleDoor8_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera22_0_K2Node_ActorBoundEvent_3_SBZPlayerViewingChanged__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera22_0_K2Node_ActorBoundEvent_3_SBZPlayerViewingChanged__DelegateSignature final
+{
+public:
+	class ASBZSecurityCamera*                     Camera;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsViewTarget;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocalPlayer;                                    // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera22_0_K2Node_ActorBoundEvent_3_SBZPlayerViewingChanged__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix2_K2Node_ActorBoundEvent_96_SBZPlayerViewingChanged__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix2_K2Node_ActorBoundEvent_96_SBZPlayerViewingChanged__DelegateSignature final
+{
+public:
+	class ASBZSecurityCamera*                     Camera;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsViewTarget;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocalPlayer;                                    // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix2_K2Node_ActorBoundEvent_96_SBZPlayerViewingChanged__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix3_K2Node_ActorBoundEvent_98_SBZPlayerViewingChanged__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix3_K2Node_ActorBoundEvent_98_SBZPlayerViewingChanged__DelegateSignature final
+{
+public:
+	class ASBZSecurityCamera*                     Camera;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsViewTarget;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocalPlayer;                                    // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix3_K2Node_ActorBoundEvent_98_SBZPlayerViewingChanged__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix4_K2Node_ActorBoundEvent_97_SBZPlayerViewingChanged__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix4_K2Node_ActorBoundEvent_97_SBZPlayerViewingChanged__DelegateSignature final
+{
+public:
+	class ASBZSecurityCamera*                     Camera;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsViewTarget;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocalPlayer;                                    // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix4_K2Node_ActorBoundEvent_97_SBZPlayerViewingChanged__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Vault7_K2Node_ActorBoundEvent_88_SBZPlayerViewingChanged__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Vault7_K2Node_ActorBoundEvent_88_SBZPlayerViewingChanged__DelegateSignature final
+{
+public:
+	class ASBZSecurityCamera*                     Camera;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsViewTarget;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocalPlayer;                                    // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Vault7_K2Node_ActorBoundEvent_88_SBZPlayerViewingChanged__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_16_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_16_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_16_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_93_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_93_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_93_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SewerBars_2_K2Node_ActorBoundEvent_84_SBZOnCuttableActorCutComplete__DelegateSignature
 // 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_LootValueFilter final
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SewerBars_2_K2Node_ActorBoundEvent_84_SBZOnCuttableActorCutComplete__DelegateSignature final
 {
 public:
-	class UObject*                                BagType;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCuttableActor*                      CuttableActor;                                     // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_LootValueFilter;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SewerBars_2_K2Node_ActorBoundEvent_84_SBZOnCuttableActorCutComplete__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.LootBagHandle
-// 0x0018 (0x0018 - 0x0000)
-struct G_Pharaoh_Scripting_C_LootBagHandle final
-{
-public:
-	class USBZSecuredBagVisualizeComponent*       Target;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          BagHandle;                                         // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_LootBagHandle;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InsideManPushLiveAction
-// 0x0060 (0x0060 - 0x0000)
-struct G_Pharaoh_Scripting_C_InsideManPushLiveAction final
-{
-public:
-	class AActor*                                 SpecificActionComponentOwner;                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZLifeActionRequest                  K2Node_MakeStruct_SBZLifeActionRequest;            // 0x0008(0x0040)(NoDestructor, ContainsInstancedReference)
-	class USBZAIActionData_LifeAction*            CallFunc_CreateActionData_ReturnValue;             // 0x0048(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZAIAction*                           CallFunc_PushAction_ReturnValue;                   // 0x0058(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InsideManPushLiveAction;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_UI_OpenChat_K2Node_InputActionEvent_0
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZFilteredTriggerVolume_GuardLure_K2Node_ActorBoundEvent_206_SBZFilterActorDynamicDelegate__DelegateSignature
 // 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_UI_OpenChat_K2Node_InputActionEvent_0 final
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZFilteredTriggerVolume_GuardLure_K2Node_ActorBoundEvent_206_SBZFilterActorDynamicDelegate__DelegateSignature final
 {
 public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_UI_OpenChat_K2Node_InputActionEvent_0;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZFilteredTriggerVolume_GuardLure_K2Node_ActorBoundEvent_206_SBZFilterActorDynamicDelegate__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_Shout_K2Node_InputActionEvent_3
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_Shout_K2Node_InputActionEvent_3 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_Shout_K2Node_InputActionEvent_3;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_Run_K2Node_InputActionEvent_1
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_Run_K2Node_InputActionEvent_1 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_Run_K2Node_InputActionEvent_1;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_RequestOverkillWeapon_K2Node_InputActionEvent_8
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_RequestOverkillWeapon_K2Node_InputActionEvent_8 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_RequestOverkillWeapon_K2Node_InputActionEvent_8;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_PlaceItem_K2Node_InputActionEvent_9
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_PlaceItem_K2Node_InputActionEvent_9 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_PlaceItem_K2Node_InputActionEvent_9;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_HUDOverlay_K2Node_InputActionEvent_2
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_HUDOverlay_K2Node_InputActionEvent_2 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_HUDOverlay_K2Node_InputActionEvent_2;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_EquipSecondaryWeapon_K2Node_InputActionEvent_4
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_EquipSecondaryWeapon_K2Node_InputActionEvent_4 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_EquipSecondaryWeapon_K2Node_InputActionEvent_4;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_EquipPrimaryWeapon_K2Node_InputActionEvent_5
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_EquipPrimaryWeapon_K2Node_InputActionEvent_5 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_EquipPrimaryWeapon_K2Node_InputActionEvent_5;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_EquipPreviousWeapon_K2Node_InputActionEvent_6
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_EquipPreviousWeapon_K2Node_InputActionEvent_6 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_EquipPreviousWeapon_K2Node_InputActionEvent_6;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_EquipNextWeapon_K2Node_InputActionEvent_7
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_EquipNextWeapon_K2Node_InputActionEvent_7 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_EquipNextWeapon_K2Node_InputActionEvent_7;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_Crouch_K2Node_InputActionEvent_11
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_Crouch_K2Node_InputActionEvent_11 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_Crouch_K2Node_InputActionEvent_11;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_Crouch_K2Node_InputActionEvent_10
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_InpActEvt_Crouch_K2Node_InputActionEvent_10 final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_Crouch_K2Node_InputActionEvent_10;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.IncreaseSuspense
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_IncreaseSuspense final
-{
-public:
-	int32                                         Amount;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_IntInt_ReturnValue_1;             // 0x0005(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_IntInt_ReturnValue_2;             // 0x0006(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_IntInt_ReturnValue_3;             // 0x0007(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_IntInt_ReturnValue_4;             // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_IncreaseSuspense;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.HeistStateChanged
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_HeistStateChanged final
-{
-public:
-	EPD3HeistState                                OldHeistState_HeistStateChanged;                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CurrentHeistState_HeistStateChanged;               // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_HeistStateChanged;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.GuardInCombat
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_GuardInCombat final
-{
-public:
-	ESBZAIBehaviorCategory                        OldCategory;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZAIBehaviorCategory                        NewCategory;                                       // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_GuardInCombat;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.GetMarkerText
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZLaserGrid1_K2Node_ActorBoundEvent_27_SBZOnLaserGridTriggered__DelegateSignature
 // 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_GetMarkerText final
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZLaserGrid1_K2Node_ActorBoundEvent_27_SBZOnLaserGridTriggered__DelegateSignature final
 {
 public:
-	class FText                                   ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ReturnParm)
+	class ASBZLaserGrid*                          LaserGrid;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerCharacter*                    PlayerCharacter;                                   // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_GetMarkerText;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZLaserGrid1_K2Node_ActorBoundEvent_27_SBZOnLaserGridTriggered__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.ExecuteUbergraph_G_Pharaoh_Scripting
-// 0x36D0 (0x36D0 - 0x0000)
-struct G_Pharaoh_Scripting_C_ExecuteUbergraph_G_Pharaoh_Scripting final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_Employee5_0_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_Employee5_0_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature final
 {
 public:
-	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable;                            // 0x0004(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0018(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_1;                          // 0x0028(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3C[0x4];                                       // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_1;                            // 0x0040(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_2;                          // 0x0050(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue;                   // 0x0064(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_65[0x3];                                       // 0x0065(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_2;                            // 0x0068(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_3;                          // 0x0078(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_1;                 // 0x008C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_8D[0x3];                                       // 0x008D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_3;                            // 0x0090(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_4;                          // 0x00A0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_2;                 // 0x00B4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_B5[0x3];                                       // 0x00B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_4;                            // 0x00B8(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_5;                          // 0x00C8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_3;                 // 0x00DC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_DD[0x3];                                       // 0x00DD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_5;                            // 0x00E0(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_6;                          // 0x00F0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_4;                 // 0x0104(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_105[0x3];                                      // 0x0105(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_6;                            // 0x0108(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_7;                          // 0x0118(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_5;                 // 0x012C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_12D[0x3];                                      // 0x012D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_7;                            // 0x0130(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_8;                          // 0x0140(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_6;                 // 0x0154(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_155[0x3];                                      // 0x0155(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_8;                            // 0x0158(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_9;                          // 0x0168(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_7;                 // 0x017C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_17D[0x3];                                      // 0x017D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_9;                            // 0x0180(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_10;                         // 0x0190(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_8;                 // 0x01A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1A5[0x3];                                      // 0x01A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_10;                           // 0x01A8(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_11;                         // 0x01B8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_9;                 // 0x01CC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1CD[0x3];                                      // 0x01CD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_11;                           // 0x01D0(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_10;                // 0x01E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1E1[0x3];                                      // 0x01E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate;             // 0x01E4(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_12;                         // 0x01F8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_20C[0x4];                                      // 0x020C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_12;                           // 0x0210(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_13;                         // 0x0220(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_11;                // 0x0234(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_235[0x3];                                      // 0x0235(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_13;                           // 0x0238(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_12;                // 0x0248(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_249[0x3];                                      // 0x0249(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_1;           // 0x024C(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_2;           // 0x0260(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_3;           // 0x0274(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FKey                                   K2Node_InputActionEvent_Key_11;                    // 0x0288(0x0020)(HasGetValueTypeHash)
-	struct FKey                                   K2Node_InputActionEvent_Key_10;                    // 0x02A8(0x0020)(HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_4;           // 0x02C8(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_5;           // 0x02DC(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_6;           // 0x02F0(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_7;           // 0x0304(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_8;           // 0x0318(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_9;           // 0x032C(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_14;                         // 0x0340(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_10;          // 0x0354(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_14;                           // 0x0368(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_15;                         // 0x0378(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_13;                // 0x038C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_38D[0x3];                                      // 0x038D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_15;                           // 0x0390(0x0010)(ConstParm, ReferenceParm)
-	struct FTransform                             Temp_struct_Variable;                              // 0x03A0(0x0060)(ConstParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_14;                // 0x0400(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_401[0x3];                                      // 0x0401(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_11;          // 0x0404(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_16;                         // 0x0418(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_42C[0x4];                                      // 0x042C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_16;                           // 0x0430(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_17;                         // 0x0440(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_15;                // 0x0454(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_455[0x3];                                      // 0x0455(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_17;                           // 0x0458(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_16;                // 0x0468(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_469[0x3];                                      // 0x0469(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_18;                         // 0x046C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_12;          // 0x0480(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_494[0x4];                                      // 0x0494(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_18;                           // 0x0498(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_19;                         // 0x04A8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_17;                // 0x04BC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_4BD[0x3];                                      // 0x04BD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_19;                           // 0x04C0(0x0010)(ConstParm, ReferenceParm)
-	struct FKey                                   K2Node_InputActionEvent_Key_9;                     // 0x04D0(0x0020)(HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_18;                // 0x04F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_4F1[0x3];                                      // 0x04F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_20;                         // 0x04F4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_20;                           // 0x0508(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_19;                // 0x0518(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_519[0x3];                                      // 0x0519(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_21;                         // 0x051C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_21;                           // 0x0530(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_22;                         // 0x0540(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_20;                // 0x0554(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_555[0x3];                                      // 0x0555(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_22;                           // 0x0558(0x0010)(ConstParm, ReferenceParm)
-	struct FKey                                   K2Node_InputActionEvent_Key_8;                     // 0x0568(0x0020)(HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_21;                // 0x0588(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_589[0x3];                                      // 0x0589(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_23;                         // 0x058C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_23;                           // 0x05A0(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_24;                         // 0x05B0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_22;                // 0x05C4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_5C5[0x3];                                      // 0x05C5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_24;                           // 0x05C8(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_23;                // 0x05D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_5D9[0x3];                                      // 0x05D9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_13;          // 0x05DC(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_25;                         // 0x05F0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_604[0x4];                                      // 0x0604(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_25;                           // 0x0608(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> Temp_delegate_Variable_26; // 0x0618(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_24;                // 0x062C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_62D[0x3];                                      // 0x062D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_27;                         // 0x0630(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_14;          // 0x0644(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_26;                           // 0x0658(0x0010)(ConstParm, ReferenceParm)
-	struct FKey                                   K2Node_InputActionEvent_Key_7;                     // 0x0668(0x0020)(HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_25;                // 0x0688(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_689[0x7];                                      // 0x0689(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FKey                                   K2Node_InputActionEvent_Key_6;                     // 0x0690(0x0020)(HasGetValueTypeHash)
-	struct FKey                                   K2Node_InputActionEvent_Key_5;                     // 0x06B0(0x0020)(HasGetValueTypeHash)
-	struct FKey                                   K2Node_InputActionEvent_Key_4;                     // 0x06D0(0x0020)(HasGetValueTypeHash)
-	struct FKey                                   K2Node_InputActionEvent_Key_3;                     // 0x06F0(0x0020)(HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_27;                           // 0x0710(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_15;          // 0x0720(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ELowEntryExtendedStandardLibraryTrueOrFalse   Temp_byte_Variable;                                // 0x0734(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_ExecToBoolean_Value;                      // 0x0735(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_736[0x2];                                      // 0x0736(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FKey                                   K2Node_InputActionEvent_Key_2;                     // 0x0738(0x0020)(HasGetValueTypeHash)
-	struct FKey                                   K2Node_InputActionEvent_Key_1;                     // 0x0758(0x0020)(HasGetValueTypeHash)
-	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_16;          // 0x0778(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_78C[0x4];                                      // 0x078C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FKey                                   K2Node_InputActionEvent_Key;                       // 0x0790(0x0020)(HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_28;                         // 0x07B0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_7C4[0x4];                                      // 0x07C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_28;                           // 0x07C8(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_29;                         // 0x07D8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_26;                // 0x07EC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_7ED[0x3];                                      // 0x07ED(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_29;                           // 0x07F0(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_30;                         // 0x0800(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_27;                // 0x0814(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_815[0x3];                                      // 0x0815(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_30;                           // 0x0818(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_31;                         // 0x0828(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_28;                // 0x083C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_83D[0x3];                                      // 0x083D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_31;                           // 0x0840(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_29;                // 0x0850(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_851[0x3];                                      // 0x0851(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_32;                         // 0x0854(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_32;                           // 0x0868(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_33;                         // 0x0878(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_30;                // 0x088C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_88D[0x3];                                      // 0x088D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_33;                           // 0x0890(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_31;                // 0x08A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_8A1[0x3];                                      // 0x08A1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_34;                         // 0x08A4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_34;                           // 0x08B8(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_35;                         // 0x08C8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_32;                // 0x08DC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_8DD[0x3];                                      // 0x08DD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_35;                           // 0x08E0(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_33;                // 0x08F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_8F1[0x3];                                      // 0x08F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_36;                         // 0x08F4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_36;                           // 0x0908(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_37;                         // 0x0918(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_34;                // 0x092C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_92D[0x3];                                      // 0x092D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_37;                           // 0x0930(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_38;                         // 0x0940(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_35;                // 0x0954(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_955[0x3];                                      // 0x0955(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_38;                           // 0x0958(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_39;                         // 0x0968(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_36;                // 0x097C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_97D[0x3];                                      // 0x097D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_39;                           // 0x0980(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_40;                         // 0x0990(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_37;                // 0x09A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_9A5[0x3];                                      // 0x09A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_40;                           // 0x09A8(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_41;                         // 0x09B8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_38;                // 0x09CC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_9CD[0x3];                                      // 0x09CD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_41;                           // 0x09D0(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_Variable;                                // 0x09E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_39;                // 0x09E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_9E2[0x6];                                      // 0x09E2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   Temp_text_Variable;                                // 0x09E8(0x0010)()
-	class FText                                   Temp_text_Variable_1;                              // 0x09F8(0x0010)()
-	bool                                          Temp_bool_Variable_1;                              // 0x0A08(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins;                 // 0x0A09(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue;                // 0x0A0A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0A0B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_42;                         // 0x0A0C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_1;               // 0x0A20(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_1;              // 0x0A21(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_40;                // 0x0A22(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_1;                    // 0x0A23(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_A24[0x4];                                      // 0x0A24(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_42;                           // 0x0A28(0x0010)(ConstParm, ReferenceParm)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_2;               // 0x0A38(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_2;              // 0x0A39(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_2;                    // 0x0A3A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_A3B[0x1];                                      // 0x0A3B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_43;                         // 0x0A3C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable;                 // 0x0A50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_41;                // 0x0A51(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_3;               // 0x0A52(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_3;              // 0x0A53(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_3;                    // 0x0A54(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_4;               // 0x0A55(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_4;              // 0x0A56(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_4;                    // 0x0A57(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_43;                           // 0x0A58(0x0010)(ConstParm, ReferenceParm)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_5;               // 0x0A68(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_5;              // 0x0A69(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_5;                    // 0x0A6A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_A6B[0x1];                                      // 0x0A6B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_44;                         // 0x0A6C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable;                       // 0x0A80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_42;                // 0x0A81(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_6;               // 0x0A82(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_6;              // 0x0A83(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_6;                    // 0x0A84(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_A85[0x3];                                      // 0x0A85(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_44;                           // 0x0A88(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_45;                         // 0x0A98(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_7;               // 0x0AAC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_7;              // 0x0AAD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_43;                // 0x0AAE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_7;                    // 0x0AAF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_8;               // 0x0AB0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_8;              // 0x0AB1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_8;                    // 0x0AB2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_9;               // 0x0AB3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_9;              // 0x0AB4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_9;                    // 0x0AB5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_AB6[0x2];                                      // 0x0AB6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_45;                           // 0x0AB8(0x0010)(ConstParm, ReferenceParm)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_10;              // 0x0AC8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_10;             // 0x0AC9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_10;                   // 0x0ACA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_ACB[0x1];                                      // 0x0ACB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_46;                         // 0x0ACC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_44;                // 0x0AE0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_11;              // 0x0AE1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_11;             // 0x0AE2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_11;                   // 0x0AE3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_AE4[0x4];                                      // 0x0AE4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_46;                           // 0x0AE8(0x0010)(ConstParm, ReferenceParm)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_12;              // 0x0AF8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_12;             // 0x0AF9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_12;                   // 0x0AFA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_AFB[0x1];                                      // 0x0AFB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_47;                         // 0x0AFC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_13;              // 0x0B10(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_13;             // 0x0B11(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_45;                // 0x0B12(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_13;                   // 0x0B13(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_B14[0x4];                                      // 0x0B14(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_47;                           // 0x0B18(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_1;               // 0x0B28(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_14;              // 0x0B29(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_14;             // 0x0B2A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_14;                   // 0x0B2B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_48;                         // 0x0B2C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_15;              // 0x0B40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_15;             // 0x0B41(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_46;                // 0x0B42(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_15;                   // 0x0B43(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_16;              // 0x0B44(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_16;             // 0x0B45(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_16;                   // 0x0B46(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_B47[0x1];                                      // 0x0B47(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_48;                           // 0x0B48(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_1;                     // 0x0B58(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_17;              // 0x0B59(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_17;             // 0x0B5A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_17;                   // 0x0B5B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_49;                         // 0x0B5C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_49;                           // 0x0B70(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_47;                // 0x0B80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_18;              // 0x0B81(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_18;             // 0x0B82(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_18;                   // 0x0B83(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_50;                         // 0x0B84(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_19;              // 0x0B98(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_19;             // 0x0B99(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_48;                // 0x0B9A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_19;                   // 0x0B9B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_B9C[0x4];                                      // 0x0B9C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_50;                           // 0x0BA0(0x0010)(ConstParm, ReferenceParm)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_20;              // 0x0BB0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_20;             // 0x0BB1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_20;                   // 0x0BB2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_BB3[0x1];                                      // 0x0BB3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_51;                         // 0x0BB4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_21;              // 0x0BC8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_21;             // 0x0BC9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_49;                // 0x0BCA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_21;                   // 0x0BCB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_2;               // 0x0BCC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_BCD[0x3];                                      // 0x0BCD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_51;                           // 0x0BD0(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_2;                     // 0x0BE0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_BE1[0x3];                                      // 0x0BE1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_52;                         // 0x0BE4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_50;                // 0x0BF8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_3;               // 0x0BF9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_3;                     // 0x0BFA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_BFB[0x5];                                      // 0x0BFB(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_52;                           // 0x0C00(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_53;                         // 0x0C10(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_51;                // 0x0C24(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_22;              // 0x0C25(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_22;             // 0x0C26(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_22;                   // 0x0C27(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_53;                           // 0x0C28(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_54;                         // 0x0C38(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_23;              // 0x0C4C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_23;             // 0x0C4D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_52;                // 0x0C4E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_23;                   // 0x0C4F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_24;              // 0x0C50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_24;             // 0x0C51(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_24;                   // 0x0C52(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C53[0x5];                                      // 0x0C53(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_54;                           // 0x0C58(0x0010)(ConstParm, ReferenceParm)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_25;              // 0x0C68(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_25;             // 0x0C69(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_25;                   // 0x0C6A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C6B[0x1];                                      // 0x0C6B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_55;                         // 0x0C6C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_4;                     // 0x0C80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_53;                // 0x0C81(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_4;               // 0x0C82(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_5;               // 0x0C83(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C84[0x4];                                      // 0x0C84(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_55;                           // 0x0C88(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_5;                     // 0x0C98(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_6;                     // 0x0C99(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_6;               // 0x0C9A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C9B[0x1];                                      // 0x0C9B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_56;                         // 0x0C9C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_7;                     // 0x0CB0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_54;                // 0x0CB1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_7;               // 0x0CB2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_CB3[0x5];                                      // 0x0CB3(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_56;                           // 0x0CB8(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_8;                     // 0x0CC8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_8;               // 0x0CC9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_CCA[0x2];                                      // 0x0CCA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_57;                         // 0x0CCC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_9;               // 0x0CE0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_55;                // 0x0CE1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_CE2[0x2];                                      // 0x0CE2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Temp_int_Current_Value_DDE2BF8640046449114DA08D537ABF03_Variable; // 0x0CE4(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initialized_DDE2BF8640046449114DA08D537ABF03_Variable; // 0x0CE8(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0CE9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_CEA[0x2];                                      // 0x0CEA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0CEC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_26;              // 0x0CF0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_26;             // 0x0CF1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_9;                     // 0x0CF2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_26;                   // 0x0CF3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_CF4[0x4];                                      // 0x0CF4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_57;                           // 0x0CF8(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_58;                         // 0x0D08(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_56;                // 0x0D1C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_10;                    // 0x0D1D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_10;              // 0x0D1E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_D1F[0x1];                                      // 0x0D1F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_58;                           // 0x0D20(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_59;                         // 0x0D30(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_11;                    // 0x0D44(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_57;                // 0x0D45(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_11;              // 0x0D46(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_12;              // 0x0D47(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_59;                           // 0x0D48(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_12;                    // 0x0D58(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_13;                    // 0x0D59(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_13;              // 0x0D5A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_D5B[0x1];                                      // 0x0D5B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_60;                         // 0x0D5C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_58;                // 0x0D70(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_D71[0x7];                                      // 0x0D71(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_60;                           // 0x0D78(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_61;                         // 0x0D88(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Current_Value_B07D2EEE4AE5A9C6BB410ABC4C35DFF1_Variable; // 0x0D9C(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_59;                // 0x0DA0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchInteger_CmpSuccess;                   // 0x0DA1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_DA2[0x2];                                      // 0x0DA2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0DA4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initialized_B07D2EEE4AE5A9C6BB410ABC4C35DFF1_Variable; // 0x0DA8(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_14;              // 0x0DA9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_27;              // 0x0DAA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_27;             // 0x0DAB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_14;                    // 0x0DAC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_27;                   // 0x0DAD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_DAE[0x2];                                      // 0x0DAE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_61;                           // 0x0DB0(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_62;                         // 0x0DC0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_28;              // 0x0DD4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_28;             // 0x0DD5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_60;                // 0x0DD6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_28;                   // 0x0DD7(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_29;              // 0x0DD8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_29;             // 0x0DD9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_29;                   // 0x0DDA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_DDB[0x5];                                      // 0x0DDB(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_62;                           // 0x0DE0(0x0010)(ConstParm, ReferenceParm)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_30;              // 0x0DF0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_30;             // 0x0DF1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_30;                   // 0x0DF2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_DF3[0x1];                                      // 0x0DF3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_63;                         // 0x0DF4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_61;                // 0x0E08(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_31;              // 0x0E09(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_31;             // 0x0E0A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_31;                   // 0x0E0B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_E0C[0x4];                                      // 0x0E0C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_63;                           // 0x0E10(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_15;                    // 0x0E20(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_15;              // 0x0E21(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_32;              // 0x0E22(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_32;             // 0x0E23(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_32;                   // 0x0E24(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_16;              // 0x0E25(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_E26[0x2];                                      // 0x0E26(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_64;                         // 0x0E28(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_62;                // 0x0E3C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_16;                    // 0x0E3D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_17;              // 0x0E3E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_17;                    // 0x0E3F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_18;                    // 0x0E40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_E41[0x7];                                      // 0x0E41(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_64;                           // 0x0E48(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_19;                    // 0x0E58(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_18;              // 0x0E59(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_E5A[0x2];                                      // 0x0E5A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_65;                         // 0x0E5C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_63;                // 0x0E70(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_E71[0x7];                                      // 0x0E71(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_65;                           // 0x0E78(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_20;                    // 0x0E88(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_19;              // 0x0E89(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_E8A[0x2];                                      // 0x0E8A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_66;                         // 0x0E8C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_21;                    // 0x0EA0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_64;                // 0x0EA1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_20;              // 0x0EA2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_21;              // 0x0EA3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_22;                    // 0x0EA4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_23;                    // 0x0EA5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_22;              // 0x0EA6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_EA7[0x1];                                      // 0x0EA7(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_66;                           // 0x0EA8(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_67;                         // 0x0EB8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_24;                    // 0x0ECC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_65;                // 0x0ECD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_23;              // 0x0ECE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_33;              // 0x0ECF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_33;             // 0x0ED0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_ED1[0x7];                                      // 0x0ED1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_67;                           // 0x0ED8(0x0010)(ConstParm, ReferenceParm)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_33;                   // 0x0EE8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_25;                    // 0x0EE9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_24;              // 0x0EEA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_EEB[0x1];                                      // 0x0EEB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_68;                         // 0x0EEC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_25;              // 0x0F00(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_66;                // 0x0F01(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_26;                    // 0x0F02(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_26;              // 0x0F03(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_F04[0x4];                                      // 0x0F04(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_68;                           // 0x0F08(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_27;                    // 0x0F18(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_34;              // 0x0F19(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_34;             // 0x0F1A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_34;                   // 0x0F1B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_69;                         // 0x0F1C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_69;                           // 0x0F30(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_67;                // 0x0F40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_35;              // 0x0F41(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_35;             // 0x0F42(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_35;                   // 0x0F43(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_70;                         // 0x0F44(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_36;              // 0x0F58(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_36;             // 0x0F59(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_68;                // 0x0F5A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_36;                   // 0x0F5B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_37;              // 0x0F5C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_37;             // 0x0F5D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_37;                   // 0x0F5E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_F5F[0x1];                                      // 0x0F5F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_70;                           // 0x0F60(0x0010)(ConstParm, ReferenceParm)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_38;              // 0x0F70(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_38;             // 0x0F71(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_38;                   // 0x0F72(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_F73[0x1];                                      // 0x0F73(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_71;                         // 0x0F74(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_69;                // 0x0F88(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_28;                    // 0x0F89(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_27;              // 0x0F8A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_F8B[0x5];                                      // 0x0F8B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_71;                           // 0x0F90(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_28;              // 0x0FA0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_29;                    // 0x0FA1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_29;              // 0x0FA2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_FA3[0x1];                                      // 0x0FA3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_72;                         // 0x0FA4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_30;                    // 0x0FB8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_70;                // 0x0FB9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_31;                    // 0x0FBA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_30;              // 0x0FBB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_73;                         // 0x0FBC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_72;                           // 0x0FD0(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_71;                // 0x0FE0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_32;                    // 0x0FE1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_31;              // 0x0FE2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_FE3[0x1];                                      // 0x0FE3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_74;                         // 0x0FE4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_33;                    // 0x0FF8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_72;                // 0x0FF9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_32;              // 0x0FFA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_39;              // 0x0FFB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_39;             // 0x0FFC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_39;                   // 0x0FFD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_FFE[0x2];                                      // 0x0FFE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZGameStateMachine*                   CallFunc_GetGameStateMachine_ReturnValue;          // 0x1000(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_73;                           // 0x1008(0x0010)(ConstParm, ReferenceParm)
-	struct FSBZEndMissionRequestData              K2Node_MakeStruct_SBZEndMissionRequestData;        // 0x1018(0x0008)(NoDestructor)
-	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x1020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Subtract_IntInt_ReturnValue;              // 0x1024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x1028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1029[0x7];                                     // 0x1029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue;           // 0x1030(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   K2Node_ActorBoundEvent_Volume_1;                   // 0x1038(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagItem*                            K2Node_ActorBoundEvent_Bag_1;                      // 0x1040(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          K2Node_ActorBoundEvent_Handle_1;                   // 0x1048(0x0010)(NoDestructor)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_71;                    // 0x1058(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_40;              // 0x1060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_40;             // 0x1061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_33;              // 0x1062(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_40;                   // 0x1063(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_75;                         // 0x1064(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_73;                // 0x1078(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_41;              // 0x1079(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_41;             // 0x107A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_41;                   // 0x107B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_107C[0x4];                                     // 0x107C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_74;                           // 0x1080(0x0010)(ConstParm, ReferenceParm)
-	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_1;         // 0x1090(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_2;         // 0x1098(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UObject*                                K2Node_CustomEvent_BagType;                        // 0x10A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue;      // 0x10A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue_1;    // 0x10A9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue_2;    // 0x10AA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_10AB[0x5];                                     // 0x10AB(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZSecuredBagVisualizeComponent*       K2Node_CustomEvent_Target;                         // 0x10B0(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          K2Node_CustomEvent_BagHandle;                      // 0x10B8(0x0010)(NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x10C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanOR_ReturnValue_1;                  // 0x10C9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_10CA[0x6];                                     // 0x10CA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_75;                           // 0x10D0(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_76;                         // 0x10E0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         K2Node_CustomEvent_Progress_1;                     // 0x10F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_74;                // 0x10F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_10F9[0x7];                                     // 0x10F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_76;                           // 0x1100(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_77;                         // 0x1110(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_75;                // 0x1124(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1125[0x3];                                     // 0x1125(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZInstantLoot*                        K2Node_Event_InstantLoot;                          // 0x1128(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerCharacter*                    K2Node_Event_TakenByPlayer;                        // 0x1130(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_42;              // 0x1138(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_42;             // 0x1139(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_113A[0x6];                                     // 0x113A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZBagTriggerVolume*                   K2Node_ActorBoundEvent_Volume;                     // 0x1140(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagItem*                            K2Node_ActorBoundEvent_Bag;                        // 0x1148(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          K2Node_ActorBoundEvent_Handle;                     // 0x1150(0x0010)(NoDestructor)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_42;                   // 0x1160(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1161[0x7];                                     // 0x1161(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZBagTriggerVolume*                   K2Node_CustomEvent_Volume;                         // 0x1168(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagItem*                            K2Node_CustomEvent_Bag;                            // 0x1170(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          K2Node_CustomEvent_Handle;                         // 0x1178(0x0010)(NoDestructor)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_34;              // 0x1188(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1189[0x3];                                     // 0x1189(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         K2Node_CustomEvent_Progress;                       // 0x118C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_77;                           // 0x1190(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_78;                         // 0x11A0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_11B4[0x4];                                     // 0x11B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_78;                           // 0x11B8(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_76;                // 0x11C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_11C9[0x3];                                     // 0x11C9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_79;                         // 0x11CC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_34;                    // 0x11E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_77;                // 0x11E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_11E2[0x2];                                     // 0x11E2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_80;                         // 0x11E4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_43;              // 0x11F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_43;             // 0x11F9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_78;                // 0x11FA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_43;                   // 0x11FB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_11FC[0x4];                                     // 0x11FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_79;                           // 0x1200(0x0010)(ConstParm, ReferenceParm)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_23;           // 0x1210(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_121C[0x4];                                     // 0x121C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_70;                    // 0x1220(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_22;           // 0x1228(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1234[0x4];                                     // 0x1234(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue;                 // 0x1238(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_69;                    // 0x1240(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_68;                    // 0x1248(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 K2Node_ActorBoundEvent_OverlappedActor;            // 0x1250(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 K2Node_ActorBoundEvent_OtherActor;                 // 0x1258(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_67;                    // 0x1260(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_OldState_6;                 // 0x1268(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_State_6;                    // 0x1269(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateSimplifiedState                       CallFunc_DoorStateBranch_OutputPins;               // 0x126A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_44;                   // 0x126B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_126C[0x4];                                     // 0x126C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_66;                    // 0x1270(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_OldState_5;                 // 0x1278(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_State_5;                    // 0x1279(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateSimplifiedState                       CallFunc_DoorStateBranch_OutputPins_1;             // 0x127A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_45;                   // 0x127B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_OldState_4;                 // 0x127C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_State_4;                    // 0x127D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_44;              // 0x127E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_44;             // 0x127F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateSimplifiedState                       CallFunc_DoorStateBranch_OutputPins_2;             // 0x1280(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_46;                   // 0x1281(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_47;                   // 0x1282(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1283[0x5];                                     // 0x1283(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_65;                    // 0x1288(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_64;                    // 0x1290(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_63;                    // 0x1298(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue;              // 0x12A0(0x0010)()
-	class FName                                   K2Node_ActorBoundEvent_Identifier;                 // 0x12B0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_12BC[0x4];                                     // 0x12BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 K2Node_ActorBoundEvent_Actor;                      // 0x12C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         K2Node_ActorBoundEvent_CurrentTotalActors;         // 0x12C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_21;           // 0x12CC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_1;               // 0x12D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue;                // 0x12E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_1;              // 0x12E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_12E2[0x6];                                     // 0x12E2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_62;                    // 0x12E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_61;                    // 0x12F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_20;           // 0x12F8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1304[0x4];                                     // 0x1304(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_2;               // 0x1308(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_OldState_3;                 // 0x1310(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_State_3;                    // 0x1311(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateSimplifiedState                       CallFunc_DoorStateBranch_OutputPins_3;             // 0x1312(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_48;                   // 0x1313(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1314[0x4];                                     // 0x1314(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_60;                    // 0x1318(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_35;              // 0x1320(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1321[0x7];                                     // 0x1321(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_3;               // 0x1328(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData;      // 0x1330(0x0060)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_4;               // 0x1390(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_19;           // 0x1398(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_81;                         // 0x13A4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_18;           // 0x13B8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_79;                // 0x13C4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchName_CmpSuccess;                      // 0x13C5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_13C6[0x2];                                     // 0x13C6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_59;                    // 0x13C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_58;                    // 0x13D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_57;                    // 0x13D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_56;                    // 0x13E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         CallFunc_DestroyActors_KeptActors;                 // 0x13E8(0x0010)(ReferenceParm)
-	TArray<class AActor*>                         CallFunc_DestroyActors_DestroyedActors;            // 0x13F8(0x0010)(ReferenceParm)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_55;                    // 0x1408(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_54;                    // 0x1410(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_80;                           // 0x1418(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_35;                    // 0x1428(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1429[0x3];                                     // 0x1429(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_82;                         // 0x142C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_53;                    // 0x1440(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_80;                // 0x1448(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1449[0x7];                                     // 0x1449(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_52;                    // 0x1450(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_51;                    // 0x1458(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_17;           // 0x1460(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_146C[0x4];                                     // 0x146C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_5;               // 0x1470(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_50;                    // 0x1478(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_8;              // 0x1480(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_8;              // 0x1488(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_6;                 // 0x1490(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_6;                  // 0x1498(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ACH_Pharaoh_SecurityGuard_C*            K2Node_DynamicCast_AsCH_Pharaoh_Security_Guard;    // 0x14A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x14A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_14A9[0x7];                                     // 0x14A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_49;                    // 0x14B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_48;                    // 0x14B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_16;           // 0x14C0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_2;              // 0x14CC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_14CD[0x3];                                     // 0x14CD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_6;               // 0x14D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_3;              // 0x14D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_14D9[0x3];                                     // 0x14D9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_15;           // 0x14DC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_7;               // 0x14E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_4;              // 0x14F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_5;              // 0x14F1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_6;              // 0x14F2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_7;              // 0x14F3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_14F4[0x4];                                     // 0x14F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZSecurityCamera*                     K2Node_ActorBoundEvent_Camera_4;                   // 0x14F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsViewTarget_4;            // 0x1500(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsLocalPlayer_4;           // 0x1501(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1502[0x2];                                     // 0x1502(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_14;           // 0x1504(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_8;              // 0x1510(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1511[0x7];                                     // 0x1511(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_8;               // 0x1518(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_9;              // 0x1520(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1521[0x3];                                     // 0x1521(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_13;           // 0x1524(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_10;             // 0x1530(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_36;              // 0x1531(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1532[0x6];                                     // 0x1532(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZGameEventBroker*                    CallFunc_GetGameEventBroker_ReturnValue;           // 0x1538(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(bool bIsCarrying, bool bIsHumanShield)> K2Node_CreateDelegate_OutputDelegate_17;  // 0x1540(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bIsCarrying;                    // 0x1554(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bIsHumanShield;                 // 0x1555(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1556[0x2];                                     // 0x1556(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         K2Node_ActorBoundEvent_numBodies;                  // 0x1558(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_155C[0x4];                                     // 0x155C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_47;                    // 0x1560(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_37;              // 0x1568(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1569[0x7];                                     // 0x1569(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_46;                    // 0x1570(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_9;               // 0x1578(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_1;    // 0x1580(0x0060)()
-	bool                                          Temp_bool_IsClosed_Variable_36;                    // 0x15E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_15E1[0x7];                                     // 0x15E1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_45;                    // 0x15E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_10;              // 0x15F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_11;             // 0x15F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_15F9[0x3];                                     // 0x15F9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_12;           // 0x15FC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_12;             // 0x1608(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1609[0x7];                                     // 0x1609(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_11;              // 0x1610(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_44;                    // 0x1618(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZEyeScannerState                           K2Node_ActorBoundEvent_Oldstate_2;                 // 0x1620(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZEyeScannerState                           K2Node_ActorBoundEvent_NewState_1;                 // 0x1621(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1622[0x6];                                     // 0x1622(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_12;              // 0x1628(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_49;                   // 0x1630(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_13;             // 0x1631(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_14;             // 0x1632(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1633[0x1];                                     // 0x1633(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_11;           // 0x1634(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_43;                    // 0x1640(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_13;              // 0x1648(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_2;    // 0x1650(0x0060)()
-	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_7;              // 0x16B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_7;              // 0x16B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZAICharacter*                        K2Node_DynamicCast_AsSBZAICharacter;               // 0x16C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x16C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_16C9[0x7];                                     // 0x16C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_42;                    // 0x16D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_41;                    // 0x16D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_OldState_1;                 // 0x16E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_State_2;                    // 0x16E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_50;                   // 0x16E2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_37;                    // 0x16E3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_16E4[0x4];                                     // 0x16E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_81;                           // 0x16E8(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_83;                         // 0x16F8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_15;             // 0x170C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_81;                // 0x170D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_170E[0x2];                                     // 0x170E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_10;           // 0x1710(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_171C[0x4];                                     // 0x171C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_40;                    // 0x1720(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_14;              // 0x1728(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_16;             // 0x1730(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_17;             // 0x1731(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1732[0x2];                                     // 0x1732(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_9;            // 0x1734(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_15;              // 0x1740(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_3;    // 0x1748(0x0060)()
-	ESBZGateState                                 K2Node_ActorBoundEvent_OldState;                   // 0x17A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 K2Node_ActorBoundEvent_State_1;                    // 0x17A9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_51;                   // 0x17AA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_17AB[0x1];                                     // 0x17AB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_8;            // 0x17AC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_18;             // 0x17B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_17B9[0x7];                                     // 0x17B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_3;         // 0x17C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(int32 AnswerValue, int32 MaxPagerAnswerValue)> K2Node_CreateDelegate_OutputDelegate_18; // 0x17C8(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_17DC[0x4];                                     // 0x17DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State;          // 0x17E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_2;                     // 0x17E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_17E9[0x3];                                     // 0x17E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         K2Node_CustomEvent_AnswerValue;                    // 0x17EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         K2Node_CustomEvent_MaxPagerAnswerValue;            // 0x17F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZModuleActorState                          K2Node_ActorBoundEvent_NewState;                   // 0x17F4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_17F5[0x3];                                     // 0x17F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZInteractableComponent*              CallFunc_AddComponent_ReturnValue;                 // 0x17F8(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_52;                   // 0x1800(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1801[0x7];                                     // 0x1801(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_39;                    // 0x1808(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_38;                    // 0x1810(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_State;                      // 0x1818(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1819[0x3];                                     // 0x1819(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_7;            // 0x181C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_19;             // 0x1828(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1829[0x7];                                     // 0x1829(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_16;              // 0x1830(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_20;             // 0x1838(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_45;              // 0x1839(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_45;             // 0x183A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_53;                   // 0x183B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_38;              // 0x183C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_183D[0x3];                                     // 0x183D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_82;                           // 0x1840(0x0010)(ConstParm, ReferenceParm)
-	class ASBZLaserGrid*                          K2Node_ActorBoundEvent_LaserGrid;                  // 0x1850(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerCharacter*                    K2Node_ActorBoundEvent_PlayerCharacter;            // 0x1858(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UPD3Dispatcher*                         CallFunc_GetDispatcher_ReturnValue;                // 0x1860(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_37;                    // 0x1868(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue;                     // 0x1870(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1871[0x7];                                     // 0x1871(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_36;                    // 0x1878(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_35;                    // 0x1880(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class ASBZAICharacter* Character, bool bHogTied)> K2Node_CreateDelegate_OutputDelegate_19; // 0x1888(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_189C[0x4];                                     // 0x189C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZAICharacter*                        K2Node_CustomEvent_Character_8;                    // 0x18A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bHogTied_2;                     // 0x18A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_18A9[0x7];                                     // 0x18A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_6;              // 0x18B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_6;              // 0x18B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_46;              // 0x18C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_46;             // 0x18C1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_18C2[0x6];                                     // 0x18C2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZAICharacter*                        K2Node_DynamicCast_AsSBZAICharacter_1;             // 0x18C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_3;                     // 0x18D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_54;                   // 0x18D1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_18D2[0x2];                                     // 0x18D2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(class ASBZAICharacter* Character, bool bHogTied)> K2Node_CreateDelegate_OutputDelegate_20; // 0x18D4(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZAICharacter*                        K2Node_CustomEvent_Character_7;                    // 0x18E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bHogTied_1;                     // 0x18F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_38;                    // 0x18F1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_18F2[0x2];                                     // 0x18F2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_84;                         // 0x18F4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_82;                // 0x1908(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1909[0x7];                                     // 0x1909(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_34;                    // 0x1910(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_39;                    // 0x1918(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1919[0x7];                                     // 0x1919(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_83;                           // 0x1920(0x0010)(ConstParm, ReferenceParm)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_33;                    // 0x1930(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_17;              // 0x1938(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_4;    // 0x1940(0x0060)()
-	EPD3HeistState                                K2Node_Event_OldHeistState;                        // 0x19A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                K2Node_Event_CurrentHeistState;                    // 0x19A1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_55;                   // 0x19A2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_19A3[0x1];                                     // 0x19A3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_6;            // 0x19A4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_21;             // 0x19B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_22;             // 0x19B1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_19B2[0x6];                                     // 0x19B2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_18;              // 0x19B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZAICharacter*                        K2Node_CustomEvent_Character_6;                    // 0x19C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class ASBZAICharacter* Character)> K2Node_CreateDelegate_OutputDelegate_21;       // 0x19C8(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_19DC[0x4];                                     // 0x19DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZAICharacter*                        K2Node_CustomEvent_Character_5;                    // 0x19E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_19;              // 0x19E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_32;                    // 0x19F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_31;                    // 0x19F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_5;            // 0x1A00(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_23;             // 0x1A0C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1A0D[0x3];                                     // 0x1A0D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_85;                         // 0x1A10(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_83;                // 0x1A24(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_39;              // 0x1A25(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_47;              // 0x1A26(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_47;             // 0x1A27(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_56;                   // 0x1A28(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1A29[0x7];                                     // 0x1A29(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_1;            // 0x1A30(0x0010)()
-	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_2;            // 0x1A40(0x0010)()
-	bool                                          Temp_bool_IsClosed_Variable_40;                    // 0x1A50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1A51[0x7];                                     // 0x1A51(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_20;              // 0x1A58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_8;         // 0x1A60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerState*                        K2Node_Event_PlayerState;                          // 0x1A68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	EPD3DefeatState                               K2Node_Event_OldDefeatState;                       // 0x1A70(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3DefeatState                               K2Node_Event_DefeatState;                          // 0x1A71(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1A72[0x6];                                     // 0x1A72(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZGameStateMachine*                   CallFunc_GetGameStateMachine_ReturnValue_1;        // 0x1A78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_57;                   // 0x1A80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1A81[0x7];                                     // 0x1A81(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayTagContainer                  K2Node_Event_PreplanningTagContainer;              // 0x1A88(0x0020)(ConstParm)
-	int32                                         CallFunc_GetTutorialCheckpointCounter_ReturnValue; // 0x1AA8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1AAC[0x4];                                     // 0x1AAC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZPlayerStartGroup*                   CallFunc_Array_Get_Item;                           // 0x1AB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_1;          // 0x1AB8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1AB9[0x3];                                     // 0x1AB9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x1ABC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_SelectFloat_ReturnValue;                  // 0x1AC0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Subtract_IntInt_ReturnValue_1;            // 0x1AC8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1ACC[0x4];                                     // 0x1ACC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_84;                           // 0x1AD0(0x0010)(ConstParm, ReferenceParm)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_30;                    // 0x1AE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_29;                    // 0x1AE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_28;                    // 0x1AF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_7;         // 0x1AF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_1;                   // 0x1B00(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1B01[0x7];                                     // 0x1B01(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_27;                    // 0x1B08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_6;         // 0x1B10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_26;                    // 0x1B18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_25;                    // 0x1B20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_24;                    // 0x1B28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_23;                    // 0x1B30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_22;                    // 0x1B38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_21;                    // 0x1B40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_2;                   // 0x1B48(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1B49[0x7];                                     // 0x1B49(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_3;            // 0x1B50(0x0010)()
-	TDelegate<void(class ASBZAICharacter* Character, class ASBZCharacter* Instigator, bool bHumanShield)> K2Node_CreateDelegate_OutputDelegate_22; // 0x1B60(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1B74[0x4];                                     // 0x1B74(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZAICharacter*                        K2Node_CustomEvent_Character_4;                    // 0x1B78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCharacter*                          K2Node_CustomEvent_Instigator_2;                   // 0x1B80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bHumanShield_2;                 // 0x1B88(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1B89[0x7];                                     // 0x1B89(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue;           // 0x1B90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_1;         // 0x1B98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue;    // 0x1BA0(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_1;  // 0x1BA8(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue; // 0x1BB0(0x0008)(NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue;   // 0x1BB8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1BB9[0x7];                                     // 0x1BB9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_20;                    // 0x1BC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_19;                    // 0x1BC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_18;                    // 0x1BD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_17;                    // 0x1BD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_16;                    // 0x1BE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_15;                    // 0x1BE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_14;                    // 0x1BF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_2;         // 0x1BF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_2;  // 0x1C00(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_1; // 0x1C08(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1C09[0x7];                                     // 0x1C09(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_3;         // 0x1C10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_3;  // 0x1C18(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_1; // 0x1C20(0x0008)(NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_4;         // 0x1C28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_5;         // 0x1C30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_4;  // 0x1C38(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_5;  // 0x1C40(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_2; // 0x1C48(0x0008)(NoDestructor, HasGetValueTypeHash)
-	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_3; // 0x1C50(0x0008)(NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_13;                    // 0x1C58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_12;                    // 0x1C60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_6;         // 0x1C68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_6;  // 0x1C70(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_2; // 0x1C78(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1C79[0x7];                                     // 0x1C79(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_11;                    // 0x1C80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_10;                    // 0x1C88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_9;                     // 0x1C90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_40;              // 0x1C98(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1C99[0x7];                                     // 0x1C99(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_5;                 // 0x1CA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_5;                  // 0x1CA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory)> K2Node_CreateDelegate_OutputDelegate_23; // 0x1CB0(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZAIBehaviorCategory                        K2Node_CustomEvent_OldCategory_2;                  // 0x1CC4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZAIBehaviorCategory                        K2Node_CustomEvent_NewCategory_2;                  // 0x1CC5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1CC6[0x2];                                     // 0x1CC6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_85;                           // 0x1CC8(0x0010)(ConstParm, ReferenceParm)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x1CD8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1CD9[0x3];                                     // 0x1CD9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayTag                           K2Node_Event_KeyTag;                               // 0x1CDC(0x000C)(NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_GameplayTag_ReturnValue;       // 0x1CE8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1CE9[0x7];                                     // 0x1CE9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_5;              // 0x1CF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_5;              // 0x1CF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ACH_Civilian_JewelryManager_C*          K2Node_DynamicCast_AsCH_Civilian_Jewelry_Manager;  // 0x1D00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_4;                     // 0x1D08(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1D09[0x7];                                     // 0x1D09(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_7;         // 0x1D10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_7;  // 0x1D18(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_21;              // 0x1D20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_3; // 0x1D28(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1D29[0x7];                                     // 0x1D29(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_22;              // 0x1D30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_4;              // 0x1D38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_4;              // 0x1D40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class ASBZAICharacter* Character, bool bHogTied)> K2Node_CreateDelegate_OutputDelegate_24; // 0x1D48(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1D5C[0x4];                                     // 0x1D5C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZAICharacter*                        K2Node_DynamicCast_AsSBZAICharacter_2;             // 0x1D60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_5;                     // 0x1D68(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1D69[0x7];                                     // 0x1D69(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZAICharacter*                        K2Node_CustomEvent_Character_3;                    // 0x1D70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bHogTied;                       // 0x1D78(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1D79[0x3];                                     // 0x1D79(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(class ASBZAICharacter* Character)> K2Node_CreateDelegate_OutputDelegate_25;       // 0x1D7C(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_8;                     // 0x1D90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class ASBZAICharacter* Character, class ASBZCharacter* Instigator, bool bHumanShield)> K2Node_CreateDelegate_OutputDelegate_26; // 0x1D98(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1DAC[0x4];                                     // 0x1DAC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZAICharacter*                        K2Node_CustomEvent_Character_2;                    // 0x1DB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCharacter*                          K2Node_CustomEvent_Instigator_1;                   // 0x1DB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bHumanShield_1;                 // 0x1DC0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1DC1[0x7];                                     // 0x1DC1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZCharacter*                          K2Node_ActorBoundEvent_SBZCharacter_2;             // 0x1DC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsPlayer_2;                // 0x1DD0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1DD1[0x7];                                     // 0x1DD1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_4;            // 0x1DD8(0x0010)()
-	bool                                          Temp_bool_IsClosed_Variable_41;                    // 0x1DE8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1DE9[0x7];                                     // 0x1DE9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_5;            // 0x1DF0(0x0010)()
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_86;                         // 0x1E00(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_84;                // 0x1E14(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1E15[0x3];                                     // 0x1E15(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_6;            // 0x1E18(0x0010)()
-	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_3;              // 0x1E28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_3;              // 0x1E30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_7;            // 0x1E38(0x0010)()
-	class ASBZAICharacter*                        K2Node_DynamicCast_AsSBZAICharacter_3;             // 0x1E48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_6;                     // 0x1E50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1E51[0x3];                                     // 0x1E51(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(class ASBZAICharacter* Character)> K2Node_CreateDelegate_OutputDelegate_27;       // 0x1E54(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class ASBZAICharacter* Character)> K2Node_CreateDelegate_OutputDelegate_28;       // 0x1E68(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1E7C[0x4];                                     // 0x1E7C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_86;                           // 0x1E80(0x0010)(ConstParm, ReferenceParm)
-	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_2;              // 0x1E90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_2;              // 0x1E98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZAICharacter*                        K2Node_DynamicCast_AsSBZAICharacter_4;             // 0x1EA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_7;                     // 0x1EA8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1EA9[0x7];                                     // 0x1EA9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZCharacter*                          K2Node_ActorBoundEvent_SBZCharacter_1;             // 0x1EB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsPlayer_1;                // 0x1EB8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1EB9[0x7];                                     // 0x1EB9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_8;            // 0x1EC0(0x0010)()
-	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_9;            // 0x1ED0(0x0010)()
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_87;                         // 0x1EE0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_85;                // 0x1EF4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_3;                   // 0x1EF5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_58;                   // 0x1EF6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_59;                   // 0x1EF7(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_60;                   // 0x1EF8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_4;                   // 0x1EF9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_5;                   // 0x1EFA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_6;                   // 0x1EFB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_61;                   // 0x1EFC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_7;                   // 0x1EFD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_8;                   // 0x1EFE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1EFF[0x1];                                     // 0x1EFF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_88;                         // 0x1F00(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_86;                // 0x1F14(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_48;              // 0x1F15(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_48;             // 0x1F16(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1F17[0x1];                                     // 0x1F17(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_23;              // 0x1F18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_62;                   // 0x1F20(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_41;              // 0x1F21(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_9;                   // 0x1F22(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1F23[0x5];                                     // 0x1F23(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZCharacter*                          K2Node_ActorBoundEvent_SBZCharacter;               // 0x1F28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsPlayer;                  // 0x1F30(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1F31[0x7];                                     // 0x1F31(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_7;                     // 0x1F38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_24;              // 0x1F40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_25;              // 0x1F48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_42;                    // 0x1F50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_10;                  // 0x1F51(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_11;                  // 0x1F52(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1F53[0x5];                                     // 0x1F53(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_87;                           // 0x1F58(0x0010)(ConstParm, ReferenceParm)
-	TArray<class AActor*>                         Temp_object_Variable_88;                           // 0x1F68(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_89;                         // 0x1F78(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_87;                // 0x1F8C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initialized_8F9A3875419A55815A5F9087B1FFF551_Variable; // 0x1F8D(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1F8E[0x2];                                     // 0x1F8E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Temp_int_Current_Value_8F9A3875419A55815A5F9087B1FFF551_Variable; // 0x1F90(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1F94[0x4];                                     // 0x1F94(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x1F98(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x1FA8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1FA9[0x3];                                     // 0x1FA9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Subtract_IntInt_ReturnValue_2;            // 0x1FAC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanOR_ReturnValue_2;                  // 0x1FB0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1FB1[0x3];                                     // 0x1FB1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue_2;                 // 0x1FB4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_89;                           // 0x1FB8(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_90;                         // 0x1FC8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_88;                // 0x1FDC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_42;              // 0x1FDD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1FDE[0x2];                                     // 0x1FDE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_91;                         // 0x1FE0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_89;                // 0x1FF4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1FF5[0x3];                                     // 0x1FF5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_90;                           // 0x1FF8(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_IsClosed_Variable_43;                    // 0x2008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2009[0x3];                                     // 0x2009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_92;                         // 0x200C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_90;                // 0x2020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2021[0x7];                                     // 0x2021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_6;                     // 0x2028(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_43;              // 0x2030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_44;                    // 0x2031(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2032[0x6];                                     // 0x2032(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_91;                           // 0x2038(0x0010)(ConstParm, ReferenceParm)
-	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_4;                 // 0x2048(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_4;                  // 0x2050(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_5;                     // 0x2058(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_4;                     // 0x2060(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_49;              // 0x2068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_49;             // 0x2069(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_50;              // 0x206A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_50;             // 0x206B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_63;                   // 0x206C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_64;                   // 0x206D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_44;              // 0x206E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_45;                    // 0x206F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_93;                         // 0x2070(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_91;                // 0x2084(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_51;              // 0x2085(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_51;             // 0x2086(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_45;              // 0x2087(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_65;                   // 0x2088(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2089[0x7];                                     // 0x2089(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_92;                           // 0x2090(0x0010)(ConstParm, ReferenceParm)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_46;              // 0x20A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_20A1[0x7];                                     // 0x20A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_3;                     // 0x20A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue;                          // 0x20B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCuttableActor*                      K2Node_ActorBoundEvent_CuttableActor;              // 0x20B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_26;              // 0x20C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_5;    // 0x20C8(0x0060)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_27;              // 0x2128(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_6;    // 0x2130(0x0060)()
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_7;    // 0x2190(0x0060)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_28;              // 0x21F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZSecurityCamera*                     K2Node_ActorBoundEvent_Camera_3;                   // 0x21F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsViewTarget_3;            // 0x2200(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsLocalPlayer_3;           // 0x2201(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_46;                    // 0x2202(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2203[0x5];                                     // 0x2203(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_29;              // 0x2208(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_8;    // 0x2210(0x0060)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_30;              // 0x2270(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_4;            // 0x2278(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2284[0x4];                                     // 0x2284(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_31;              // 0x2288(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_24;             // 0x2290(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_25;             // 0x2291(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2292[0x6];                                     // 0x2292(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_1;                        // 0x2298(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array;                            // 0x22A0(0x0010)(ConstParm, ReferenceParm)
-	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_2;                        // 0x22B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_1;                          // 0x22B8(0x0010)(ConstParm, ReferenceParm)
-	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_3;                        // 0x22C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_2;                          // 0x22D0(0x0010)(ConstParm, ReferenceParm)
-	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_4;                        // 0x22E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_3;                          // 0x22E8(0x0010)(ConstParm, ReferenceParm)
-	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_5;                        // 0x22F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_4;                          // 0x2300(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_94;                         // 0x2310(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_92;                // 0x2324(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2325[0x3];                                     // 0x2325(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_1;              // 0x2328(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_1;              // 0x2330(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory)> K2Node_CreateDelegate_OutputDelegate_29; // 0x2338(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_234C[0x4];                                     // 0x234C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ACH_SecurityGuard_C*                    K2Node_DynamicCast_AsCH_Security_Guard;            // 0x2350(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_8;                     // 0x2358(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZAIBehaviorCategory                        K2Node_CustomEvent_OldCategory_1;                  // 0x2359(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZAIBehaviorCategory                        K2Node_CustomEvent_NewCategory_1;                  // 0x235A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_1;        // 0x235B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_235C[0x4];                                     // 0x235C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_93;                           // 0x2360(0x0010)(ConstParm, ReferenceParm)
-	bool                                          CallFunc_SetState_ReturnValue_12;                  // 0x2370(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_13;                  // 0x2371(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_14;                  // 0x2372(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_15;                  // 0x2373(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2374[0x4];                                     // 0x2374(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZSecurityCamera*                     K2Node_ActorBoundEvent_Camera_2;                   // 0x2378(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsViewTarget_2;            // 0x2380(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsLocalPlayer_2;           // 0x2381(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2382[0x6];                                     // 0x2382(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZSecurityCamera*                     K2Node_ActorBoundEvent_Camera_1;                   // 0x2388(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsViewTarget_1;            // 0x2390(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsLocalPlayer_1;           // 0x2391(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2392[0x6];                                     // 0x2392(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZSecurityCamera*                     K2Node_ActorBoundEvent_Camera;                     // 0x2398(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsViewTarget;              // 0x23A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ActorBoundEvent_bIsLocalPlayer;             // 0x23A1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_23A2[0x2];                                     // 0x23A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   K2Node_CustomEvent_ClosingActionName_3;            // 0x23A4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_47;              // 0x23B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_26;             // 0x23B1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_23B2[0x6];                                     // 0x23B2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_2;                     // 0x23B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_32;              // 0x23C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZGameEventBroker*                    CallFunc_GetGameEventBroker_ReturnValue_1;         // 0x23C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(const class ASBZPlayerCharacter* PlayerCharacter, bool bIsMaskOn)> K2Node_CreateDelegate_OutputDelegate_30; // 0x23D0(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_23E4[0x4];                                     // 0x23E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	const class ASBZPlayerCharacter*              K2Node_CustomEvent_PlayerCharacter;                // 0x23E8(0x0008)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bIsMaskOn;                      // 0x23F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_23F1[0x3];                                     // 0x23F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(class ASBZAICharacter* Character, bool bIsEnabled, bool bIsFailed)> K2Node_CreateDelegate_OutputDelegate_31; // 0x23F4(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZAICharacter*                        K2Node_CustomEvent_Character_1;                    // 0x2408(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bIsEnabled;                     // 0x2410(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bIsFailed;                      // 0x2411(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2412[0x6];                                     // 0x2412(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZGameStateMachine*                   CallFunc_GetGameStateMachine_ReturnValue_2;        // 0x2418(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_3;                 // 0x2420(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_3;                  // 0x2428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_2;                 // 0x2430(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_2;                  // 0x2438(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_1;                 // 0x2440(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_1;                  // 0x2448(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn;                   // 0x2450(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner;                    // 0x2458(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_PostEvent_ReturnValue;                    // 0x2460(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue_1;        // 0x2464(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2465[0x3];                                     // 0x2465(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Subtract_IntInt_ReturnValue_3;            // 0x2468(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_246C[0x4];                                     // 0x246C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Conv_IntToString_ReturnValue_1;           // 0x2470(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_47;                    // 0x2480(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2481[0x7];                                     // 0x2481(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x2488(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Subtract_IntInt_ReturnValue_4;            // 0x2498(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_IntInt_ReturnValue_1;             // 0x249C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_249D[0x3];                                     // 0x249D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_6;                        // 0x24A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_5;                          // 0x24A8(0x0010)(ConstParm, ReferenceParm)
-	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_7;                        // 0x24B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_6;                          // 0x24C0(0x0010)(ConstParm, ReferenceParm)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_2;            // 0x24D0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_24DC[0x4];                                     // 0x24DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_33;              // 0x24E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_27;             // 0x24E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_28;             // 0x24E9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_52;              // 0x24EA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_52;             // 0x24EB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_66;                   // 0x24EC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_24ED[0x3];                                     // 0x24ED(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(class ASBZAICharacter* Character, class ASBZCharacter* Instigator, bool bHumanShield)> K2Node_CreateDelegate_OutputDelegate_32; // 0x24F0(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2504[0x4];                                     // 0x2504(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZAICharacter*                        K2Node_CustomEvent_Character;                      // 0x2508(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCharacter*                          K2Node_CustomEvent_Instigator;                     // 0x2510(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_bHumanShield;                   // 0x2518(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2519[0x7];                                     // 0x2519(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn;                // 0x2520(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot;                // 0x2528(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ACH_Pharaoh_SecurityGuard_C*            K2Node_DynamicCast_AsCH_Pharaoh_Security_Guard_1;  // 0x2530(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_9;                     // 0x2538(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2539[0x7];                                     // 0x2539(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_8;                        // 0x2540(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_7;                          // 0x2548(0x0010)(ConstParm, ReferenceParm)
-	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_9;                        // 0x2558(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_8;                          // 0x2560(0x0010)(ConstParm, ReferenceParm)
-	TArray<class AActor*>                         Temp_object_Variable_94;                           // 0x2570(0x0010)(ConstParm, ReferenceParm)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_34;              // 0x2580(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_9;    // 0x2588(0x0060)()
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_10;   // 0x25E8(0x0060)()
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_95;                         // 0x2648(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_93;                // 0x265C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_265D[0x3];                                     // 0x265D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_95;                           // 0x2660(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_96;                         // 0x2670(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initd_Variable_48;              // 0x2684(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_94;                // 0x2685(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2686[0x2];                                     // 0x2686(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_11;   // 0x2688(0x0060)()
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_12;   // 0x26E8(0x0060)()
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_8;         // 0x2748(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_8;  // 0x2750(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_4; // 0x2758(0x0008)(NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_9;         // 0x2760(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_9;  // 0x2768(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_4; // 0x2770(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2771[0x7];                                     // 0x2771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_10;        // 0x2778(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_10; // 0x2780(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_5; // 0x2788(0x0008)(NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_11;        // 0x2790(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_11; // 0x2798(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_5; // 0x27A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_IsClosed_Variable_48;                    // 0x27A1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_27A2[0x6];                                     // 0x27A2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn_1;                     // 0x27A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_96;                           // 0x27B0(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_97;                         // 0x27C0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_95;                // 0x27D4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_27D5[0x3];                                     // 0x27D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_35;              // 0x27D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_13;   // 0x27E0(0x0060)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_36;              // 0x2840(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_37;              // 0x2848(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_14;   // 0x2850(0x0060)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_38;              // 0x28B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_39;              // 0x28B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName_1;            // 0x28C0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_28CC[0x4];                                     // 0x28CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_40;              // 0x28D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_41;              // 0x28D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_15;   // 0x28E0(0x0060)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_42;              // 0x2940(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_97;                           // 0x2948(0x0010)(ConstParm, ReferenceParm)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_16;   // 0x2958(0x0060)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_43;              // 0x29B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_17;   // 0x29C0(0x0060)()
-	TArray<class AActor*>                         CallFunc_DestroyActors_KeptActors_1;               // 0x2A20(0x0010)(ReferenceParm)
-	TArray<class AActor*>                         CallFunc_DestroyActors_DestroyedActors_1;          // 0x2A30(0x0010)(ReferenceParm)
-	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_5;         // 0x2A40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetState_ReturnValue_16;                  // 0x2A48(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2A49[0x7];                                     // 0x2A49(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_4;         // 0x2A50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_4;         // 0x2A58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_3;         // 0x2A60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State_1;        // 0x2A68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_10;                    // 0x2A70(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2A71[0x7];                                     // 0x2A71(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_5;         // 0x2A78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State_2;        // 0x2A80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_11;                    // 0x2A88(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2A89[0x7];                                     // 0x2A89(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_2;         // 0x2A90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_6;         // 0x2A98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_1;         // 0x2AA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State_3;        // 0x2AA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_12;                    // 0x2AB0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2AB1[0x7];                                     // 0x2AB1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_7;         // 0x2AB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State_4;        // 0x2AC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_13;                    // 0x2AC8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2AC9[0x3];                                     // 0x2AC9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_98;                         // 0x2ACC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_96;                // 0x2AE0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2AE1[0x7];                                     // 0x2AE1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  K2Node_ActorBoundEvent_Pawn;                       // 0x2AE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue;               // 0x2AF0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_1;             // 0x2AF4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_HeistStateBranch_OutputPins;              // 0x2AF8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_67;                   // 0x2AF9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2AFA[0x2];                                     // 0x2AFA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_2;             // 0x2AFC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_3;             // 0x2B00(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_4;             // 0x2B04(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_5;             // 0x2B08(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_6;             // 0x2B0C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_7;             // 0x2B10(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_8;             // 0x2B14(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_9;             // 0x2B18(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_10;            // 0x2B1C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_11;            // 0x2B20(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_12;            // 0x2B24(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_13;            // 0x2B28(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_14;            // 0x2B2C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddLocalMarker_ReturnValue_15;            // 0x2B30(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2B34[0x4];                                     // 0x2B34(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_44;              // 0x2B38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FName                                   K2Node_CustomEvent_ClosingActionName;              // 0x2B40(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2B4C[0x4];                                     // 0x2B4C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_45;              // 0x2B50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_18;   // 0x2B58(0x0060)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_46;              // 0x2BB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_29;             // 0x2BC0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_30;             // 0x2BC1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2BC2[0x6];                                     // 0x2BC2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_12;        // 0x2BC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_13;        // 0x2BD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_12; // 0x2BD8(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_13; // 0x2BE0(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_6; // 0x2BE8(0x0008)(NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_6; // 0x2BF0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2BF1[0x7];                                     // 0x2BF1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_47;              // 0x2BF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_48;              // 0x2C00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_19;   // 0x2C08(0x0060)()
-	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup;           // 0x2C68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_31;             // 0x2C70(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetGamePaused_ReturnValue_32;             // 0x2C71(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C72[0x6];                                     // 0x2C72(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_8;         // 0x2C78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory)> K2Node_CreateDelegate_OutputDelegate_33; // 0x2C80(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C94[0x4];                                     // 0x2C94(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State_5;        // 0x2C98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_14;                    // 0x2CA0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZAIBehaviorCategory                        K2Node_CustomEvent_OldCategory;                    // 0x2CA1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZAIBehaviorCategory                        K2Node_CustomEvent_NewCategory;                    // 0x2CA2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2CA3[0x1];                                     // 0x2CA3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_99;                         // 0x2CA4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_2;        // 0x2CB8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_97;                // 0x2CB9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initialized_36727EEF48281F4CCD315F857761EBDA_Variable; // 0x2CBA(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2CBB[0x5];                                     // 0x2CBB(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	class UPD3Dispatcher*                         CallFunc_GetDispatcher_ReturnValue_1;              // 0x2CC0(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Current_Value_36727EEF48281F4CCD315F857761EBDA_Variable; // 0x2CC8(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Percent_IntInt_ReturnValue;               // 0x2CCC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Add_IntInt_ReturnValue_3;                 // 0x2CD0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_2;          // 0x2CD4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2CD5[0x3];                                     // 0x2CD5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_98;                           // 0x2CD8(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_100;                        // 0x2CE8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2CFC[0x4];                                     // 0x2CFC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_14;        // 0x2D00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_98;                // 0x2D08(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D09[0x7];                                     // 0x2D09(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_14; // 0x2D10(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_7; // 0x2D18(0x0008)(NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_53;              // 0x2D20(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_53;             // 0x2D21(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_68;                   // 0x2D22(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_54;              // 0x2D23(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_54;             // 0x2D24(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_69;                   // 0x2D25(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D26[0x2];                                     // 0x2D26(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_99;                           // 0x2D28(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_101;                        // 0x2D38(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D4C[0x4];                                     // 0x2D4C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_49;              // 0x2D50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_99;                // 0x2D58(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D59[0x7];                                     // 0x2D59(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_MakeArray_Array_9;                          // 0x2D60(0x0010)(ReferenceParm)
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference;       // 0x2D70(0x0038)()
-	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_10;                         // 0x2DA8(0x0010)(ReferenceParm)
-	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference;            // 0x2DB8(0x0030)()
-	int32                                         CallFunc_AddControlsReference_ReturnValue;         // 0x2DE8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_55;              // 0x2DEC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_55;             // 0x2DED(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_70;                   // 0x2DEE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2DEF[0x1];                                     // 0x2DEF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_100;                          // 0x2DF0(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_102;                        // 0x2E00(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2E14[0x4];                                     // 0x2E14(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_MakeArray_Array_11;                         // 0x2E18(0x0010)(ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_100;               // 0x2E28(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2E29[0x7];                                     // 0x2E29(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_1;     // 0x2E30(0x0038)()
-	TArray<class FName>                           K2Node_MakeArray_Array_12;                         // 0x2E68(0x0010)(ReferenceParm)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_50;              // 0x2E78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_2;     // 0x2E80(0x0038)()
-	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_13;                         // 0x2EB8(0x0010)(ReferenceParm)
-	TArray<class AActor*>                         Temp_object_Variable_101;                          // 0x2EC8(0x0010)(ConstParm, ReferenceParm)
-	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_1;          // 0x2ED8(0x0030)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_51;              // 0x2F08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddControlsReference_ReturnValue_1;       // 0x2F10(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2F14[0x4];                                     // 0x2F14(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_MakeArray_Array_14;                         // 0x2F18(0x0010)(ReferenceParm)
-	bool                                          Temp_bool_Has_Been_Initialized_74E4B3FA48F30CA0D427CA9E0C1D5B57_Variable; // 0x2F28(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2F29[0x7];                                     // 0x2F29(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_3;     // 0x2F30(0x0038)()
-	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_15;                         // 0x2F68(0x0010)(ReferenceParm)
-	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_2;          // 0x2F78(0x0030)()
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_103;                        // 0x2FA8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddControlsReference_ReturnValue_2;       // 0x2FBC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_101;               // 0x2FC0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2FC1[0x7];                                     // 0x2FC1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_MakeArray_Array_16;                         // 0x2FC8(0x0010)(ReferenceParm)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_52;              // 0x2FD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_4;     // 0x2FE0(0x0038)()
-	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_17;                         // 0x3018(0x0010)(ReferenceParm)
-	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_3;          // 0x3028(0x0030)()
-	int32                                         CallFunc_AddControlsReference_ReturnValue_3;       // 0x3058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Current_Value_74E4B3FA48F30CA0D427CA9E0C1D5B57_Variable; // 0x305C(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_3;          // 0x3060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3061[0x3];                                     // 0x3061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue_4;                 // 0x3064(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_102;                          // 0x3068(0x0010)(ConstParm, ReferenceParm)
-	TArray<class AActor*>                         Temp_object_Variable_103;                          // 0x3078(0x0010)(ConstParm, ReferenceParm)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_56;              // 0x3088(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_56;             // 0x3089(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_308A[0x2];                                     // 0x308A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_104;                        // 0x308C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_71;                   // 0x30A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_102;               // 0x30A1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_30A2[0x2];                                     // 0x30A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_105;                        // 0x30A4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_104;                          // 0x30B8(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_103;               // 0x30C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_30C9[0x7];                                     // 0x30C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_53;              // 0x30D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           K2Node_MakeArray_Array_18;                         // 0x30D8(0x0010)(ReferenceParm)
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_5;     // 0x30E8(0x0038)()
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_106;                        // 0x3120(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3134[0x4];                                     // 0x3134(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_19;                         // 0x3138(0x0010)(ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_104;               // 0x3148(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3149[0x7];                                     // 0x3149(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_4;          // 0x3150(0x0030)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_54;              // 0x3180(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddControlsReference_ReturnValue_4;       // 0x3188(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_318C[0x4];                                     // 0x318C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_MakeArray_Array_20;                         // 0x3190(0x0010)(ReferenceParm)
-	TArray<class AActor*>                         Temp_object_Variable_105;                          // 0x31A0(0x0010)(ConstParm, ReferenceParm)
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_6;     // 0x31B0(0x0038)()
-	TArray<class FName>                           K2Node_MakeArray_Array_21;                         // 0x31E8(0x0010)(ReferenceParm)
-	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_22;                         // 0x31F8(0x0010)(ReferenceParm)
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_7;     // 0x3208(0x0038)()
-	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_5;          // 0x3240(0x0030)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_55;              // 0x3270(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddControlsReference_ReturnValue_5;       // 0x3278(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_327C[0x4];                                     // 0x327C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_MakeArray_Array_23;                         // 0x3280(0x0010)(ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_107;                        // 0x3290(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32A4[0x4];                                     // 0x32A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_8;     // 0x32A8(0x0038)()
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_105;               // 0x32E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32E1[0x7];                                     // 0x32E1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_24;                         // 0x32E8(0x0010)(ReferenceParm)
-	TArray<class AActor*>                         Temp_object_Variable_106;                          // 0x32F8(0x0010)(ConstParm, ReferenceParm)
-	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_6;          // 0x3308(0x0030)()
-	TArray<class FName>                           K2Node_MakeArray_Array_25;                         // 0x3338(0x0010)(ReferenceParm)
-	int32                                         CallFunc_AddControlsReference_ReturnValue_6;       // 0x3348(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_334C[0x4];                                     // 0x334C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_9;     // 0x3350(0x0038)()
-	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_26;                         // 0x3388(0x0010)(ReferenceParm)
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_56;              // 0x3398(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_7;          // 0x33A0(0x0030)()
-	int32                                         CallFunc_AddControlsReference_ReturnValue_7;       // 0x33D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Variable;                                 // 0x33D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_108;                        // 0x33D8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_106;               // 0x33EC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_57;              // 0x33ED(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_57;             // 0x33EE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_72;                   // 0x33EF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_107;                          // 0x33F0(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_109;                        // 0x3400(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_58;              // 0x3414(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_58;             // 0x3415(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_107;               // 0x3416(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_73;                   // 0x3417(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_108;                          // 0x3418(0x0010)(ConstParm, ReferenceParm)
-	TArray<class AActor*>                         Temp_object_Variable_109;                          // 0x3428(0x0010)(ConstParm, ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_110;                        // 0x3438(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_108;               // 0x344C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_59;              // 0x344D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_59;             // 0x344E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_344F[0x1];                                     // 0x344F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_110;                          // 0x3450(0x0010)(ConstParm, ReferenceParm)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_74;                   // 0x3460(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3461[0x3];                                     // 0x3461(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_111;                        // 0x3464(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_112;                        // 0x3478(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_109;               // 0x348C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_110;               // 0x348D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_348E[0x2];                                     // 0x348E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Temp_int_Current_Value_329BCCE5454A74D2DFFF59BD48B0BBDF_Variable; // 0x3490(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchInteger_CmpSuccess_1;                 // 0x3494(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3495[0x3];                                     // 0x3495(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue_5;                 // 0x3498(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_349C[0x4];                                     // 0x349C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable_111;                          // 0x34A0(0x0010)(ConstParm, ReferenceParm)
-	bool                                          CallFunc_IsInputTypeController_ReturnValue;        // 0x34B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_34B1[0x7];                                     // 0x34B1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_57;              // 0x34B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           K2Node_MakeArray_Array_27;                         // 0x34C0(0x0010)(ReferenceParm)
-	class FText                                   K2Node_Select_Default;                             // 0x34D0(0x0010)()
-	TArray<class AActor*>                         Temp_object_Variable_112;                          // 0x34E0(0x0010)(ConstParm, ReferenceParm)
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_10;    // 0x34F0(0x0038)()
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_113;                        // 0x3528(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_353C[0x4];                                     // 0x353C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_28;                         // 0x3540(0x0010)(ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_111;               // 0x3550(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3551[0x7];                                     // 0x3551(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_8;          // 0x3558(0x0030)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_58;              // 0x3588(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_AddControlsReference_ReturnValue_8;       // 0x3590(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsControllerMode_ReturnValue;             // 0x3594(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3595[0x3];                                     // 0x3595(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_MakeArray_Array_29;                         // 0x3598(0x0010)(ReferenceParm)
-	TArray<class FName>                           K2Node_MakeArray_Array_30;                         // 0x35A8(0x0010)(ReferenceParm)
-	TArray<class FName>                           K2Node_MakeArray_Array_31;                         // 0x35B8(0x0010)(ReferenceParm)
-	TArray<class FName>                           K2Node_Select_Default_1;                           // 0x35C8(0x0010)(ReferenceParm)
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_11;    // 0x35D8(0x0038)()
-	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_12;    // 0x3610(0x0038)()
-	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_59;              // 0x3648(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_32;                         // 0x3650(0x0010)(ReferenceParm)
-	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_114;                        // 0x3660(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3674[0x4];                                     // 0x3674(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_9;          // 0x3678(0x0030)()
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_112;               // 0x36A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_36A9[0x3];                                     // 0x36A9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_AddControlsReference_ReturnValue_9;       // 0x36AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_113;                          // 0x36B0(0x0010)(ConstParm, ReferenceParm)
-	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_113;               // 0x36C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_Has_Been_Initialized_329BCCE5454A74D2DFFF59BD48B0BBDF_Variable; // 0x36C1(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_36C2[0x2];                                     // 0x36C2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Temp_int_Variable_1;                               // 0x36C4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         K2Node_VariableSet_Weight_ImplicitCast;            // 0x36C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_ExecuteUbergraph_G_Pharaoh_Scripting;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_Employee5_0_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.EscortGuardBehavior
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_EscortGuardBehavior final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_222_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_222_SBZSpawnRequestCompletedDelegate__DelegateSignature final
 {
 public:
-	ESBZAIBehaviorCategory                        OldCategory;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZAIBehaviorCategory                        NewCategory;                                       // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_EscortGuardBehavior;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_222_SBZSpawnRequestCompletedDelegate__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.EnableInteractionOxygenTanks
-// 0x0030 (0x0030 - 0x0000)
-struct G_Pharaoh_Scripting_C_EnableInteractionOxygenTanks final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_223_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_223_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
 {
 public:
-	TArray<class ABP_BreachingEquipmentFuelTank_C*> Array;                                           // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Array_Index_Variable;                     // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ABP_BreachingEquipmentFuelTank_C*       CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_EnableInteractionOxygenTanks;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_223_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.EnableInteractionInServerRoomForOxygenTanks
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_13_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_13_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_13_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_75_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_75_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_75_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_80_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_80_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_80_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_85_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_85_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_85_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_76_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_76_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_76_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_78_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_78_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_78_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_82_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_82_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_82_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_83_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_83_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_83_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_42_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_42_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_42_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_43_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_43_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_43_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTrigger_Keypad_K2Node_ActorBoundEvent_28_SBZBooleanStateDynamicDelegate__DelegateSignature
 // 0x0001 (0x0001 - 0x0000)
-struct G_Pharaoh_Scripting_C_EnableInteractionInServerRoomForOxygenTanks final
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTrigger_Keypad_K2Node_ActorBoundEvent_28_SBZBooleanStateDynamicDelegate__DelegateSignature final
 {
 public:
-	bool                                          K2Node_SwitchInteger_CmpSuccess;                   // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          State;                                             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_EnableInteractionInServerRoomForOxygenTanks;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTrigger_Keypad_K2Node_ActorBoundEvent_28_SBZBooleanStateDynamicDelegate__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.EnableInteractionInServerRoomForBreachingBags
-// 0x0001 (0x0001 - 0x0000)
-struct G_Pharaoh_Scripting_C_EnableInteractionInServerRoomForBreachingBags final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTriggerVault_K2Node_ActorBoundEvent_69_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTriggerVault_K2Node_ActorBoundEvent_69_SBZPawnDynamicDelegate__DelegateSignature final
 {
 public:
-	bool                                          K2Node_SwitchInteger_CmpSuccess;                   // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_EnableInteractionInServerRoomForBreachingBags;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTriggerVault_K2Node_ActorBoundEvent_69_SBZPawnDynamicDelegate__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.EnableInteractionBreachingBags
-// 0x0030 (0x0030 - 0x0000)
-struct G_Pharaoh_Scripting_C_EnableInteractionBreachingBags final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint7_K2Node_ActorBoundEvent_86_SBZOnPlayerStartUsedSignature__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint7_K2Node_ActorBoundEvent_86_SBZOnPlayerStartUsedSignature__DelegateSignature final
 {
 public:
-	TArray<class ABP_BreachingEquipmentBagGenerator_C*> Array;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Array_Index_Variable;                     // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ABP_BreachingEquipmentBagGenerator_C*   CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ASBZCharacter*                          SBZCharacter;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsPlayer;                                         // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_EnableInteractionBreachingBags;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint7_K2Node_ActorBoundEvent_86_SBZOnPlayerStartUsedSignature__DelegateSignature;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.DifficultyChanceBranch
-// 0x0040 (0x0040 - 0x0000)
-struct G_Pharaoh_Scripting_C_DifficultyChanceBranch final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint8_K2Node_ActorBoundEvent_87_SBZOnPlayerStartUsedSignature__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint8_K2Node_ActorBoundEvent_87_SBZOnPlayerStartUsedSignature__DelegateSignature final
 {
 public:
-	double                                        ChanceNormal;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        ChanceHard;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        ChanceVeryHard;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        ChanceOverkill;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         MixedSeed;                                         // 0x0020(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZDifficulty                                NewParam;                                          // 0x0024(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          NewParam1;                                         // 0x0025(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GetRandomBoolWithWeightFromStreamMixed_ReturnValue; // 0x0026(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GetRandomBoolWithWeightFromStreamMixed_ReturnValue_1; // 0x0027(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GetRandomBoolWithWeightFromStreamMixed_ReturnValue_2; // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GetRandomBoolWithWeightFromStreamMixed_ReturnValue_3; // 0x0029(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZDifficulty                                CallFunc_DifficultyBranch_OutputPins;              // 0x002A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x002B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_GetRandomBoolWithWeightFromStreamMixed_Weight_ImplicitCast; // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_GetRandomBoolWithWeightFromStreamMixed_Weight_ImplicitCast_1; // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_GetRandomBoolWithWeightFromStreamMixed_Weight_ImplicitCast_2; // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_GetRandomBoolWithWeightFromStreamMixed_Weight_ImplicitCast_3; // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ASBZCharacter*                          SBZCharacter;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsPlayer;                                         // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_DifficultyChanceBranch;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint8_K2Node_ActorBoundEvent_87_SBZOnPlayerStartUsedSignature__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint9_K2Node_ActorBoundEvent_79_SBZOnPlayerStartUsedSignature__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint9_K2Node_ActorBoundEvent_79_SBZOnPlayerStartUsedSignature__DelegateSignature final
+{
+public:
+	class ASBZCharacter*                          SBZCharacter;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsPlayer;                                         // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint9_K2Node_ActorBoundEvent_79_SBZOnPlayerStartUsedSignature__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_1_K2Node_ActorBoundEvent_41_SBZOnSpawnGroupChosen__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_1_K2Node_ActorBoundEvent_41_SBZOnSpawnGroupChosen__DelegateSignature final
+{
+public:
+	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_1_K2Node_ActorBoundEvent_41_SBZOnSpawnGroupChosen__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint2_K2Node_ActorBoundEvent_58_SBZOnSpawnGroupChosen__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint2_K2Node_ActorBoundEvent_58_SBZOnSpawnGroupChosen__DelegateSignature final
+{
+public:
+	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint2_K2Node_ActorBoundEvent_58_SBZOnSpawnGroupChosen__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint3_K2Node_ActorBoundEvent_55_SBZOnSpawnGroupChosen__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint3_K2Node_ActorBoundEvent_55_SBZOnSpawnGroupChosen__DelegateSignature final
+{
+public:
+	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint3_K2Node_ActorBoundEvent_55_SBZOnSpawnGroupChosen__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint4_K2Node_ActorBoundEvent_100_SBZOnSpawnGroupChosen__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint4_K2Node_ActorBoundEvent_100_SBZOnSpawnGroupChosen__DelegateSignature final
+{
+public:
+	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint4_K2Node_ActorBoundEvent_100_SBZOnSpawnGroupChosen__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint5_K2Node_ActorBoundEvent_105_SBZOnSpawnGroupChosen__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint5_K2Node_ActorBoundEvent_105_SBZOnSpawnGroupChosen__DelegateSignature final
+{
+public:
+	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint5_K2Node_ActorBoundEvent_105_SBZOnSpawnGroupChosen__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint6_K2Node_ActorBoundEvent_99_SBZOnSpawnGroupChosen__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint6_K2Node_ActorBoundEvent_99_SBZOnSpawnGroupChosen__DelegateSignature final
+{
+public:
+	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint6_K2Node_ActorBoundEvent_99_SBZOnSpawnGroupChosen__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint7_K2Node_ActorBoundEvent_101_SBZOnSpawnGroupChosen__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint7_K2Node_ActorBoundEvent_101_SBZOnSpawnGroupChosen__DelegateSignature final
+{
+public:
+	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint7_K2Node_ActorBoundEvent_101_SBZOnSpawnGroupChosen__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint8_K2Node_ActorBoundEvent_102_SBZOnSpawnGroupChosen__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint8_K2Node_ActorBoundEvent_102_SBZOnSpawnGroupChosen__DelegateSignature final
+{
+public:
+	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint8_K2Node_ActorBoundEvent_102_SBZOnSpawnGroupChosen__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint9_K2Node_ActorBoundEvent_103_SBZOnSpawnGroupChosen__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint9_K2Node_ActorBoundEvent_103_SBZOnSpawnGroupChosen__DelegateSignature final
+{
+public:
+	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint9_K2Node_ActorBoundEvent_103_SBZOnSpawnGroupChosen__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume3_3_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume3_3_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume3_3_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank1_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank1_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank1_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank2_K2Node_ActorBoundEvent_25_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank2_K2Node_ActorBoundEvent_25_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank2_K2Node_ActorBoundEvent_25_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank3_K2Node_ActorBoundEvent_26_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank3_K2Node_ActorBoundEvent_26_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank3_K2Node_ActorBoundEvent_26_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank4_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank4_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank4_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_BoilerRoom_K2Node_ActorBoundEvent_5_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_BoilerRoom_K2Node_ActorBoundEvent_5_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_BoilerRoom_K2Node_ActorBoundEvent_5_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle1_K2Node_ActorBoundEvent_210_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle1_K2Node_ActorBoundEvent_210_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle1_K2Node_ActorBoundEvent_210_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle2_K2Node_ActorBoundEvent_74_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle2_K2Node_ActorBoundEvent_74_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle2_K2Node_ActorBoundEvent_74_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle3_K2Node_ActorBoundEvent_94_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle3_K2Node_ActorBoundEvent_94_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle3_K2Node_ActorBoundEvent_94_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint0_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint0_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint0_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint1_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint1_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint1_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint2_K2Node_ActorBoundEvent_51_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint2_K2Node_ActorBoundEvent_51_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint2_K2Node_ActorBoundEvent_51_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint3_K2Node_ActorBoundEvent_59_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint3_K2Node_ActorBoundEvent_59_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint3_K2Node_ActorBoundEvent_59_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint4_K2Node_ActorBoundEvent_56_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint4_K2Node_ActorBoundEvent_56_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint4_K2Node_ActorBoundEvent_56_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint5_K2Node_ActorBoundEvent_60_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint5_K2Node_ActorBoundEvent_60_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint5_K2Node_ActorBoundEvent_60_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint6_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint6_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint6_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint7_K2Node_ActorBoundEvent_61_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint7_K2Node_ActorBoundEvent_61_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint7_K2Node_ActorBoundEvent_61_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint8_K2Node_ActorBoundEvent_62_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint8_K2Node_ActorBoundEvent_62_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint8_K2Node_ActorBoundEvent_62_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint9_K2Node_ActorBoundEvent_63_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint9_K2Node_ActorBoundEvent_63_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint9_K2Node_ActorBoundEvent_63_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Drill_K2Node_ActorBoundEvent_22_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Drill_K2Node_ActorBoundEvent_22_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Drill_K2Node_ActorBoundEvent_22_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EndlessAssault_K2Node_ActorBoundEvent_90_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EndlessAssault_K2Node_ActorBoundEvent_90_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EndlessAssault_K2Node_ActorBoundEvent_90_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination2_K2Node_ActorBoundEvent_216_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination2_K2Node_ActorBoundEvent_216_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination2_K2Node_ActorBoundEvent_216_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination_K2Node_ActorBoundEvent_205_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination_K2Node_ActorBoundEvent_205_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination_K2Node_ActorBoundEvent_205_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasement2_K2Node_ActorBoundEvent_204_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasement2_K2Node_ActorBoundEvent_204_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasement2_K2Node_ActorBoundEvent_204_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasementGuards_K2Node_ActorBoundEvent_225_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasementGuards_K2Node_ActorBoundEvent_225_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasementGuards_K2Node_ActorBoundEvent_225_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_33_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_33_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_33_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE1_K2Node_ActorBoundEvent_44_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE1_K2Node_ActorBoundEvent_44_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE1_K2Node_ActorBoundEvent_44_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE2_K2Node_ActorBoundEvent_64_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE2_K2Node_ActorBoundEvent_64_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE2_K2Node_ActorBoundEvent_64_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE3_1_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE3_1_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE3_1_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE4_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE4_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE4_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE5_K2Node_ActorBoundEvent_68_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE5_K2Node_ActorBoundEvent_68_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE5_K2Node_ActorBoundEvent_68_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE6_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE6_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE6_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE7_K2Node_ActorBoundEvent_71_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE7_K2Node_ActorBoundEvent_71_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE7_K2Node_ActorBoundEvent_71_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE8_K2Node_ActorBoundEvent_72_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE8_K2Node_ActorBoundEvent_72_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE8_K2Node_ActorBoundEvent_72_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE9_6_K2Node_ActorBoundEvent_73_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE9_6_K2Node_ActorBoundEvent_73_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE9_6_K2Node_ActorBoundEvent_73_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GotoGarageBasement_K2Node_ActorBoundEvent_203_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GotoGarageBasement_K2Node_ActorBoundEvent_203_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GotoGarageBasement_K2Node_ActorBoundEvent_203_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner2_K2Node_ActorBoundEvent_11_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner2_K2Node_ActorBoundEvent_11_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner2_K2Node_ActorBoundEvent_11_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_KillGuard_K2Node_ActorBoundEvent_221_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_KillGuard_K2Node_ActorBoundEvent_221_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_KillGuard_K2Node_ActorBoundEvent_221_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby1_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby1_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby1_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby2_K2Node_ActorBoundEvent_40_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby2_K2Node_ActorBoundEvent_40_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby2_K2Node_ActorBoundEvent_40_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lockpicking_K2Node_ActorBoundEvent_162_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lockpicking_K2Node_ActorBoundEvent_162_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lockpicking_K2Node_ActorBoundEvent_162_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_LureActivation_K2Node_ActorBoundEvent_207_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_LureActivation_K2Node_ActorBoundEvent_207_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_LureActivation_K2Node_ActorBoundEvent_207_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MarkingTooltip_K2Node_ActorBoundEvent_212_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MarkingTooltip_K2Node_ActorBoundEvent_212_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MarkingTooltip_K2Node_ActorBoundEvent_212_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MatrixSecurity_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MatrixSecurity_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MatrixSecurity_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro2_K2Node_ActorBoundEvent_219_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro2_K2Node_ActorBoundEvent_219_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro2_K2Node_ActorBoundEvent_219_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro3_K2Node_ActorBoundEvent_220_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro3_K2Node_ActorBoundEvent_220_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro3_K2Node_ActorBoundEvent_220_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_224_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_224_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_224_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_45_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_45_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_45_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro6_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro6_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro6_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MetroMaskUp_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MetroMaskUp_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MetroMaskUp_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_OVKWeapon_K2Node_ActorBoundEvent_92_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_OVKWeapon_K2Node_ActorBoundEvent_92_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_OVKWeapon_K2Node_ActorBoundEvent_92_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_ReachMatrixRoom_K2Node_ActorBoundEvent_77_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_ReachMatrixRoom_K2Node_ActorBoundEvent_77_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_ReachMatrixRoom_K2Node_ActorBoundEvent_77_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip2_K2Node_ActorBoundEvent_164_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip2_K2Node_ActorBoundEvent_164_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip2_K2Node_ActorBoundEvent_164_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip_K2Node_ActorBoundEvent_163_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip_K2Node_ActorBoundEvent_163_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip_K2Node_ActorBoundEvent_163_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_safe_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_safe_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_safe_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer1_K2Node_ActorBoundEvent_213_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer1_K2Node_ActorBoundEvent_213_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer1_K2Node_ActorBoundEvent_213_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer2_K2Node_ActorBoundEvent_214_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer2_K2Node_ActorBoundEvent_214_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer2_K2Node_ActorBoundEvent_214_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer3_K2Node_ActorBoundEvent_215_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer3_K2Node_ActorBoundEvent_215_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer3_K2Node_ActorBoundEvent_215_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer4_K2Node_ActorBoundEvent_217_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer4_K2Node_ActorBoundEvent_217_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer4_K2Node_ActorBoundEvent_217_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer5_K2Node_ActorBoundEvent_218_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer5_K2Node_ActorBoundEvent_218_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer5_K2Node_ActorBoundEvent_218_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer6_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer6_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer6_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Staircase2_K2Node_ActorBoundEvent_199_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Staircase2_K2Node_ActorBoundEvent_199_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Staircase2_K2Node_ActorBoundEvent_199_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Stairwell_K2Node_ActorBoundEvent_14_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Stairwell_K2Node_ActorBoundEvent_14_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Stairwell_K2Node_ActorBoundEvent_14_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase1_K2Node_ActorBoundEvent_191_ActorBeginOverlapSignature__DelegateSignature
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase1_K2Node_ActorBoundEvent_191_ActorBeginOverlapSignature__DelegateSignature final
+{
+public:
+	class AActor*                                 OverlappedActor;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 OtherActor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase1_K2Node_ActorBoundEvent_191_ActorBeginOverlapSignature__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase2_K2Node_ActorBoundEvent_195_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase2_K2Node_ActorBoundEvent_195_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase2_K2Node_ActorBoundEvent_195_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vault_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vault_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vault_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vent_K2Node_ActorBoundEvent_7_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vent_K2Node_ActorBoundEvent_7_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vent_K2Node_ActorBoundEvent_7_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_WoodenDoors_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_WoodenDoors_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_WoodenDoors_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature final
+{
+public:
+	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseCamerasPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseCamerasPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseCamerasPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseDefendDrillPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseDefendDrillPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseDefendDrillPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseEscortPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseEscortPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseEscortPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseHackCameraPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseHackCameraPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseHackCameraPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseHideBodyPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseHideBodyPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseHideBodyPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseIncorrectCodePopup
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseIncorrectCodePopup final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseIncorrectCodePopup;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseIrisScannerPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseIrisScannerPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseIrisScannerPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseKeypadPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseKeypadPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseKeypadPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseLockpickingPopup
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseLockpickingPopup final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseLockpickingPopup;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseLurePopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseLurePopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseLurePopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseMaskUpPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseMaskUpPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseMaskUpPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseNegotiationPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseNegotiationPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseNegotiationPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseObjectivesPopup
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseObjectivesPopup final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseObjectivesPopup;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseRadiosPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseRadiosPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseRadiosPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseSafePopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseSafePopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseSafePopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseSecurityLevelsPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseSecurityLevelsPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseSecurityLevelsPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseSecurityRoom1PopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseSecurityRoom1PopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseSecurityRoom1PopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseSecurityRoom2PopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseSecurityRoom2PopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseSecurityRoom2PopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseShootDoorPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseShootDoorPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseShootDoorPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseShootPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseShootPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseShootPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseTieCivPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseTieCivPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseTieCivPopUp;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseWeaponsPopUp
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_CloseWeaponsPopUp final
+{
+public:
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseWeaponsPopUp;
 
 // Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.ControlledDestroy
 // 0x00F8 (0x00F8 - 0x0000)
@@ -2219,1337 +1406,2146 @@ public:
 };
 DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_ControlledDestroy;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseWeaponsPopUp
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.DifficultyChanceBranch
+// 0x0040 (0x0040 - 0x0000)
+struct G_Pharaoh_Scripting_C_DifficultyChanceBranch final
+{
+public:
+	double                                        ChanceNormal;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        ChanceHard;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        ChanceVeryHard;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        ChanceOverkill;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         MixedSeed;                                         // 0x0020(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZDifficulty                                NewParam;                                          // 0x0024(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          NewParam1;                                         // 0x0025(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_GetRandomBoolWithWeightFromStreamMixed_ReturnValue; // 0x0026(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_GetRandomBoolWithWeightFromStreamMixed_ReturnValue_1; // 0x0027(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_GetRandomBoolWithWeightFromStreamMixed_ReturnValue_2; // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_GetRandomBoolWithWeightFromStreamMixed_ReturnValue_3; // 0x0029(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZDifficulty                                CallFunc_DifficultyBranch_OutputPins;              // 0x002A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x002B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_GetRandomBoolWithWeightFromStreamMixed_Weight_ImplicitCast; // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_GetRandomBoolWithWeightFromStreamMixed_Weight_ImplicitCast_1; // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_GetRandomBoolWithWeightFromStreamMixed_Weight_ImplicitCast_2; // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_GetRandomBoolWithWeightFromStreamMixed_Weight_ImplicitCast_3; // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_DifficultyChanceBranch;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.EnableInteractionBreachingBags
+// 0x0030 (0x0030 - 0x0000)
+struct G_Pharaoh_Scripting_C_EnableInteractionBreachingBags final
+{
+public:
+	TArray<class ABP_BreachingEquipmentBagGenerator_C*> Array;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Array_Index_Variable;                     // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ABP_BreachingEquipmentBagGenerator_C*   CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_EnableInteractionBreachingBags;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.EnableInteractionInServerRoomForBreachingBags
+// 0x0001 (0x0001 - 0x0000)
+struct G_Pharaoh_Scripting_C_EnableInteractionInServerRoomForBreachingBags final
+{
+public:
+	bool                                          K2Node_SwitchInteger_CmpSuccess;                   // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_EnableInteractionInServerRoomForBreachingBags;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.EnableInteractionInServerRoomForOxygenTanks
+// 0x0001 (0x0001 - 0x0000)
+struct G_Pharaoh_Scripting_C_EnableInteractionInServerRoomForOxygenTanks final
+{
+public:
+	bool                                          K2Node_SwitchInteger_CmpSuccess;                   // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_EnableInteractionInServerRoomForOxygenTanks;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.EnableInteractionOxygenTanks
+// 0x0030 (0x0030 - 0x0000)
+struct G_Pharaoh_Scripting_C_EnableInteractionOxygenTanks final
+{
+public:
+	TArray<class ABP_BreachingEquipmentFuelTank_C*> Array;                                           // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Array_Index_Variable;                     // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ABP_BreachingEquipmentFuelTank_C*       CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_EnableInteractionOxygenTanks;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.EscortGuardBehavior
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_EscortGuardBehavior final
+{
+public:
+	ESBZAIBehaviorCategory                        OldCategory;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZAIBehaviorCategory                        NewCategory;                                       // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_EscortGuardBehavior;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.ExecuteUbergraph_G_Pharaoh_Scripting
+// 0x36C0 (0x36C0 - 0x0000)
+struct G_Pharaoh_Scripting_C_ExecuteUbergraph_G_Pharaoh_Scripting final
+{
+public:
+	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable;                            // 0x0004(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_1;                          // 0x0018(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0030(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_2;                          // 0x0040(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue;                   // 0x0054(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_55[0x3];                                       // 0x0055(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_1;                            // 0x0058(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_3;                          // 0x0068(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_1;                 // 0x007C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_7D[0x3];                                       // 0x007D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_2;                            // 0x0080(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_4;                          // 0x0090(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_2;                 // 0x00A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_A5[0x3];                                       // 0x00A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_3;                            // 0x00A8(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_5;                          // 0x00B8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_3;                 // 0x00CC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_CD[0x3];                                       // 0x00CD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_4;                            // 0x00D0(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_4;                 // 0x00E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_E1[0x3];                                       // 0x00E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate;             // 0x00E4(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_6;                          // 0x00F8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_10C[0x4];                                      // 0x010C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_5;                            // 0x0110(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_7;                          // 0x0120(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_5;                 // 0x0134(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_135[0x3];                                      // 0x0135(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_6;                            // 0x0138(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_6;                 // 0x0148(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_149[0x3];                                      // 0x0149(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_1;           // 0x014C(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_2;           // 0x0160(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_3;           // 0x0174(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FKey                                   K2Node_InputActionEvent_Key_11;                    // 0x0188(0x0020)(HasGetValueTypeHash)
+	struct FKey                                   K2Node_InputActionEvent_Key_10;                    // 0x01A8(0x0020)(HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_4;           // 0x01C8(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_5;           // 0x01DC(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_6;           // 0x01F0(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_7;           // 0x0204(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_8;                          // 0x0218(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_22C[0x4];                                      // 0x022C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_7;                            // 0x0230(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_9;                          // 0x0240(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_7;                 // 0x0254(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_255[0x3];                                      // 0x0255(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_8;                            // 0x0258(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_8;                 // 0x0268(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_269[0x3];                                      // 0x0269(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_10;                         // 0x026C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_9;                            // 0x0280(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_11;                         // 0x0290(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_9;                 // 0x02A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2A5[0x3];                                      // 0x02A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_10;                           // 0x02A8(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_10;                // 0x02B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2B9[0x3];                                      // 0x02B9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_8;           // 0x02BC(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_9;           // 0x02D0(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_10;          // 0x02E4(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2F8[0x8];                                      // 0x02F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             Temp_struct_Variable;                              // 0x0300(0x0060)(ConstParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_12;                         // 0x0360(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_11;          // 0x0374(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_11;                           // 0x0388(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_13;                         // 0x0398(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_11;                // 0x03AC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3AD[0x3];                                      // 0x03AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_12;                           // 0x03B0(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_12;                // 0x03C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3C1[0x7];                                      // 0x03C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FKey                                   K2Node_InputActionEvent_Key_9;                     // 0x03C8(0x0020)(HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_12;          // 0x03E8(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_14;                         // 0x03FC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_13;                           // 0x0410(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_15;                         // 0x0420(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_13;                // 0x0434(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_435[0x3];                                      // 0x0435(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_14;                           // 0x0438(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_14;                // 0x0448(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_449[0x7];                                      // 0x0449(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FKey                                   K2Node_InputActionEvent_Key_8;                     // 0x0450(0x0020)(HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_16;                         // 0x0470(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_484[0x4];                                      // 0x0484(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_15;                           // 0x0488(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_17;                         // 0x0498(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_15;                // 0x04AC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_4AD[0x3];                                      // 0x04AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_16;                           // 0x04B0(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_18;                         // 0x04C0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_16;                // 0x04D4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_4D5[0x3];                                      // 0x04D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_17;                           // 0x04D8(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_19;                         // 0x04E8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_17;                // 0x04FC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_4FD[0x3];                                      // 0x04FD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_18;                           // 0x0500(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_18;                // 0x0510(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_511[0x3];                                      // 0x0511(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_13;          // 0x0514(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> Temp_delegate_Variable_20; // 0x0528(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_21;                         // 0x053C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_14;          // 0x0550(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_564[0x4];                                      // 0x0564(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_19;                           // 0x0568(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_22;                         // 0x0578(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_19;                // 0x058C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_58D[0x3];                                      // 0x058D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_20;                           // 0x0590(0x0010)(ConstParm, ReferenceParm)
+	struct FKey                                   K2Node_InputActionEvent_Key_7;                     // 0x05A0(0x0020)(HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_20;                // 0x05C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5C1[0x7];                                      // 0x05C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FKey                                   K2Node_InputActionEvent_Key_6;                     // 0x05C8(0x0020)(HasGetValueTypeHash)
+	struct FKey                                   K2Node_InputActionEvent_Key_5;                     // 0x05E8(0x0020)(HasGetValueTypeHash)
+	struct FKey                                   K2Node_InputActionEvent_Key_4;                     // 0x0608(0x0020)(HasGetValueTypeHash)
+	struct FKey                                   K2Node_InputActionEvent_Key_3;                     // 0x0628(0x0020)(HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_21;                           // 0x0648(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_15;          // 0x0658(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ELowEntryExtendedStandardLibraryTrueOrFalse   Temp_byte_Variable;                                // 0x066C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_ExecToBoolean_Value;                      // 0x066D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_66E[0x2];                                      // 0x066E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FKey                                   K2Node_InputActionEvent_Key_2;                     // 0x0670(0x0020)(HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_23;                         // 0x0690(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_6A4[0x4];                                      // 0x06A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_22;                           // 0x06A8(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_21;                // 0x06B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_6B9[0x3];                                      // 0x06B9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(class FName ClosingActionName)> K2Node_CreateDelegate_OutputDelegate_16;          // 0x06BC(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_24;                         // 0x06D0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_6E4[0x4];                                      // 0x06E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_23;                           // 0x06E8(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_25;                         // 0x06F8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_22;                // 0x070C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_70D[0x3];                                      // 0x070D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_24;                           // 0x0710(0x0010)(ConstParm, ReferenceParm)
+	struct FKey                                   K2Node_InputActionEvent_Key_1;                     // 0x0720(0x0020)(HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_23;                // 0x0740(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_741[0x7];                                      // 0x0741(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FKey                                   K2Node_InputActionEvent_Key;                       // 0x0748(0x0020)(HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_26;                         // 0x0768(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_77C[0x4];                                      // 0x077C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_25;                           // 0x0780(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_24;                // 0x0790(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_791[0x3];                                      // 0x0791(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_27;                         // 0x0794(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_26;                           // 0x07A8(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_28;                         // 0x07B8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_25;                // 0x07CC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_7CD[0x3];                                      // 0x07CD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_27;                           // 0x07D0(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_26;                // 0x07E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_7E1[0x3];                                      // 0x07E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_29;                         // 0x07E4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_28;                           // 0x07F8(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_30;                         // 0x0808(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_27;                // 0x081C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_81D[0x3];                                      // 0x081D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_29;                           // 0x0820(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_28;                // 0x0830(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_831[0x3];                                      // 0x0831(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_31;                         // 0x0834(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_30;                           // 0x0848(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_32;                         // 0x0858(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_29;                // 0x086C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_86D[0x3];                                      // 0x086D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_31;                           // 0x0870(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_33;                         // 0x0880(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_30;                // 0x0894(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_895[0x3];                                      // 0x0895(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_32;                           // 0x0898(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_34;                         // 0x08A8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_31;                // 0x08BC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_8BD[0x3];                                      // 0x08BD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_33;                           // 0x08C0(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_35;                         // 0x08D0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_32;                // 0x08E4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_8E5[0x3];                                      // 0x08E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_34;                           // 0x08E8(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_36;                         // 0x08F8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_33;                // 0x090C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_90D[0x3];                                      // 0x090D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_35;                           // 0x0910(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_37;                         // 0x0920(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_34;                // 0x0934(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_935[0x3];                                      // 0x0935(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_36;                           // 0x0938(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_38;                         // 0x0948(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_35;                // 0x095C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_95D[0x3];                                      // 0x095D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_37;                           // 0x0960(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_39;                         // 0x0970(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_36;                // 0x0984(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_985[0x3];                                      // 0x0985(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_38;                           // 0x0988(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_Variable;                                // 0x0998(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_37;                // 0x0999(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_99A[0x6];                                      // 0x099A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   Temp_text_Variable;                                // 0x09A0(0x0010)()
+	class FText                                   Temp_text_Variable_1;                              // 0x09B0(0x0010)()
+	bool                                          Temp_bool_Variable_1;                              // 0x09C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_9C1[0x3];                                      // 0x09C1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_40;                         // 0x09C4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_39;                           // 0x09D8(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_41;                         // 0x09E8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_38;                // 0x09FC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_9FD[0x3];                                      // 0x09FD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_40;                           // 0x0A00(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins;                 // 0x0A10(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue;                // 0x0A11(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_39;                // 0x0A12(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0A13(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_42;                         // 0x0A14(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_40;                // 0x0A28(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_1;               // 0x0A29(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_1;              // 0x0A2A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_1;                    // 0x0A2B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_2;               // 0x0A2C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_2;              // 0x0A2D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_2;                    // 0x0A2E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_A2F[0x1];                                      // 0x0A2F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_41;                           // 0x0A30(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_3;               // 0x0A40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_3;              // 0x0A41(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_3;                    // 0x0A42(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_A43[0x1];                                      // 0x0A43(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_43;                         // 0x0A44(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable;                 // 0x0A58(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_41;                // 0x0A59(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_4;               // 0x0A5A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_4;              // 0x0A5B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_4;                    // 0x0A5C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_A5D[0x3];                                      // 0x0A5D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_42;                           // 0x0A60(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_5;               // 0x0A70(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_5;              // 0x0A71(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_5;                    // 0x0A72(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_A73[0x1];                                      // 0x0A73(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_44;                         // 0x0A74(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_6;               // 0x0A88(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_6;              // 0x0A89(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_42;                // 0x0A8A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_6;                    // 0x0A8B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable;                       // 0x0A8C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_7;               // 0x0A8D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_7;              // 0x0A8E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_7;                    // 0x0A8F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_43;                           // 0x0A90(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_45;                         // 0x0AA0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_8;               // 0x0AB4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_8;              // 0x0AB5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_43;                // 0x0AB6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_8;                    // 0x0AB7(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_44;                           // 0x0AB8(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_9;               // 0x0AC8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_9;              // 0x0AC9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_9;                    // 0x0ACA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_ACB[0x1];                                      // 0x0ACB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_46;                         // 0x0ACC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_44;                // 0x0AE0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_10;              // 0x0AE1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_10;             // 0x0AE2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_10;                   // 0x0AE3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_11;              // 0x0AE4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_11;             // 0x0AE5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_12;              // 0x0AE6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_12;             // 0x0AE7(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_11;                   // 0x0AE8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_12;                   // 0x0AE9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_AEA[0x6];                                      // 0x0AEA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_45;                           // 0x0AF0(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_13;              // 0x0B00(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_13;             // 0x0B01(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_13;                   // 0x0B02(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_B03[0x1];                                      // 0x0B03(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_47;                         // 0x0B04(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_14;              // 0x0B18(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_14;             // 0x0B19(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_45;                // 0x0B1A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_14;                   // 0x0B1B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_B1C[0x4];                                      // 0x0B1C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_46;                           // 0x0B20(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_15;              // 0x0B30(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_15;             // 0x0B31(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_15;                   // 0x0B32(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_B33[0x1];                                      // 0x0B33(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_48;                         // 0x0B34(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_1;               // 0x0B48(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_46;                // 0x0B49(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_16;              // 0x0B4A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_16;             // 0x0B4B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_16;                   // 0x0B4C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_17;              // 0x0B4D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_17;             // 0x0B4E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_17;                   // 0x0B4F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_47;                           // 0x0B50(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_18;              // 0x0B60(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_18;             // 0x0B61(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_18;                   // 0x0B62(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_B63[0x1];                                      // 0x0B63(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_49;                         // 0x0B64(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_1;                     // 0x0B78(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_47;                // 0x0B79(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_B7A[0x6];                                      // 0x0B7A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_48;                           // 0x0B80(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_50;                         // 0x0B90(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_48;                // 0x0BA4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_2;               // 0x0BA5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_2;                     // 0x0BA6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_BA7[0x1];                                      // 0x0BA7(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_49;                           // 0x0BA8(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_51;                         // 0x0BB8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_49;                // 0x0BCC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_3;               // 0x0BCD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_BCE[0x2];                                      // 0x0BCE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_50;                           // 0x0BD0(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_19;              // 0x0BE0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_19;             // 0x0BE1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_19;                   // 0x0BE2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_BE3[0x1];                                      // 0x0BE3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_52;                         // 0x0BE4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_3;                     // 0x0BF8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_50;                // 0x0BF9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_20;              // 0x0BFA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_20;             // 0x0BFB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_20;                   // 0x0BFC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_BFD[0x3];                                      // 0x0BFD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_51;                           // 0x0C00(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_53;                         // 0x0C10(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_21;              // 0x0C24(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_21;             // 0x0C25(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_51;                // 0x0C26(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_21;                   // 0x0C27(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_52;                           // 0x0C28(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_22;              // 0x0C38(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_22;             // 0x0C39(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_22;                   // 0x0C3A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C3B[0x1];                                      // 0x0C3B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_54;                         // 0x0C3C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_52;                // 0x0C50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_4;                     // 0x0C51(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_4;               // 0x0C52(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_5;                     // 0x0C53(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_5;               // 0x0C54(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_6;               // 0x0C55(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C56[0x2];                                      // 0x0C56(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_53;                           // 0x0C58(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_6;                     // 0x0C68(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_7;               // 0x0C69(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_7;                     // 0x0C6A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C6B[0x1];                                      // 0x0C6B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_55;                         // 0x0C6C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_53;                // 0x0C80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C81[0x7];                                      // 0x0C81(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_54;                           // 0x0C88(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_8;                     // 0x0C98(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_8;               // 0x0C99(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_C9A[0x2];                                      // 0x0C9A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_56;                         // 0x0C9C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_23;              // 0x0CB0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_23;             // 0x0CB1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_54;                // 0x0CB2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_23;                   // 0x0CB3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Current_Value_DDE2BF8640046449114DA08D537ABF03_Variable; // 0x0CB4(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initialized_DDE2BF8640046449114DA08D537ABF03_Variable; // 0x0CB8(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0CB9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_CBA[0x2];                                      // 0x0CBA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0CBC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_9;                     // 0x0CC0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_CC1[0x7];                                      // 0x0CC1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_55;                           // 0x0CC8(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_9;               // 0x0CD8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_CD9[0x3];                                      // 0x0CD9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_57;                         // 0x0CDC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_10;                    // 0x0CF0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_55;                // 0x0CF1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_11;                    // 0x0CF2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_CF3[0x5];                                      // 0x0CF3(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_56;                           // 0x0CF8(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_10;              // 0x0D08(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_D09[0x3];                                      // 0x0D09(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_58;                         // 0x0D0C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_56;                // 0x0D20(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_12;                    // 0x0D21(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_11;              // 0x0D22(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_D23[0x5];                                      // 0x0D23(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_57;                           // 0x0D28(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_13;                    // 0x0D38(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_12;              // 0x0D39(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_13;              // 0x0D3A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_D3B[0x1];                                      // 0x0D3B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_59;                         // 0x0D3C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_57;                // 0x0D50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_D51[0x7];                                      // 0x0D51(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_58;                           // 0x0D58(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_14;                    // 0x0D68(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_D69[0x3];                                      // 0x0D69(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_60;                         // 0x0D6C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_58;                // 0x0D80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_D81[0x3];                                      // 0x0D81(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         Temp_int_Current_Value_B07D2EEE4AE5A9C6BB410ABC4C35DFF1_Variable; // 0x0D84(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initialized_B07D2EEE4AE5A9C6BB410ABC4C35DFF1_Variable; // 0x0D88(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchInteger_CmpSuccess;                   // 0x0D89(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_D8A[0x2];                                      // 0x0D8A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0D8C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_24;              // 0x0D90(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_24;             // 0x0D91(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_24;                   // 0x0D92(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_14;              // 0x0D93(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_D94[0x4];                                      // 0x0D94(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_59;                           // 0x0D98(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_25;              // 0x0DA8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_25;             // 0x0DA9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_25;                   // 0x0DAA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_DAB[0x1];                                      // 0x0DAB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_61;                         // 0x0DAC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_26;              // 0x0DC0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_26;             // 0x0DC1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_59;                // 0x0DC2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_26;                   // 0x0DC3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_DC4[0x4];                                      // 0x0DC4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_60;                           // 0x0DC8(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_15;                    // 0x0DD8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_27;              // 0x0DD9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_27;             // 0x0DDA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_27;                   // 0x0DDB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_62;                         // 0x0DDC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_28;              // 0x0DF0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_28;             // 0x0DF1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_60;                // 0x0DF2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_28;                   // 0x0DF3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_DF4[0x4];                                      // 0x0DF4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_61;                           // 0x0DF8(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_16;                    // 0x0E08(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_15;              // 0x0E09(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_29;              // 0x0E0A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_29;             // 0x0E0B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_29;                   // 0x0E0C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_E0D[0x3];                                      // 0x0E0D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_63;                         // 0x0E10(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_61;                // 0x0E24(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_17;                    // 0x0E25(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_16;              // 0x0E26(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_E27[0x1];                                      // 0x0E27(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_62;                           // 0x0E28(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_64;                         // 0x0E38(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_17;              // 0x0E4C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_62;                // 0x0E4D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_18;                    // 0x0E4E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_18;              // 0x0E4F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_19;                    // 0x0E50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_20;                    // 0x0E51(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_E52[0x6];                                      // 0x0E52(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_63;                           // 0x0E58(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_19;              // 0x0E68(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_E69[0x3];                                      // 0x0E69(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_65;                         // 0x0E6C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_63;                // 0x0E80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_21;                    // 0x0E81(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_20;              // 0x0E82(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_E83[0x5];                                      // 0x0E83(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_64;                           // 0x0E88(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_22;                    // 0x0E98(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_21;              // 0x0E99(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_22;              // 0x0E9A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_E9B[0x1];                                      // 0x0E9B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_66;                         // 0x0E9C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_64;                // 0x0EB0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_23;                    // 0x0EB1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_23;              // 0x0EB2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_30;              // 0x0EB3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_30;             // 0x0EB4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_30;                   // 0x0EB5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_24;                    // 0x0EB6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_EB7[0x1];                                      // 0x0EB7(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_65;                           // 0x0EB8(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_25;                    // 0x0EC8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_24;              // 0x0EC9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_ECA[0x2];                                      // 0x0ECA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_67;                         // 0x0ECC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_66;                           // 0x0EE0(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_65;                // 0x0EF0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_26;                    // 0x0EF1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_25;              // 0x0EF2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_EF3[0x1];                                      // 0x0EF3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_68;                         // 0x0EF4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_31;              // 0x0F08(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_31;             // 0x0F09(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_66;                // 0x0F0A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_31;                   // 0x0F0B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_26;              // 0x0F0C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_32;              // 0x0F0D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_32;             // 0x0F0E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_32;                   // 0x0F0F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_67;                           // 0x0F10(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_33;              // 0x0F20(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_33;             // 0x0F21(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_33;                   // 0x0F22(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_F23[0x1];                                      // 0x0F23(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_69;                         // 0x0F24(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_34;              // 0x0F38(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_34;             // 0x0F39(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_67;                // 0x0F3A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_34;                   // 0x0F3B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_F3C[0x4];                                      // 0x0F3C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_68;                           // 0x0F40(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_27;                    // 0x0F50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_35;              // 0x0F51(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_35;             // 0x0F52(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_35;                   // 0x0F53(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_70;                         // 0x0F54(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_28;                    // 0x0F68(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_68;                // 0x0F69(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_27;              // 0x0F6A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_F6B[0x5];                                      // 0x0F6B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_69;                           // 0x0F70(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_29;                    // 0x0F80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_28;              // 0x0F81(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_F82[0x2];                                      // 0x0F82(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_71;                         // 0x0F84(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_30;                    // 0x0F98(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_69;                // 0x0F99(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_29;              // 0x0F9A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_30;              // 0x0F9B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_F9C[0x4];                                      // 0x0F9C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_70;                           // 0x0FA0(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_IsClosed_Variable_31;                    // 0x0FB0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_32;                    // 0x0FB1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_31;              // 0x0FB2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_36;              // 0x0FB3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_36;             // 0x0FB4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_36;                   // 0x0FB5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_FB6[0x2];                                      // 0x0FB6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_72;                         // 0x0FB8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_33;                    // 0x0FCC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_70;                // 0x0FCD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_32;              // 0x0FCE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_33;              // 0x0FCF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_71;                           // 0x0FD0(0x0010)(ConstParm, ReferenceParm)
+	class USBZGameStateMachine*                   CallFunc_GetGameStateMachine_ReturnValue;          // 0x0FE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZEndMissionRequestData              K2Node_MakeStruct_SBZEndMissionRequestData;        // 0x0FE8(0x0008)(NoDestructor)
+	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue;           // 0x0FF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   K2Node_ActorBoundEvent_Volume_1;                   // 0x0FF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagItem*                            K2Node_ActorBoundEvent_Bag_1;                      // 0x1000(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          K2Node_ActorBoundEvent_Handle_1;                   // 0x1008(0x0010)(NoDestructor)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_34;              // 0x1018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1019[0x7];                                     // 0x1019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_71;                    // 0x1020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_37;              // 0x1028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_37;             // 0x1029(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_37;                   // 0x102A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_34;                    // 0x102B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_73;                         // 0x102C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_71;                // 0x1040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1041[0x7];                                     // 0x1041(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_72;                           // 0x1048(0x0010)(ConstParm, ReferenceParm)
+	TArray<class AActor*>                         Temp_object_Variable_73;                           // 0x1058(0x0010)(ConstParm, ReferenceParm)
+	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_1;         // 0x1068(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_38;              // 0x1070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_38;             // 0x1071(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_38;                   // 0x1072(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1073[0x5];                                     // 0x1073(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_2;         // 0x1078(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UObject*                                K2Node_CustomEvent_BagType;                        // 0x1080(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue;      // 0x1088(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue_1;    // 0x1089(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue_2;    // 0x108A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_108B[0x5];                                     // 0x108B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZSecuredBagVisualizeComponent*       K2Node_CustomEvent_Target;                         // 0x1090(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          K2Node_CustomEvent_BagHandle;                      // 0x1098(0x0010)(NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x10A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanOR_ReturnValue_1;                  // 0x10A9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_10AA[0x2];                                     // 0x10AA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_74;                         // 0x10AC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_74;                           // 0x10C0(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_72;                // 0x10D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_10D1[0x3];                                     // 0x10D1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         K2Node_CustomEvent_Progress_1;                     // 0x10D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_75;                         // 0x10D8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_73;                // 0x10EC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_10ED[0x3];                                     // 0x10ED(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_75;                           // 0x10F0(0x0010)(ConstParm, ReferenceParm)
+	class ASBZInstantLoot*                        K2Node_Event_InstantLoot;                          // 0x1100(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerCharacter*                    K2Node_Event_TakenByPlayer;                        // 0x1108(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_39;              // 0x1110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_39;             // 0x1111(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1112[0x2];                                     // 0x1112(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_76;                         // 0x1114(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_39;                   // 0x1128(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_74;                // 0x1129(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_112A[0x6];                                     // 0x112A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZBagTriggerVolume*                   K2Node_ActorBoundEvent_Volume;                     // 0x1130(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagItem*                            K2Node_ActorBoundEvent_Bag;                        // 0x1138(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          K2Node_ActorBoundEvent_Handle;                     // 0x1140(0x0010)(NoDestructor)
+	class ASBZBagTriggerVolume*                   K2Node_CustomEvent_Volume;                         // 0x1150(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagItem*                            K2Node_CustomEvent_Bag;                            // 0x1158(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          K2Node_CustomEvent_Handle;                         // 0x1160(0x0010)(NoDestructor)
+	int32                                         K2Node_CustomEvent_Progress;                       // 0x1170(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1174[0x4];                                     // 0x1174(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_76;                           // 0x1178(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_77;                         // 0x1188(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_119C[0x4];                                     // 0x119C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_77;                           // 0x11A0(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_75;                // 0x11B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_11B1[0x3];                                     // 0x11B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_78;                         // 0x11B4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x11C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_76;                // 0x11CC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_11CD[0x3];                                     // 0x11CD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Subtract_IntInt_ReturnValue;              // 0x11D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x11D4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_11D5[0x3];                                     // 0x11D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_79;                         // 0x11D8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_77;                // 0x11EC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_40;              // 0x11ED(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_40;             // 0x11EE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_40;                   // 0x11EF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_23;           // 0x11F0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_11FC[0x4];                                     // 0x11FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_70;                    // 0x1200(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_22;           // 0x1208(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1214[0x4];                                     // 0x1214(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue;                 // 0x1218(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_78;                           // 0x1220(0x0010)(ConstParm, ReferenceParm)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_69;                    // 0x1230(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_68;                    // 0x1238(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 K2Node_ActorBoundEvent_OverlappedActor;            // 0x1240(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 K2Node_ActorBoundEvent_OtherActor;                 // 0x1248(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_67;                    // 0x1250(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_OldState_6;                 // 0x1258(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_State_6;                    // 0x1259(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateSimplifiedState                       CallFunc_DoorStateBranch_OutputPins;               // 0x125A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_41;                   // 0x125B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_125C[0x4];                                     // 0x125C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_66;                    // 0x1260(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_OldState_5;                 // 0x1268(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_State_5;                    // 0x1269(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateSimplifiedState                       CallFunc_DoorStateBranch_OutputPins_1;             // 0x126A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_42;                   // 0x126B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_OldState_4;                 // 0x126C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_State_4;                    // 0x126D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_41;              // 0x126E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_41;             // 0x126F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateSimplifiedState                       CallFunc_DoorStateBranch_OutputPins_2;             // 0x1270(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_43;                   // 0x1271(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_44;                   // 0x1272(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1273[0x5];                                     // 0x1273(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_65;                    // 0x1278(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_64;                    // 0x1280(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_63;                    // 0x1288(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue;              // 0x1290(0x0010)()
+	class FName                                   K2Node_ActorBoundEvent_Identifier;                 // 0x12A0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_12AC[0x4];                                     // 0x12AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 K2Node_ActorBoundEvent_Actor;                      // 0x12B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         K2Node_ActorBoundEvent_CurrentTotalActors;         // 0x12B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_21;           // 0x12BC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_1;               // 0x12C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue;                // 0x12D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_1;              // 0x12D1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_12D2[0x6];                                     // 0x12D2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_62;                    // 0x12D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_61;                    // 0x12E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_20;           // 0x12E8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_12F4[0x4];                                     // 0x12F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_2;               // 0x12F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_OldState_3;                 // 0x1300(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_State_3;                    // 0x1301(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateSimplifiedState                       CallFunc_DoorStateBranch_OutputPins_3;             // 0x1302(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_45;                   // 0x1303(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_80;                         // 0x1304(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_78;                // 0x1318(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1319[0x7];                                     // 0x1319(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_60;                    // 0x1320(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_3;               // 0x1328(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData;      // 0x1330(0x0060)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_4;               // 0x1390(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_19;           // 0x1398(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_18;           // 0x13A4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchName_CmpSuccess;                      // 0x13B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_13B1[0x7];                                     // 0x13B1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_59;                    // 0x13B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_58;                    // 0x13C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_57;                    // 0x13C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_56;                    // 0x13D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         CallFunc_DestroyActors_KeptActors;                 // 0x13D8(0x0010)(ReferenceParm)
+	TArray<class AActor*>                         CallFunc_DestroyActors_DestroyedActors;            // 0x13E8(0x0010)(ReferenceParm)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_55;                    // 0x13F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_54;                    // 0x1400(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_79;                           // 0x1408(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_81;                         // 0x1418(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_79;                // 0x142C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_35;              // 0x142D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_142E[0x2];                                     // 0x142E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_53;                    // 0x1430(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_52;                    // 0x1438(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_51;                    // 0x1440(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_17;           // 0x1448(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1454[0x4];                                     // 0x1454(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_5;               // 0x1458(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_50;                    // 0x1460(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_8;              // 0x1468(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_8;              // 0x1470(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_6;                 // 0x1478(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_6;                  // 0x1480(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ACH_Pharaoh_SecurityGuard_C*            K2Node_DynamicCast_AsCH_Pharaoh_Security_Guard;    // 0x1488(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x1490(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1491[0x7];                                     // 0x1491(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_49;                    // 0x1498(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_48;                    // 0x14A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_16;           // 0x14A8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_2;              // 0x14B4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_14B5[0x3];                                     // 0x14B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_6;               // 0x14B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_3;              // 0x14C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_14C1[0x3];                                     // 0x14C1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   K2Node_CustomEvent_ClosingActionName_15;           // 0x14C4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_35;                    // 0x14D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_14D1[0x7];                                     // 0x14D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_7;               // 0x14D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_4;              // 0x14E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_5;              // 0x14E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_6;              // 0x14E2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_7;              // 0x14E3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_14E4[0x4];                                     // 0x14E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZSecurityCamera*                     K2Node_ActorBoundEvent_Camera_4;                   // 0x14E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsViewTarget_4;            // 0x14F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsLocalPlayer_4;           // 0x14F1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_14F2[0x2];                                     // 0x14F2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   K2Node_CustomEvent_ClosingActionName_14;           // 0x14F4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_8;              // 0x1500(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1501[0x7];                                     // 0x1501(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_8;               // 0x1508(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_9;              // 0x1510(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1511[0x3];                                     // 0x1511(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   K2Node_CustomEvent_ClosingActionName_13;           // 0x1514(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_10;             // 0x1520(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1521[0x7];                                     // 0x1521(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZGameEventBroker*                    CallFunc_GetGameEventBroker_ReturnValue;           // 0x1528(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(bool bIsCarrying, bool bIsHumanShield)> K2Node_CreateDelegate_OutputDelegate_17;  // 0x1530(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bIsCarrying;                    // 0x1544(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bIsHumanShield;                 // 0x1545(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_42;              // 0x1546(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_42;             // 0x1547(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         K2Node_ActorBoundEvent_numBodies;                  // 0x1548(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_46;                   // 0x154C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_154D[0x3];                                     // 0x154D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_47;                    // 0x1550(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_80;                           // 0x1558(0x0010)(ConstParm, ReferenceParm)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_46;                    // 0x1568(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_9;               // 0x1570(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_1;    // 0x1578(0x0060)()
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_45;                    // 0x15D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_10;              // 0x15E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_11;             // 0x15E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_15E9[0x3];                                     // 0x15E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   K2Node_CustomEvent_ClosingActionName_12;           // 0x15EC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_12;             // 0x15F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_43;              // 0x15F9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_43;             // 0x15FA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_15FB[0x5];                                     // 0x15FB(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_11;              // 0x1600(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_47;                   // 0x1608(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1609[0x7];                                     // 0x1609(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_44;                    // 0x1610(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZEyeScannerState                           K2Node_ActorBoundEvent_Oldstate_2;                 // 0x1618(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZEyeScannerState                           K2Node_ActorBoundEvent_NewState_1;                 // 0x1619(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_161A[0x6];                                     // 0x161A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_12;              // 0x1620(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_48;                   // 0x1628(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_13;             // 0x1629(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_14;             // 0x162A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_162B[0x1];                                     // 0x162B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   K2Node_CustomEvent_ClosingActionName_11;           // 0x162C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_43;                    // 0x1638(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_13;              // 0x1640(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_2;    // 0x1648(0x0060)()
+	bool                                          Temp_bool_Has_Been_Initd_Variable_36;              // 0x16A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_16A9[0x7];                                     // 0x16A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_7;              // 0x16B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_7;              // 0x16B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        K2Node_DynamicCast_AsSBZAICharacter;               // 0x16C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x16C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_16C9[0x7];                                     // 0x16C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_42;                    // 0x16D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_41;                    // 0x16D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_OldState_1;                 // 0x16E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_State_2;                    // 0x16E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_49;                   // 0x16E2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_15;             // 0x16E3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_10;           // 0x16E4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_82;                         // 0x16F0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_80;                // 0x1704(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_36;                    // 0x1705(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1706[0x2];                                     // 0x1706(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_40;                    // 0x1708(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_14;              // 0x1710(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_16;             // 0x1718(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_17;             // 0x1719(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_171A[0x2];                                     // 0x171A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   K2Node_CustomEvent_ClosingActionName_9;            // 0x171C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_15;              // 0x1728(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_3;    // 0x1730(0x0060)()
+	ESBZGateState                                 K2Node_ActorBoundEvent_OldState;                   // 0x1790(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZGateState                                 K2Node_ActorBoundEvent_State_1;                    // 0x1791(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_50;                   // 0x1792(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1793[0x1];                                     // 0x1793(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   K2Node_CustomEvent_ClosingActionName_8;            // 0x1794(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_81;                           // 0x17A0(0x0010)(ConstParm, ReferenceParm)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_18;             // 0x17B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_17B1[0x7];                                     // 0x17B1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_3;         // 0x17B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(int32 AnswerValue, int32 MaxPagerAnswerValue)> K2Node_CreateDelegate_OutputDelegate_18; // 0x17C0(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_17D4[0x4];                                     // 0x17D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State;          // 0x17D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_2;                     // 0x17E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_17E1[0x3];                                     // 0x17E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         K2Node_CustomEvent_AnswerValue;                    // 0x17E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         K2Node_CustomEvent_MaxPagerAnswerValue;            // 0x17E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZModuleActorState                          K2Node_ActorBoundEvent_NewState;                   // 0x17EC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_17ED[0x3];                                     // 0x17ED(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZInteractableComponent*              CallFunc_AddComponent_ReturnValue;                 // 0x17F0(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_51;                   // 0x17F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_17F9[0x7];                                     // 0x17F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_39;                    // 0x1800(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_38;                    // 0x1808(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_State;                      // 0x1810(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1811[0x3];                                     // 0x1811(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   K2Node_CustomEvent_ClosingActionName_7;            // 0x1814(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_19;             // 0x1820(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1821[0x7];                                     // 0x1821(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_16;              // 0x1828(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_20;             // 0x1830(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_44;              // 0x1831(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_44;             // 0x1832(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_52;                   // 0x1833(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_83;                         // 0x1834(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_81;                // 0x1848(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1849[0x7];                                     // 0x1849(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZLaserGrid*                          K2Node_ActorBoundEvent_LaserGrid;                  // 0x1850(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerCharacter*                    K2Node_ActorBoundEvent_PlayerCharacter;            // 0x1858(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UPD3Dispatcher*                         CallFunc_GetDispatcher_ReturnValue;                // 0x1860(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_37;                    // 0x1868(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue;                     // 0x1870(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1871[0x7];                                     // 0x1871(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_36;                    // 0x1878(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_35;                    // 0x1880(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class ASBZAICharacter* Character, bool bHogTied)> K2Node_CreateDelegate_OutputDelegate_19; // 0x1888(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_189C[0x4];                                     // 0x189C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZAICharacter*                        K2Node_CustomEvent_Character_8;                    // 0x18A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bHogTied_2;                     // 0x18A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_18A9[0x3];                                     // 0x18A9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         Temp_int_Current_Value_329BCCE5454A74D2DFFF59BD48B0BBDF_Variable; // 0x18AC(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchInteger_CmpSuccess_1;                 // 0x18B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_18B1[0x3];                                     // 0x18B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue_2;                 // 0x18B4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_6;              // 0x18B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_6;              // 0x18C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        K2Node_DynamicCast_AsSBZAICharacter_1;             // 0x18C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_3;                     // 0x18D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_18D1[0x3];                                     // 0x18D1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(class ASBZAICharacter* Character, bool bHogTied)> K2Node_CreateDelegate_OutputDelegate_20; // 0x18D4(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        K2Node_CustomEvent_Character_7;                    // 0x18E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bHogTied_1;                     // 0x18F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_37;              // 0x18F1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_38;              // 0x18F2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_18F3[0x5];                                     // 0x18F3(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_34;                    // 0x18F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_37;                    // 0x1900(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1901[0x7];                                     // 0x1901(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_33;                    // 0x1908(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_17;              // 0x1910(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_4;    // 0x1918(0x0060)()
+	EPD3HeistState                                K2Node_Event_OldHeistState;                        // 0x1978(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                K2Node_Event_CurrentHeistState;                    // 0x1979(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_53;                   // 0x197A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_197B[0x1];                                     // 0x197B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   K2Node_CustomEvent_ClosingActionName_6;            // 0x197C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_21;             // 0x1988(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_22;             // 0x1989(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_198A[0x6];                                     // 0x198A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_18;              // 0x1990(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        K2Node_CustomEvent_Character_6;                    // 0x1998(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class ASBZAICharacter* Character)> K2Node_CreateDelegate_OutputDelegate_21;       // 0x19A0(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_19B4[0x4];                                     // 0x19B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZAICharacter*                        K2Node_CustomEvent_Character_5;                    // 0x19B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_19;              // 0x19C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_38;                    // 0x19C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_19C9[0x7];                                     // 0x19C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_32;                    // 0x19D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initialized_329BCCE5454A74D2DFFF59BD48B0BBDF_Variable; // 0x19D8(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_19D9[0x7];                                     // 0x19D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_31;                    // 0x19E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_5;            // 0x19E8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_23;             // 0x19F4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_19F5[0x3];                                     // 0x19F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_82;                           // 0x19F8(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_84;                         // 0x1A08(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_82;                // 0x1A1C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_39;              // 0x1A1D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1A1E[0x2];                                     // 0x1A1E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_1;            // 0x1A20(0x0010)()
+	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_2;            // 0x1A30(0x0010)()
+	bool                                          Temp_bool_IsClosed_Variable_39;                    // 0x1A40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1A41[0x7];                                     // 0x1A41(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_83;                           // 0x1A48(0x0010)(ConstParm, ReferenceParm)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_20;              // 0x1A58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_8;         // 0x1A60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerState*                        K2Node_Event_PlayerState;                          // 0x1A68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	EPD3DefeatState                               K2Node_Event_OldDefeatState;                       // 0x1A70(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3DefeatState                               K2Node_Event_DefeatState;                          // 0x1A71(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1A72[0x6];                                     // 0x1A72(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZGameStateMachine*                   CallFunc_GetGameStateMachine_ReturnValue_1;        // 0x1A78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_54;                   // 0x1A80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1A81[0x7];                                     // 0x1A81(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGameplayTagContainer                  K2Node_Event_PreplanningTagContainer;              // 0x1A88(0x0020)(ConstParm)
+	int32                                         CallFunc_GetTutorialCheckpointCounter_ReturnValue; // 0x1AA8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1AAC[0x4];                                     // 0x1AAC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZPlayerStartGroup*                   CallFunc_Array_Get_Item;                           // 0x1AB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_1;          // 0x1AB8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1AB9[0x3];                                     // 0x1AB9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x1ABC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_SelectFloat_ReturnValue;                  // 0x1AC0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Subtract_IntInt_ReturnValue_1;            // 0x1AC8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1ACC[0x4];                                     // 0x1ACC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_30;                    // 0x1AD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_29;                    // 0x1AD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_28;                    // 0x1AE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_7;         // 0x1AE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_1;                   // 0x1AF0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1AF1[0x7];                                     // 0x1AF1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_27;                    // 0x1AF8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_6;         // 0x1B00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_26;                    // 0x1B08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_25;                    // 0x1B10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_24;                    // 0x1B18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_23;                    // 0x1B20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_22;                    // 0x1B28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_21;                    // 0x1B30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_2;                   // 0x1B38(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1B39[0x7];                                     // 0x1B39(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_3;            // 0x1B40(0x0010)()
+	TDelegate<void(class ASBZAICharacter* Character, class ASBZCharacter* Instigator, bool bHumanShield)> K2Node_CreateDelegate_OutputDelegate_22; // 0x1B50(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1B64[0x4];                                     // 0x1B64(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZAICharacter*                        K2Node_CustomEvent_Character_4;                    // 0x1B68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCharacter*                          K2Node_CustomEvent_Instigator_2;                   // 0x1B70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bHumanShield_2;                 // 0x1B78(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1B79[0x7];                                     // 0x1B79(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue;           // 0x1B80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_1;         // 0x1B88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue;    // 0x1B90(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_1;  // 0x1B98(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue; // 0x1BA0(0x0008)(NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue;   // 0x1BA8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1BA9[0x7];                                     // 0x1BA9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_20;                    // 0x1BB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_19;                    // 0x1BB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_18;                    // 0x1BC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_17;                    // 0x1BC8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_16;                    // 0x1BD0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_15;                    // 0x1BD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_14;                    // 0x1BE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_2;         // 0x1BE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_2;  // 0x1BF0(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_1; // 0x1BF8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1BF9[0x7];                                     // 0x1BF9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_3;         // 0x1C00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_3;  // 0x1C08(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_1; // 0x1C10(0x0008)(NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_4;         // 0x1C18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_5;         // 0x1C20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_4;  // 0x1C28(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_5;  // 0x1C30(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_2; // 0x1C38(0x0008)(NoDestructor, HasGetValueTypeHash)
+	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_3; // 0x1C40(0x0008)(NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_13;                    // 0x1C48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_12;                    // 0x1C50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_6;         // 0x1C58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_6;  // 0x1C60(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_2; // 0x1C68(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1C69[0x7];                                     // 0x1C69(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_11;                    // 0x1C70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_10;                    // 0x1C78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_9;                     // 0x1C80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_40;              // 0x1C88(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_45;              // 0x1C89(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_45;             // 0x1C8A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_55;                   // 0x1C8B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1C8C[0x4];                                     // 0x1C8C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_5;                 // 0x1C90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_5;                  // 0x1C98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory)> K2Node_CreateDelegate_OutputDelegate_23; // 0x1CA0(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZAIBehaviorCategory                        K2Node_CustomEvent_OldCategory_2;                  // 0x1CB4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZAIBehaviorCategory                        K2Node_CustomEvent_NewCategory_2;                  // 0x1CB5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1CB6[0x2];                                     // 0x1CB6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_84;                           // 0x1CB8(0x0010)(ConstParm, ReferenceParm)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x1CC8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1CC9[0x3];                                     // 0x1CC9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGameplayTag                           K2Node_Event_KeyTag;                               // 0x1CCC(0x000C)(NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_GameplayTag_ReturnValue;       // 0x1CD8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1CD9[0x7];                                     // 0x1CD9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_5;              // 0x1CE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_5;              // 0x1CE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ACH_Civilian_JewelryManager_C*          K2Node_DynamicCast_AsCH_Civilian_Jewelry_Manager;  // 0x1CF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_4;                     // 0x1CF8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1CF9[0x7];                                     // 0x1CF9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_7;         // 0x1D00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_7;  // 0x1D08(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_21;              // 0x1D10(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_3; // 0x1D18(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1D19[0x7];                                     // 0x1D19(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_22;              // 0x1D20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_4;              // 0x1D28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_4;              // 0x1D30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class ASBZAICharacter* Character, bool bHogTied)> K2Node_CreateDelegate_OutputDelegate_24; // 0x1D38(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1D4C[0x4];                                     // 0x1D4C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZAICharacter*                        K2Node_DynamicCast_AsSBZAICharacter_2;             // 0x1D50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_5;                     // 0x1D58(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1D59[0x7];                                     // 0x1D59(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZAICharacter*                        K2Node_CustomEvent_Character_3;                    // 0x1D60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bHogTied;                       // 0x1D68(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1D69[0x3];                                     // 0x1D69(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(class ASBZAICharacter* Character)> K2Node_CreateDelegate_OutputDelegate_25;       // 0x1D6C(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_8;                     // 0x1D80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class ASBZAICharacter* Character, class ASBZCharacter* Instigator, bool bHumanShield)> K2Node_CreateDelegate_OutputDelegate_26; // 0x1D88(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1D9C[0x4];                                     // 0x1D9C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZAICharacter*                        K2Node_CustomEvent_Character_2;                    // 0x1DA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCharacter*                          K2Node_CustomEvent_Instigator_1;                   // 0x1DA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bHumanShield_1;                 // 0x1DB0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1DB1[0x7];                                     // 0x1DB1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZCharacter*                          K2Node_ActorBoundEvent_SBZCharacter_2;             // 0x1DB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsPlayer_2;                // 0x1DC0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1DC1[0x7];                                     // 0x1DC1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_4;            // 0x1DC8(0x0010)()
+	bool                                          Temp_bool_IsClosed_Variable_40;                    // 0x1DD8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1DD9[0x7];                                     // 0x1DD9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_5;            // 0x1DE0(0x0010)()
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_85;                         // 0x1DF0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_83;                // 0x1E04(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1E05[0x3];                                     // 0x1E05(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_6;            // 0x1E08(0x0010)()
+	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_3;              // 0x1E18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_3;              // 0x1E20(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_7;            // 0x1E28(0x0010)()
+	class ASBZAICharacter*                        K2Node_DynamicCast_AsSBZAICharacter_3;             // 0x1E38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_6;                     // 0x1E40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1E41[0x3];                                     // 0x1E41(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(class ASBZAICharacter* Character)> K2Node_CreateDelegate_OutputDelegate_27;       // 0x1E44(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class ASBZAICharacter* Character)> K2Node_CreateDelegate_OutputDelegate_28;       // 0x1E58(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1E6C[0x4];                                     // 0x1E6C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_85;                           // 0x1E70(0x0010)(ConstParm, ReferenceParm)
+	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_2;              // 0x1E80(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_2;              // 0x1E88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        K2Node_DynamicCast_AsSBZAICharacter_4;             // 0x1E90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_7;                     // 0x1E98(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1E99[0x7];                                     // 0x1E99(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZCharacter*                          K2Node_ActorBoundEvent_SBZCharacter_1;             // 0x1EA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsPlayer_1;                // 0x1EA8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1EA9[0x7];                                     // 0x1EA9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_8;            // 0x1EB0(0x0010)()
+	struct FSBZPawnSpawnRequestHandle             CallFunc_SpawnPredefined_ReturnValue_9;            // 0x1EC0(0x0010)()
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_86;                         // 0x1ED0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_84;                // 0x1EE4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_3;                   // 0x1EE5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_56;                   // 0x1EE6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_57;                   // 0x1EE7(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_58;                   // 0x1EE8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_4;                   // 0x1EE9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_5;                   // 0x1EEA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_6;                   // 0x1EEB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_59;                   // 0x1EEC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_7;                   // 0x1EED(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_8;                   // 0x1EEE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1EEF[0x1];                                     // 0x1EEF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_87;                         // 0x1EF0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_85;                // 0x1F04(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1F05[0x3];                                     // 0x1F05(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_23;              // 0x1F08(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_41;              // 0x1F10(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_9;                   // 0x1F11(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1F12[0x6];                                     // 0x1F12(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZCharacter*                          K2Node_ActorBoundEvent_SBZCharacter;               // 0x1F18(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsPlayer;                  // 0x1F20(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1F21[0x7];                                     // 0x1F21(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_7;                     // 0x1F28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_24;              // 0x1F30(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_25;              // 0x1F38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_41;                    // 0x1F40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1F41[0x7];                                     // 0x1F41(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_86;                           // 0x1F48(0x0010)(ConstParm, ReferenceParm)
+	bool                                          CallFunc_SetState_ReturnValue_10;                  // 0x1F58(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_11;                  // 0x1F59(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1F5A[0x2];                                     // 0x1F5A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_88;                         // 0x1F5C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_87;                           // 0x1F70(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_86;                // 0x1F80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1F81[0x3];                                     // 0x1F81(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_89;                         // 0x1F84(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_87;                // 0x1F98(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_42;              // 0x1F99(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_42;                    // 0x1F9A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1F9B[0x5];                                     // 0x1F9B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_88;                           // 0x1FA0(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_90;                         // 0x1FB0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_88;                // 0x1FC4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1FC5[0x3];                                     // 0x1FC5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_89;                           // 0x1FC8(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_91;                         // 0x1FD8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_89;                // 0x1FEC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initialized_8F9A3875419A55815A5F9087B1FFF551_Variable; // 0x1FED(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1FEE[0x2];                                     // 0x1FEE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         Temp_int_Current_Value_8F9A3875419A55815A5F9087B1FFF551_Variable; // 0x1FF0(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1FF4[0x4];                                     // 0x1FF4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x1FF8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x2008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2009[0x3];                                     // 0x2009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Subtract_IntInt_ReturnValue_2;            // 0x200C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanOR_ReturnValue_2;                  // 0x2010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2011[0x3];                                     // 0x2011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue_3;                 // 0x2014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_90;                           // 0x2018(0x0010)(ConstParm, ReferenceParm)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_6;                     // 0x2028(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_43;              // 0x2030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_43;                    // 0x2031(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2032[0x6];                                     // 0x2032(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_91;                           // 0x2038(0x0010)(ConstParm, ReferenceParm)
+	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_4;                 // 0x2048(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_4;                  // 0x2050(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_5;                     // 0x2058(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_4;                     // 0x2060(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_46;              // 0x2068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_46;             // 0x2069(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_47;              // 0x206A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_47;             // 0x206B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_60;                   // 0x206C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_61;                   // 0x206D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_44;              // 0x206E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_44;                    // 0x206F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_92;                         // 0x2070(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_48;              // 0x2084(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_48;             // 0x2085(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_90;                // 0x2086(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_62;                   // 0x2087(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_92;                           // 0x2088(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_93;                         // 0x2098(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_91;                // 0x20AC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_49;              // 0x20AD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_49;             // 0x20AE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_63;                   // 0x20AF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_3;                     // 0x20B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue;                          // 0x20B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCuttableActor*                      K2Node_ActorBoundEvent_CuttableActor;              // 0x20C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_26;              // 0x20C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_5;    // 0x20D0(0x0060)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_27;              // 0x2130(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_6;    // 0x2138(0x0060)()
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_7;    // 0x2198(0x0060)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_28;              // 0x21F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZSecurityCamera*                     K2Node_ActorBoundEvent_Camera_3;                   // 0x2200(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsViewTarget_3;            // 0x2208(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsLocalPlayer_3;           // 0x2209(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_220A[0x6];                                     // 0x220A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_29;              // 0x2210(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_8;    // 0x2218(0x0060)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_30;              // 0x2278(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_4;            // 0x2280(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_228C[0x4];                                     // 0x228C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_31;              // 0x2290(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_24;             // 0x2298(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_25;             // 0x2299(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_229A[0x6];                                     // 0x229A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_1;                        // 0x22A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array;                            // 0x22A8(0x0010)(ConstParm, ReferenceParm)
+	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_2;                        // 0x22B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_1;                          // 0x22C0(0x0010)(ConstParm, ReferenceParm)
+	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_3;                        // 0x22D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_2;                          // 0x22D8(0x0010)(ConstParm, ReferenceParm)
+	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_4;                        // 0x22E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_3;                          // 0x22F0(0x0010)(ConstParm, ReferenceParm)
+	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_5;                        // 0x2300(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_4;                          // 0x2308(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_45;              // 0x2318(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2319[0x7];                                     // 0x2319(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn_1;              // 0x2320(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot_1;              // 0x2328(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory)> K2Node_CreateDelegate_OutputDelegate_29; // 0x2330(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2344[0x4];                                     // 0x2344(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ACH_SecurityGuard_C*                    K2Node_DynamicCast_AsCH_Security_Guard;            // 0x2348(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_8;                     // 0x2350(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZAIBehaviorCategory                        K2Node_CustomEvent_OldCategory_1;                  // 0x2351(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZAIBehaviorCategory                        K2Node_CustomEvent_NewCategory_1;                  // 0x2352(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_1;        // 0x2353(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_94;                         // 0x2354(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_92;                // 0x2368(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_12;                  // 0x2369(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_13;                  // 0x236A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_14;                  // 0x236B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_15;                  // 0x236C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_45;                    // 0x236D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_236E[0x2];                                     // 0x236E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZSecurityCamera*                     K2Node_ActorBoundEvent_Camera_2;                   // 0x2370(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsViewTarget_2;            // 0x2378(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsLocalPlayer_2;           // 0x2379(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_237A[0x6];                                     // 0x237A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZSecurityCamera*                     K2Node_ActorBoundEvent_Camera_1;                   // 0x2380(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsViewTarget_1;            // 0x2388(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsLocalPlayer_1;           // 0x2389(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_238A[0x6];                                     // 0x238A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZSecurityCamera*                     K2Node_ActorBoundEvent_Camera;                     // 0x2390(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsViewTarget;              // 0x2398(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ActorBoundEvent_bIsLocalPlayer;             // 0x2399(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_239A[0x2];                                     // 0x239A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   K2Node_CustomEvent_ClosingActionName_3;            // 0x239C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_93;                           // 0x23A8(0x0010)(ConstParm, ReferenceParm)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_26;             // 0x23B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_23B9[0x7];                                     // 0x23B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_2;                     // 0x23C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_32;              // 0x23C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZGameEventBroker*                    CallFunc_GetGameEventBroker_ReturnValue_1;         // 0x23D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(const class ASBZPlayerCharacter* PlayerCharacter, bool bIsMaskOn)> K2Node_CreateDelegate_OutputDelegate_30; // 0x23D8(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_23EC[0x4];                                     // 0x23EC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	const class ASBZPlayerCharacter*              K2Node_CustomEvent_PlayerCharacter;                // 0x23F0(0x0008)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bIsMaskOn;                      // 0x23F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_23F9[0x3];                                     // 0x23F9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(class ASBZAICharacter* Character, bool bIsEnabled, bool bIsFailed)> K2Node_CreateDelegate_OutputDelegate_31; // 0x23FC(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        K2Node_CustomEvent_Character_1;                    // 0x2410(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bIsEnabled;                     // 0x2418(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bIsFailed;                      // 0x2419(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_241A[0x6];                                     // 0x241A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZGameStateMachine*                   CallFunc_GetGameStateMachine_ReturnValue_2;        // 0x2420(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_3;                 // 0x2428(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_3;                  // 0x2430(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_2;                 // 0x2438(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_2;                  // 0x2440(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn_1;                 // 0x2448(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner_1;                  // 0x2450(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_ActorBoundEvent_DeadPawn;                   // 0x2458(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPawnSpawnPredefined*                K2Node_ActorBoundEvent_Spawner;                    // 0x2460(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_PostEvent_ReturnValue;                    // 0x2468(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue_1;        // 0x246C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_246D[0x3];                                     // 0x246D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Subtract_IntInt_ReturnValue_3;            // 0x2470(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2474[0x4];                                     // 0x2474(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_Conv_IntToString_ReturnValue_1;           // 0x2478(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x2488(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Subtract_IntInt_ReturnValue_4;            // 0x2498(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_46;              // 0x249C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_IntInt_ReturnValue_1;             // 0x249D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_249E[0x2];                                     // 0x249E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_6;                        // 0x24A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_5;                          // 0x24A8(0x0010)(ConstParm, ReferenceParm)
+	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_7;                        // 0x24B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_6;                          // 0x24C0(0x0010)(ConstParm, ReferenceParm)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_2;            // 0x24D0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_24DC[0x4];                                     // 0x24DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_33;              // 0x24E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_27;             // 0x24E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_28;             // 0x24E9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_46;                    // 0x24EA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_24EB[0x1];                                     // 0x24EB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_95;                         // 0x24EC(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_93;                // 0x2500(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2501[0x3];                                     // 0x2501(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(class ASBZAICharacter* Character, class ASBZCharacter* Instigator, bool bHumanShield)> K2Node_CreateDelegate_OutputDelegate_32; // 0x2504(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        K2Node_CustomEvent_Character;                      // 0x2518(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCharacter*                          K2Node_CustomEvent_Instigator;                     // 0x2520(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_bHumanShield;                   // 0x2528(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2529[0x7];                                     // 0x2529(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_SpawnedPawn;                // 0x2530(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCarriedStaticInteractionActor*      K2Node_ActorBoundEvent_Spawnedloot;                // 0x2538(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ACH_Pharaoh_SecurityGuard_C*            K2Node_DynamicCast_AsCH_Pharaoh_Security_Guard_1;  // 0x2540(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_9;                     // 0x2548(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2549[0x7];                                     // 0x2549(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_8;                        // 0x2550(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_7;                          // 0x2558(0x0010)(ConstParm, ReferenceParm)
+	class UPD3AssaultManager*                     CallFunc_Get_ReturnValue_9;                        // 0x2568(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class UPD3SpawnSquadPawn*>             K2Node_MakeArray_Array_8;                          // 0x2570(0x0010)(ConstParm, ReferenceParm)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_34;              // 0x2580(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_9;    // 0x2588(0x0060)()
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_10;   // 0x25E8(0x0060)()
+	TArray<class AActor*>                         Temp_object_Variable_94;                           // 0x2648(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_96;                         // 0x2658(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_266C[0x4];                                     // 0x266C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_95;                           // 0x2670(0x0010)(ConstParm, ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_94;                // 0x2680(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_50;              // 0x2681(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_50;             // 0x2682(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2683[0x1];                                     // 0x2683(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_97;                         // 0x2684(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_64;                   // 0x2698(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_95;                // 0x2699(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_269A[0x6];                                     // 0x269A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_11;   // 0x26A0(0x0060)()
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_12;   // 0x2700(0x0060)()
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_8;         // 0x2760(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_8;  // 0x2768(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_4; // 0x2770(0x0008)(NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_9;         // 0x2778(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_9;  // 0x2780(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_4; // 0x2788(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2789[0x7];                                     // 0x2789(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_10;        // 0x2790(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_10; // 0x2798(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_5; // 0x27A0(0x0008)(NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_11;        // 0x27A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_11; // 0x27B0(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_5; // 0x27B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_27B9[0x7];                                     // 0x27B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn_1;                     // 0x27C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_96;                           // 0x27C8(0x0010)(ConstParm, ReferenceParm)
+	bool                                          Temp_bool_Has_Been_Initd_Variable_47;              // 0x27D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_27D9[0x7];                                     // 0x27D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_35;              // 0x27E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_13;   // 0x27E8(0x0060)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_36;              // 0x2848(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_37;              // 0x2850(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_14;   // 0x2858(0x0060)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_38;              // 0x28B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_39;              // 0x28C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName_1;            // 0x28C8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_28D4[0x4];                                     // 0x28D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_40;              // 0x28D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_41;              // 0x28E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_15;   // 0x28E8(0x0060)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_42;              // 0x2948(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_16;   // 0x2950(0x0060)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_43;              // 0x29B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_17;   // 0x29B8(0x0060)()
+	TArray<class AActor*>                         CallFunc_DestroyActors_KeptActors_1;               // 0x2A18(0x0010)(ReferenceParm)
+	TArray<class AActor*>                         CallFunc_DestroyActors_DestroyedActors_1;          // 0x2A28(0x0010)(ReferenceParm)
+	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_5;         // 0x2A38(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetState_ReturnValue_16;                  // 0x2A40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2A41[0x7];                                     // 0x2A41(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_4;         // 0x2A48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_4;         // 0x2A50(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_3;         // 0x2A58(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State_1;        // 0x2A60(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_10;                    // 0x2A68(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2A69[0x7];                                     // 0x2A69(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_5;         // 0x2A70(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State_2;        // 0x2A78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_11;                    // 0x2A80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2A81[0x7];                                     // 0x2A81(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_2;         // 0x2A88(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_6;         // 0x2A90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup_1;         // 0x2A98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State_3;        // 0x2AA0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_12;                    // 0x2AA8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2AA9[0x7];                                     // 0x2AA9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_7;         // 0x2AB0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State_4;        // 0x2AB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_13;                    // 0x2AC0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_IsClosed_Variable_47;                    // 0x2AC1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2AC2[0x2];                                     // 0x2AC2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_98;                         // 0x2AC4(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_96;                // 0x2AD8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2AD9[0x7];                                     // 0x2AD9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  K2Node_ActorBoundEvent_Pawn;                       // 0x2AE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue;               // 0x2AE8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_1;             // 0x2AEC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_HeistStateBranch_OutputPins;              // 0x2AF0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_65;                   // 0x2AF1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2AF2[0x2];                                     // 0x2AF2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_2;             // 0x2AF4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_3;             // 0x2AF8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_4;             // 0x2AFC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_5;             // 0x2B00(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_6;             // 0x2B04(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_7;             // 0x2B08(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_8;             // 0x2B0C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_9;             // 0x2B10(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_10;            // 0x2B14(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_11;            // 0x2B18(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_12;            // 0x2B1C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_13;            // 0x2B20(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddLocalMarker_ReturnValue_14;            // 0x2B24(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_44;              // 0x2B28(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FName                                   K2Node_CustomEvent_ClosingActionName;              // 0x2B30(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2B3C[0x4];                                     // 0x2B3C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_45;              // 0x2B40(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_18;   // 0x2B48(0x0060)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_46;              // 0x2BA8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_29;             // 0x2BB0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_30;             // 0x2BB1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2BB2[0x6];                                     // 0x2BB2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_12;        // 0x2BB8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_13;        // 0x2BC0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_12; // 0x2BC8(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_13; // 0x2BD0(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_6; // 0x2BD8(0x0008)(NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue_6; // 0x2BE0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2BE1[0x7];                                     // 0x2BE1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_47;              // 0x2BE8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_48;              // 0x2BF0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZSideBarNotificationData            K2Node_MakeStruct_SBZSideBarNotificationData_19;   // 0x2BF8(0x0060)()
+	TArray<class AActor*>                         Temp_object_Variable_97;                           // 0x2C58(0x0010)(ConstParm, ReferenceParm)
+	class ASBZPlayerStartGroup*                   K2Node_ActorBoundEvent_PlayerStartGroup;           // 0x2C68(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_51;              // 0x2C70(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_51;             // 0x2C71(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_66;                   // 0x2C72(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_31;             // 0x2C73(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetGamePaused_ReturnValue_32;             // 0x2C74(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2C75[0x3];                                     // 0x2C75(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZMissionState*                       CallFunc_GetSBZMissionState_ReturnValue_8;         // 0x2C78(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZAIBehaviorCategory OldCategory, ESBZAIBehaviorCategory NewCategory)> K2Node_CreateDelegate_OutputDelegate_33; // 0x2C80(0x0014)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2C94[0x4];                                     // 0x2C94(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class APD3HeistGameState*                     K2Node_DynamicCast_AsPD3Heist_Game_State_5;        // 0x2C98(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_14;                    // 0x2CA0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZAIBehaviorCategory                        K2Node_CustomEvent_OldCategory;                    // 0x2CA1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZAIBehaviorCategory                        K2Node_CustomEvent_NewCategory;                    // 0x2CA2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2CA3[0x5];                                     // 0x2CA3(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_98;                           // 0x2CA8(0x0010)(ConstParm, ReferenceParm)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_2;        // 0x2CB8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_Has_Been_Initialized_36727EEF48281F4CCD315F857761EBDA_Variable; // 0x2CB9(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2CBA[0x6];                                     // 0x2CBA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class UPD3Dispatcher*                         CallFunc_GetDispatcher_ReturnValue_1;              // 0x2CC0(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Current_Value_36727EEF48281F4CCD315F857761EBDA_Variable; // 0x2CC8(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Percent_IntInt_ReturnValue;               // 0x2CCC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Add_IntInt_ReturnValue_4;                 // 0x2CD0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_2;          // 0x2CD4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2CD5[0x3];                                     // 0x2CD5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_99;                         // 0x2CD8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_97;                // 0x2CEC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2CED[0x3];                                     // 0x2CED(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_99;                           // 0x2CF0(0x0010)(ConstParm, ReferenceParm)
+	class APawn*                                  CallFunc_GetLocalPlayerPawn_ReturnValue_14;        // 0x2D00(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_14; // 0x2D08(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectToSelf_ReturnValue_7; // 0x2D10(0x0008)(NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_52;              // 0x2D18(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_52;             // 0x2D19(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2D1A[0x2];                                     // 0x2D1A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_100;                        // 0x2D1C(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_67;                   // 0x2D30(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_98;                // 0x2D31(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2D32[0x6];                                     // 0x2D32(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_100;                          // 0x2D38(0x0010)(ConstParm, ReferenceParm)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_49;              // 0x2D48(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_MakeArray_Array_9;                          // 0x2D50(0x0010)(ReferenceParm)
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference;       // 0x2D60(0x0038)()
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_101;                        // 0x2D98(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2DAC[0x4];                                     // 0x2DAC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_10;                         // 0x2DB0(0x0010)(ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_99;                // 0x2DC0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2DC1[0x7];                                     // 0x2DC1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference;            // 0x2DC8(0x0030)()
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_53;              // 0x2DF8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_53;             // 0x2DF9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2DFA[0x2];                                     // 0x2DFA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_AddControlsReference_ReturnValue;         // 0x2DFC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_68;                   // 0x2E00(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2E01[0x7];                                     // 0x2E01(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_101;                          // 0x2E08(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_102;                        // 0x2E18(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2E2C[0x4];                                     // 0x2E2C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class FName>                           K2Node_MakeArray_Array_11;                         // 0x2E30(0x0010)(ReferenceParm)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_100;               // 0x2E40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2E41[0x7];                                     // 0x2E41(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_1;     // 0x2E48(0x0038)()
+	TArray<class FName>                           K2Node_MakeArray_Array_12;                         // 0x2E80(0x0010)(ReferenceParm)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_50;              // 0x2E90(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_2;     // 0x2E98(0x0038)()
+	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_13;                         // 0x2ED0(0x0010)(ReferenceParm)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_51;              // 0x2EE0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_1;          // 0x2EE8(0x0030)()
+	int32                                         CallFunc_AddControlsReference_ReturnValue_1;       // 0x2F18(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2F1C[0x4];                                     // 0x2F1C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class FName>                           K2Node_MakeArray_Array_14;                         // 0x2F20(0x0010)(ReferenceParm)
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_3;     // 0x2F30(0x0038)()
+	bool                                          Temp_bool_Has_Been_Initialized_74E4B3FA48F30CA0D427CA9E0C1D5B57_Variable; // 0x2F68(0x0001)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2F69[0x7];                                     // 0x2F69(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_15;                         // 0x2F70(0x0010)(ReferenceParm)
+	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_2;          // 0x2F80(0x0030)()
+	int32                                         CallFunc_AddControlsReference_ReturnValue_2;       // 0x2FB0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2FB4[0x4];                                     // 0x2FB4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_102;                          // 0x2FB8(0x0010)(ConstParm, ReferenceParm)
+	TArray<class FName>                           K2Node_MakeArray_Array_16;                         // 0x2FC8(0x0010)(ReferenceParm)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_52;              // 0x2FD8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_4;     // 0x2FE0(0x0038)()
+	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_17;                         // 0x3018(0x0010)(ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_103;                        // 0x3028(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_303C[0x4];                                     // 0x303C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_3;          // 0x3040(0x0030)()
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_101;               // 0x3070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3071[0x3];                                     // 0x3071(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_AddControlsReference_ReturnValue_3;       // 0x3074(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Current_Value_74E4B3FA48F30CA0D427CA9E0C1D5B57_Variable; // 0x3078(0x0004)(ZeroConstructor, SaveGame, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_3;          // 0x307C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_307D[0x3];                                     // 0x307D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue_5;                 // 0x3080(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3084[0x4];                                     // 0x3084(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_103;                          // 0x3088(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_104;                        // 0x3098(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_54;              // 0x30AC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_54;             // 0x30AD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_102;               // 0x30AE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_69;                   // 0x30AF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_105;                        // 0x30B0(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_103;               // 0x30C4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_30C5[0x3];                                     // 0x30C5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_53;              // 0x30C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_MakeArray_Array_18;                         // 0x30D0(0x0010)(ReferenceParm)
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_5;     // 0x30E0(0x0038)()
+	TArray<class AActor*>                         Temp_object_Variable_104;                          // 0x3118(0x0010)(ConstParm, ReferenceParm)
+	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_19;                         // 0x3128(0x0010)(ReferenceParm)
+	TArray<class AActor*>                         Temp_object_Variable_105;                          // 0x3138(0x0010)(ConstParm, ReferenceParm)
+	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_4;          // 0x3148(0x0030)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_54;              // 0x3178(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_AddControlsReference_ReturnValue_4;       // 0x3180(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3184[0x4];                                     // 0x3184(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class FName>                           K2Node_MakeArray_Array_20;                         // 0x3188(0x0010)(ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_106;                        // 0x3198(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_31AC[0x4];                                     // 0x31AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_6;     // 0x31B0(0x0038)()
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_104;               // 0x31E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_31E9[0x7];                                     // 0x31E9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_21;                         // 0x31F0(0x0010)(ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_107;                        // 0x3200(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3214[0x4];                                     // 0x3214(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_5;          // 0x3218(0x0030)()
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_105;               // 0x3248(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3249[0x3];                                     // 0x3249(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_AddControlsReference_ReturnValue_5;       // 0x324C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_MakeArray_Array_22;                         // 0x3250(0x0010)(ReferenceParm)
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_7;     // 0x3260(0x0038)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_55;              // 0x3298(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_MakeArray_Array_23;                         // 0x32A0(0x0010)(ReferenceParm)
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_8;     // 0x32B0(0x0038)()
+	TArray<class AActor*>                         Temp_object_Variable_106;                          // 0x32E8(0x0010)(ConstParm, ReferenceParm)
+	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_24;                         // 0x32F8(0x0010)(ReferenceParm)
+	TArray<class AActor*>                         Temp_object_Variable_107;                          // 0x3308(0x0010)(ConstParm, ReferenceParm)
+	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_6;          // 0x3318(0x0030)()
+	TArray<class FName>                           K2Node_MakeArray_Array_25;                         // 0x3348(0x0010)(ReferenceParm)
+	int32                                         CallFunc_AddControlsReference_ReturnValue_6;       // 0x3358(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_335C[0x4];                                     // 0x335C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_9;     // 0x3360(0x0038)()
+	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_26;                         // 0x3398(0x0010)(ReferenceParm)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_56;              // 0x33A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_7;          // 0x33B0(0x0030)()
+	int32                                         CallFunc_AddControlsReference_ReturnValue_7;       // 0x33E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Variable;                                 // 0x33E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_108;                        // 0x33E8(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_106;               // 0x33FC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_55;              // 0x33FD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_55;             // 0x33FE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_70;                   // 0x33FF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable_108;                          // 0x3400(0x0010)(ConstParm, ReferenceParm)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_56;              // 0x3410(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_56;             // 0x3411(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_71;                   // 0x3412(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3413[0x1];                                     // 0x3413(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_109;                        // 0x3414(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_107;               // 0x3428(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3429[0x7];                                     // 0x3429(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_109;                          // 0x3430(0x0010)(ConstParm, ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_110;                        // 0x3440(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_111;                        // 0x3454(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_108;               // 0x3468(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_109;               // 0x3469(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_57;              // 0x346A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_57;             // 0x346B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_72;                   // 0x346C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_58;              // 0x346D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_58;             // 0x346E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_346F[0x1];                                     // 0x346F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_110;                          // 0x3470(0x0010)(ConstParm, ReferenceParm)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_73;                   // 0x3480(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3481[0x3];                                     // 0x3481(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_112;                        // 0x3484(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsInputTypeController_ReturnValue;        // 0x3498(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_110;               // 0x3499(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_349A[0x6];                                     // 0x349A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_57;              // 0x34A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FText                                   K2Node_Select_Default;                             // 0x34A8(0x0010)()
+	TArray<class FName>                           K2Node_MakeArray_Array_27;                         // 0x34B8(0x0010)(ReferenceParm)
+	TArray<class AActor*>                         Temp_object_Variable_111;                          // 0x34C8(0x0010)(ConstParm, ReferenceParm)
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_10;    // 0x34D8(0x0038)()
+	TArray<class AActor*>                         Temp_object_Variable_112;                          // 0x3510(0x0010)(ConstParm, ReferenceParm)
+	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_28;                         // 0x3520(0x0010)(ReferenceParm)
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_58;              // 0x3530(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_8;          // 0x3538(0x0030)()
+	bool                                          CallFunc_IsControllerMode_ReturnValue;             // 0x3568(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3569[0x3];                                     // 0x3569(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_AddControlsReference_ReturnValue_8;       // 0x356C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_MakeArray_Array_29;                         // 0x3570(0x0010)(ReferenceParm)
+	TArray<class FName>                           K2Node_MakeArray_Array_30;                         // 0x3580(0x0010)(ReferenceParm)
+	TArray<class FName>                           K2Node_MakeArray_Array_31;                         // 0x3590(0x0010)(ReferenceParm)
+	TArray<class FName>                           K2Node_Select_Default_1;                           // 0x35A0(0x0010)(ReferenceParm)
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_11;    // 0x35B0(0x0038)()
+	struct FSBZActionControlReference             K2Node_MakeStruct_SBZActionControlReference_12;    // 0x35E8(0x0038)()
+	class USBZUIManager*                          CallFunc_GetUIManager_ReturnValue_59;              // 0x3620(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<struct FSBZActionControlReference>     K2Node_MakeArray_Array_32;                         // 0x3628(0x0010)(ReferenceParm)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_113;                        // 0x3638(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_364C[0x4];                                     // 0x364C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZControlsReference                  K2Node_MakeStruct_SBZControlsReference_9;          // 0x3650(0x0030)()
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_111;               // 0x3680(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3681[0x3];                                     // 0x3681(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_AddControlsReference_ReturnValue_9;       // 0x3684(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(ESBZDialogEndedReason Reason)> Temp_delegate_Variable_114;                        // 0x3688(0x0014)(ConstParm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_112;               // 0x369C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_369D[0x3];                                     // 0x369D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         Temp_int_Variable_1;                               // 0x36A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZStealthBranch                             CallFunc_StealthBranch_OutputPins_59;              // 0x36A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CallFunc_StealthBranch_ReturnValue_59;             // 0x36A5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_36A6[0x2];                                     // 0x36A6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         Temp_object_Variable_113;                          // 0x36A8(0x0010)(ConstParm, ReferenceParm)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_74;                   // 0x36B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZPlayDialogResult                          CallFunc_PlayDialog_ReturnValue_113;               // 0x36B9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_36BA[0x2];                                     // 0x36BA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         K2Node_VariableSet_Weight_ImplicitCast;            // 0x36BC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_ExecuteUbergraph_G_Pharaoh_Scripting;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.GetMarkerText
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_GetMarkerText final
+{
+public:
+	class FText                                   ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ReturnParm)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_GetMarkerText;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.GuardInCombat
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_GuardInCombat final
+{
+public:
+	ESBZAIBehaviorCategory                        OldCategory;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZAIBehaviorCategory                        NewCategory;                                       // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_GuardInCombat;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.HeistStateChanged
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_HeistStateChanged final
+{
+public:
+	EPD3HeistState                                OldHeistState;                                     // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CurrentHeistState_0;                               // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_HeistStateChanged;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.IncreaseSuspense
 // 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseWeaponsPopUp final
+struct G_Pharaoh_Scripting_C_IncreaseSuspense final
 {
 public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Amount;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_IntInt_ReturnValue_1;             // 0x0005(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_IntInt_ReturnValue_2;             // 0x0006(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_IntInt_ReturnValue_3;             // 0x0007(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_IntInt_ReturnValue_4;             // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseWeaponsPopUp;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_IncreaseSuspense;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseTieCivPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseTieCivPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseTieCivPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseShootPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseShootPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseShootPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseShootDoorPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseShootDoorPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseShootDoorPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseSecurityRoom2PopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseSecurityRoom2PopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseSecurityRoom2PopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseSecurityRoom1PopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseSecurityRoom1PopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseSecurityRoom1PopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseSecurityLevelsPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseSecurityLevelsPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseSecurityLevelsPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseSafePopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseSafePopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseSafePopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseRadiosPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseRadiosPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseRadiosPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseObjectivesPopup
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseObjectivesPopup final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseObjectivesPopup;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseNegotiationPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseNegotiationPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseNegotiationPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseMaskUpPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseMaskUpPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseMaskUpPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseLurePopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseLurePopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseLurePopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseLockpickingPopup
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseLockpickingPopup final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseLockpickingPopup;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseKeypadPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseKeypadPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseKeypadPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseIrisScannerPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseIrisScannerPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseIrisScannerPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseIncorrectCodePopup
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseIncorrectCodePopup final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseIncorrectCodePopup;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseHideBodyPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseHideBodyPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseHideBodyPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseHackCameraPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseHackCameraPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseHackCameraPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseEscortPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseEscortPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseEscortPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseDefendDrillPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseDefendDrillPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseDefendDrillPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.CloseCamerasPopUp
-// 0x000C (0x000C - 0x0000)
-struct G_Pharaoh_Scripting_C_CloseCamerasPopUp final
-{
-public:
-	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_CloseCamerasPopUp;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_Crouch_K2Node_InputActionEvent_10
 // 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature final
+struct G_Pharaoh_Scripting_C_InpActEvt_Crouch_K2Node_InputActionEvent_10 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_Crouch_K2Node_InputActionEvent_10;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_Crouch_K2Node_InputActionEvent_11
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_Crouch_K2Node_InputActionEvent_11 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_Crouch_K2Node_InputActionEvent_11;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_EquipNextWeapon_K2Node_InputActionEvent_7
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_EquipNextWeapon_K2Node_InputActionEvent_7 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_EquipNextWeapon_K2Node_InputActionEvent_7;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_EquipPreviousWeapon_K2Node_InputActionEvent_6
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_EquipPreviousWeapon_K2Node_InputActionEvent_6 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_EquipPreviousWeapon_K2Node_InputActionEvent_6;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_EquipPrimaryWeapon_K2Node_InputActionEvent_5
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_EquipPrimaryWeapon_K2Node_InputActionEvent_5 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_EquipPrimaryWeapon_K2Node_InputActionEvent_5;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_EquipSecondaryWeapon_K2Node_InputActionEvent_4
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_EquipSecondaryWeapon_K2Node_InputActionEvent_4 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_EquipSecondaryWeapon_K2Node_InputActionEvent_4;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_HUDOverlay_K2Node_InputActionEvent_2
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_HUDOverlay_K2Node_InputActionEvent_2 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_HUDOverlay_K2Node_InputActionEvent_2;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_PlaceItem_K2Node_InputActionEvent_9
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_PlaceItem_K2Node_InputActionEvent_9 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_PlaceItem_K2Node_InputActionEvent_9;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_RequestOverkillWeapon_K2Node_InputActionEvent_8
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_RequestOverkillWeapon_K2Node_InputActionEvent_8 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_RequestOverkillWeapon_K2Node_InputActionEvent_8;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_Run_K2Node_InputActionEvent_1
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_Run_K2Node_InputActionEvent_1 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_Run_K2Node_InputActionEvent_1;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_Shout_K2Node_InputActionEvent_3
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_Shout_K2Node_InputActionEvent_3 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_Shout_K2Node_InputActionEvent_3;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InpActEvt_UI_OpenChat_K2Node_InputActionEvent_0
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_InpActEvt_UI_OpenChat_K2Node_InputActionEvent_0 final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InpActEvt_UI_OpenChat_K2Node_InputActionEvent_0;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.InsideManPushLiveAction
+// 0x0060 (0x0060 - 0x0000)
+struct G_Pharaoh_Scripting_C_InsideManPushLiveAction final
+{
+public:
+	class AActor*                                 SpecificActionComponentOwner;                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FSBZLifeActionRequest                  K2Node_MakeStruct_SBZLifeActionRequest;            // 0x0008(0x0040)(NoDestructor, ContainsInstancedReference)
+	class USBZAIActionData_LifeAction*            CallFunc_CreateActionData_ReturnValue;             // 0x0048(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class USBZAIAction*                           CallFunc_PushAction_ReturnValue;                   // 0x0058(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_InsideManPushLiveAction;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.LootBagHandle
+// 0x0018 (0x0018 - 0x0000)
+struct G_Pharaoh_Scripting_C_LootBagHandle final
+{
+public:
+	class USBZSecuredBagVisualizeComponent*       Target;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FSBZBagHandle                          BagHandle;                                         // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_LootBagHandle;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.LootValueFilter
+// 0x0008 (0x0008 - 0x0000)
+struct G_Pharaoh_Scripting_C_LootValueFilter final
+{
+public:
+	class UObject*                                BagType;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_LootValueFilter;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.MaskOnChanged
+// 0x0010 (0x0010 - 0x0000)
+struct G_Pharaoh_Scripting_C_MaskOnChanged final
+{
+public:
+	const class ASBZPlayerCharacter*              PlayerCharacter;                                   // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsMaskOn;                                         // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_MaskOnChanged;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.MoneyCartBagSecured
+// 0x0020 (0x0020 - 0x0000)
+struct G_Pharaoh_Scripting_C_MoneyCartBagSecured final
 {
 public:
 	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_MoneyCartBagSecured;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_WoodenDoors_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_WoodenDoors_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_WoodenDoors_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vent_K2Node_ActorBoundEvent_7_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vent_K2Node_ActorBoundEvent_7_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vent_K2Node_ActorBoundEvent_7_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vault_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vault_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Vault_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase2_K2Node_ActorBoundEvent_195_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase2_K2Node_ActorBoundEvent_195_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase2_K2Node_ActorBoundEvent_195_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase1_K2Node_ActorBoundEvent_191_ActorBeginOverlapSignature__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnCivillianHogtied
 // 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase1_K2Node_ActorBoundEvent_191_ActorBeginOverlapSignature__DelegateSignature final
+struct G_Pharaoh_Scripting_C_OnCivillianHogtied final
 {
 public:
-	class AActor*                                 OverlappedActor;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 OtherActor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bHogTied;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Starcase1_K2Node_ActorBoundEvent_191_ActorBeginOverlapSignature__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnCivillianHogtied;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Stairwell_K2Node_ActorBoundEvent_14_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Stairwell_K2Node_ActorBoundEvent_14_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Stairwell_K2Node_ActorBoundEvent_14_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Staircase2_K2Node_ActorBoundEvent_199_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Staircase2_K2Node_ActorBoundEvent_199_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Staircase2_K2Node_ActorBoundEvent_199_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer6_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer6_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer6_K2Node_ActorBoundEvent_104_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer5_K2Node_ActorBoundEvent_218_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer5_K2Node_ActorBoundEvent_218_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer5_K2Node_ActorBoundEvent_218_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer4_K2Node_ActorBoundEvent_217_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer4_K2Node_ActorBoundEvent_217_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer4_K2Node_ActorBoundEvent_217_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer3_K2Node_ActorBoundEvent_215_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer3_K2Node_ActorBoundEvent_215_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer3_K2Node_ActorBoundEvent_215_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer2_K2Node_ActorBoundEvent_214_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer2_K2Node_ActorBoundEvent_214_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer2_K2Node_ActorBoundEvent_214_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer1_K2Node_ActorBoundEvent_213_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer1_K2Node_ActorBoundEvent_213_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Sewer1_K2Node_ActorBoundEvent_213_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_safe_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_safe_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_safe_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip_K2Node_ActorBoundEvent_163_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip_K2Node_ActorBoundEvent_163_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip_K2Node_ActorBoundEvent_163_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip2_K2Node_ActorBoundEvent_164_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip2_K2Node_ActorBoundEvent_164_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_RunTooltip2_K2Node_ActorBoundEvent_164_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_ReachMatrixRoom_K2Node_ActorBoundEvent_77_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_ReachMatrixRoom_K2Node_ActorBoundEvent_77_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_ReachMatrixRoom_K2Node_ActorBoundEvent_77_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_OVKWeapon_K2Node_ActorBoundEvent_92_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_OVKWeapon_K2Node_ActorBoundEvent_92_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_OVKWeapon_K2Node_ActorBoundEvent_92_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MetroMaskUp_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MetroMaskUp_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MetroMaskUp_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro6_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro6_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro6_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_45_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_45_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_45_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_224_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_224_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro4_K2Node_ActorBoundEvent_224_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro3_K2Node_ActorBoundEvent_220_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro3_K2Node_ActorBoundEvent_220_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro3_K2Node_ActorBoundEvent_220_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro2_K2Node_ActorBoundEvent_219_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro2_K2Node_ActorBoundEvent_219_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Metro2_K2Node_ActorBoundEvent_219_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MatrixSecurity_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MatrixSecurity_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MatrixSecurity_K2Node_ActorBoundEvent_46_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MarkingTooltip_K2Node_ActorBoundEvent_212_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MarkingTooltip_K2Node_ActorBoundEvent_212_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_MarkingTooltip_K2Node_ActorBoundEvent_212_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_LureActivation_K2Node_ActorBoundEvent_207_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_LureActivation_K2Node_ActorBoundEvent_207_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_LureActivation_K2Node_ActorBoundEvent_207_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lockpicking_K2Node_ActorBoundEvent_162_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lockpicking_K2Node_ActorBoundEvent_162_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lockpicking_K2Node_ActorBoundEvent_162_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby2_K2Node_ActorBoundEvent_40_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby2_K2Node_ActorBoundEvent_40_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby2_K2Node_ActorBoundEvent_40_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby1_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby1_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Lobby1_K2Node_ActorBoundEvent_39_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_KillGuard_K2Node_ActorBoundEvent_221_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_KillGuard_K2Node_ActorBoundEvent_221_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_KillGuard_K2Node_ActorBoundEvent_221_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner_K2Node_ActorBoundEvent_8_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner2_K2Node_ActorBoundEvent_11_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner2_K2Node_ActorBoundEvent_11_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_IrisScanner2_K2Node_ActorBoundEvent_11_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GotoGarageBasement_K2Node_ActorBoundEvent_203_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GotoGarageBasement_K2Node_ActorBoundEvent_203_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GotoGarageBasement_K2Node_ActorBoundEvent_203_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE9_6_K2Node_ActorBoundEvent_73_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE9_6_K2Node_ActorBoundEvent_73_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE9_6_K2Node_ActorBoundEvent_73_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE8_K2Node_ActorBoundEvent_72_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE8_K2Node_ActorBoundEvent_72_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE8_K2Node_ActorBoundEvent_72_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE7_K2Node_ActorBoundEvent_71_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE7_K2Node_ActorBoundEvent_71_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE7_K2Node_ActorBoundEvent_71_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE6_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE6_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE6_K2Node_ActorBoundEvent_70_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE5_K2Node_ActorBoundEvent_68_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE5_K2Node_ActorBoundEvent_68_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE5_K2Node_ActorBoundEvent_68_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE4_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE4_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE4_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE3_1_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE3_1_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE3_1_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE2_K2Node_ActorBoundEvent_64_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE2_K2Node_ActorBoundEvent_64_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE2_K2Node_ActorBoundEvent_64_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE1_K2Node_ActorBoundEvent_44_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE1_K2Node_ActorBoundEvent_44_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE1_K2Node_ActorBoundEvent_44_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_33_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_33_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_33_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GE0_K2Node_ActorBoundEvent_31_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasementGuards_K2Node_ActorBoundEvent_225_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasementGuards_K2Node_ActorBoundEvent_225_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasementGuards_K2Node_ActorBoundEvent_225_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasement2_K2Node_ActorBoundEvent_204_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasement2_K2Node_ActorBoundEvent_204_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_GarageBasement2_K2Node_ActorBoundEvent_204_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination_K2Node_ActorBoundEvent_205_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination_K2Node_ActorBoundEvent_205_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination_K2Node_ActorBoundEvent_205_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination2_K2Node_ActorBoundEvent_216_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination2_K2Node_ActorBoundEvent_216_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EscortDestination2_K2Node_ActorBoundEvent_216_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EndlessAssault_K2Node_ActorBoundEvent_90_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EndlessAssault_K2Node_ActorBoundEvent_90_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_EndlessAssault_K2Node_ActorBoundEvent_90_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Drill_K2Node_ActorBoundEvent_22_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Drill_K2Node_ActorBoundEvent_22_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Drill_K2Node_ActorBoundEvent_22_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint9_K2Node_ActorBoundEvent_63_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint9_K2Node_ActorBoundEvent_63_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint9_K2Node_ActorBoundEvent_63_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint8_K2Node_ActorBoundEvent_62_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint8_K2Node_ActorBoundEvent_62_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint8_K2Node_ActorBoundEvent_62_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint7_K2Node_ActorBoundEvent_61_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint7_K2Node_ActorBoundEvent_61_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint7_K2Node_ActorBoundEvent_61_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint6_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint6_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint6_K2Node_ActorBoundEvent_57_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint5_K2Node_ActorBoundEvent_60_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint5_K2Node_ActorBoundEvent_60_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint5_K2Node_ActorBoundEvent_60_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint4_K2Node_ActorBoundEvent_56_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint4_K2Node_ActorBoundEvent_56_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint4_K2Node_ActorBoundEvent_56_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint3_K2Node_ActorBoundEvent_59_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint3_K2Node_ActorBoundEvent_59_SBZPawnDynamicDelegate__DelegateSignature final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnEscortGuardInCombat
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_OnEscortGuardInCombat final
 {
 public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	ESBZAIBehaviorCategory                        OldCategory;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZAIBehaviorCategory                        NewCategory;                                       // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint3_K2Node_ActorBoundEvent_59_SBZPawnDynamicDelegate__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnEscortGuardInCombat;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint2_K2Node_ActorBoundEvent_51_SBZPawnDynamicDelegate__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnHostage1Released
 // 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint2_K2Node_ActorBoundEvent_51_SBZPawnDynamicDelegate__DelegateSignature final
+struct G_Pharaoh_Scripting_C_OnHostage1Released final
 {
 public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint2_K2Node_ActorBoundEvent_51_SBZPawnDynamicDelegate__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnHostage1Released;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint1_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnHostage2Released
 // 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint1_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature final
+struct G_Pharaoh_Scripting_C_OnHostage2Released final
 {
 public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint1_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnHostage2Released;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint0_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint0_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Checkpoint0_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle3_K2Node_ActorBoundEvent_94_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle3_K2Node_ActorBoundEvent_94_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle3_K2Node_ActorBoundEvent_94_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle2_K2Node_ActorBoundEvent_74_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle2_K2Node_ActorBoundEvent_74_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle2_K2Node_ActorBoundEvent_74_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle1_K2Node_ActorBoundEvent_210_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle1_K2Node_ActorBoundEvent_210_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_CameraPuzzle1_K2Node_ActorBoundEvent_210_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_BoilerRoom_K2Node_ActorBoundEvent_5_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_BoilerRoom_K2Node_ActorBoundEvent_5_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_BoilerRoom_K2Node_ActorBoundEvent_5_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank4_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank4_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank4_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank3_K2Node_ActorBoundEvent_26_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank3_K2Node_ActorBoundEvent_26_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank3_K2Node_ActorBoundEvent_26_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank2_K2Node_ActorBoundEvent_25_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank2_K2Node_ActorBoundEvent_25_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank2_K2Node_ActorBoundEvent_25_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank1_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank1_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume_Bank1_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume3_3_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume3_3_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerTriggerVolume3_3_K2Node_ActorBoundEvent_15_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint9_K2Node_ActorBoundEvent_103_SBZOnSpawnGroupChosen__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint9_K2Node_ActorBoundEvent_103_SBZOnSpawnGroupChosen__DelegateSignature final
-{
-public:
-	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint9_K2Node_ActorBoundEvent_103_SBZOnSpawnGroupChosen__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint8_K2Node_ActorBoundEvent_102_SBZOnSpawnGroupChosen__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint8_K2Node_ActorBoundEvent_102_SBZOnSpawnGroupChosen__DelegateSignature final
-{
-public:
-	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint8_K2Node_ActorBoundEvent_102_SBZOnSpawnGroupChosen__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint7_K2Node_ActorBoundEvent_101_SBZOnSpawnGroupChosen__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint7_K2Node_ActorBoundEvent_101_SBZOnSpawnGroupChosen__DelegateSignature final
-{
-public:
-	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint7_K2Node_ActorBoundEvent_101_SBZOnSpawnGroupChosen__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint6_K2Node_ActorBoundEvent_99_SBZOnSpawnGroupChosen__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint6_K2Node_ActorBoundEvent_99_SBZOnSpawnGroupChosen__DelegateSignature final
-{
-public:
-	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint6_K2Node_ActorBoundEvent_99_SBZOnSpawnGroupChosen__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint5_K2Node_ActorBoundEvent_105_SBZOnSpawnGroupChosen__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint5_K2Node_ActorBoundEvent_105_SBZOnSpawnGroupChosen__DelegateSignature final
-{
-public:
-	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint5_K2Node_ActorBoundEvent_105_SBZOnSpawnGroupChosen__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint4_K2Node_ActorBoundEvent_100_SBZOnSpawnGroupChosen__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint4_K2Node_ActorBoundEvent_100_SBZOnSpawnGroupChosen__DelegateSignature final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnIrisHumanShield
+// 0x0018 (0x0018 - 0x0000)
+struct G_Pharaoh_Scripting_C_OnIrisHumanShield final
 {
 public:
-	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCharacter*                          Instigator_0;                                      // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bHumanShield;                                      // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint4_K2Node_ActorBoundEvent_100_SBZOnSpawnGroupChosen__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnIrisHumanShield;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint3_K2Node_ActorBoundEvent_55_SBZOnSpawnGroupChosen__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint3_K2Node_ActorBoundEvent_55_SBZOnSpawnGroupChosen__DelegateSignature final
-{
-public:
-	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint3_K2Node_ActorBoundEvent_55_SBZOnSpawnGroupChosen__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint2_K2Node_ActorBoundEvent_58_SBZOnSpawnGroupChosen__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint2_K2Node_ActorBoundEvent_58_SBZOnSpawnGroupChosen__DelegateSignature final
-{
-public:
-	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_Checkpoint2_K2Node_ActorBoundEvent_58_SBZOnSpawnGroupChosen__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_1_K2Node_ActorBoundEvent_41_SBZOnSpawnGroupChosen__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_1_K2Node_ActorBoundEvent_41_SBZOnSpawnGroupChosen__DelegateSignature final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnItGuyHumanShield
+// 0x0018 (0x0018 - 0x0000)
+struct G_Pharaoh_Scripting_C_OnItGuyHumanShield final
 {
 public:
-	class ASBZPlayerStartGroup*                   PlayerStartGroup;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCharacter*                          Instigator_0;                                      // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bHumanShield;                                      // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStartGroup_1_K2Node_ActorBoundEvent_41_SBZOnSpawnGroupChosen__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnItGuyHumanShield;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint9_K2Node_ActorBoundEvent_79_SBZOnPlayerStartUsedSignature__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnKillGuardRadioAnswered
 // 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint9_K2Node_ActorBoundEvent_79_SBZOnPlayerStartUsedSignature__DelegateSignature final
+struct G_Pharaoh_Scripting_C_OnKillGuardRadioAnswered final
 {
 public:
-	class ASBZCharacter*                          SBZCharacter;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsPlayer;                                         // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsEnabled;                                        // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsFailed;                                         // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint9_K2Node_ActorBoundEvent_79_SBZOnPlayerStartUsedSignature__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnKillGuardRadioAnswered;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint8_K2Node_ActorBoundEvent_87_SBZOnPlayerStartUsedSignature__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnLocalPlayerCarryChanged
+// 0x0002 (0x0002 - 0x0000)
+struct G_Pharaoh_Scripting_C_OnLocalPlayerCarryChanged final
+{
+public:
+	bool                                          bIsCarrying;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsHumanShield;                                    // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnLocalPlayerCarryChanged;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnMatrixEmployeeHogtied
 // 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint8_K2Node_ActorBoundEvent_87_SBZOnPlayerStartUsedSignature__DelegateSignature final
+struct G_Pharaoh_Scripting_C_OnMatrixEmployeeHogtied final
 {
 public:
-	class ASBZCharacter*                          SBZCharacter;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsPlayer;                                         // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bHogTied;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint8_K2Node_ActorBoundEvent_87_SBZOnPlayerStartUsedSignature__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnMatrixEmployeeHogtied;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint7_K2Node_ActorBoundEvent_86_SBZOnPlayerStartUsedSignature__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnMatrixHumanShield
+// 0x0018 (0x0018 - 0x0000)
+struct G_Pharaoh_Scripting_C_OnMatrixHumanShield final
+{
+public:
+	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZCharacter*                          Instigator_0;                                      // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bHumanShield;                                      // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnMatrixHumanShield;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnPlayerDefeatStateChanged
 // 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint7_K2Node_ActorBoundEvent_86_SBZOnPlayerStartUsedSignature__DelegateSignature final
+struct G_Pharaoh_Scripting_C_OnPlayerDefeatStateChanged final
 {
 public:
-	class ASBZCharacter*                          SBZCharacter;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsPlayer;                                         // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerState*                        PlayerState;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	EPD3DefeatState                               OldDefeatState;                                    // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3DefeatState                               DefeatState;                                       // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerStart_CheckPoint7_K2Node_ActorBoundEvent_86_SBZOnPlayerStartUsedSignature__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnPlayerDefeatStateChanged;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTriggerVault_K2Node_ActorBoundEvent_69_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTriggerVault_K2Node_ActorBoundEvent_69_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTriggerVault_K2Node_ActorBoundEvent_69_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTrigger_Keypad_K2Node_ActorBoundEvent_28_SBZBooleanStateDynamicDelegate__DelegateSignature
-// 0x0001 (0x0001 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTrigger_Keypad_K2Node_ActorBoundEvent_28_SBZBooleanStateDynamicDelegate__DelegateSignature final
-{
-public:
-	bool                                          State;                                             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPlayerLookAtTrigger_Keypad_K2Node_ActorBoundEvent_28_SBZBooleanStateDynamicDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_43_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnPlayerInstantLootTaken
 // 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_43_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+struct G_Pharaoh_Scripting_C_OnPlayerInstantLootTaken final
 {
 public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZInstantLoot*                        InstantLoot;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerCharacter*                    TakenByPlayer;                                     // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_43_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnPlayerInstantLootTaken;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_42_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_42_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_K2Node_ActorBoundEvent_42_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_83_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_83_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_83_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_82_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_82_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_VaultEmployee2_0_K2Node_ActorBoundEvent_82_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_78_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_78_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_78_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_76_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_76_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist_K2Node_ActorBoundEvent_76_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_85_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_85_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_85_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_80_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_80_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_MatrixReceptionist2_K2Node_ActorBoundEvent_80_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_75_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_75_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_75_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_13_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_13_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_13_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard_K2Node_ActorBoundEvent_17_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_223_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_223_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_223_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_222_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_222_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_EscortGuard2_K2Node_ActorBoundEvent_222_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_Employee5_0_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_Employee5_0_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZPawnSpawnPredefined_Employee5_0_K2Node_ActorBoundEvent_20_SBZSpawnRequestCompletedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZLaserGrid1_K2Node_ActorBoundEvent_27_SBZOnLaserGridTriggered__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZLaserGrid1_K2Node_ActorBoundEvent_27_SBZOnLaserGridTriggered__DelegateSignature final
-{
-public:
-	class ASBZLaserGrid*                          LaserGrid;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerCharacter*                    PlayerCharacter;                                   // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZLaserGrid1_K2Node_ActorBoundEvent_27_SBZOnLaserGridTriggered__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_SBZFilteredTriggerVolume_GuardLure_K2Node_ActorBoundEvent_206_SBZFilterActorDynamicDelegate__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnPreplanningAssetsTagsApplied
 // 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZFilteredTriggerVolume_GuardLure_K2Node_ActorBoundEvent_206_SBZFilterActorDynamicDelegate__DelegateSignature final
+struct G_Pharaoh_Scripting_C_OnPreplanningAssetsTagsApplied final
 {
 public:
-	class FName                                   Identifier;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 Actor;                                             // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CurrentTotalActors;                                // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FGameplayTagContainer                  PreplanningTagContainer;                           // 0x0000(0x0020)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_SBZFilteredTriggerVolume_GuardLure_K2Node_ActorBoundEvent_206_SBZFilterActorDynamicDelegate__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnPreplanningAssetsTagsApplied;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SewerBars_2_K2Node_ActorBoundEvent_84_SBZOnCuttableActorCutComplete__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnSecurityRoomPagerAnswered
 // 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SewerBars_2_K2Node_ActorBoundEvent_84_SBZOnCuttableActorCutComplete__DelegateSignature final
+struct G_Pharaoh_Scripting_C_OnSecurityRoomPagerAnswered final
 {
 public:
-	class ASBZCuttableActor*                      CuttableActor;                                     // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         AnswerValue;                                       // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         MaxPagerAnswerValue;                               // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SewerBars_2_K2Node_ActorBoundEvent_84_SBZOnCuttableActorCutComplete__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnSecurityRoomPagerAnswered;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_93_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnServerKeyItemTagAdded
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_OnServerKeyItemTagAdded final
+{
+public:
+	struct FGameplayTag                           KeyTag;                                            // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnServerKeyItemTagAdded;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.OnVaultEmployeeHogtied
 // 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_93_SBZSpawnRequestCompletedDelegate__DelegateSignature final
+struct G_Pharaoh_Scripting_C_OnVaultEmployeeHogtied final
 {
 public:
-	class APawn*                                  SpawnedPawn;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZCarriedStaticInteractionActor*      Spawnedloot;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZAICharacter*                        Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          bHogTied;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_93_SBZSpawnRequestCompletedDelegate__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_OnVaultEmployeeHogtied;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_16_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_16_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.RemoveOverkillWeaponPopup
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_RemoveOverkillWeaponPopup final
 {
 public:
-	class APawn*                                  DeadPawn;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPawnSpawnPredefined*                Spawner;                                           // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityRoom_Matrix_2_K2Node_ActorBoundEvent_16_SBZKilledPawnSpawnPredefinedDelegate__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_RemoveOverkillWeaponPopup;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Vault7_K2Node_ActorBoundEvent_88_SBZPlayerViewingChanged__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Vault7_K2Node_ActorBoundEvent_88_SBZPlayerViewingChanged__DelegateSignature final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.RemoveThrowBagPopup
+// 0x000C (0x000C - 0x0000)
+struct G_Pharaoh_Scripting_C_RemoveThrowBagPopup final
 {
 public:
-	class ASBZSecurityCamera*                     Camera;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsViewTarget;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocalPlayer;                                    // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FName                                   ClosingActionName;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Vault7_K2Node_ActorBoundEvent_88_SBZPlayerViewingChanged__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_RemoveThrowBagPopup;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix4_K2Node_ActorBoundEvent_97_SBZPlayerViewingChanged__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix4_K2Node_ActorBoundEvent_97_SBZPlayerViewingChanged__DelegateSignature final
-{
-public:
-	class ASBZSecurityCamera*                     Camera;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsViewTarget;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocalPlayer;                                    // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix4_K2Node_ActorBoundEvent_97_SBZPlayerViewingChanged__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix3_K2Node_ActorBoundEvent_98_SBZPlayerViewingChanged__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix3_K2Node_ActorBoundEvent_98_SBZPlayerViewingChanged__DelegateSignature final
-{
-public:
-	class ASBZSecurityCamera*                     Camera;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsViewTarget;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocalPlayer;                                    // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix3_K2Node_ActorBoundEvent_98_SBZPlayerViewingChanged__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix2_K2Node_ActorBoundEvent_96_SBZPlayerViewingChanged__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix2_K2Node_ActorBoundEvent_96_SBZPlayerViewingChanged__DelegateSignature final
-{
-public:
-	class ASBZSecurityCamera*                     Camera;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsViewTarget;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocalPlayer;                                    // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera_Matrix2_K2Node_ActorBoundEvent_96_SBZPlayerViewingChanged__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera22_0_K2Node_ActorBoundEvent_3_SBZPlayerViewingChanged__DelegateSignature
-// 0x0010 (0x0010 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera22_0_K2Node_ActorBoundEvent_3_SBZPlayerViewingChanged__DelegateSignature final
-{
-public:
-	class ASBZSecurityCamera*                     Camera;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsViewTarget;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocalPlayer;                                    // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_SecurityCamera22_0_K2Node_ActorBoundEvent_3_SBZPlayerViewingChanged__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_InteractableUnBreachableSingleDoor8_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_InteractableUnBreachableSingleDoor8_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_InteractableUnBreachableSingleDoor8_K2Node_ActorBoundEvent_21_SBZGateStateChangedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_InteractableBreachableDoor_Wood_Office5_0_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_InteractableBreachableDoor_Wood_Office5_0_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_InteractableBreachableDoor_Wood_Office5_0_K2Node_ActorBoundEvent_18_SBZGateStateChangedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_202_SBZGateStateChangedDelegate__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_202_SBZGateStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_202_SBZGateStateChangedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_200_SBZGateStateChangedDelegate__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_200_SBZGateStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_200_SBZGateStateChangedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_01_2_K2Node_ActorBoundEvent_196_SBZGateStateChangedDelegate__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_01_2_K2Node_ActorBoundEvent_196_SBZGateStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_01_2_K2Node_ActorBoundEvent_196_SBZGateStateChangedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_Int_DoubleDoor_Reinforced_Industrial_1_K2Node_ActorBoundEvent_208_SBZGateStateChangedDelegate__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_DoubleDoor_Reinforced_Industrial_1_K2Node_ActorBoundEvent_208_SBZGateStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZGateState                                 OldState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZGateState                                 State;                                             // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_Int_DoubleDoor_Reinforced_Industrial_1_K2Node_ActorBoundEvent_208_SBZGateStateChangedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_EyeScanner2_K2Node_ActorBoundEvent_12_SBZOnEyeScannerStateChanged__DelegateSignature
-// 0x0002 (0x0002 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_EyeScanner2_K2Node_ActorBoundEvent_12_SBZOnEyeScannerStateChanged__DelegateSignature final
-{
-public:
-	ESBZEyeScannerState                           Oldstate;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZEyeScannerState                           NewState;                                          // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_EyeScanner2_K2Node_ActorBoundEvent_12_SBZOnEyeScannerStateChanged__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_24_SBZModuleActorStateChangedDelegate__DelegateSignature
-// 0x0001 (0x0001 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_24_SBZModuleActorStateChangedDelegate__DelegateSignature final
-{
-public:
-	ESBZModuleActorState                          NewState;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_DigitalKeyReader_2_K2Node_ActorBoundEvent_24_SBZModuleActorStateChangedDelegate__DelegateSignature;
-
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_Pharaoh_Scripting_BP_BodyDisposerDumpster_2_K2Node_ActorBoundEvent_4_onInteracted__DelegateSignature
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.SecureLoot
 // 0x0004 (0x0004 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_BodyDisposerDumpster_2_K2Node_ActorBoundEvent_4_onInteracted__DelegateSignature final
+struct G_Pharaoh_Scripting_C_SecureLoot final
 {
 public:
-	int32                                         numBodies;                                         // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Progress;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_Pharaoh_Scripting_BP_BodyDisposerDumpster_2_K2Node_ActorBoundEvent_4_onInteracted__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_SecureLoot;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.BndEvt__G_ONE_Scripting_SBZBagTriggerVolume_Globe_K2Node_ActorBoundEvent_151_SBZBagEnteredDelegate__DelegateSignature
-// 0x0020 (0x0020 - 0x0000)
-struct G_Pharaoh_Scripting_C_BndEvt__G_ONE_Scripting_SBZBagTriggerVolume_Globe_K2Node_ActorBoundEvent_151_SBZBagEnteredDelegate__DelegateSignature final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.SecureLootLoud
+// 0x0004 (0x0004 - 0x0000)
+struct G_Pharaoh_Scripting_C_SecureLootLoud final
 {
 public:
-	class ASBZBagTriggerVolume*                   Volume;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagItem*                            Bag;                                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FSBZBagHandle                          Handle;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+	int32                                         Progress;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_BndEvt__G_ONE_Scripting_SBZBagTriggerVolume_Globe_K2Node_ActorBoundEvent_151_SBZBagEnteredDelegate__DelegateSignature;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_SecureLootLoud;
 
-// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.ActivateTieUpPopUp
-// 0x0008 (0x0008 - 0x0000)
-struct G_Pharaoh_Scripting_C_ActivateTieUpPopUp final
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.StartLaserPatterns
+// 0x0038 (0x0038 - 0x0000)
+struct G_Pharaoh_Scripting_C_StartLaserPatterns final
 {
 public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TArray<class ASBZLaserGrid*>                  self2;                                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Array_Index_Variable;                     // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZLaserGrid*                          CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_AddUnique_ReturnValue;              // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_ActivateTieUpPopUp;
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_StartLaserPatterns;
+
+// Function G_Pharaoh_Scripting.G_Pharaoh_Scripting_C.TurnOffLasers
+// 0x0030 (0x0030 - 0x0000)
+struct G_Pharaoh_Scripting_C_TurnOffLasers final
+{
+public:
+	TArray<class ASBZLaserGrid*>                  Array;                                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Array_Index_Variable;                     // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ASBZLaserGrid*                          CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_Pharaoh_Scripting_C_TurnOffLasers;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

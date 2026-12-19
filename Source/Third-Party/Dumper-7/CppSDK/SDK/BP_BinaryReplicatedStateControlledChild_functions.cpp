@@ -16,6 +16,24 @@
 
 SDK_NAMESPACE_START
 
+// Function BP_BinaryReplicatedStateControlledChild.BP_BinaryReplicatedStateControlledChild_C.ExecuteUbergraph_BP_BinaryReplicatedStateControlledChild
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_BinaryReplicatedStateControlledChild_C::ExecuteUbergraph_BP_BinaryReplicatedStateControlledChild(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_BinaryReplicatedStateControlledChild_C", "ExecuteUbergraph_BP_BinaryReplicatedStateControlledChild", FuncInfo);
+
+	Params::BP_BinaryReplicatedStateControlledChild_C_ExecuteUbergraph_BP_BinaryReplicatedStateControlledChild Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function BP_BinaryReplicatedStateControlledChild.BP_BinaryReplicatedStateControlledChild_C.onStateChanged
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -31,24 +49,6 @@ void ABP_BinaryReplicatedStateControlledChild_C::onStateChanged(bool state, bool
 
 	Parms.state = state;
 	Parms.doCosmetics = doCosmetics;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_BinaryReplicatedStateControlledChild.BP_BinaryReplicatedStateControlledChild_C.ExecuteUbergraph_BP_BinaryReplicatedStateControlledChild
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_BinaryReplicatedStateControlledChild_C::ExecuteUbergraph_BP_BinaryReplicatedStateControlledChild(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_BinaryReplicatedStateControlledChild_C", "ExecuteUbergraph_BP_BinaryReplicatedStateControlledChild", FuncInfo);
-
-	Params::BP_BinaryReplicatedStateControlledChild_C_ExecuteUbergraph_BP_BinaryReplicatedStateControlledChild Parms{};
-
-	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

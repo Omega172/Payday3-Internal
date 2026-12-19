@@ -24,8 +24,8 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
-	void ExecuteUbergraph_E_FirstPlayable_Int_F0_Prop_optimisation_test(int32 EntryPoint);
 	void ActionPhaseStarted();
+	void ExecuteUbergraph_E_FirstPlayable_Int_F0_Prop_optimisation_test(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

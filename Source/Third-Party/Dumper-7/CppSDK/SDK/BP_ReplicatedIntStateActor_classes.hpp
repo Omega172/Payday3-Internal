@@ -28,8 +28,8 @@ public:
 	TMulticastInlineDelegate<void()>              StateChanged;                                      // 0x0388(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void SetStateInt(int32 Int, bool DoCosmetics);
 	void ExecuteUbergraph_BP_ReplicatedIntStateActor(int32 EntryPoint);
+	void SetStateInt(int32 Int, bool DoCosmetics);
 
 public:
 	static class UClass* StaticClass()

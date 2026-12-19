@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ONE_SmallDestructionParticle_02.BP_ONE_SmallDestructionParticle_02_C.ExecuteUbergraph_BP_ONE_SmallDestructionParticle_02
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ONE_SmallDestructionParticle_02_C::ExecuteUbergraph_BP_ONE_SmallDestructionParticle_02(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ONE_SmallDestructionParticle_02_C", "ExecuteUbergraph_BP_ONE_SmallDestructionParticle_02", FuncInfo);
-
-	Params::BP_ONE_SmallDestructionParticle_02_C_ExecuteUbergraph_BP_ONE_SmallDestructionParticle_02 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_ONE_SmallDestructionParticle_02.BP_ONE_SmallDestructionParticle_02_C.BndEvt__BP_CactusPot_01_A_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_ONE_SmallDestructionParticle_02_C::BndEvt__BP_CactusPot_01_A_SBZCosmeti
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ONE_SmallDestructionParticle_02.BP_ONE_SmallDestructionParticle_02_C.ExecuteUbergraph_BP_ONE_SmallDestructionParticle_02
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ONE_SmallDestructionParticle_02_C::ExecuteUbergraph_BP_ONE_SmallDestructionParticle_02(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ONE_SmallDestructionParticle_02_C", "ExecuteUbergraph_BP_ONE_SmallDestructionParticle_02", FuncInfo);
+
+	Params::BP_ONE_SmallDestructionParticle_02_C_ExecuteUbergraph_BP_ONE_SmallDestructionParticle_02 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

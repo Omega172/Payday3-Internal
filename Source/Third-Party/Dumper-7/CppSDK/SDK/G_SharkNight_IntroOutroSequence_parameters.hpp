@@ -14,14 +14,14 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.IntroSequenceChanged
+// Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.ChosenPlayerSpawn
 // 0x0001 (0x0001 - 0x0000)
-struct G_SharkNight_IntroOutroSequence_C_IntroSequenceChanged final
+struct G_SharkNight_IntroOutroSequence_C_ChosenPlayerSpawn final
 {
 public:
-	bool                                          bIsStarted_IntroSequenceChanged;                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          SpawnIsLeft;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_SharkNight_IntroOutroSequence_C_IntroSequenceChanged;
+DUMPER7_ASSERTS_G_SharkNight_IntroOutroSequence_C_ChosenPlayerSpawn;
 
 // Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.ExecuteUbergraph_G_SharkNight_IntroOutroSequence
 // 0x0030 (0x0030 - 0x0000)
@@ -38,14 +38,14 @@ public:
 };
 DUMPER7_ASSERTS_G_SharkNight_IntroOutroSequence_C_ExecuteUbergraph_G_SharkNight_IntroOutroSequence;
 
-// Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.ChosenPlayerSpawn
+// Function G_SharkNight_IntroOutroSequence.G_SharkNight_IntroOutroSequence_C.IntroSequenceChanged
 // 0x0001 (0x0001 - 0x0000)
-struct G_SharkNight_IntroOutroSequence_C_ChosenPlayerSpawn final
+struct G_SharkNight_IntroOutroSequence_C_IntroSequenceChanged final
 {
 public:
-	bool                                          SpawnIsLeft;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsStarted;                                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_G_SharkNight_IntroOutroSequence_C_ChosenPlayerSpawn;
+DUMPER7_ASSERTS_G_SharkNight_IntroOutroSequence_C_IntroSequenceChanged;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

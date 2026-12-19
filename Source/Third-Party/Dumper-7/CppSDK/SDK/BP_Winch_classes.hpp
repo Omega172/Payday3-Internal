@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -49,17 +49,17 @@ public:
 	struct FRotator                               hookGrabbedOffset;                                 // 0x0658(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
-	void UserConstructionScript();
-	void SetHookInteractionEnabled(bool bInEnabled);
-	void setCableAndHookVisibilityState(int32 state);
-	void ReceiveBeginPlay();
-	void ExecuteUbergraph_BP_Winch(int32 EntryPoint);
-	void checkProgressionEvents();
-	void cableTension__UpdateFunc();
-	void cableTension__FinishedFunc();
-	void BP_OnWinchStateChanged(ESBZWinchState OldState, ESBZWinchState NewState, bool bDoCosmetics);
-	void BP_OnStateChanged(ESBZBreachingEquipmentState OldState, ESBZBreachingEquipmentState NewState, bool bDoCosmetics);
 	void addMarkerToComponent(class USceneComponent* Component, const class USBZMarkerDataAsset* MarkerDataAsset);
+	void BP_OnStateChanged(ESBZBreachingEquipmentState OldState, ESBZBreachingEquipmentState NewState, bool bDoCosmetics);
+	void BP_OnWinchStateChanged(ESBZWinchState OldState, ESBZWinchState NewState, bool bDoCosmetics);
+	void cableTension__FinishedFunc();
+	void cableTension__UpdateFunc();
+	void checkProgressionEvents();
+	void ExecuteUbergraph_BP_Winch(int32 EntryPoint);
+	void ReceiveBeginPlay();
+	void setCableAndHookVisibilityState(int32 state);
+	void SetHookInteractionEnabled(bool bInEnabled);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_Grenadier.CH_Grenadier_C
-// 0x0010 (0x2260 - 0x2250)
+// 0x0010 (0x22E0 - 0x22D0)
 class ACH_Grenadier_C final : public ACH_BaseCop_C
 {
 public:
-	class USBZAIGrenadeBelt*                      SBZAIGrenadeBelt;                                  // 0x2250(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USBZAIGrenadeBelt*                      SBZAIGrenadeBelt;                                  // 0x22D0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

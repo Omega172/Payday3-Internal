@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Spikes_Pickup.BP_Spikes_Pickup_C.ExecuteUbergraph_BP_Spikes_Pickup
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Spikes_Pickup_C::ExecuteUbergraph_BP_Spikes_Pickup(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Spikes_Pickup_C", "ExecuteUbergraph_BP_Spikes_Pickup", FuncInfo);
-
-	Params::BP_Spikes_Pickup_C_ExecuteUbergraph_BP_Spikes_Pickup Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_Spikes_Pickup.BP_Spikes_Pickup_C.BndEvt__BP_ReplicatedBinaryActorVent_SBZInteractable_K2Node_ComponentBoundEvent_2_SBZOnInteraction__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
@@ -51,6 +33,24 @@ void ABP_Spikes_Pickup_C::BndEvt__BP_ReplicatedBinaryActorVent_SBZInteractable_K
 	Parms.Interactable = Interactable;
 	Parms.Interactor = Interactor;
 	Parms.bIsLocallyControlledInteractor = bIsLocallyControlledInteractor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Spikes_Pickup.BP_Spikes_Pickup_C.ExecuteUbergraph_BP_Spikes_Pickup
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Spikes_Pickup_C::ExecuteUbergraph_BP_Spikes_Pickup(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Spikes_Pickup_C", "ExecuteUbergraph_BP_Spikes_Pickup", FuncInfo);
+
+	Params::BP_Spikes_Pickup_C_ExecuteUbergraph_BP_Spikes_Pickup Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

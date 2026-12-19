@@ -37,8 +37,8 @@ public:
 	class UTextBlock*                             TextTitle;                                         // 0x0360(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
-	void UpdateDisplayText(const struct FSBZHackableDisplayText& NewDisplayText);
 	void OnRep_CodePacket();
+	void UpdateDisplayText(const struct FSBZHackableDisplayText& NewDisplayText);
 
 public:
 	static class UClass* StaticClass()

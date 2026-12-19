@@ -11,6 +11,7 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
+#include "AudioPlatformConfiguration_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
 #include "AudioExtensions_structs.hpp"
@@ -19,7 +20,6 @@
 #include "InputCore_structs.hpp"
 #include "DeveloperSettings_structs.hpp"
 #include "DeveloperSettings_classes.hpp"
-#include "AudioPlatformConfiguration_structs.hpp"
 #include "ClothingSystemRuntimeInterface_structs.hpp"
 #include "PhysicsCore_structs.hpp"
 #include "PhysicsCore_classes.hpp"

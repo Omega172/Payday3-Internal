@@ -19,7 +19,7 @@ SDK_NAMESPACE_START
 // Function BP_JewelryStore_BreachableWindow.BP_JewelryStore_BreachableWindow_C.GetPropDamageComponent
 // (Event, Protected, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// class USBZPropDamageComponent*          ReturnValue_GetPropDamageComponent                     (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZPropDamageComponent*          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
 class USBZPropDamageComponent* ABP_JewelryStore_BreachableWindow_C::GetPropDamageComponent() const
 {

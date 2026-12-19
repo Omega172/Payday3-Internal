@@ -16,31 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_InteractableDoorSlidingBase.BP_InteractableDoorSlidingBase_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_InteractableDoorSlidingBase_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_InteractableDoorSlidingBase.BP_InteractableDoorSlidingBase_C.onOpenAnimUpdateTick
-// (BlueprintCallable, BlueprintEvent)
+// Function BP_InteractableDoorSlidingBase.BP_InteractableDoorSlidingBase_C.ExecuteUbergraph_BP_InteractableDoorSlidingBase
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// double                                  alpha                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_InteractableDoorSlidingBase_C::onOpenAnimUpdateTick(double alpha)
+void ABP_InteractableDoorSlidingBase_C::ExecuteUbergraph_BP_InteractableDoorSlidingBase(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onOpenAnimUpdateTick", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_InteractableDoorSlidingBase_C", "ExecuteUbergraph_BP_InteractableDoorSlidingBase", FuncInfo);
 
-	Params::BP_InteractableDoorSlidingBase_C_onOpenAnimUpdateTick Parms{};
+	Params::BP_InteractableDoorSlidingBase_C_ExecuteUbergraph_BP_InteractableDoorSlidingBase Parms{};
 
-	Parms.alpha = alpha;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -64,21 +52,33 @@ void ABP_InteractableDoorSlidingBase_C::initToValidPosition(ESBZGateState oldSta
 }
 
 
-// Function BP_InteractableDoorSlidingBase.BP_InteractableDoorSlidingBase_C.ExecuteUbergraph_BP_InteractableDoorSlidingBase
-// (Final, UbergraphFunction, HasDefaults)
+// Function BP_InteractableDoorSlidingBase.BP_InteractableDoorSlidingBase_C.onOpenAnimUpdateTick
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  alpha                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_InteractableDoorSlidingBase_C::ExecuteUbergraph_BP_InteractableDoorSlidingBase(int32 EntryPoint)
+void ABP_InteractableDoorSlidingBase_C::onOpenAnimUpdateTick(double alpha)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_InteractableDoorSlidingBase_C", "ExecuteUbergraph_BP_InteractableDoorSlidingBase", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"onOpenAnimUpdateTick", FnName));
 
-	Params::BP_InteractableDoorSlidingBase_C_ExecuteUbergraph_BP_InteractableDoorSlidingBase Parms{};
+	Params::BP_InteractableDoorSlidingBase_C_onOpenAnimUpdateTick Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.alpha = alpha;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_InteractableDoorSlidingBase.BP_InteractableDoorSlidingBase_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_InteractableDoorSlidingBase_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

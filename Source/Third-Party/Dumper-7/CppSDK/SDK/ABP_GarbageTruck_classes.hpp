@@ -48,10 +48,10 @@ public:
 	class ABP_EscapeGarbageTruck_C*               Garbage_Truck;                                     // 0x1320(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_ABP_GarbageTruck(int32 EntryPoint);
-	void BlueprintUpdateAnimation(float DeltaTimeX_BlueprintUpdateAnimation);
+	void AnimGraph(struct FPoseLink* AnimGraph_0);
 	void BlueprintInitializeAnimation();
-	void AnimGraph(struct FPoseLink* AnimGraph);
+	void BlueprintUpdateAnimation(float DeltaTimeX);
+	void ExecuteUbergraph_ABP_GarbageTruck(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

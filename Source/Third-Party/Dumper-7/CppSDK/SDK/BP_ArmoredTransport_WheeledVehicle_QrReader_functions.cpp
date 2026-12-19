@@ -16,87 +16,23 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_QR_SBZIntState_K2Node_ComponentBoundEvent_1_SBZIntStateChangedSignature__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::UserConstructionScript()
+void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_QR_SBZIntState_K2Node_ComponentBoundEvent_1_SBZIntStateChangedSignature__DelegateSignature(int32 OldState, int32 NewState, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_QR_SBZIntState_K2Node_ComponentBoundEvent_1_SBZIntStateChangedSignature__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
-}
+	Params::BP_ArmoredTransport_WheeledVehicle_QrReader_C_BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_QR_SBZIntState_K2Node_ComponentBoundEvent_1_SBZIntStateChangedSignature__DelegateSignature Parms{};
 
-
-// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.setVisibility
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::setVisibility(bool visible)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setVisibility", FnName));
-
-	Params::BP_ArmoredTransport_WheeledVehicle_QrReader_C_setVisibility Parms{};
-
-	Parms.visible = visible;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.setEnabled
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::setEnabled(bool enabled)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setEnabled", FnName));
-
-	Params::BP_ArmoredTransport_WheeledVehicle_QrReader_C_setEnabled Parms{};
-
-	Parms.enabled = enabled;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.setBackDoors
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// ESBZVehicleDoorState                    doorState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    breached                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::setBackDoors(ESBZVehicleDoorState doorState, bool breached)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setBackDoors", FnName));
-
-	Params::BP_ArmoredTransport_WheeledVehicle_QrReader_C_setBackDoors Parms{};
-
-	Parms.doorState = doorState;
-	Parms.breached = breached;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle_QrReader
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle_QrReader(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ArmoredTransport_WheeledVehicle_QrReader_C", "ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle_QrReader", FuncInfo);
-
-	Params::BP_ArmoredTransport_WheeledVehicle_QrReader_C_ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle_QrReader Parms{};
-
-	Parms.EntryPoint = EntryPoint;
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -124,25 +60,89 @@ void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::BndEvt__BP_ArmoredTransport
 }
 
 
-// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_QR_SBZIntState_K2Node_ComponentBoundEvent_1_SBZIntStateChangedSignature__DelegateSignature
-// (BlueprintEvent)
+// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle_QrReader
+// (Final, UbergraphFunction)
 // Parameters:
-// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_QR_SBZIntState_K2Node_ComponentBoundEvent_1_SBZIntStateChangedSignature__DelegateSignature(int32 OldState, int32 NewState, bool bDoCosmetics)
+void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle_QrReader(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_QR_SBZIntState_K2Node_ComponentBoundEvent_1_SBZIntStateChangedSignature__DelegateSignature", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ArmoredTransport_WheeledVehicle_QrReader_C", "ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle_QrReader", FuncInfo);
 
-	Params::BP_ArmoredTransport_WheeledVehicle_QrReader_C_BndEvt__BP_ArmoredTransport_WheeledVehicle_QrReader_QR_SBZIntState_K2Node_ComponentBoundEvent_1_SBZIntStateChangedSignature__DelegateSignature Parms{};
+	Params::BP_ArmoredTransport_WheeledVehicle_QrReader_C_ExecuteUbergraph_BP_ArmoredTransport_WheeledVehicle_QrReader Parms{};
 
-	Parms.OldState = OldState;
-	Parms.NewState = NewState;
-	Parms.bDoCosmetics = bDoCosmetics;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.setBackDoors
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESBZVehicleDoorState                    doorState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    breached                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::setBackDoors(ESBZVehicleDoorState doorState, bool breached)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setBackDoors", FnName));
+
+	Params::BP_ArmoredTransport_WheeledVehicle_QrReader_C_setBackDoors Parms{};
+
+	Parms.doorState = doorState;
+	Parms.breached = breached;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.setEnabled
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::setEnabled(bool enabled)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setEnabled", FnName));
+
+	Params::BP_ArmoredTransport_WheeledVehicle_QrReader_C_setEnabled Parms{};
+
+	Parms.enabled = enabled;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.setVisibility
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::setVisibility(bool visible)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setVisibility", FnName));
+
+	Params::BP_ArmoredTransport_WheeledVehicle_QrReader_C_setVisibility Parms{};
+
+	Parms.visible = visible;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ArmoredTransport_WheeledVehicle_QrReader.BP_ArmoredTransport_WheeledVehicle_QrReader_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ArmoredTransport_WheeledVehicle_QrReader_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

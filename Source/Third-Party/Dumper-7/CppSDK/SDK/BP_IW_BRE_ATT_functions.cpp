@@ -16,154 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.Open__UpdateFunc
-// (BlueprintEvent)
-
-void ABP_IW_BRE_ATT_C::Open__UpdateFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open__UpdateFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.Open__FinishedFunc
-// (BlueprintEvent)
-
-void ABP_IW_BRE_ATT_C::Open__FinishedFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open__FinishedFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// ESBZGateState                           OldState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           NewState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsInitialStateChange_OnStateChanged                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_IW_BRE_ATT_C::OnStateChanged(ESBZGateState OldState_OnStateChanged, ESBZGateState NewState_OnStateChanged, bool bIsInitialStateChange_OnStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
-
-	Params::BP_IW_BRE_ATT_C_OnStateChanged Parms{};
-
-	Parms.OldState_OnStateChanged = OldState_OnStateChanged;
-	Parms.NewState_OnStateChanged = NewState_OnStateChanged;
-	Parms.bIsInitialStateChange_OnStateChanged = bIsInitialStateChange_OnStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.GetNiagaraComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UNiagaraComponent*                ReturnValue_GetNiagaraComponent                        (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class UNiagaraComponent* ABP_IW_BRE_ATT_C::GetNiagaraComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNiagaraComponent", FnName));
-
-	Params::BP_IW_BRE_ATT_C_GetNiagaraComponent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.GetMeltingMesh
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UStaticMeshComponent*             ReturnValue_GetMeltingMesh                             (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class UStaticMeshComponent* ABP_IW_BRE_ATT_C::GetMeltingMesh()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeltingMesh", FnName));
-
-	Params::BP_IW_BRE_ATT_C_GetMeltingMesh Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.GetMaterialBillboardComponent
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_IW_BRE_ATT_C::GetMaterialBillboardComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaterialBillboardComponent", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.GetCuttableSplineComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZCuttableSplineComponent*      ReturnValue_GetCuttableSplineComponent                 (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class USBZCuttableSplineComponent* ABP_IW_BRE_ATT_C::GetCuttableSplineComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableSplineComponent", FnName));
-
-	Params::BP_IW_BRE_ATT_C_GetCuttableSplineComponent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.GetCuttableComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZCuttableComponent*            ReturnValue_GetCuttableComponent                       (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class USBZCuttableComponent* ABP_IW_BRE_ATT_C::GetCuttableComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableComponent", FnName));
-
-	Params::BP_IW_BRE_ATT_C_GetCuttableComponent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.ExecuteUbergraph_BP_IW_BRE_ATT
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_IW_BRE_ATT_C::ExecuteUbergraph_BP_IW_BRE_ATT(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_IW_BRE_ATT_C", "ExecuteUbergraph_BP_IW_BRE_ATT", FuncInfo);
-
-	Params::BP_IW_BRE_ATT_C_ExecuteUbergraph_BP_IW_BRE_ATT Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.BndEvt__SBZPropDamage_K2Node_ComponentBoundEvent_1_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -185,6 +37,154 @@ void ABP_IW_BRE_ATT_C::BndEvt__SBZPropDamage_K2Node_ComponentBoundEvent_1_SBZPro
 	Parms.DamageContext = std::move(DamageContext);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.ExecuteUbergraph_BP_IW_BRE_ATT
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_IW_BRE_ATT_C::ExecuteUbergraph_BP_IW_BRE_ATT(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_IW_BRE_ATT_C", "ExecuteUbergraph_BP_IW_BRE_ATT", FuncInfo);
+
+	Params::BP_IW_BRE_ATT_C_ExecuteUbergraph_BP_IW_BRE_ATT Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.GetCuttableComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZCuttableComponent*            ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class USBZCuttableComponent* ABP_IW_BRE_ATT_C::GetCuttableComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableComponent", FnName));
+
+	Params::BP_IW_BRE_ATT_C_GetCuttableComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.GetCuttableSplineComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZCuttableSplineComponent*      ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class USBZCuttableSplineComponent* ABP_IW_BRE_ATT_C::GetCuttableSplineComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableSplineComponent", FnName));
+
+	Params::BP_IW_BRE_ATT_C_GetCuttableSplineComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.GetMaterialBillboardComponent
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_IW_BRE_ATT_C::GetMaterialBillboardComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaterialBillboardComponent", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.GetMeltingMesh
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UStaticMeshComponent*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class UStaticMeshComponent* ABP_IW_BRE_ATT_C::GetMeltingMesh()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeltingMesh", FnName));
+
+	Params::BP_IW_BRE_ATT_C_GetMeltingMesh Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.GetNiagaraComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UNiagaraComponent*                ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class UNiagaraComponent* ABP_IW_BRE_ATT_C::GetNiagaraComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNiagaraComponent", FnName));
+
+	Params::BP_IW_BRE_ATT_C_GetNiagaraComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsInitialStateChange                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_IW_BRE_ATT_C::OnStateChanged(ESBZGateState OldState, ESBZGateState NewState, bool bIsInitialStateChange)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+
+	Params::BP_IW_BRE_ATT_C_OnStateChanged Parms{};
+
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bIsInitialStateChange = bIsInitialStateChange;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.Open__FinishedFunc
+// (BlueprintEvent)
+
+void ABP_IW_BRE_ATT_C::Open__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_IW_BRE_ATT.BP_IW_BRE_ATT_C.Open__UpdateFunc
+// (BlueprintEvent)
+
+void ABP_IW_BRE_ATT_C::Open__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

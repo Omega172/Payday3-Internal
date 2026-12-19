@@ -16,126 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
-
-void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::Timeline_0__UpdateFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.Timeline_0__FinishedFunc
-// (BlueprintEvent)
-
-void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::Timeline_0__FinishedFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.OnCutCompleted
-// (Event, Public, BlueprintEvent)
-
-void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::OnCutCompleted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCutCompleted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.GetMeltingMesh
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UStaticMeshComponent*             ReturnValue_GetMeltingMesh                             (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class UStaticMeshComponent* ABP_Cuttable_destructable_Skylight_Rectangular_01_C::GetMeltingMesh()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeltingMesh", FnName));
-
-	Params::BP_Cuttable_destructable_Skylight_Rectangular_01_C_GetMeltingMesh Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.GetMaterialBillboardComponent
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::GetMaterialBillboardComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaterialBillboardComponent", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.GetCuttableSplineComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZCuttableSplineComponent*      ReturnValue_GetCuttableSplineComponent                 (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class USBZCuttableSplineComponent* ABP_Cuttable_destructable_Skylight_Rectangular_01_C::GetCuttableSplineComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableSplineComponent", FnName));
-
-	Params::BP_Cuttable_destructable_Skylight_Rectangular_01_C_GetCuttableSplineComponent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.GetCuttableComponent
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZCuttableComponent*            ReturnValue_GetCuttableComponent                       (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class USBZCuttableComponent* ABP_Cuttable_destructable_Skylight_Rectangular_01_C::GetCuttableComponent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableComponent", FnName));
-
-	Params::BP_Cuttable_destructable_Skylight_Rectangular_01_C_GetCuttableComponent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.ExecuteUbergraph_BP_Cuttable_destructable_Skylight_Rectangular_01
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::ExecuteUbergraph_BP_Cuttable_destructable_Skylight_Rectangular_01(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Cuttable_destructable_Skylight_Rectangular_01_C", "ExecuteUbergraph_BP_Cuttable_destructable_Skylight_Rectangular_01", FuncInfo);
-
-	Params::BP_Cuttable_destructable_Skylight_Rectangular_01_C_ExecuteUbergraph_BP_Cuttable_destructable_Skylight_Rectangular_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.BndEvt__BP_Cuttable_destructable_Skylight_Square_01_SBZPropDamage_K2Node_ComponentBoundEvent_2_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -157,6 +37,144 @@ void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::BndEvt__BP_Cuttable_de
 	Parms.DamageContext = std::move(DamageContext);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.ExecuteUbergraph_BP_Cuttable_destructable_Skylight_Rectangular_01
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::ExecuteUbergraph_BP_Cuttable_destructable_Skylight_Rectangular_01(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Cuttable_destructable_Skylight_Rectangular_01_C", "ExecuteUbergraph_BP_Cuttable_destructable_Skylight_Rectangular_01", FuncInfo);
+
+	Params::BP_Cuttable_destructable_Skylight_Rectangular_01_C_ExecuteUbergraph_BP_Cuttable_destructable_Skylight_Rectangular_01 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.GetCuttableComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZCuttableComponent*            ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class USBZCuttableComponent* ABP_Cuttable_destructable_Skylight_Rectangular_01_C::GetCuttableComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableComponent", FnName));
+
+	Params::BP_Cuttable_destructable_Skylight_Rectangular_01_C_GetCuttableComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.GetCuttableSplineComponent
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZCuttableSplineComponent*      ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class USBZCuttableSplineComponent* ABP_Cuttable_destructable_Skylight_Rectangular_01_C::GetCuttableSplineComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCuttableSplineComponent", FnName));
+
+	Params::BP_Cuttable_destructable_Skylight_Rectangular_01_C_GetCuttableSplineComponent Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.GetMaterialBillboardComponent
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::GetMaterialBillboardComponent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaterialBillboardComponent", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.GetMeltingMesh
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UStaticMeshComponent*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+class UStaticMeshComponent* ABP_Cuttable_destructable_Skylight_Rectangular_01_C::GetMeltingMesh()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeltingMesh", FnName));
+
+	Params::BP_Cuttable_destructable_Skylight_Rectangular_01_C_GetMeltingMesh Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.IsWindow
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+bool ABP_Cuttable_destructable_Skylight_Rectangular_01_C::IsWindow()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsWindow", FnName));
+
+	Params::BP_Cuttable_destructable_Skylight_Rectangular_01_C_IsWindow Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.OnCutCompleted
+// (Event, Public, BlueprintEvent)
+
+void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::OnCutCompleted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCutCompleted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.Timeline_0__FinishedFunc
+// (BlueprintEvent)
+
+void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::Timeline_0__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Cuttable_destructable_Skylight_Rectangular_01.BP_Cuttable_destructable_Skylight_Rectangular_01_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void ABP_Cuttable_destructable_Skylight_Rectangular_01_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

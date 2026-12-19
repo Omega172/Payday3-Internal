@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function WBP_DAT_AISystem_01_Unlocked.WBP_DAT_AISystem_01_Unlocked_C.OnRep_CodePacket
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_DAT_AISystem_01_Unlocked_C::OnRep_CodePacket()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CodePacket", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function WBP_DAT_AISystem_01_Unlocked.WBP_DAT_AISystem_01_Unlocked_C.UpdateDisplayText
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -31,18 +43,6 @@ void UWBP_DAT_AISystem_01_Unlocked_C::UpdateDisplayText(const struct FSBZHackabl
 	Parms.NewDisplayText = std::move(NewDisplayText);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_DAT_AISystem_01_Unlocked.WBP_DAT_AISystem_01_Unlocked_C.OnRep_CodePacket
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_DAT_AISystem_01_Unlocked_C::OnRep_CodePacket()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CodePacket", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -16,23 +16,31 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_MenuStart.WBP_MenuStart_C.SetMenuText
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      Menu1                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
-// const class FText&                      Menu2                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
-// const class FText&                      Menu3                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
+// Function WBP_MenuStart.WBP_MenuStart_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
-void UWBP_MenuStart_C::SetMenuText(const class FText& Menu1, const class FText& Menu2, const class FText& Menu3)
+void UWBP_MenuStart_C::Construct()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMenuText", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	Params::WBP_MenuStart_C_SetMenuText Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.Menu1 = std::move(Menu1);
-	Parms.Menu2 = std::move(Menu2);
-	Parms.Menu3 = std::move(Menu3);
+
+// Function WBP_MenuStart.WBP_MenuStart_C.ExecuteUbergraph_WBP_MenuStart
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MenuStart_C::ExecuteUbergraph_WBP_MenuStart(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_MenuStart_C", "ExecuteUbergraph_WBP_MenuStart", FuncInfo);
+
+	Params::WBP_MenuStart_C_ExecuteUbergraph_WBP_MenuStart Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -58,33 +66,25 @@ void UWBP_MenuStart_C::SetFocusOn(int32 Selection, bool NewParam)
 }
 
 
-// Function WBP_MenuStart.WBP_MenuStart_C.ExecuteUbergraph_WBP_MenuStart
-// (Final, UbergraphFunction, HasDefaults)
+// Function WBP_MenuStart.WBP_MenuStart_C.SetMenuText
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const class FText&                      Menu1                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
+// const class FText&                      Menu2                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
+// const class FText&                      Menu3                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
 
-void UWBP_MenuStart_C::ExecuteUbergraph_WBP_MenuStart(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_MenuStart_C", "ExecuteUbergraph_WBP_MenuStart", FuncInfo);
-
-	Params::WBP_MenuStart_C_ExecuteUbergraph_WBP_MenuStart Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_MenuStart.WBP_MenuStart_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_MenuStart_C::Construct()
+void UWBP_MenuStart_C::SetMenuText(const class FText& Menu1, const class FText& Menu2, const class FText& Menu3)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMenuText", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::WBP_MenuStart_C_SetMenuText Parms{};
+
+	Parms.Menu1 = std::move(Menu1);
+	Parms.Menu2 = std::move(Menu2);
+	Parms.Menu3 = std::move(Menu3);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

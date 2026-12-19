@@ -16,21 +16,45 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_TVScreen.WBP_TVScreen_C.SetTextSecondDay
-// (BlueprintCallable, BlueprintEvent)
+// Function WBP_TVScreen.WBP_TVScreen_C.ExecuteUbergraph_WBP_TVScreen
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// const class FText&                      Text                                                   (BlueprintVisible, BlueprintReadOnly, Parm)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_TVScreen_C::SetTextSecondDay(const class FText& Text)
+void UWBP_TVScreen_C::ExecuteUbergraph_WBP_TVScreen(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTextSecondDay", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_TVScreen_C", "ExecuteUbergraph_WBP_TVScreen", FuncInfo);
 
-	Params::WBP_TVScreen_C_SetTextSecondDay Parms{};
+	Params::WBP_TVScreen_C_ExecuteUbergraph_WBP_TVScreen Parms{};
 
-	Parms.Text = std::move(Text);
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_TVScreen.WBP_TVScreen_C.First Day
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_TVScreen_C::First_Day()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"First Day", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_TVScreen.WBP_TVScreen_C.Second Day
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_TVScreen_C::Second_Day()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Second Day", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -52,43 +76,19 @@ void UWBP_TVScreen_C::SetTextFirstDay(const class FText& Text)
 }
 
 
-// Function WBP_TVScreen.WBP_TVScreen_C.Second Day
+// Function WBP_TVScreen.WBP_TVScreen_C.SetTextSecondDay
 // (BlueprintCallable, BlueprintEvent)
-
-void UWBP_TVScreen_C::Second_Day()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Second Day", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_TVScreen.WBP_TVScreen_C.First Day
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_TVScreen_C::First_Day()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"First Day", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_TVScreen.WBP_TVScreen_C.ExecuteUbergraph_WBP_TVScreen
-// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const class FText&                      Text                                                   (BlueprintVisible, BlueprintReadOnly, Parm)
 
-void UWBP_TVScreen_C::ExecuteUbergraph_WBP_TVScreen(int32 EntryPoint)
+void UWBP_TVScreen_C::SetTextSecondDay(const class FText& Text)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_TVScreen_C", "ExecuteUbergraph_WBP_TVScreen", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTextSecondDay", FnName));
 
-	Params::WBP_TVScreen_C_ExecuteUbergraph_WBP_TVScreen Parms{};
+	Params::WBP_TVScreen_C_SetTextSecondDay Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.Text = std::move(Text);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

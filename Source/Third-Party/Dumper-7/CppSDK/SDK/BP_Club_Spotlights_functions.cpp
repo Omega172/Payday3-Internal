@@ -16,31 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Club_Spotlights.BP_Club_Spotlights_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_Club_Spotlights_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Club_Spotlights.BP_Club_Spotlights_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
+// Function BP_Club_Spotlights.BP_Club_Spotlights_C.ExecuteUbergraph_BP_Club_Spotlights
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// float                                   DeltaSeconds_ReceiveTick                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Club_Spotlights_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
+void ABP_Club_Spotlights_C::ExecuteUbergraph_BP_Club_Spotlights(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Club_Spotlights_C", "ExecuteUbergraph_BP_Club_Spotlights", FuncInfo);
 
-	Params::BP_Club_Spotlights_C_ReceiveTick Parms{};
+	Params::BP_Club_Spotlights_C_ExecuteUbergraph_BP_Club_Spotlights Parms{};
 
-	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -58,21 +46,33 @@ void ABP_Club_Spotlights_C::ReceiveBeginPlay()
 }
 
 
-// Function BP_Club_Spotlights.BP_Club_Spotlights_C.ExecuteUbergraph_BP_Club_Spotlights
-// (Final, UbergraphFunction, HasDefaults)
+// Function BP_Club_Spotlights.BP_Club_Spotlights_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Club_Spotlights_C::ExecuteUbergraph_BP_Club_Spotlights(int32 EntryPoint)
+void ABP_Club_Spotlights_C::ReceiveTick(float DeltaSeconds)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Club_Spotlights_C", "ExecuteUbergraph_BP_Club_Spotlights", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
-	Params::BP_Club_Spotlights_C_ExecuteUbergraph_BP_Club_Spotlights Parms{};
+	Params::BP_Club_Spotlights_C_ReceiveTick Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Club_Spotlights.BP_Club_Spotlights_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Club_Spotlights_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -16,25 +16,31 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Liberty_mask.BP_Liberty_mask_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_Liberty_mask.BP_Liberty_mask_C.ExecuteUbergraph_BP_Liberty_mask
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Liberty_mask_C::UserConstructionScript()
+void ABP_Liberty_mask_C::ExecuteUbergraph_BP_Liberty_mask(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Liberty_mask_C", "ExecuteUbergraph_BP_Liberty_mask", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_Liberty_mask_C_ExecuteUbergraph_BP_Liberty_mask Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_Liberty_mask.BP_Liberty_mask_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
+// Function BP_Liberty_mask.BP_Liberty_mask_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_Liberty_mask_C::Timeline_0__UpdateFunc()
+void ABP_Liberty_mask_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -52,33 +58,27 @@ void ABP_Liberty_mask_C::Timeline_0__FinishedFunc()
 }
 
 
-// Function BP_Liberty_mask.BP_Liberty_mask_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_Liberty_mask.BP_Liberty_mask_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
 
-void ABP_Liberty_mask_C::ReceiveBeginPlay()
+void ABP_Liberty_mask_C::Timeline_0__UpdateFunc()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_Liberty_mask.BP_Liberty_mask_C.ExecuteUbergraph_BP_Liberty_mask
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_Liberty_mask.BP_Liberty_mask_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_Liberty_mask_C::ExecuteUbergraph_BP_Liberty_mask(int32 EntryPoint)
+void ABP_Liberty_mask_C::UserConstructionScript()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Liberty_mask_C", "ExecuteUbergraph_BP_Liberty_mask", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	Params::BP_Liberty_mask_C_ExecuteUbergraph_BP_Liberty_mask Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

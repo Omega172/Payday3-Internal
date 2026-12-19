@@ -25,8 +25,8 @@ public:
 	class APD3PawnSpawnGroup*                     PD3PawnSpawnGroup_CivilianStreet_Lobbyspawns_ExecuteUbergraph_G_JewelryStore_LivingWorld_RefProperty; // 0x03D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_G_JewelryStore_LivingWorld(int32 EntryPoint);
 	void ActionPhaseStarted();
+	void ExecuteUbergraph_G_JewelryStore_LivingWorld(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

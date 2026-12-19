@@ -766,23 +766,46 @@ public:
 };
 DUMPER7_ASSERTS_FSBZBackendSessionTeam;
 
-// ScriptStruct SBZBackend.SBZUserStatItemInfo
-// 0x0098 (0x0098 - 0x0000)
-struct FSBZUserStatItemInfo final
+// ScriptStruct SBZBackend.SBZItemLootBoxItem
+// 0x0048 (0x0048 - 0x0000)
+struct FSBZItemLootBoxItem final
 {
 public:
-	class FString                                 CreatedAt;                                         // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 Namespace;                                         // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 UserId;                                            // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 StatCode;                                          // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 StatName;                                          // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class FString>                         Tags;                                              // 0x0050(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
-	class FString                                 UpdatedAt;                                         // 0x0060(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Value;                                             // 0x0070(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_74[0x4];                                       // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FJsonObjectWrapper                     AdditionalData;                                    // 0x0078(0x0020)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	class FString                                 ItemId;                                            // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 ItemSku;                                           // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 ItemType;                                          // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         Duration;                                          // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_34[0x4];                                       // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FDateTime                              EndDate;                                           // 0x0038(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         Count;                                             // 0x0040(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
-DUMPER7_ASSERTS_FSBZUserStatItemInfo;
+DUMPER7_ASSERTS_FSBZItemLootBoxItem;
+
+// ScriptStruct SBZBackend.SBZItemReward
+// 0x0030 (0x0030 - 0x0000)
+struct FSBZItemReward final
+{
+public:
+	class FString                                 Name;                                              // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ESBZLootBoxRewardType                         Type;                                              // 0x0010(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FSBZItemLootBoxItem>            LootBoxItems;                                      // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	int32                                         Weight;                                            // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         Odds;                                              // 0x002C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSBZItemReward;
+
+// ScriptStruct SBZBackend.SBZItemLootBoxConfig
+// 0x0018 (0x0018 - 0x0000)
+struct FSBZItemLootBoxConfig final
+{
+public:
+	int32                                         RewardCount;                                       // 0x0000(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FSBZItemReward>                 Rewards;                                           // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSBZItemLootBoxConfig;
 
 // ScriptStruct SBZBackend.SBZQosServer
 // 0x0048 (0x0048 - 0x0000)
@@ -817,53 +840,28 @@ public:
 };
 DUMPER7_ASSERTS_FSBZBackendMatchmakingTicketPlayerData;
 
-// ScriptStruct SBZBackend.SBZPlatformRewardCurrency
-// 0x0020 (0x0020 - 0x0000)
-struct FSBZPlatformRewardCurrency final
+// ScriptStruct SBZBackend.SBZUserInfo
+// 0x00A0 (0x00A0 - 0x0000)
+struct FSBZUserInfo final
 {
 public:
-	class FString                                 Namespace;                                         // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 CurrencyCode;                                      // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 AvatarUrl;                                         // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 DisplayName;                                       // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TMap<class FString, class FString>            PlatformUserIds;                                   // 0x0020(0x0050)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	class FString                                 UserId;                                            // 0x0070(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 PublisherAvatarUrl;                                // 0x0080(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 Username;                                          // 0x0090(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
-DUMPER7_ASSERTS_FSBZPlatformRewardCurrency;
+DUMPER7_ASSERTS_FSBZUserInfo;
 
-// ScriptStruct SBZBackend.SBZPlatformRewardItem
-// 0x0030 (0x0030 - 0x0000)
-struct FSBZPlatformRewardItem final
+// ScriptStruct SBZBackend.SBZListBulkUserInfo
+// 0x0010 (0x0010 - 0x0000)
+struct FSBZListBulkUserInfo final
 {
 public:
-	class FString                                 ItemType;                                          // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 ItemId;                                            // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 ItemSku;                                           // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSBZUserInfo>                   Data;                                              // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
-DUMPER7_ASSERTS_FSBZPlatformRewardItem;
-
-// ScriptStruct SBZBackend.SBZPlatformReward
-// 0x0060 (0x0060 - 0x0000)
-struct FSBZPlatformReward final
-{
-public:
-	ESBZPlatformRewardType                        Type;                                              // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZPlatformRewardItem                 Item;                                              // 0x0008(0x0030)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
-	struct FSBZPlatformRewardCurrency             Currency;                                          // 0x0038(0x0020)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
-	int32                                         Quantity;                                          // 0x0058(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_5C[0x4];                                       // 0x005C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FSBZPlatformReward;
-
-// ScriptStruct SBZBackend.SBZFulfillRewards
-// 0x0038 (0x0038 - 0x0000)
-struct FSBZFulfillRewards final
-{
-public:
-	TArray<struct FSBZPlatformReward>             Rewards;                                           // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
-	ESBZPlatformRewardSource                      Source;                                            // 0x0010(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ESBZPlatformRewardOrigin                      Origin;                                            // 0x0011(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_12[0x6];                                       // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FJsonObjectWrapper                     Metadata;                                          // 0x0018(0x0020)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSBZFulfillRewards;
+DUMPER7_ASSERTS_FSBZListBulkUserInfo;
 
 // ScriptStruct SBZBackend.SBZMatchInfo
 // 0x0098 (0x0098 - 0x0000)
@@ -955,6 +953,87 @@ public:
 	uint8                                         Pad_21[0x7];                                       // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FSBZBanUserResponse;
+
+// ScriptStruct SBZBackend.SBZPlatformRewardCurrency
+// 0x0020 (0x0020 - 0x0000)
+struct FSBZPlatformRewardCurrency final
+{
+public:
+	class FString                                 Namespace;                                         // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 CurrencyCode;                                      // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSBZPlatformRewardCurrency;
+
+// ScriptStruct SBZBackend.SBZPlatformRewardItem
+// 0x0030 (0x0030 - 0x0000)
+struct FSBZPlatformRewardItem final
+{
+public:
+	class FString                                 ItemType;                                          // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 ItemId;                                            // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 ItemSku;                                           // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSBZPlatformRewardItem;
+
+// ScriptStruct SBZBackend.SBZPlatformReward
+// 0x0060 (0x0060 - 0x0000)
+struct FSBZPlatformReward final
+{
+public:
+	ESBZPlatformRewardType                        Type;                                              // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZPlatformRewardItem                 Item;                                              // 0x0008(0x0030)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	struct FSBZPlatformRewardCurrency             Currency;                                          // 0x0038(0x0020)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	int32                                         Quantity;                                          // 0x0058(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_5C[0x4];                                       // 0x005C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FSBZPlatformReward;
+
+// ScriptStruct SBZBackend.SBZFulfillRewards
+// 0x0038 (0x0038 - 0x0000)
+struct FSBZFulfillRewards final
+{
+public:
+	TArray<struct FSBZPlatformReward>             Rewards;                                           // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	ESBZPlatformRewardSource                      Source;                                            // 0x0010(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ESBZPlatformRewardOrigin                      Origin;                                            // 0x0011(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_12[0x6];                                       // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FJsonObjectWrapper                     Metadata;                                          // 0x0018(0x0020)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSBZFulfillRewards;
+
+// ScriptStruct SBZBackend.SBZFulfillmentV3Item
+// 0x0038 (0x0038 - 0x0000)
+struct FSBZFulfillmentV3Item final
+{
+public:
+	class FString                                 ItemId;                                            // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 ItemSku;                                           // 0x0010(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         Quantity;                                          // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 Source;                                            // 0x0028(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSBZFulfillmentV3Item;
+
+// ScriptStruct SBZBackend.SBZFulfillmentV3Request
+// 0x0020 (0x0020 - 0x0000)
+struct FSBZFulfillmentV3Request final
+{
+public:
+	class FString                                 TransactionId;                                     // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSBZFulfillmentV3Item>          Items;                                             // 0x0010(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSBZFulfillmentV3Request;
+
+// ScriptStruct SBZBackend.SBZFulfillmentV3Result
+// 0x0020 (0x0020 - 0x0000)
+struct FSBZFulfillmentV3Result final
+{
+public:
+	class FString                                 TransactionId;                                     // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 State;                                             // 0x0010(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSBZFulfillmentV3Result;
 
 // ScriptStruct SBZBackend.SBZOrderCreate
 // 0x0070 (0x0070 - 0x0000)
@@ -1302,47 +1381,6 @@ public:
 };
 DUMPER7_ASSERTS_FSBZEntitlementReward;
 
-// ScriptStruct SBZBackend.SBZItemLootBoxItem
-// 0x0048 (0x0048 - 0x0000)
-struct FSBZItemLootBoxItem final
-{
-public:
-	class FString                                 ItemId;                                            // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 ItemSku;                                           // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 ItemType;                                          // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         Duration;                                          // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_34[0x4];                                       // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FDateTime                              EndDate;                                           // 0x0038(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         Count;                                             // 0x0040(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FSBZItemLootBoxItem;
-
-// ScriptStruct SBZBackend.SBZItemReward
-// 0x0030 (0x0030 - 0x0000)
-struct FSBZItemReward final
-{
-public:
-	class FString                                 Name;                                              // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ESBZLootBoxRewardType                         Type;                                              // 0x0010(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FSBZItemLootBoxItem>            LootBoxItems;                                      // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
-	int32                                         Weight;                                            // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         Odds;                                              // 0x002C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSBZItemReward;
-
-// ScriptStruct SBZBackend.SBZItemLootBoxConfig
-// 0x0018 (0x0018 - 0x0000)
-struct FSBZItemLootBoxConfig final
-{
-public:
-	int32                                         RewardCount;                                       // 0x0000(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FSBZItemReward>                 Rewards;                                           // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSBZItemLootBoxConfig;
-
 // ScriptStruct SBZBackend.SBZEntitlementInfo
 // 0x0330 (0x0330 - 0x0000)
 struct FSBZEntitlementInfo final
@@ -1610,6 +1648,20 @@ public:
 };
 DUMPER7_ASSERTS_FSBZLoginFieldInfo;
 
+// ScriptStruct SBZBackend.SBZLoginQueueTicketInfo
+// 0x0030 (0x0030 - 0x0000)
+struct FSBZLoginQueueTicketInfo final
+{
+public:
+	class FString                                 Ticket;                                            // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 Namespace;                                         // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         Position;                                          // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         EstimatedWaitingTimeInSeconds;                     // 0x0024(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         ReconnectExpiredAt;                                // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         PlayerPollingTimeInSeconds;                        // 0x002C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSBZLoginQueueTicketInfo;
+
 // ScriptStruct SBZBackend.SBZBulkStatItemOperationResult
 // 0x0078 (0x0078 - 0x0000)
 struct FSBZBulkStatItemOperationResult final
@@ -1622,6 +1674,24 @@ public:
 	class FString                                 UserId;                                            // 0x0068(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FSBZBulkStatItemOperationResult;
+
+// ScriptStruct SBZBackend.SBZUserStatItemInfo
+// 0x0098 (0x0098 - 0x0000)
+struct FSBZUserStatItemInfo final
+{
+public:
+	class FString                                 CreatedAt;                                         // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 Namespace;                                         // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 UserId;                                            // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 StatCode;                                          // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 StatName;                                          // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class FString>                         Tags;                                              // 0x0050(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	class FString                                 UpdatedAt;                                         // 0x0060(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Value;                                             // 0x0070(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_74[0x4];                                       // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FJsonObjectWrapper                     AdditionalData;                                    // 0x0078(0x0020)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSBZUserStatItemInfo;
 
 // ScriptStruct SBZBackend.SBZBulkStatItemInc
 // 0x0018 (0x0018 - 0x0000)
@@ -1660,29 +1730,6 @@ public:
 	struct FDateTime                              CurrentTime;                                       // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FSBZServerTime;
-
-// ScriptStruct SBZBackend.SBZUserInfo
-// 0x00A0 (0x00A0 - 0x0000)
-struct FSBZUserInfo final
-{
-public:
-	class FString                                 AvatarUrl;                                         // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 DisplayName;                                       // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TMap<class FString, class FString>            PlatformUserIds;                                   // 0x0020(0x0050)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
-	class FString                                 UserId;                                            // 0x0070(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 PublisherAvatarUrl;                                // 0x0080(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 Username;                                          // 0x0090(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSBZUserInfo;
-
-// ScriptStruct SBZBackend.SBZListBulkUserInfo
-// 0x0010 (0x0010 - 0x0000)
-struct FSBZListBulkUserInfo final
-{
-public:
-	TArray<struct FSBZUserInfo>                   Data;                                              // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSBZListBulkUserInfo;
 
 // ScriptStruct SBZBackend.SBZUserCurrentPlatform
 // 0x0020 (0x0020 - 0x0000)

@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_WallLampCircle.BPL_WallLampCircle_C.ExecuteUbergraph_BPL_WallLampCircle
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPL_WallLampCircle_C::ExecuteUbergraph_BPL_WallLampCircle(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_WallLampCircle_C", "ExecuteUbergraph_BPL_WallLampCircle", FuncInfo);
-
-	Params::BPL_WallLampCircle_C_ExecuteUbergraph_BPL_WallLampCircle Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_WallLampCircle.BPL_WallLampCircle_C.BndEvt__BPL_WallLampCircle_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPL_WallLampCircle_C::BndEvt__BPL_WallLampCircle_SBZCosmeticDestruction_K2
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_WallLampCircle.BPL_WallLampCircle_C.ExecuteUbergraph_BPL_WallLampCircle
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPL_WallLampCircle_C::ExecuteUbergraph_BPL_WallLampCircle(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_WallLampCircle_C", "ExecuteUbergraph_BPL_WallLampCircle", FuncInfo);
+
+	Params::BPL_WallLampCircle_C_ExecuteUbergraph_BPL_WallLampCircle Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

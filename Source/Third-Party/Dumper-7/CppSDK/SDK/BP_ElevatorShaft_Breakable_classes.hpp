@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Starbreeze_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "Starbreeze_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -58,26 +58,26 @@ public:
 	bool                                          showDebug;                                         // 0x0618(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void toggleLight();
-	void spawnExplosionVFX(bool doCosmetics);
-	void shakeTimeline__UpdateFunc();
-	void shakeTimeline__FinishedFunc();
-	void ReceiveBeginPlay();
-	void ReactToCloset(bool bActorsInCloset, bool bDoCosmetics);
-	void playShake();
-	struct FVector perlinRemap(double amplitude, double frequency);
-	void onServerOnChargesChanged(int32 NewCount);
-	void onChargeChanged(int32 newCount);
-	void onAllChargesPlaced();
-	void explosionTimeline__UpdateFunc();
-	void explosionTimeline__FinishedFunc();
-	void ExecuteUbergraph_BP_ElevatorShaft_Breakable(int32 EntryPoint);
-	void BP_OnExplosion(bool bDoCosmetics_BP_OnExplosion);
-	void BP_EnabledChanged(bool bEnabled_BP_EnabledChanged, bool bDoCosmetics_BP_EnabledChanged);
-	void akSplineFollow_Timeline__UpdateFunc();
-	void akSplineFollow_Timeline__FinishedFunc();
 	void addBag();
+	void akSplineFollow_Timeline__FinishedFunc();
+	void akSplineFollow_Timeline__UpdateFunc();
+	void BP_EnabledChanged(bool bEnabled, bool bDoCosmetics);
+	void BP_OnExplosion(bool bDoCosmetics);
+	void ExecuteUbergraph_BP_ElevatorShaft_Breakable(int32 EntryPoint);
+	void explosionTimeline__FinishedFunc();
+	void explosionTimeline__UpdateFunc();
+	void onAllChargesPlaced();
+	void onChargeChanged(int32 newCount);
+	void onServerOnChargesChanged(int32 NewCount);
+	struct FVector perlinRemap(double amplitude, double frequency);
+	void playShake();
+	void ReactToCloset(bool bActorsInCloset, bool bDoCosmetics);
+	void ReceiveBeginPlay();
+	void shakeTimeline__FinishedFunc();
+	void shakeTimeline__UpdateFunc();
+	void spawnExplosionVFX(bool doCosmetics);
+	void toggleLight();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

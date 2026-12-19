@@ -16,19 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function GA_AI_Run.GA_AI_Run_C.K2_OnEndAbility
-// (Event, Protected, BlueprintEvent)
+// Function GA_AI_Run.GA_AI_Run_C.ExecuteUbergraph_GA_AI_Run
+// (Final, UbergraphFunction)
 // Parameters:
-// bool                                    bWasCancelled                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UGA_AI_Run_C::K2_OnEndAbility(bool bWasCancelled)
+void UGA_AI_Run_C::ExecuteUbergraph_GA_AI_Run(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEndAbility", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "GA_AI_Run_C", "ExecuteUbergraph_GA_AI_Run", FuncInfo);
 
-	Params::GA_AI_Run_C_K2_OnEndAbility Parms{};
+	Params::GA_AI_Run_C_ExecuteUbergraph_GA_AI_Run Parms{};
 
-	Parms.bWasCancelled = bWasCancelled;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -46,19 +46,19 @@ void UGA_AI_Run_C::K2_ActivateAbility()
 }
 
 
-// Function GA_AI_Run.GA_AI_Run_C.ExecuteUbergraph_GA_AI_Run
-// (Final, UbergraphFunction)
+// Function GA_AI_Run.GA_AI_Run_C.K2_OnEndAbility
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bWasCancelled                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UGA_AI_Run_C::ExecuteUbergraph_GA_AI_Run(int32 EntryPoint)
+void UGA_AI_Run_C::K2_OnEndAbility(bool bWasCancelled)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "GA_AI_Run_C", "ExecuteUbergraph_GA_AI_Run", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEndAbility", FnName));
 
-	Params::GA_AI_Run_C_ExecuteUbergraph_GA_AI_Run Parms{};
+	Params::GA_AI_Run_C_K2_OnEndAbility Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.bWasCancelled = bWasCancelled;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

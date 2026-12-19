@@ -16,19 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function CableConnectionInterface.CableConnectionInterface_C.WhatCabinetIsConnected
+// Function CableConnectionInterface.CableConnectionInterface_C.CorrectColorToCut
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const class FText&                      NewParam                                               (BlueprintVisible, BlueprintReadOnly, Parm)
+// ECableBox_Color_Enum                    CorrectColorToCut_0                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ABP_SingleCableBox_C*             NewParam                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void ICableConnectionInterface_C::WhatCabinetIsConnected(const class FText& NewParam)
+void ICableConnectionInterface_C::CorrectColorToCut(ECableBox_Color_Enum CorrectColorToCut_0, class ABP_SingleCableBox_C* NewParam)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"WhatCabinetIsConnected", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CorrectColorToCut", FnName));
 
-	Params::CableConnectionInterface_C_WhatCabinetIsConnected Parms{};
+	Params::CableConnectionInterface_C_CorrectColorToCut Parms{};
 
-	Parms.NewParam = std::move(NewParam);
+	Parms.CorrectColorToCut_0 = CorrectColorToCut_0;
+	Parms.NewParam = NewParam;
 
 	AsUObject()->ProcessEvent(Func, &Parms);
 }
@@ -52,21 +54,19 @@ void ICableConnectionInterface_C::FinishedCable(bool CurrentStateOfCableBox)
 }
 
 
-// Function CableConnectionInterface.CableConnectionInterface_C.CorrectColorToCut
+// Function CableConnectionInterface.CableConnectionInterface_C.WhatCabinetIsConnected
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// ECableBox_Color_Enum                    CorrectColorToCut                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class ABP_SingleCableBox_C*             NewParam                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const class FText&                      NewParam                                               (BlueprintVisible, BlueprintReadOnly, Parm)
 
-void ICableConnectionInterface_C::CorrectColorToCut(ECableBox_Color_Enum CorrectColorToCut, class ABP_SingleCableBox_C* NewParam)
+void ICableConnectionInterface_C::WhatCabinetIsConnected(const class FText& NewParam)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CorrectColorToCut", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"WhatCabinetIsConnected", FnName));
 
-	Params::CableConnectionInterface_C_CorrectColorToCut Parms{};
+	Params::CableConnectionInterface_C_WhatCabinetIsConnected Parms{};
 
-	Parms.CorrectColorToCut = CorrectColorToCut;
-	Parms.NewParam = NewParam;
+	Parms.NewParam = std::move(NewParam);
 
 	AsUObject()->ProcessEvent(Func, &Parms);
 }

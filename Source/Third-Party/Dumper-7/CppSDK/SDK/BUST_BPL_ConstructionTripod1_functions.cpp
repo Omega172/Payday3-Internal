@@ -16,46 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BUST_BPL_ConstructionTripod1.BUST_BPL_ConstructionTripod1_C.SetStateFunction
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// Enum_LampStages                         States                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABUST_BPL_ConstructionTripod1_C::SetStateFunction(Enum_LampStages States)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateFunction", FnName));
-
-	Params::BUST_BPL_ConstructionTripod1_C_SetStateFunction Parms{};
-
-	Parms.States = States;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BUST_BPL_ConstructionTripod1.BUST_BPL_ConstructionTripod1_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// int32                                   OldState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewState_OnStateChanged                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABUST_BPL_ConstructionTripod1_C::OnStateChanged(int32 OldState_OnStateChanged, int32 NewState_OnStateChanged, bool bDoCosmetics_OnStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
-
-	Params::BUST_BPL_ConstructionTripod1_C_OnStateChanged Parms{};
-
-	Parms.OldState_OnStateChanged = OldState_OnStateChanged;
-	Parms.NewState_OnStateChanged = NewState_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BUST_BPL_ConstructionTripod1.BUST_BPL_ConstructionTripod1_C.ExecuteUbergraph_BUST_BPL_ConstructionTripod1
 // (Final, UbergraphFunction)
 // Parameters:
@@ -69,6 +29,46 @@ void ABUST_BPL_ConstructionTripod1_C::ExecuteUbergraph_BUST_BPL_ConstructionTrip
 	Params::BUST_BPL_ConstructionTripod1_C_ExecuteUbergraph_BUST_BPL_ConstructionTripod1 Parms{};
 
 	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BUST_BPL_ConstructionTripod1.BUST_BPL_ConstructionTripod1_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABUST_BPL_ConstructionTripod1_C::OnStateChanged(int32 OldState, int32 NewState, bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+
+	Params::BUST_BPL_ConstructionTripod1_C_OnStateChanged Parms{};
+
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BUST_BPL_ConstructionTripod1.BUST_BPL_ConstructionTripod1_C.SetStateFunction
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// Enum_LampStages                         States_0                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABUST_BPL_ConstructionTripod1_C::SetStateFunction(Enum_LampStages States_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStateFunction", FnName));
+
+	Params::BUST_BPL_ConstructionTripod1_C_SetStateFunction Parms{};
+
+	Parms.States_0 = States_0;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

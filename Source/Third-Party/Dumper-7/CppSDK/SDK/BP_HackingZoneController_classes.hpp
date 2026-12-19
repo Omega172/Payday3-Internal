@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -37,16 +37,16 @@ public:
 	class FText                                   RunningText;                                       // 0x0510(0x0010)(Edit, BlueprintVisible)
 
 public:
-	void Sabotaged();
-	void Running();
-	void ReceiveBeginPlay();
-	void Paused();
-	void Inactive();
-	void ExecuteUbergraph_BP_HackingZoneController(int32 EntryPoint);
-	void Done();
-	void Disabled();
-	void BP_OnStateChanged(ESBZTimerState NewState_BP_OnStateChanged, ESBZTimerState OldState_BP_OnStateChanged, bool bDoCosmetics_BP_OnStateChanged);
 	void BndEvt__BP_HackingZoneController_InteractableComponent_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void BP_OnStateChanged(ESBZTimerState NewState, ESBZTimerState OldState, bool bDoCosmetics);
+	void Disabled();
+	void Done();
+	void ExecuteUbergraph_BP_HackingZoneController(int32 EntryPoint);
+	void Inactive();
+	void Paused();
+	void ReceiveBeginPlay();
+	void Running();
+	void Sabotaged();
 
 public:
 	static class UClass* StaticClass()

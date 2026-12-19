@@ -16,18 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_CH_dead_cook.BP_CH_dead_cook_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_CH_dead_cook_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_CH_dead_cook.BP_CH_dead_cook_C.SpawnVariation
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -49,6 +37,18 @@ void ABP_CH_dead_cook_C::SpawnVariation(int32 Index_0, const struct FVector& Loc
 
 	if (NextLocation != nullptr)
 		*NextLocation = std::move(Parms.NextLocation);
+}
+
+
+// Function BP_CH_dead_cook.BP_CH_dead_cook_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_CH_dead_cook_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

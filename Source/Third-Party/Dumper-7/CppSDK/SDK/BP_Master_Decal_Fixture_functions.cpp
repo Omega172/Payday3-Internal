@@ -16,49 +16,13 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Master_Decal_Fixture.BP_Master_Decal_Fixture_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_Master_Decal_Fixture_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Master_Decal_Fixture.BP_Master_Decal_Fixture_C.NextMesh>>
+// Function BP_Master_Decal_Fixture.BP_Master_Decal_Fixture_C.<<PrevMaterial
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_Master_Decal_Fixture_C::NextMesh__()
+void ABP_Master_Decal_Fixture_C::__PrevMaterial()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NextMesh>>", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Master_Decal_Fixture.BP_Master_Decal_Fixture_C.NextMaterial>>
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_Master_Decal_Fixture_C::NextMaterial__()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NextMaterial>>", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Master_Decal_Fixture.BP_Master_Decal_Fixture_C.Build
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_Master_Decal_Fixture_C::Build()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Build", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"<<PrevMaterial", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -76,13 +40,49 @@ void ABP_Master_Decal_Fixture_C::__PrevMesh()
 }
 
 
-// Function BP_Master_Decal_Fixture.BP_Master_Decal_Fixture_C.<<PrevMaterial
+// Function BP_Master_Decal_Fixture.BP_Master_Decal_Fixture_C.Build
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_Master_Decal_Fixture_C::__PrevMaterial()
+void ABP_Master_Decal_Fixture_C::Build()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"<<PrevMaterial", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Build", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Master_Decal_Fixture.BP_Master_Decal_Fixture_C.NextMaterial>>
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Master_Decal_Fixture_C::NextMaterial__()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NextMaterial>>", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Master_Decal_Fixture.BP_Master_Decal_Fixture_C.NextMesh>>
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Master_Decal_Fixture_C::NextMesh__()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NextMesh>>", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Master_Decal_Fixture.BP_Master_Decal_Fixture_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Master_Decal_Fixture_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

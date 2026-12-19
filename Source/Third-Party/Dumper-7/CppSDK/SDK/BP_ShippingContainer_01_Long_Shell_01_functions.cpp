@@ -16,15 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ShippingContainer_01_Long_Shell_01.BP_ShippingContainer_01_Long_Shell_01_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ShippingContainer_01_Long_Shell_01.BP_ShippingContainer_01_Long_Shell_01_C.ExecuteUbergraph_BP_ShippingContainer_01_Long_Shell_01
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ShippingContainer_01_Long_Shell_01_C::UserConstructionScript()
+void ABP_ShippingContainer_01_Long_Shell_01_C::ExecuteUbergraph_BP_ShippingContainer_01_Long_Shell_01(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ShippingContainer_01_Long_Shell_01_C", "ExecuteUbergraph_BP_ShippingContainer_01_Long_Shell_01", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_ShippingContainer_01_Long_Shell_01_C_ExecuteUbergraph_BP_ShippingContainer_01_Long_Shell_01 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -48,21 +54,15 @@ void ABP_ShippingContainer_01_Long_Shell_01_C::setBinaryState(bool state, bool d
 }
 
 
-// Function BP_ShippingContainer_01_Long_Shell_01.BP_ShippingContainer_01_Long_Shell_01_C.ExecuteUbergraph_BP_ShippingContainer_01_Long_Shell_01
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_ShippingContainer_01_Long_Shell_01.BP_ShippingContainer_01_Long_Shell_01_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_ShippingContainer_01_Long_Shell_01_C::ExecuteUbergraph_BP_ShippingContainer_01_Long_Shell_01(int32 EntryPoint)
+void ABP_ShippingContainer_01_Long_Shell_01_C::UserConstructionScript()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ShippingContainer_01_Long_Shell_01_C", "ExecuteUbergraph_BP_ShippingContainer_01_Long_Shell_01", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	Params::BP_ShippingContainer_01_Long_Shell_01_C_ExecuteUbergraph_BP_ShippingContainer_01_Long_Shell_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

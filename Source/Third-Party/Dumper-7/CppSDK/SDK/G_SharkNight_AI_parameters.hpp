@@ -14,6 +14,51 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
+// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature
+// 0x0008 (0x0008 - 0x0000)
+struct G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature final
+{
+public:
+	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature;
+
+// Function G_SharkNight_AI.G_SharkNight_AI_C.EnableEnemyRoofSpawns
+// 0x0001 (0x0001 - 0x0000)
+struct G_SharkNight_AI_C_EnableEnemyRoofSpawns final
+{
+public:
+	bool                                          EnableSpawns;                                      // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_G_SharkNight_AI_C_EnableEnemyRoofSpawns;
+
 // Function G_SharkNight_AI.G_SharkNight_AI_C.ExecuteUbergraph_G_SharkNight_AI
 // 0x0030 (0x0030 - 0x0000)
 struct G_SharkNight_AI_C_ExecuteUbergraph_G_SharkNight_AI final
@@ -31,51 +76,6 @@ public:
 	class APawn*                                  K2Node_ActorBoundEvent_Pawn_3;                     // 0x0028(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_G_SharkNight_AI_C_ExecuteUbergraph_G_SharkNight_AI;
-
-// Function G_SharkNight_AI.G_SharkNight_AI_C.EnableEnemyRoofSpawns
-// 0x0001 (0x0001 - 0x0000)
-struct G_SharkNight_AI_C_EnableEnemyRoofSpawns final
-{
-public:
-	bool                                          EnableSpawns;                                      // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_SharkNight_AI_C_EnableEnemyRoofSpawns;
-
-// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_5_K2Node_ActorBoundEvent_3_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_3_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature;
-
-// Function G_SharkNight_AI.G_SharkNight_AI_C.BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature
-// 0x0008 (0x0008 - 0x0000)
-struct G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature final
-{
-public:
-	class APawn*                                  Pawn;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_G_SharkNight_AI_C_BndEvt__G_SharkNight_AI_SBZPlayerTriggerVolume_0_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

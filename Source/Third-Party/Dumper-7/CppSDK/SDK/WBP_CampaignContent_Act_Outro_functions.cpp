@@ -16,91 +16,37 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.SetEntryState
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// ESBZCampaignEntryState                  NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_CampaignContent_Act_Outro_C::SetEntryState(ESBZCampaignEntryState NewState)
+void UWBP_CampaignContent_Act_Outro_C::BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEntryState", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature", FnName));
 
-	Params::WBP_CampaignContent_Act_Outro_C_SetEntryState Parms{};
+	Params::WBP_CampaignContent_Act_Outro_C_BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature Parms{};
 
-	Parms.NewState = NewState;
+	Parms.Button = Button;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.SetCampaignData
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.ExecuteUbergraph_WBP_CampaignContent_Act_Outro
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// const class USBZCampaignBaseEntryData*  Entry                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_CampaignContent_Act_Outro_C::SetCampaignData(const class USBZCampaignBaseEntryData* Entry)
+void UWBP_CampaignContent_Act_Outro_C::ExecuteUbergraph_WBP_CampaignContent_Act_Outro(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCampaignData", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_CampaignContent_Act_Outro_C", "ExecuteUbergraph_WBP_CampaignContent_Act_Outro", FuncInfo);
 
-	Params::WBP_CampaignContent_Act_Outro_C_SetCampaignData Parms{};
+	Params::WBP_CampaignContent_Act_Outro_C_ExecuteUbergraph_WBP_CampaignContent_Act_Outro Parms{};
 
-	Parms.Entry = Entry;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.PushActScreen
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZCampaignActData*              ActData                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_CampaignContent_Act_Outro_C::PushActScreen(class USBZCampaignActData* ActData)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PushActScreen", FnName));
-
-	Params::WBP_CampaignContent_Act_Outro_C_PushActScreen Parms{};
-
-	Parms.ActData = ActData;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.PrePush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_CampaignContent_Act_Outro_C::PrePush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF(class USBZMenuStackScreenWidget* MenuWidget)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrePush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF", FnName));
-
-	Params::WBP_CampaignContent_Act_Outro_C_PrePush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF Parms{};
-
-	Parms.MenuWidget = MenuWidget;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.PostPush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_CampaignContent_Act_Outro_C::PostPush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF(class USBZMenuStackScreenWidget* MenuWidget)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostPush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF", FnName));
-
-	Params::WBP_CampaignContent_Act_Outro_C_PostPush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF Parms{};
-
-	Parms.MenuWidget = MenuWidget;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -124,37 +70,91 @@ ESBZCampaignEntryState UWBP_CampaignContent_Act_Outro_C::GetEntryState()
 }
 
 
-// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.ExecuteUbergraph_WBP_CampaignContent_Act_Outro
-// (Final, UbergraphFunction, HasDefaults)
+// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.PostPush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_CampaignContent_Act_Outro_C::ExecuteUbergraph_WBP_CampaignContent_Act_Outro(int32 EntryPoint)
+void UWBP_CampaignContent_Act_Outro_C::PostPush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF(class USBZMenuStackScreenWidget* MenuWidget)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_CampaignContent_Act_Outro_C", "ExecuteUbergraph_WBP_CampaignContent_Act_Outro", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostPush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF", FnName));
 
-	Params::WBP_CampaignContent_Act_Outro_C_ExecuteUbergraph_WBP_CampaignContent_Act_Outro Parms{};
+	Params::WBP_CampaignContent_Act_Outro_C_PostPush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.MenuWidget = MenuWidget;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature
-// (BlueprintEvent)
+// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.PrePush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class USBZMenuButton*                   Button                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class USBZMenuStackScreenWidget*        MenuWidget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_CampaignContent_Act_Outro_C::BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature(class USBZMenuButton* Button)
+void UWBP_CampaignContent_Act_Outro_C::PrePush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF(class USBZMenuStackScreenWidget* MenuWidget)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrePush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF", FnName));
 
-	Params::WBP_CampaignContent_Act_Outro_C_BndEvt__WBP_CampaignContent_Act_Outro_WBP_InputActionButton_New_K2Node_ComponentBoundEvent_0_OnMenuButtonSelected__DelegateSignature Parms{};
+	Params::WBP_CampaignContent_Act_Outro_C_PrePush_3AD43A8C4EB12AA0C6DDC2A28BE3CCBF Parms{};
 
-	Parms.Button = Button;
+	Parms.MenuWidget = MenuWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.PushActScreen
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZCampaignActData*              ActData                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_CampaignContent_Act_Outro_C::PushActScreen(class USBZCampaignActData* ActData)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PushActScreen", FnName));
+
+	Params::WBP_CampaignContent_Act_Outro_C_PushActScreen Parms{};
+
+	Parms.ActData = ActData;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.SetCampaignData
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class USBZCampaignBaseEntryData*  Entry                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_CampaignContent_Act_Outro_C::SetCampaignData(const class USBZCampaignBaseEntryData* Entry)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCampaignData", FnName));
+
+	Params::WBP_CampaignContent_Act_Outro_C_SetCampaignData Parms{};
+
+	Parms.Entry = Entry;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_CampaignContent_Act_Outro.WBP_CampaignContent_Act_Outro_C.SetEntryState
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESBZCampaignEntryState                  NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_CampaignContent_Act_Outro_C::SetEntryState(ESBZCampaignEntryState NewState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEntryState", FnName));
+
+	Params::WBP_CampaignContent_Act_Outro_C_SetEntryState Parms{};
+
+	Parms.NewState = NewState;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

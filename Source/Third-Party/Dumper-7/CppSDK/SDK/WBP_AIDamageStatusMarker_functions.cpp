@@ -16,132 +16,74 @@
 
 SDK_NAMESPACE_START
 
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.UpdateHealth
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnArmorChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// double                                  OldHealth                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsSetup                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   OldArmor                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_AIDamageStatusMarker_C::UpdateHealth(double OldHealth, bool bIsSetup)
+void UWBP_AIDamageStatusMarker_C::BP_OnArmorChanged(float OldArmor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHealth", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnArmorChanged", FnName));
 
-	Params::WBP_AIDamageStatusMarker_C_UpdateHealth Parms{};
-
-	Parms.OldHealth = OldHealth;
-	Parms.bIsSetup = bIsSetup;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.UpdateDelayedHealth
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_AIDamageStatusMarker_C::UpdateDelayedHealth()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDelayedHealth", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.UpdateDelayedArmor
-// (BlueprintCallable, BlueprintEvent)
-
-void UWBP_AIDamageStatusMarker_C::UpdateDelayedArmor()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDelayedArmor", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.UpdateArmorHardness
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void UWBP_AIDamageStatusMarker_C::UpdateArmorHardness()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateArmorHardness", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.UpdateArmor
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// double                                  OldArmor                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsSetup                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_AIDamageStatusMarker_C::UpdateArmor(double OldArmor, bool bIsSetup)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateArmor", FnName));
-
-	Params::WBP_AIDamageStatusMarker_C_UpdateArmor Parms{};
+	Params::WBP_AIDamageStatusMarker_C_BP_OnArmorChanged Parms{};
 
 	Parms.OldArmor = OldArmor;
-	Parms.bIsSetup = bIsSetup;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.Setup
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void UWBP_AIDamageStatusMarker_C::Setup()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.SetMaterialParam
-// (Private, BlueprintCallable, BlueprintEvent)
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnArmorHardnessChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// class UImage*                           InImage                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class FName                             InParamName                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double                                  InValue                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   OldArmorHardness                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_AIDamageStatusMarker_C::SetMaterialParam(class UImage* InImage, class FName InParamName, double InValue)
+void UWBP_AIDamageStatusMarker_C::BP_OnArmorHardnessChanged(float OldArmorHardness)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaterialParam", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnArmorHardnessChanged", FnName));
 
-	Params::WBP_AIDamageStatusMarker_C_SetMaterialParam Parms{};
+	Params::WBP_AIDamageStatusMarker_C_BP_OnArmorHardnessChanged Parms{};
 
-	Parms.InImage = InImage;
-	Parms.InParamName = InParamName;
-	Parms.InValue = InValue;
+	Parms.OldArmorHardness = OldArmorHardness;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.GetNormalizedValue
-// (Private, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnArmorMaxChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// double                                  A                                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double                                  InMax                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double                                  ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   OldArmorMax                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-double UWBP_AIDamageStatusMarker_C::GetNormalizedValue(double A, double InMax)
+void UWBP_AIDamageStatusMarker_C::BP_OnArmorMaxChanged(float OldArmorMax)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNormalizedValue", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnArmorMaxChanged", FnName));
 
-	Params::WBP_AIDamageStatusMarker_C_GetNormalizedValue Parms{};
+	Params::WBP_AIDamageStatusMarker_C_BP_OnArmorMaxChanged Parms{};
 
-	Parms.A = A;
-	Parms.InMax = InMax;
+	Parms.OldArmorMax = OldArmorMax;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnFadeOutChanged
+// (Event, Protected, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bInIsFadeOut                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+bool UWBP_AIDamageStatusMarker_C::BP_OnFadeOutChanged(bool bInIsFadeOut)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnFadeOutChanged", FnName));
+
+	Params::WBP_AIDamageStatusMarker_C_BP_OnFadeOutChanged Parms{};
+
+	Parms.bInIsFadeOut = bInIsFadeOut;
 
 	UObject::ProcessEvent(Func, &Parms);
 
@@ -149,19 +91,55 @@ double UWBP_AIDamageStatusMarker_C::GetNormalizedValue(double A, double InMax)
 }
 
 
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.ExecuteUbergraph_WBP_AIDamageStatusMarker
-// (Final, UbergraphFunction, HasDefaults)
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnHealthChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   OldHealth                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_AIDamageStatusMarker_C::ExecuteUbergraph_WBP_AIDamageStatusMarker(int32 EntryPoint)
+void UWBP_AIDamageStatusMarker_C::BP_OnHealthChanged(float OldHealth)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "WBP_AIDamageStatusMarker_C", "ExecuteUbergraph_WBP_AIDamageStatusMarker", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHealthChanged", FnName));
 
-	Params::WBP_AIDamageStatusMarker_C_ExecuteUbergraph_WBP_AIDamageStatusMarker Parms{};
+	Params::WBP_AIDamageStatusMarker_C_BP_OnHealthChanged Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.OldHealth = OldHealth;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnHealthMaxChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// float                                   OldHealthMax                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_AIDamageStatusMarker_C::BP_OnHealthMaxChanged(float OldHealthMax)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHealthMaxChanged", FnName));
+
+	Params::WBP_AIDamageStatusMarker_C_BP_OnHealthMaxChanged Parms{};
+
+	Parms.OldHealthMax = OldHealthMax;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_SetData
+// (Event, Protected, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FSBZMarkerRuntime&         Data                                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
+
+void UWBP_AIDamageStatusMarker_C::BP_SetData(const struct FSBZMarkerRuntime& Data)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_SetData", FnName));
+
+	Params::WBP_AIDamageStatusMarker_C_BP_SetData Parms{};
+
+	Parms.Data = std::move(Data);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -191,74 +169,40 @@ void UWBP_AIDamageStatusMarker_C::CheckAndUpdateDelayedTimer(const struct FTimer
 }
 
 
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_SetData
-// (Event, Protected, HasOutParams, BlueprintEvent)
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.ExecuteUbergraph_WBP_AIDamageStatusMarker
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// const struct FSBZMarkerRuntime&         Data_BP_SetData                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_AIDamageStatusMarker_C::BP_SetData(const struct FSBZMarkerRuntime& Data_BP_SetData)
+void UWBP_AIDamageStatusMarker_C::ExecuteUbergraph_WBP_AIDamageStatusMarker(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_SetData", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "WBP_AIDamageStatusMarker_C", "ExecuteUbergraph_WBP_AIDamageStatusMarker", FuncInfo);
 
-	Params::WBP_AIDamageStatusMarker_C_BP_SetData Parms{};
+	Params::WBP_AIDamageStatusMarker_C_ExecuteUbergraph_WBP_AIDamageStatusMarker Parms{};
 
-	Parms.Data_BP_SetData = std::move(Data_BP_SetData);
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnHealthMaxChanged
-// (Event, Protected, BlueprintEvent)
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.GetNormalizedValue
+// (Private, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// float                                   OldHealthMax_BP_OnHealthMaxChanged                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  A                                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  InMax                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_AIDamageStatusMarker_C::BP_OnHealthMaxChanged(float OldHealthMax_BP_OnHealthMaxChanged)
+double UWBP_AIDamageStatusMarker_C::GetNormalizedValue(double A, double InMax)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHealthMaxChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNormalizedValue", FnName));
 
-	Params::WBP_AIDamageStatusMarker_C_BP_OnHealthMaxChanged Parms{};
+	Params::WBP_AIDamageStatusMarker_C_GetNormalizedValue Parms{};
 
-	Parms.OldHealthMax_BP_OnHealthMaxChanged = OldHealthMax_BP_OnHealthMaxChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnHealthChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// float                                   OldHealth_BP_OnHealthChanged                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_AIDamageStatusMarker_C::BP_OnHealthChanged(float OldHealth_BP_OnHealthChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHealthChanged", FnName));
-
-	Params::WBP_AIDamageStatusMarker_C_BP_OnHealthChanged Parms{};
-
-	Parms.OldHealth_BP_OnHealthChanged = OldHealth_BP_OnHealthChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnFadeOutChanged
-// (Event, Protected, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bInIsFadeOut_BP_OnFadeOutChanged                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    ReturnValue_BP_OnFadeOutChanged                        (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-bool UWBP_AIDamageStatusMarker_C::BP_OnFadeOutChanged(bool bInIsFadeOut_BP_OnFadeOutChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnFadeOutChanged", FnName));
-
-	Params::WBP_AIDamageStatusMarker_C_BP_OnFadeOutChanged Parms{};
-
-	Parms.bInIsFadeOut_BP_OnFadeOutChanged = bInIsFadeOut_BP_OnFadeOutChanged;
+	Parms.A = A;
+	Parms.InMax = InMax;
 
 	UObject::ProcessEvent(Func, &Parms);
 
@@ -266,55 +210,111 @@ bool UWBP_AIDamageStatusMarker_C::BP_OnFadeOutChanged(bool bInIsFadeOut_BP_OnFad
 }
 
 
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnArmorMaxChanged
-// (Event, Protected, BlueprintEvent)
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.SetMaterialParam
+// (Private, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// float                                   OldArmorMax_BP_OnArmorMaxChanged                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UImage*                           InImage                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class FName                             InParamName                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  InValue                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_AIDamageStatusMarker_C::BP_OnArmorMaxChanged(float OldArmorMax_BP_OnArmorMaxChanged)
+void UWBP_AIDamageStatusMarker_C::SetMaterialParam(class UImage* InImage, class FName InParamName, double InValue)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnArmorMaxChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaterialParam", FnName));
 
-	Params::WBP_AIDamageStatusMarker_C_BP_OnArmorMaxChanged Parms{};
+	Params::WBP_AIDamageStatusMarker_C_SetMaterialParam Parms{};
 
-	Parms.OldArmorMax_BP_OnArmorMaxChanged = OldArmorMax_BP_OnArmorMaxChanged;
+	Parms.InImage = InImage;
+	Parms.InParamName = InParamName;
+	Parms.InValue = InValue;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnArmorHardnessChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// float                                   OldArmorHardness_BP_OnArmorHardnessChanged             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.Setup
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void UWBP_AIDamageStatusMarker_C::BP_OnArmorHardnessChanged(float OldArmorHardness_BP_OnArmorHardnessChanged)
+void UWBP_AIDamageStatusMarker_C::Setup()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnArmorHardnessChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup", FnName));
 
-	Params::WBP_AIDamageStatusMarker_C_BP_OnArmorHardnessChanged Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.OldArmorHardness_BP_OnArmorHardnessChanged = OldArmorHardness_BP_OnArmorHardnessChanged;
+
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.UpdateArmor
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// double                                  OldArmor                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsSetup                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_AIDamageStatusMarker_C::UpdateArmor(double OldArmor, bool bIsSetup)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateArmor", FnName));
+
+	Params::WBP_AIDamageStatusMarker_C_UpdateArmor Parms{};
+
+	Parms.OldArmor = OldArmor;
+	Parms.bIsSetup = bIsSetup;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.BP_OnArmorChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// float                                   OldArmor_BP_OnArmorChanged                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.UpdateArmorHardness
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 
-void UWBP_AIDamageStatusMarker_C::BP_OnArmorChanged(float OldArmor_BP_OnArmorChanged)
+void UWBP_AIDamageStatusMarker_C::UpdateArmorHardness()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnArmorChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateArmorHardness", FnName));
 
-	Params::WBP_AIDamageStatusMarker_C_BP_OnArmorChanged Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.OldArmor_BP_OnArmorChanged = OldArmor_BP_OnArmorChanged;
+
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.UpdateDelayedArmor
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_AIDamageStatusMarker_C::UpdateDelayedArmor()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDelayedArmor", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.UpdateDelayedHealth
+// (BlueprintCallable, BlueprintEvent)
+
+void UWBP_AIDamageStatusMarker_C::UpdateDelayedHealth()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDelayedHealth", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_AIDamageStatusMarker.WBP_AIDamageStatusMarker_C.UpdateHealth
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// double                                  OldHealth                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsSetup                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_AIDamageStatusMarker_C::UpdateHealth(double OldHealth, bool bIsSetup)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHealth", FnName));
+
+	Params::WBP_AIDamageStatusMarker_C_UpdateHealth Parms{};
+
+	Parms.OldHealth = OldHealth;
+	Parms.bIsSetup = bIsSetup;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

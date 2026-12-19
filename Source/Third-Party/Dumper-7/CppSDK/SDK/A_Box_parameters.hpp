@@ -17,16 +17,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function A_Box.A_Box_C.HeistStateChanged
-// 0x0002 (0x0002 - 0x0000)
-struct A_Box_C_HeistStateChanged final
-{
-public:
-	EPD3HeistState                                OldHeistState_HeistStateChanged;                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPD3HeistState                                CurrentHeistState_HeistStateChanged;               // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_A_Box_C_HeistStateChanged;
-
 // Function A_Box.A_Box_C.ExecuteUbergraph_A_Box
 // 0x00B0 (0x00B0 - 0x0000)
 struct A_Box_C_ExecuteUbergraph_A_Box final
@@ -53,6 +43,16 @@ public:
 	int32                                         CallFunc_PostEvent_ReturnValue_6;                  // 0x00AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_A_Box_C_ExecuteUbergraph_A_Box;
+
+// Function A_Box.A_Box_C.HeistStateChanged
+// 0x0002 (0x0002 - 0x0000)
+struct A_Box_C_HeistStateChanged final
+{
+public:
+	EPD3HeistState                                OldHeistState;                                     // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPD3HeistState                                CurrentHeistState;                                 // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_A_Box_C_HeistStateChanged;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

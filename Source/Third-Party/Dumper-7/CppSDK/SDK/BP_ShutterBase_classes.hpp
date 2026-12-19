@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -36,13 +36,13 @@ public:
 	double                                        animStartGameTime;                                 // 0x0398(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void UserConstructionScript();
-	void SetStateFunction(ESBZVehicleDoorState State, bool animateOpening);
-	void setShutterCollision(bool open);
-	void open_timeline__UpdateFunc();
-	void open_timeline__FinishedFunc();
-	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
 	void ExecuteUbergraph_BP_ShutterBase(int32 EntryPoint);
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void open_timeline__FinishedFunc();
+	void open_timeline__UpdateFunc();
+	void setShutterCollision(bool open);
+	void SetStateFunction(ESBZVehicleDoorState State, bool animateOpening);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

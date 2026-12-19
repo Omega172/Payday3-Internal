@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_WallModernLamp.BPL_WallModernLamp_C.ExecuteUbergraph_BPL_WallModernLamp
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPL_WallModernLamp_C::ExecuteUbergraph_BPL_WallModernLamp(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_WallModernLamp_C", "ExecuteUbergraph_BPL_WallModernLamp", FuncInfo);
-
-	Params::BPL_WallModernLamp_C_ExecuteUbergraph_BPL_WallModernLamp Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_WallModernLamp.BPL_WallModernLamp_C.BndEvt__BPL_WallModernLamp_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPL_WallModernLamp_C::BndEvt__BPL_WallModernLamp_SBZCosmeticDestruction_K2
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_WallModernLamp.BPL_WallModernLamp_C.ExecuteUbergraph_BPL_WallModernLamp
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPL_WallModernLamp_C::ExecuteUbergraph_BPL_WallModernLamp(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_WallModernLamp_C", "ExecuteUbergraph_BPL_WallModernLamp", FuncInfo);
+
+	Params::BPL_WallModernLamp_C_ExecuteUbergraph_BPL_WallModernLamp Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

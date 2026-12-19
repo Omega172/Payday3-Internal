@@ -26,9 +26,9 @@ public:
 	TArray<class UStaticMeshComponent*>           StaticMeshArray;                                   // 0x03A8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
 
 public:
-	void UserConstructionScript();
-	void ExecuteUbergraph_BP_DigitPassword_Parent(int32 EntryPoint);
 	void BP_SetCode(class UWidgetComponent* Widget, const TArray<int32>& CodeArrayToShow);
+	void ExecuteUbergraph_BP_DigitPassword_Parent(int32 EntryPoint);
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -16,48 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Chus_RectangularSkylight.BP_Chus_RectangularSkylight_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_Chus_RectangularSkylight_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Chus_RectangularSkylight.BP_Chus_RectangularSkylight_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_Chus_RectangularSkylight_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Chus_RectangularSkylight.BP_Chus_RectangularSkylight_C.ExecuteUbergraph_BP_Chus_RectangularSkylight
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Chus_RectangularSkylight_C::ExecuteUbergraph_BP_Chus_RectangularSkylight(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_Chus_RectangularSkylight_C", "ExecuteUbergraph_BP_Chus_RectangularSkylight", FuncInfo);
-
-	Params::BP_Chus_RectangularSkylight_C_ExecuteUbergraph_BP_Chus_RectangularSkylight Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_Chus_RectangularSkylight.BP_Chus_RectangularSkylight_C.BndEvt__BP_Chus_RectangularSkylight_PropDamage_K2Node_ComponentBoundEvent_1_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -79,6 +37,48 @@ void ABP_Chus_RectangularSkylight_C::BndEvt__BP_Chus_RectangularSkylight_PropDam
 	Parms.DamageContext = std::move(DamageContext);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Chus_RectangularSkylight.BP_Chus_RectangularSkylight_C.ExecuteUbergraph_BP_Chus_RectangularSkylight
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Chus_RectangularSkylight_C::ExecuteUbergraph_BP_Chus_RectangularSkylight(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_Chus_RectangularSkylight_C", "ExecuteUbergraph_BP_Chus_RectangularSkylight", FuncInfo);
+
+	Params::BP_Chus_RectangularSkylight_C_ExecuteUbergraph_BP_Chus_RectangularSkylight Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Chus_RectangularSkylight.BP_Chus_RectangularSkylight_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_Chus_RectangularSkylight_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Chus_RectangularSkylight.BP_Chus_RectangularSkylight_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_Chus_RectangularSkylight_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

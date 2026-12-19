@@ -17,20 +17,23 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass WBP_CustomSpriteInputKey.WBP_CustomSpriteInputKey_C
-// 0x0018 (0x0330 - 0x0318)
+// 0x0020 (0x0338 - 0x0318)
 class UWBP_CustomSpriteInputKey_C final : public USBZInputKeyWidget
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0318(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class UImage*                                 Img_SpriteIcon;                                    // 0x0320(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UPaperSprite*                           SpritePreview;                                     // 0x0328(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UTextBlock*                             Text_KeyName;                                      // 0x0328(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, InstancedReference, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UPaperSprite*                           SpritePreview;                                     // 0x0330(0x0008)(Edit, BlueprintVisible, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_WBP_CustomSpriteInputKey(int32 EntryPoint);
 	void OnKeyIconChanged(class UPaperSprite* NewActionKeyIcon);
+	void OnKeyNameChanged(const class FString& NewActionKeyName);
 	void PreConstruct(bool IsDesignTime);
 	void SetInverted(bool bInInverted);
 	void SetSprite(const class UPaperSprite* Sprite);
+	void UpdateKeyNameColor();
 
 public:
 	static class UClass* StaticClass()

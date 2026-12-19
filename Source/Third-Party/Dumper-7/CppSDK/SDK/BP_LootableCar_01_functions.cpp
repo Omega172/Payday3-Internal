@@ -16,109 +16,178 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_LootableCar_01.BP_LootableCar_01_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_LootableCar_01.BP_LootableCar_01_C.BndEvt__BP_LootableCar_01_LookAtTrigger_K2Node_ComponentBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LootableCar_01_C::UserConstructionScript()
+void ABP_LootableCar_01_C::BndEvt__BP_LootableCar_01_LookAtTrigger_K2Node_ComponentBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LootableCar_01_LookAtTrigger_K2Node_ComponentBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::BP_LootableCar_01_C_BndEvt__BP_LootableCar_01_LookAtTrigger_K2Node_ComponentBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LootableCar_01.BP_LootableCar_01_C.BndEvt__BP_LootableCar_01_variation_SBZIntState_K2Node_ComponentBoundEvent_2_SBZIntStateChangedSignature__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LootableCar_01_C::BndEvt__BP_LootableCar_01_variation_SBZIntState_K2Node_ComponentBoundEvent_2_SBZIntStateChangedSignature__DelegateSignature(int32 OldState, int32 NewState, bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LootableCar_01_variation_SBZIntState_K2Node_ComponentBoundEvent_2_SBZIntStateChangedSignature__DelegateSignature", FnName));
+
+	Params::BP_LootableCar_01_C_BndEvt__BP_LootableCar_01_variation_SBZIntState_K2Node_ComponentBoundEvent_2_SBZIntStateChangedSignature__DelegateSignature Parms{};
+
+	Parms.OldState = OldState;
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LootableCar_01.BP_LootableCar_01_C.BndEvt__BP_LootableCar_01_waypoint_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// bool                                    bState_0                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LootableCar_01_C::BndEvt__BP_LootableCar_01_waypoint_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState_0, bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LootableCar_01_waypoint_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature", FnName));
+
+	Params::BP_LootableCar_01_C_BndEvt__BP_LootableCar_01_waypoint_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature Parms{};
+
+	Parms.bState_0 = bState_0;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LootableCar_01.BP_LootableCar_01_C.destroyUnusedLoot
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_LootableCar_01_C::destroyUnusedLoot()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"destroyUnusedLoot", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_LootableCar_01.BP_LootableCar_01_C.setWaypoint
+// Function BP_LootableCar_01.BP_LootableCar_01_C.ExecuteUbergraph_BP_LootableCar_01
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LootableCar_01_C::ExecuteUbergraph_BP_LootableCar_01(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_LootableCar_01_C", "ExecuteUbergraph_BP_LootableCar_01", FuncInfo);
+
+	Params::BP_LootableCar_01_C_ExecuteUbergraph_BP_LootableCar_01 Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LootableCar_01.BP_LootableCar_01_C.firstInteraction
 // (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LootableCar_01_C::setWaypoint(bool enabled)
+void ABP_LootableCar_01_C::firstInteraction()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setWaypoint", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"firstInteraction", FnName));
 
-	Params::BP_LootableCar_01_C_setWaypoint Parms{};
-
-	Parms.enabled = enabled;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_LootableCar_01.BP_LootableCar_01_C.setLowerPartsInteractable
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_LootableCar_01.BP_LootableCar_01_C.GetMarkerText
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
 
-void ABP_LootableCar_01_C::setLowerPartsInteractable(bool enabled)
+class FText ABP_LootableCar_01_C::GetMarkerText()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setLowerPartsInteractable", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerText", FnName));
 
-	Params::BP_LootableCar_01_C_setLowerPartsInteractable Parms{};
-
-	Parms.enabled = enabled;
+	Params::BP_LootableCar_01_C_GetMarkerText Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 
-// Function BP_LootableCar_01.BP_LootableCar_01_C.setLootablePart
+// Function BP_LootableCar_01.BP_LootableCar_01_C.hiddenAreaUncovered
+// (Private, BlueprintCallable, BlueprintEvent)
+
+void ABP_LootableCar_01_C::hiddenAreaUncovered()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"hiddenAreaUncovered", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_LootableCar_01.BP_LootableCar_01_C.isEverythingLooted
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool*                                   allLooted                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LootableCar_01_C::isEverythingLooted(bool* allLooted)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"isEverythingLooted", FnName));
+
+	Params::BP_LootableCar_01_C_isEverythingLooted Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (allLooted != nullptr)
+		*allLooted = Parms.allLooted;
+}
+
+
+// Function BP_LootableCar_01.BP_LootableCar_01_C.lootPickedUp
 // (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// E_LootableCarPart                       part                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    lootable                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    secondaryType                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LootableCar_01_C::setLootablePart(E_LootableCarPart part, bool lootable, bool secondaryType)
+void ABP_LootableCar_01_C::lootPickedUp()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setLootablePart", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"lootPickedUp", FnName));
 
-	Params::BP_LootableCar_01_C_setLootablePart Parms{};
-
-	Parms.part = part;
-	Parms.lootable = lootable;
-	Parms.secondaryType = secondaryType;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_LootableCar_01.BP_LootableCar_01_C.setLookAtTrigger
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bEnabled                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_LootableCar_01.BP_LootableCar_01_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_LootableCar_01_C::setLookAtTrigger(bool bEnabled)
+void ABP_LootableCar_01_C::ReceiveBeginPlay()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setLookAtTrigger", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_LootableCar_01_C_setLookAtTrigger Parms{};
-
-	Parms.bEnabled = bEnabled;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LootableCar_01.BP_LootableCar_01_C.setInteraction
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LootableCar_01_C::setInteraction(bool enabled)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setInteraction", FnName));
-
-	Params::BP_LootableCar_01_C_setInteraction Parms{};
-
-	Parms.enabled = enabled;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -148,178 +217,109 @@ void ABP_LootableCar_01_C::searchPart(E_LootableCarPart part, bool fullySearched
 }
 
 
-// Function BP_LootableCar_01.BP_LootableCar_01_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_LootableCar_01.BP_LootableCar_01_C.setInteraction
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LootableCar_01_C::ReceiveBeginPlay()
+void ABP_LootableCar_01_C::setInteraction(bool enabled)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setInteraction", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_LootableCar_01_C_setInteraction Parms{};
+
+	Parms.enabled = enabled;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_LootableCar_01.BP_LootableCar_01_C.lootPickedUp
+// Function BP_LootableCar_01.BP_LootableCar_01_C.setLookAtTrigger
 // (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_LootableCar_01_C::lootPickedUp()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"lootPickedUp", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LootableCar_01.BP_LootableCar_01_C.isEverythingLooted
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool*                                   allLooted                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bEnabled                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LootableCar_01_C::isEverythingLooted(bool* allLooted)
+void ABP_LootableCar_01_C::setLookAtTrigger(bool bEnabled)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"isEverythingLooted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setLookAtTrigger", FnName));
 
-	Params::BP_LootableCar_01_C_isEverythingLooted Parms{};
+	Params::BP_LootableCar_01_C_setLookAtTrigger Parms{};
+
+	Parms.bEnabled = bEnabled;
 
 	UObject::ProcessEvent(Func, &Parms);
-
-	if (allLooted != nullptr)
-		*allLooted = Parms.allLooted;
 }
 
 
-// Function BP_LootableCar_01.BP_LootableCar_01_C.hiddenAreaUncovered
-// (Private, BlueprintCallable, BlueprintEvent)
-
-void ABP_LootableCar_01_C::hiddenAreaUncovered()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"hiddenAreaUncovered", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LootableCar_01.BP_LootableCar_01_C.GetMarkerText
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
-
-class FText ABP_LootableCar_01_C::GetMarkerText()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerText", FnName));
-
-	Params::BP_LootableCar_01_C_GetMarkerText Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BP_LootableCar_01.BP_LootableCar_01_C.firstInteraction
+// Function BP_LootableCar_01.BP_LootableCar_01_C.setLootablePart
 // (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// E_LootableCarPart                       part                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    lootable                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    secondaryType                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LootableCar_01_C::firstInteraction()
+void ABP_LootableCar_01_C::setLootablePart(E_LootableCarPart part, bool lootable, bool secondaryType)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"firstInteraction", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setLootablePart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
-}
+	Params::BP_LootableCar_01_C_setLootablePart Parms{};
 
-
-// Function BP_LootableCar_01.BP_LootableCar_01_C.ExecuteUbergraph_BP_LootableCar_01
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LootableCar_01_C::ExecuteUbergraph_BP_LootableCar_01(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_LootableCar_01_C", "ExecuteUbergraph_BP_LootableCar_01", FuncInfo);
-
-	Params::BP_LootableCar_01_C_ExecuteUbergraph_BP_LootableCar_01 Parms{};
-
-	Parms.EntryPoint = EntryPoint;
+	Parms.part = part;
+	Parms.lootable = lootable;
+	Parms.secondaryType = secondaryType;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_LootableCar_01.BP_LootableCar_01_C.destroyUnusedLoot
+// Function BP_LootableCar_01.BP_LootableCar_01_C.setLowerPartsInteractable
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LootableCar_01_C::setLowerPartsInteractable(bool enabled)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setLowerPartsInteractable", FnName));
+
+	Params::BP_LootableCar_01_C_setLowerPartsInteractable Parms{};
+
+	Parms.enabled = enabled;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LootableCar_01.BP_LootableCar_01_C.setWaypoint
 // (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_LootableCar_01_C::destroyUnusedLoot()
+void ABP_LootableCar_01_C::setWaypoint(bool enabled)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"destroyUnusedLoot", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setWaypoint", FnName));
+
+	Params::BP_LootableCar_01_C_setWaypoint Parms{};
+
+	Parms.enabled = enabled;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LootableCar_01.BP_LootableCar_01_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_LootableCar_01_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LootableCar_01.BP_LootableCar_01_C.BndEvt__BP_LootableCar_01_waypoint_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// bool                                    bState                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LootableCar_01_C::BndEvt__BP_LootableCar_01_waypoint_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState, bool bDoCosmetics)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LootableCar_01_waypoint_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature", FnName));
-
-	Params::BP_LootableCar_01_C_BndEvt__BP_LootableCar_01_waypoint_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature Parms{};
-
-	Parms.bState = bState;
-	Parms.bDoCosmetics = bDoCosmetics;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LootableCar_01.BP_LootableCar_01_C.BndEvt__BP_LootableCar_01_variation_SBZIntState_K2Node_ComponentBoundEvent_2_SBZIntStateChangedSignature__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// int32                                   OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LootableCar_01_C::BndEvt__BP_LootableCar_01_variation_SBZIntState_K2Node_ComponentBoundEvent_2_SBZIntStateChangedSignature__DelegateSignature(int32 OldState, int32 NewState, bool bDoCosmetics)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LootableCar_01_variation_SBZIntState_K2Node_ComponentBoundEvent_2_SBZIntStateChangedSignature__DelegateSignature", FnName));
-
-	Params::BP_LootableCar_01_C_BndEvt__BP_LootableCar_01_variation_SBZIntState_K2Node_ComponentBoundEvent_2_SBZIntStateChangedSignature__DelegateSignature Parms{};
-
-	Parms.OldState = OldState;
-	Parms.NewState = NewState;
-	Parms.bDoCosmetics = bDoCosmetics;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LootableCar_01.BP_LootableCar_01_C.BndEvt__BP_LootableCar_01_LookAtTrigger_K2Node_ComponentBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LootableCar_01_C::BndEvt__BP_LootableCar_01_LookAtTrigger_K2Node_ComponentBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_LootableCar_01_LookAtTrigger_K2Node_ComponentBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::BP_LootableCar_01_C_BndEvt__BP_LootableCar_01_LookAtTrigger_K2Node_ComponentBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 

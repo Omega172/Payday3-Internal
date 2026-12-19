@@ -29,11 +29,11 @@ public:
 	TMulticastInlineDelegate<void()>              onPickedUp;                                        // 0x0380(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void Show_GasCanister();
-	void OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged);
-	void Hide_GasCanister();
-	void ExecuteUbergraph_BP_SleepingGasCanister(int32 EntryPoint);
 	void BndEvt__BP_SleepingGasCanister_SBZInteractable_K2Node_ComponentBoundEvent_1_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void ExecuteUbergraph_BP_SleepingGasCanister(int32 EntryPoint);
+	void Hide_GasCanister();
+	void OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics);
+	void Show_GasCanister();
 
 public:
 	static class UClass* StaticClass()

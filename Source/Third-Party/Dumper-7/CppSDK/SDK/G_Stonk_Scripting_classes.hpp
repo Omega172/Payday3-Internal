@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "Starbreeze_structs.hpp"
 #include "Starbreeze_classes.hpp"
 
@@ -146,162 +146,162 @@ public:
 	bool                                          GotCodeWhileSabbotaged;                            // 0x04F7(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          USBPlacedInBooth;                                  // 0x04F8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4F9[0x7];                                      // 0x04F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ASBZObjective*                          SBZObjective_GetDownToExchange_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0500(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class AAkAmbientSound*                        AkAmbientSound_Alarm1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0508(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_SearchPowerbox1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0510(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_EscapePONR_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0518(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0520(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0528(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_AmmoLeft_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0530(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_AmmoRight_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0538(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_DoctorBag_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0540(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_ArmorBag_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0548(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_AmmoBag_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0550(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_ZiplineDrop_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0558(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Zipline1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0560(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_PPZipline_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0568(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Zipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0570(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Zipline_C*                          BP_Zipline1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0578(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_Zipline1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0580(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_Zipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0588(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0590(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0598(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_PlayerNearEscape_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_EscapeHelicopter_C*                 BP_EscapeHelicopter1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Escape_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Escape_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_Escape_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_PlayerNearEscape_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_SecureAllOpt_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_ElevatorZipline1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_FindPower_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_ForceOpenElevator_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_ElevatorZipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_ElevatorZipline3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ElevatorDoor_ControlPanel_C*        BP_ControlPanelElevator11_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0600(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineStash1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0608(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineStash2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0610(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineStash3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0618(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_ZiplineDropRoof3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0620(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_ZiplineDropRoof2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0628(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_ZiplineDropRoof_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0630(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ElevatorDoor_ControlPanel_C*        BP_ControlPanelElevator12_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0638(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_ElevatorDoor_ControlPanel_C*        BP_ControlPanelElevator13_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0640(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_SetupZipline_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0648(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerBottomElevator3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0650(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerBottomElevator2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0658(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerBottomElevator1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0660(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_ShortTreatyStock_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0668(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LocateOffice1QR_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0670(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LocateOffice2QR_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0678(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_ObjectivesFromfloor_1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0680(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DestoyAllQRPhones_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0688(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DestoyAllRFIDtags_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0690(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DestoyAllQRReaders_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0698(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_DestoyAllRFIDReaders_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_HackPingComputer_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_DAT_ElectricBox_01_C*               BP_DAT_ElectricBox_01_2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_DAT_ElectricBox_01_C*               BP_DAT_ElectricBox_2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_DAT_ElectricBox_01_C*               BP_DAT_ElectricBox_3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_DAT_ElectricBox_01_C*               BP_DAT_ElectricBox_4_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack21_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack11_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack13_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack12_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack23_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack22_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_SearchPapers_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0700(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_BrokeInOffice2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0708(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_BrokeInOffice1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0710(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_BrokerOffice12_6_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0718(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_BrokerOffice11_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0720(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_BreachExchangeControl_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0728(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_ControllRoom2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0730(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_ControllRoom1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0738(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LoadUSBIntoControl_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0740(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_FOR_USBDrive_C*                     BP_FOR_USBDriveControl2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0748(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_FOR_USBDrive_C*                     BP_FOR_USBDriveControl1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0750(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_QuestionControl2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0758(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_QuestionControl1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0760(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_ManipulateCircuitBreakers_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0768(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_FindLabelCurcit_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0770(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_SearchPaper2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0778(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_SearchPaper1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0780(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_OverrideCircuit_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0788(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_ConfirmCircuitShutdown_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0790(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_FindZipline_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0798(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LocateControllRoom_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_ShutDownMarket_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerStartGroup*                   SBZPlayerStartGroup3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerStartGroup*                   SBZPlayerStartGroup2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerStartGroup*                   SBZPlayerStartGroup1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_EMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_EMPDropoff1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_EMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_PlaceActivateEMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_PickUpUSB_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_EMPTrap_TEST_C*                     BP_EMPTrap_TEST_2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_WaitEMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZModifiableTimer*                    SBZModifiableTimer_EMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0800(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_EMPDeviceInteract1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0808(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoElevator1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0810(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoElevator2_5_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0818(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoElevator3_7_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0820(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0828(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator2_3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0830(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator3_5_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0838(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoElevator1_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0840(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoElevator2_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0848(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoElevator3_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0850(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZTrafficSpline*                      SBZTrafficSpline_EscapeStealth_FlyIn_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0858(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_GotoRoof_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0860(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZModifiableTimer*                    SBZModifiableTimer_PONR_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0868(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator1_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0870(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator2_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0878(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator3_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0880(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoRoof_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0888(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZTrafficSpline*                      SBZTrafficSpline_EscapeLoud_FlyIn_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0890(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_MoveCrane_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0898(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LocateAndActivateTransmitter_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_LootdropDevice11_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_GetToRoof_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_LocateSetupDish_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_Escape_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Escape_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_Escape_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_EscapeDefault_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_Device11_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Device1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack14_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack15_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack16_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0900(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack24_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0908(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack25_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0910(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_PaperStack_C*                       BP_PaperStack26_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0918(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_EMPBagLocation2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0920(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_PickUpEMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0928(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_EMPsStorage2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0930(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_EMPsStorage1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0938(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_EMPBagLocation1_3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0940(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer6_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0948(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer5_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0950(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer4_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0958(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0960(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0968(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0970(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineExchange1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0978(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineExchange2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0980(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZObjective*                          SBZObjective_PrepareEscape_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0988(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_UP_Zipline_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0990(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_UP_Zipline1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0998(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_UP_ElevatorZipline_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_UP_Zipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_UP_Zipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_UP_ElevatorZipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_UP_Zipline3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ASBZWaypoint*                           SBZWaypoint_UP_Zipline3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_MarkerZone_C*                       BP_MarkerZone_UP_ElevatorZipline3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class ABP_Zipline_BasesOnly_C*                BP_Zipline_Up_BasesOnly_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Zipline_BasesOnly_C*                BP_Zipline_Up_BasesOnly3_0_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0500(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_GetDownToExchange_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0508(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class AAkAmbientSound*                        AkAmbientSound_Alarm1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0510(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_SearchPowerbox1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0518(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_EscapePONR_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0520(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0528(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0530(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_AmmoLeft_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0538(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_AmmoRight_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0540(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_DoctorBag_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0548(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_ArmorBag_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0550(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_PP_AmmoBag_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0558(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_ZiplineDrop_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0560(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Zipline1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0568(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_PPZipline_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0570(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Zipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0578(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_Zipline_C*                          BP_Zipline1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0580(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_Zipline1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0588(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_Zipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0590(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0598(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Lootdrop_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_PlayerNearEscape_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_EscapeHelicopter_C*                 BP_EscapeHelicopter1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Escape_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Escape_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_Escape_Stealth_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggeredVoiceVolume*         SBZPlayerTriggeredVoiceVolume_PlayerNearEscape_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_SecureAllOpt_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_ElevatorZipline1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_FindPower_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_ForceOpenElevator_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_ElevatorZipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x05F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_ElevatorZipline3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0600(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ElevatorDoor_ControlPanel_C*        BP_ControlPanelElevator11_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0608(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineStash1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0610(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineStash2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0618(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineStash3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0620(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_ZiplineDropRoof3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0628(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_ZiplineDropRoof2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0630(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_ZiplineDropRoof_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0638(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ElevatorDoor_ControlPanel_C*        BP_ControlPanelElevator12_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0640(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_ElevatorDoor_ControlPanel_C*        BP_ControlPanelElevator13_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0648(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_SetupZipline_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0650(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerBottomElevator3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0658(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerBottomElevator2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0660(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerBottomElevator1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0668(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_ShortTreatyStock_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0670(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LocateOffice1QR_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0678(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LocateOffice2QR_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0680(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_ObjectivesFromfloor_1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0688(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DestoyAllQRPhones_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0690(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DestoyAllRFIDtags_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0698(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DestoyAllQRReaders_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_DestoyAllRFIDReaders_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_HackPingComputer_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_DAT_ElectricBox_01_C*               BP_DAT_ElectricBox_01_2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_DAT_ElectricBox_01_C*               BP_DAT_ElectricBox_2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_DAT_ElectricBox_01_C*               BP_DAT_ElectricBox_3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_DAT_ElectricBox_01_C*               BP_DAT_ElectricBox_4_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack21_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack11_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack13_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack12_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack23_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x06F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack22_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0700(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_SearchPapers_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0708(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_BrokeInOffice2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0710(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_BrokeInOffice1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0718(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_BrokerOffice12_6_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0720(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_BrokerOffice11_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0728(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_BreachExchangeControl_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0730(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_ControllRoom2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0738(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTrigger_ControllRoom1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0740(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LoadUSBIntoControl_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0748(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_FOR_USBDrive_C*                     BP_FOR_USBDriveControl2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0750(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_FOR_USBDrive_C*                     BP_FOR_USBDriveControl1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0758(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_QuestionControl2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0760(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_QuestionControl1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0768(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_ManipulateCircuitBreakers_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0770(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_FindLabelCurcit_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0778(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_SearchPaper2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0780(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_SearchPaper1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0788(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_OverrideCircuit_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0790(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_ConfirmCircuitShutdown_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0798(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_FindZipline_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LocateControllRoom_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_ShutDownMarket_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerStartGroup*                   SBZPlayerStartGroup3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerStartGroup*                   SBZPlayerStartGroup2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerStartGroup*                   SBZPlayerStartGroup1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_EMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_EMPDropoff1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_EMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_PlaceActivateEMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_PickUpUSB_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_EMPTrap_TEST_C*                     BP_EMPTrap_TEST_2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x07F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_WaitEMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0800(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZModifiableTimer*                    SBZModifiableTimer_EMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0808(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_EMPDeviceInteract1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0810(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoElevator1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0818(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoElevator2_5_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0820(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoElevator3_7_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0828(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0830(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator2_3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0838(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator3_5_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0840(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoElevator1_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0848(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoElevator2_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0850(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoElevator3_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0858(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZTrafficSpline*                      SBZTrafficSpline_EscapeStealth_FlyIn_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0860(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_GotoRoof_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0868(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZModifiableTimer*                    SBZModifiableTimer_PONR_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0870(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator1_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0878(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator2_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0880(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoElevator3_Up_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0888(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerTriggerVolume*                SBZPlayerTriggerVolume_PlayerGotoRoof_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0890(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZTrafficSpline*                      SBZTrafficSpline_EscapeLoud_FlyIn_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0898(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_MoveCrane_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LocateAndActivateTransmitter_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_LootdropDevice11_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_GetToRoof_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_LocateSetupDish_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_Escape_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZPlayerEscapeVolume*                 SBZPlayerEscapeVolume_Escape_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_Escape_Loud_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_EscapeDefault_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_Device11_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_Device1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack14_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x08F8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack15_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0900(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack16_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0908(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack24_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0910(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack25_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0918(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_PaperStack_C*                       BP_PaperStack26_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0920(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_EMPBagLocation2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0928(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_PickUpEMP_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0930(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_EMPsStorage2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0938(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_EMPsStorage1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0940(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_EMPBagLocation1_3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0948(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer6_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0950(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer5_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0958(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer4_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0960(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0968(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0970(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_NavLink_Agility_C*                  BP_NavLink_Agility_jumpContainer3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0978(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineExchange1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0980(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZDestroyGroup*                       SBZDestroyGroup_ZiplineExchange2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0988(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZObjective*                          SBZObjective_PrepareEscape_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0990(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_UP_Zipline_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x0998(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_UP_Zipline1_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_UP_ElevatorZipline_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09A8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_UP_Zipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_UP_Zipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_UP_ElevatorZipline2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09C0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZBagTriggerVolume*                   SBZBagTriggerVolume_UP_Zipline3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ASBZWaypoint*                           SBZWaypoint_UP_Zipline3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class ABP_MarkerZone_C*                       BP_MarkerZone_UP_ElevatorZipline3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09D8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ABP_Zipline_BasesOnly_C*                BP_Zipline_Up_BasesOnly2_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09E0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ABP_Zipline_BasesOnly_C*                BP_Zipline_Up_BasesOnly3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09E8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class ASBZWaypoint*                           SBZWaypoint_EMPDropoff3_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x09F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
@@ -659,432 +659,433 @@ public:
 	class ASBZOverkillWeaponDropPoint*            SBZOverkillWeaponDropPoint_OtherRoof_ExecuteUbergraph_G_Stonk_Scripting_RefProperty; // 0x14F0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ZiplineUpElevator3();
-	void ZiplineUpElevator2();
-	void ZiplineUpElevator1();
-	void USBInsertedToPanel();
-	void TurnOffAIAnimationTriggers();
-	void TryActivateSecureZone();
-	void TriggerSilentAlarmOBJ();
-	void Trigger_Alarm();
-	void Tell_players_to_head_back_to_zipline();
-	void TargetReached26WhileWaiting();
-	void StoleUSB();
-	void StealCredentials();
-	void StartHackPCObjective();
-	void StartCraneFlavor();
-	void ShowGoHereWPElevator3();
-	void ShowGoHereWPElevator2();
-	void ShowGoHereWPElevator1();
-	void SetupElevatorExchangeEscape();
-	void SelectPCOffice2();
-	void SelectPCOffice1();
-	void ResetSecureLoot();
-	void RemoveTapes();
-	void RemoveSleepingGas();
-	void RemoveBlindersInt();
-	void RandomZiplineHIddenExchange();
-	void RandomKeyOffice();
-	void RandomizeZiplineRoofStash();
-	void RandomizeShortCompany();
-	void RandomizeEMPbag();
-	void RandomizeAmmo();
-	void RandomElevatorDown();
-	void RandomControlRoom();
-	void Random_Door_State();
-	void PrepareEscape();
-	void PPZiplineMarker();
-	void PPUniversalZipline();
-	void PPSleepingGasEvent();
-	void PPLesscivilliansDebug();
-	void PPEnableOfficeKeyHint();
-	void PPCompleteFound_all_tapes();
-	void OnRandomPlacementStarted();
-	void OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer_OnPreplanningAssetsTagsApplied);
-	void OnPlayersCarryBagChanged(const struct FSBZPlayersCarryBagChangedEvent& Data_OnPlayersCarryBagChanged);
-	void OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle_OnPlayerPickedUpBag);
-	void OnLevelModifiersApplied(ESBZDifficulty InDifficulty_OnLevelModifiersApplied, const TArray<ESBZSecurityCompany>& InCompanies_OnLevelModifiersApplied);
-	void OnAllRandomizedRoomsPlaced();
-	void ManipulateCircuits();
-	void LoudWhileSilentAlarm();
-	void LoudHackOpenDoor();
-	void LoudDuringCurcuitBreaker();
-	void LoudBefore_SilentAlarm();
-	void LocatePapers();
-	void KeepSwitch3();
-	void KeepSwitch2();
-	void KeepSwitch1();
-	void HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged);
-	void GetToTheRoof();
-	void GasPickedup();
-	void ForceOpenElevator();
-	void Force_hack_unlock();
-	void Find_Office();
-	void ExecuteUbergraph_G_Stonk_Scripting(int32 EntryPoint);
-	void ElectricanWorkingRoof();
-	void DriveAwayStealthGetaway();
-	void Drill_open_the_door();
-	void DebugSleppingGasPP();
-	void DebugMainpulateCircuit();
-	void CraneMovingDone();
-	void CraneControllerLocation();
-	void CountMaxLoot();
-	void ControllRoomDoorBreached();
-	void ContinueObjShutDownMarket();
-	void ContinueObjMoveCrane();
-	void ContinueObjEscapePONR();
-	void Continue_with_load_USB();
-	void CircuitOBJComplete();
-	void BrokeWindowOffice2();
-	void BrokeWindowOffice1();
-	void BrokeIntoOffice();
-	void Breach_the_Controll_room();
-	void BndEvt__G_Stonk_Scripting_SBZTrafficSpline_EscapeLoud_FlyIn_K2Node_ActorBoundEvent_197_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
-	void BndEvt__G_Stonk_Scripting_SBZTrafficSpline_Escape_FlyIn_K2Node_ActorBoundEvent_91_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
-	void BndEvt__G_Stonk_Scripting_SBZTickingLootManager_Normal_K2Node_ActorBoundEvent_318_SBZTickingLootFloatDelegate__DelegateSignature(float Value);
-	void BndEvt__G_Stonk_Scripting_SBZTickingLootManager_K2Node_ActorBoundEvent_269_SBZTickingLootFloatDelegate__DelegateSignature(float Value);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayersOnEscapeRoof_K2Node_ActorBoundEvent_168_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerInside3_K2Node_ActorBoundEvent_210_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerInside2_K2Node_ActorBoundEvent_209_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoRoof_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator3_Up_K2Node_ActorBoundEvent_88_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator3_5_K2Node_ActorBoundEvent_85_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator2_Up_K2Node_ActorBoundEvent_87_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator2_3_K2Node_ActorBoundEvent_84_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator1_Up_K2Node_ActorBoundEvent_86_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator1_K2Node_ActorBoundEvent_83_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_iFplayersExitFromWindow_K2Node_ActorBoundEvent_17_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip9_K2Node_ActorBoundEvent_14_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip8_K2Node_ActorBoundEvent_254_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip7_K2Node_ActorBoundEvent_253_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip6_2_K2Node_ActorBoundEvent_252_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip5_K2Node_ActorBoundEvent_153_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip4_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip3_K2Node_ActorBoundEvent_23_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip2_K2Node_ActorBoundEvent_22_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip1_K2Node_ActorBoundEvent_21_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip13_K2Node_ActorBoundEvent_94_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip12_K2Node_ActorBoundEvent_294_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip11_K2Node_ActorBoundEvent_293_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip10_K2Node_ActorBoundEvent_292_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_BottomElevator3_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_BottomElevator2_K2Node_ActorBoundEvent_28_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_BottomElevator1_K2Node_ActorBoundEvent_27_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_backRoof_K2Node_ActorBoundEvent_206_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_AllPlayersOnRoof_K2Node_ActorBoundEvent_5_SBZBooleanStateDynamicDelegate__DelegateSignature(bool State);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_ActivateWP_K2Node_ActorBoundEvent_323_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_122_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint6_K2Node_ActorBoundEvent_317_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint5_K2Node_ActorBoundEvent_316_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint4_K2Node_ActorBoundEvent_315_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint3_K2Node_ActorBoundEvent_59_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint2_K2Node_ActorBoundEvent_314_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint1_K2Node_ActorBoundEvent_60_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_ShowWPReminder_K2Node_ActorBoundEvent_337_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_ObjectivesFromfloor_K2Node_ActorBoundEvent_33_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_foundSwamp_K2Node_ActorBoundEvent_71_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_foundSwamp2_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_foundJordanOffice_K2Node_ActorBoundEvent_41_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_FoundBox21_K2Node_ActorBoundEvent_167_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_FoundBox11_K2Node_ActorBoundEvent_166_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_EnterControl2_K2Node_ActorBoundEvent_62_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_EnterControl2_4_K2Node_ActorBoundEvent_63_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_ControllRoom2_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_ControllRoom1_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_BokeInOffice2_K2Node_ActorBoundEvent_35_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_bokeInOffice1_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerStartGroup_PP_K2Node_ActorBoundEvent_13_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerStartGroup_PP2_K2Node_ActorBoundEvent_274_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerStartGroup3_K2Node_ActorBoundEvent_42_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerStartGroup2_K2Node_ActorBoundEvent_26_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerStartGroup1_K2Node_ActorBoundEvent_11_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerLookAtTrigger_elevator1_K2Node_ActorBoundEvent_172_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerLookAt_Elevator3_K2Node_ActorBoundEvent_301_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerLookAt_Elevator2_K2Node_ActorBoundEvent_171_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_Stonk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_K2Node_ActorBoundEvent_101_SBZEscapeTimerDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_SBZObjective_SearchPappers_K2Node_ActorBoundEvent_50_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_SBZObjective_PlaceController_K2Node_ActorBoundEvent_90_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_SBZObjective_ForceOpenElevator_K2Node_ActorBoundEvent_4_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_SBZObjective_FindZipline_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_SBZModifiableTimer_SilentAlarm_K2Node_ActorBoundEvent_134_SBZTimerDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_SBZModifiableTimer_PONR_K2Node_ActorBoundEvent_92_SBZTimerDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_SBZModifiableTimer_HackBox_K2Node_ActorBoundEvent_176_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached);
-	void BndEvt__G_Stonk_Scripting_SBZModifiableTimer_HackBox_K2Node_ActorBoundEvent_173_SBZTimerDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_SBZModifiableTimer_EMP_K2Node_ActorBoundEvent_81_SBZTimerDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi_K2Node_ActorBoundEvent_43_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi34_K2Node_ActorBoundEvent_205_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi33_K2Node_ActorBoundEvent_204_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi32_K2Node_ActorBoundEvent_203_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi25_K2Node_ActorBoundEvent_202_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi24_K2Node_ActorBoundEvent_201_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi23_K2Node_ActorBoundEvent_200_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi22_K2Node_ActorBoundEvent_199_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi21_K2Node_ActorBoundEvent_198_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi14_K2Node_ActorBoundEvent_196_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi13_K2Node_ActorBoundEvent_78_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi12_K2Node_ActorBoundEvent_67_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ZiplineReuse3_K2Node_ActorBoundEvent_105_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ZiplineReuse2_K2Node_ActorBoundEvent_103_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ZiplineReuse1_K2Node_ActorBoundEvent_102_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ZiplineGriefProtection_K2Node_ActorBoundEvent_278_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Zipline3GriefProtection_K2Node_ActorBoundEvent_169_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Zipline3_2_K2Node_ActorBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Zipline2GriefProtection_K2Node_ActorBoundEvent_279_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_UP_Zipline_K2Node_ActorBoundEvent_68_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_UP_Zipline3_K2Node_ActorBoundEvent_74_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_UP_Zipline2_K2Node_ActorBoundEvent_76_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_EMP_K2Node_ActorBoundEvent_80_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_EMP3_K2Node_ActorBoundEvent_110_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_EMP2_K2Node_ActorBoundEvent_112_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ElevatorZipline3_K2Node_ActorBoundEvent_25_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ElevatorZipline2_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Dish2_K2Node_ActorBoundEvent_270_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Dish2_1_K2Node_ActorBoundEvent_268_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Device_K2Node_ActorBoundEvent_95_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Device12_K2Node_ActorBoundEvent_228_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Sat3_K2Node_ActorBoundEvent_347_onCrateOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Sat2_K2Node_ActorBoundEvent_219_onCrateOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Sat1_K2Node_ActorBoundEvent_217_onCrateOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Device3_K2Node_ActorBoundEvent_348_onCrateOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Device2_K2Node_ActorBoundEvent_220_onCrateOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Device1_K2Node_ActorBoundEvent_218_onCrateOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate21_K2Node_ActorBoundEvent_216_onCrateOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate11_K2Node_ActorBoundEvent_215_onCrateOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_UP_ElevatorDoorPryable3_K2Node_ActorBoundEvent_195_onOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_UP_ElevatorDoorPryable2_K2Node_ActorBoundEvent_194_onOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_UP_ElevatorDoorPryable1_K2Node_ActorBoundEvent_193_onOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_WirlessCraneController_8_K2Node_ActorBoundEvent_277_onActivated__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_WirlessCraneController_7_K2Node_ActorBoundEvent_77_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Stonk_Scripting_BP_STO_WirlessCraneController_1_K2Node_ActorBoundEvent_275_onActivated__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_WirlessCraneController_01_2_K2Node_ActorBoundEvent_75_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_47_K2Node_ActorBoundEvent_313_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_46_K2Node_ActorBoundEvent_312_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_45_K2Node_ActorBoundEvent_311_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_44_K2Node_ActorBoundEvent_310_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_43_K2Node_ActorBoundEvent_309_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_42_K2Node_ActorBoundEvent_308_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_41_K2Node_ActorBoundEvent_307_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_37_K2Node_ActorBoundEvent_306_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_36_K2Node_ActorBoundEvent_303_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_35_K2Node_ActorBoundEvent_127_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_34_K2Node_ActorBoundEvent_126_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_33_K2Node_ActorBoundEvent_125_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_32_K2Node_ActorBoundEvent_124_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_31_K2Node_ActorBoundEvent_123_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_24_K2Node_ActorBoundEvent_291_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_23_K2Node_ActorBoundEvent_290_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_22_K2Node_ActorBoundEvent_289_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_21_K2Node_ActorBoundEvent_288_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_14_K2Node_ActorBoundEvent_287_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_13_K2Node_ActorBoundEvent_286_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_12_K2Node_ActorBoundEvent_285_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_11_K2Node_ActorBoundEvent_284_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_SatelliteDish_2_K2Node_ActorBoundEvent_273_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Stonk_Scripting_BP_STO_SatelliteDish_2_K2Node_ActorBoundEvent_257_SecondPartPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_SatelliteDish_1_K2Node_ActorBoundEvent_272_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Stonk_Scripting_BP_STO_SatelliteDish_1_K2Node_ActorBoundEvent_224_SecondPartPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_25_K2Node_ActorBoundEvent_333_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_25_K2Node_ActorBoundEvent_248_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_25_K2Node_ActorBoundEvent_247_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_24_K2Node_ActorBoundEvent_332_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_24_K2Node_ActorBoundEvent_246_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_24_K2Node_ActorBoundEvent_245_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_23_K2Node_ActorBoundEvent_331_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_23_K2Node_ActorBoundEvent_244_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_23_K2Node_ActorBoundEvent_243_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_22_K2Node_ActorBoundEvent_330_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_22_K2Node_ActorBoundEvent_242_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_22_K2Node_ActorBoundEvent_241_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_21_K2Node_ActorBoundEvent_329_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_21_K2Node_ActorBoundEvent_240_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_21_K2Node_ActorBoundEvent_239_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_15_K2Node_ActorBoundEvent_328_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_15_K2Node_ActorBoundEvent_238_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_15_K2Node_ActorBoundEvent_237_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_14_K2Node_ActorBoundEvent_322_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_14_K2Node_ActorBoundEvent_236_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_14_K2Node_ActorBoundEvent_235_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_13_K2Node_ActorBoundEvent_327_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_13_K2Node_ActorBoundEvent_234_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_13_K2Node_ActorBoundEvent_233_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_12_K2Node_ActorBoundEvent_326_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_12_K2Node_ActorBoundEvent_232_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_12_K2Node_ActorBoundEvent_231_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_11_K2Node_ActorBoundEvent_325_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_11_K2Node_ActorBoundEvent_230_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_11_K2Node_ActorBoundEvent_229_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_ConstructionCrane_01_2_K2Node_ActorBoundEvent_258_SBZTimerDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_STO_ConstructionCrane_01_2_K2Node_ActorBoundEvent_251_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached);
-	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister_Location_6_K2Node_ActorBoundEvent_66_Event_SleepCanister_Placed__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister_Location2_K2Node_ActorBoundEvent_64_Event_SleepCanister_Placed__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister_2_K2Node_ActorBoundEvent_221_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister2_K2Node_ActorBoundEvent_70_onPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister2_K2Node_ActorBoundEvent_30_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister1_K2Node_ActorBoundEvent_69_onPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_SatelliteDishBag_2_K2Node_ActorBoundEvent_120_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_SatelliteDishBag3_K2Node_ActorBoundEvent_118_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_SatelliteDishBag2_K2Node_ActorBoundEvent_256_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Safe_12_K2Node_ActorBoundEvent_260_SBZOnMinigameDoneDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Safe_01_2_K2Node_ActorBoundEvent_259_SBZOnMinigameDoneDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed6_K2Node_ActorBoundEvent_336_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
-	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed5_K2Node_ActorBoundEvent_335_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
-	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed4_K2Node_ActorBoundEvent_334_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
-	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed3_K2Node_ActorBoundEvent_320_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
-	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed2_K2Node_ActorBoundEvent_324_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
-	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed1_K2Node_ActorBoundEvent_321_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
-	void BndEvt__G_Stonk_Scripting_BP_RFIDTagReaderRed_22_K2Node_ActorBoundEvent_276_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Stonk_Scripting_BP_RFIDTagReaderRed_21_K2Node_ActorBoundEvent_271_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Stonk_Scripting_BP_RFIDTagReaderRed_12_K2Node_ActorBoundEvent_227_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Stonk_Scripting_BP_RFIDTagReaderRed_11_K2Node_ActorBoundEvent_261_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Stonk_Scripting_BP_ReplicatedBinaryActor_Ventilation9_K2Node_ActorBoundEvent_249_VentOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ReplicatedBinaryActor_Ventilation8_K2Node_ActorBoundEvent_207_VentOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ReplicatedBinaryActor_Ventilation11_K2Node_ActorBoundEvent_117_VentOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ReplicatedBinaryActor_Ventilation10_K2Node_ActorBoundEvent_302_VentOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_RedKeycardReader2_5_K2Node_ActorBoundEvent_56_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Stonk_Scripting_BP_RedKeycardReader1_K2Node_ActorBoundEvent_57_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Stonk_Scripting_BP_QRPhone_2_K2Node_ActorBoundEvent_73_OnInteractedComplete__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_PocketDrill_2_K2Node_ActorBoundEvent_184_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_PocketDrill_2_K2Node_ActorBoundEvent_177_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_PocketDrill_1_K2Node_ActorBoundEvent_183_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_PocketDrill_1_K2Node_ActorBoundEvent_182_SBZBreachingEquipmentDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Place_SleepingGasCanister2_K2Node_ActorBoundEvent_222_onObjectPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Place_SleepingGasCanister1_K2Node_ActorBoundEvent_223_onObjectPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack26_K2Node_ActorBoundEvent_100_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack25_K2Node_ActorBoundEvent_99_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack24_K2Node_ActorBoundEvent_98_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack23_K2Node_ActorBoundEvent_48_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack22_K2Node_ActorBoundEvent_49_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack21_K2Node_ActorBoundEvent_47_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack16_K2Node_ActorBoundEvent_97_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack15_K2Node_ActorBoundEvent_96_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack14_K2Node_ActorBoundEvent_10_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack13_K2Node_ActorBoundEvent_45_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack12_K2Node_ActorBoundEvent_44_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_PaperStack11_K2Node_ActorBoundEvent_46_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
-	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_2_K2Node_ActorBoundEvent_305_onInitialActivation__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_2_K2Node_ActorBoundEvent_281_SBZOnCodeEntered__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_2_K2Node_ActorBoundEvent_192_SBZOnCodeEntered__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_2_K2Node_ActorBoundEvent_191_SBZMultiCodeDelegate__DelegateSignature(int32 CorrectCodesNum);
-	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_1_K2Node_ActorBoundEvent_93_SBZOnCodeEntered__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_1_K2Node_ActorBoundEvent_304_onInitialActivation__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_1_K2Node_ActorBoundEvent_175_SBZOnCodeEntered__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_1_K2Node_ActorBoundEvent_174_SBZMultiCodeDelegate__DelegateSignature(int32 CorrectCodesNum);
-	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypad_sabotagePoint2_K2Node_ActorBoundEvent_280_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypad_sabotagePoint1_K2Node_ActorBoundEvent_319_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
-	void BndEvt__G_Stonk_Scripting_BP_Int_DoubleDoor_Reinforced_Wood_3_K2Node_ActorBoundEvent_54_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_Int_DoubleDoor_Reinforced_Wood_02_2_K2Node_ActorBoundEvent_55_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL9_K2Node_ActorBoundEvent_344_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL8_8_K2Node_ActorBoundEvent_343_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL7_K2Node_ActorBoundEvent_342_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL6_4_K2Node_ActorBoundEvent_341_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL5_K2Node_ActorBoundEvent_340_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL4_K2Node_ActorBoundEvent_339_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL3_9_K2Node_ActorBoundEvent_338_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL12_16_K2Node_ActorBoundEvent_212_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL11_K2Node_ActorBoundEvent_346_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL10_12_K2Node_ActorBoundEvent_345_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
-	void BndEvt__G_Stonk_Scripting_BP_FOR_USBDriveControl2_K2Node_ActorBoundEvent_31_onObjectPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_USBDriveControl2_K2Node_ActorBoundEvent_211_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_USBDriveControl1_K2Node_ActorBoundEvent_9_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_USBDriveControl1_K2Node_ActorBoundEvent_61_onObjectPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_SafeUSB2_K2Node_ActorBoundEvent_283_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_SafeUSB1_K2Node_ActorBoundEvent_282_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive6_K2Node_ActorBoundEvent_152_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive6_K2Node_ActorBoundEvent_146_onObjectPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive5_K2Node_ActorBoundEvent_151_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive5_K2Node_ActorBoundEvent_144_onObjectPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive4_K2Node_ActorBoundEvent_150_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive4_K2Node_ActorBoundEvent_143_onObjectPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive3_K2Node_ActorBoundEvent_149_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive3_K2Node_ActorBoundEvent_142_onObjectPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive2_K2Node_ActorBoundEvent_148_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive2_K2Node_ActorBoundEvent_135_onObjectPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive1_K2Node_ActorBoundEvent_147_onObjectPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive1_K2Node_ActorBoundEvent_121_onObjectPlaced__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_EMPTrap_TEST_2_K2Node_ActorBoundEvent_82_OnCompleteInteraction__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_EMPTrap_TEST3_K2Node_ActorBoundEvent_72_OnCompleteInteraction__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_EMPTrap_TEST2_K2Node_ActorBoundEvent_65_OnCompleteInteraction__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_EMPBag2_K2Node_ActorBoundEvent_104_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_EMPBag23_K2Node_ActorBoundEvent_116_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_EMPBag22_K2Node_ActorBoundEvent_115_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_EMPBag1_K2Node_ActorBoundEvent_79_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_EMPBag13_K2Node_ActorBoundEvent_113_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_EMPBag12_K2Node_ActorBoundEvent_114_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoorPryable3_K2Node_ActorBoundEvent_51_onOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoorPryable2_K2Node_ActorBoundEvent_38_onOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoorPryable1_K2Node_ActorBoundEvent_32_onOpened__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator33_K2Node_ActorBoundEvent_185_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator32_K2Node_ActorBoundEvent_186_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator23_K2Node_ActorBoundEvent_190_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator22_K2Node_ActorBoundEvent_188_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator13_K2Node_ActorBoundEvent_189_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator12_K2Node_ActorBoundEvent_187_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanel_2_K2Node_ActorBoundEvent_18_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanel3_K2Node_ActorBoundEvent_20_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanel2_K2Node_ActorBoundEvent_19_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DigitalKeyReader_Office22_K2Node_ActorBoundEvent_36_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Stonk_Scripting_BP_DigitalKeyReader_Office21_K2Node_ActorBoundEvent_37_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Stonk_Scripting_BP_DigitalKeyReader_Office12_K2Node_ActorBoundEvent_40_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Stonk_Scripting_BP_DigitalKeyReader_Office11_K2Node_ActorBoundEvent_39_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
-	void BndEvt__G_Stonk_Scripting_BP_DeviceBag4_K2Node_ActorBoundEvent_226_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DeviceBag3_K2Node_ActorBoundEvent_225_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DeviceBag3_K2Node_ActorBoundEvent_119_SBZBagPickedUp__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_6_K2Node_ActorBoundEvent_141_onCutInterationComplete__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_5_K2Node_ActorBoundEvent_140_onCutInterationComplete__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_4_K2Node_ActorBoundEvent_136_onCutInterationComplete__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_3_K2Node_ActorBoundEvent_137_onCutInterationComplete__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_2_K2Node_ActorBoundEvent_138_onCutInterationComplete__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_01_2_K2Node_ActorBoundEvent_139_onCutInterationComplete__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_2_K2Node_ActorBoundEvent_170_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_01_Interaction22_K2Node_ActorBoundEvent_178_FixedSabotage__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_01_Interaction21_K2Node_ActorBoundEvent_179_FixedSabotage__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_01_Interaction12_K2Node_ActorBoundEvent_181_FixedSabotage__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_01_Interaction11_K2Node_ActorBoundEvent_180_FixedSabotage__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_01_2_K2Node_ActorBoundEvent_145_OnInteracted__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_6_K2Node_ActorBoundEvent_300_OnDoorOpen__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_6_K2Node_ActorBoundEvent_262_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_6_K2Node_ActorBoundEvent_250_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_6_K2Node_ActorBoundEvent_164_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_6_K2Node_ActorBoundEvent_158_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_5_K2Node_ActorBoundEvent_299_OnDoorOpen__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_5_K2Node_ActorBoundEvent_263_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_5_K2Node_ActorBoundEvent_255_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_5_K2Node_ActorBoundEvent_165_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_5_K2Node_ActorBoundEvent_159_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_4_K2Node_ActorBoundEvent_298_OnDoorOpen__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_4_K2Node_ActorBoundEvent_265_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_4_K2Node_ActorBoundEvent_163_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_4_K2Node_ActorBoundEvent_156_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_4_K2Node_ActorBoundEvent_111_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_3_K2Node_ActorBoundEvent_297_OnDoorOpen__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_3_K2Node_ActorBoundEvent_264_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_3_K2Node_ActorBoundEvent_162_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_3_K2Node_ActorBoundEvent_157_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_3_K2Node_ActorBoundEvent_107_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_2_K2Node_ActorBoundEvent_296_OnDoorOpen__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_2_K2Node_ActorBoundEvent_266_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_2_K2Node_ActorBoundEvent_161_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_2_K2Node_ActorBoundEvent_155_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_2_K2Node_ActorBoundEvent_133_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_1_K2Node_ActorBoundEvent_295_OnDoorOpen__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_1_K2Node_ActorBoundEvent_267_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_1_K2Node_ActorBoundEvent_208_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_1_K2Node_ActorBoundEvent_160_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_1_K2Node_ActorBoundEvent_154_SBZHackableActorDelegate__DelegateSignature();
-	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape2_K2Node_ActorBoundEvent_12_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
-	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume_Escape_Loud1_K2Node_ActorBoundEvent_16_SBZEscapeTimerDelegate__DelegateSignature();
-	void BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Zipline2_K2Node_ActorBoundEvent_8_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Zipline1_K2Node_ActorBoundEvent_7_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Escape_Loud_K2Node_ActorBoundEvent_15_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
-	void BndEvt__G_ScriptTemplate_Scripting_BP_ZiplineBag1_K2Node_ActorBoundEvent_6_SBZBagPickedUp__DelegateSignature();
-	void BlackScreenStarted();
-	void ActivateOtherCircuitBreakers();
-	void ActivateFirstObjective();
-	void ActivateFindZiplineObj();
-	void ActivateEndlessAssault();
-	void ActivateElevatorWaypointsUp();
 	void ActionPhaseStarted();
+	void ActivateElevatorWaypointsUp();
+	void ActivateEndlessAssault();
+	void ActivateFindZiplineObj();
+	void ActivateFirstObjective();
+	void ActivateOtherCircuitBreakers();
+	void BlackScreenStarted();
+	void BndEvt__G_ScriptTemplate_Scripting_BP_ZiplineBag1_K2Node_ActorBoundEvent_6_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Escape_Loud_K2Node_ActorBoundEvent_15_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Zipline1_K2Node_ActorBoundEvent_7_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Zipline2_K2Node_ActorBoundEvent_8_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume_Escape_Loud1_K2Node_ActorBoundEvent_16_SBZEscapeTimerDelegate__DelegateSignature();
+	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape2_K2Node_ActorBoundEvent_12_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_1_K2Node_ActorBoundEvent_154_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_1_K2Node_ActorBoundEvent_160_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_1_K2Node_ActorBoundEvent_208_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_1_K2Node_ActorBoundEvent_267_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_1_K2Node_ActorBoundEvent_295_OnDoorOpen__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_2_K2Node_ActorBoundEvent_133_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_2_K2Node_ActorBoundEvent_155_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_2_K2Node_ActorBoundEvent_161_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_2_K2Node_ActorBoundEvent_266_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_2_K2Node_ActorBoundEvent_296_OnDoorOpen__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_3_K2Node_ActorBoundEvent_107_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_3_K2Node_ActorBoundEvent_157_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_3_K2Node_ActorBoundEvent_162_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_3_K2Node_ActorBoundEvent_264_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_3_K2Node_ActorBoundEvent_297_OnDoorOpen__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_4_K2Node_ActorBoundEvent_111_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_4_K2Node_ActorBoundEvent_156_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_4_K2Node_ActorBoundEvent_163_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_4_K2Node_ActorBoundEvent_265_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_4_K2Node_ActorBoundEvent_298_OnDoorOpen__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_5_K2Node_ActorBoundEvent_159_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_5_K2Node_ActorBoundEvent_165_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_5_K2Node_ActorBoundEvent_255_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_5_K2Node_ActorBoundEvent_263_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_5_K2Node_ActorBoundEvent_299_OnDoorOpen__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_6_K2Node_ActorBoundEvent_158_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_6_K2Node_ActorBoundEvent_164_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_6_K2Node_ActorBoundEvent_250_SBZHackableActorInterruptedDelegate__DelegateSignature(ESBZHackableActorInterruptReason Reason);
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_6_K2Node_ActorBoundEvent_262_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Booth_CircuitBreaker_6_K2Node_ActorBoundEvent_300_OnDoorOpen__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_01_2_K2Node_ActorBoundEvent_145_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_01_Interaction11_K2Node_ActorBoundEvent_180_FixedSabotage__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_01_Interaction12_K2Node_ActorBoundEvent_181_FixedSabotage__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_01_Interaction21_K2Node_ActorBoundEvent_179_FixedSabotage__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_01_Interaction22_K2Node_ActorBoundEvent_178_FixedSabotage__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_CodeBreaker_2_K2Node_ActorBoundEvent_170_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_01_2_K2Node_ActorBoundEvent_139_onCutInterationComplete__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_2_K2Node_ActorBoundEvent_138_onCutInterationComplete__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_3_K2Node_ActorBoundEvent_137_onCutInterationComplete__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_4_K2Node_ActorBoundEvent_136_onCutInterationComplete__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_5_K2Node_ActorBoundEvent_140_onCutInterationComplete__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DAT_ElectricBox_6_K2Node_ActorBoundEvent_141_onCutInterationComplete__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DeviceBag3_K2Node_ActorBoundEvent_119_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DeviceBag3_K2Node_ActorBoundEvent_225_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DeviceBag4_K2Node_ActorBoundEvent_226_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_DigitalKeyReader_Office11_K2Node_ActorBoundEvent_39_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Stonk_Scripting_BP_DigitalKeyReader_Office12_K2Node_ActorBoundEvent_40_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Stonk_Scripting_BP_DigitalKeyReader_Office21_K2Node_ActorBoundEvent_37_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Stonk_Scripting_BP_DigitalKeyReader_Office22_K2Node_ActorBoundEvent_36_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanel2_K2Node_ActorBoundEvent_19_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanel3_K2Node_ActorBoundEvent_20_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanel_2_K2Node_ActorBoundEvent_18_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator12_K2Node_ActorBoundEvent_187_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator13_K2Node_ActorBoundEvent_189_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator22_K2Node_ActorBoundEvent_188_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator23_K2Node_ActorBoundEvent_190_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator32_K2Node_ActorBoundEvent_186_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoor_ControlPanelElevator33_K2Node_ActorBoundEvent_185_OnInteracted__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoorPryable1_K2Node_ActorBoundEvent_32_onOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoorPryable2_K2Node_ActorBoundEvent_38_onOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ElevatorDoorPryable3_K2Node_ActorBoundEvent_51_onOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_EMPBag12_K2Node_ActorBoundEvent_114_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_EMPBag13_K2Node_ActorBoundEvent_113_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_EMPBag1_K2Node_ActorBoundEvent_79_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_EMPBag22_K2Node_ActorBoundEvent_115_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_EMPBag23_K2Node_ActorBoundEvent_116_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_EMPBag2_K2Node_ActorBoundEvent_104_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_EMPTrap_TEST2_K2Node_ActorBoundEvent_65_OnCompleteInteraction__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_EMPTrap_TEST3_K2Node_ActorBoundEvent_72_OnCompleteInteraction__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_EMPTrap_TEST_2_K2Node_ActorBoundEvent_82_OnCompleteInteraction__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive1_K2Node_ActorBoundEvent_121_onObjectPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive1_K2Node_ActorBoundEvent_147_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive2_K2Node_ActorBoundEvent_135_onObjectPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive2_K2Node_ActorBoundEvent_148_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive3_K2Node_ActorBoundEvent_142_onObjectPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive3_K2Node_ActorBoundEvent_149_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive4_K2Node_ActorBoundEvent_143_onObjectPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive4_K2Node_ActorBoundEvent_150_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive5_K2Node_ActorBoundEvent_144_onObjectPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive5_K2Node_ActorBoundEvent_151_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive6_K2Node_ActorBoundEvent_146_onObjectPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_BoothUSBDrive6_K2Node_ActorBoundEvent_152_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_SafeUSB1_K2Node_ActorBoundEvent_282_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_SafeUSB2_K2Node_ActorBoundEvent_283_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_USBDriveControl1_K2Node_ActorBoundEvent_61_onObjectPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_USBDriveControl1_K2Node_ActorBoundEvent_9_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_USBDriveControl2_K2Node_ActorBoundEvent_211_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_FOR_USBDriveControl2_K2Node_ActorBoundEvent_31_onObjectPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL10_12_K2Node_ActorBoundEvent_345_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL11_K2Node_ActorBoundEvent_346_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL12_16_K2Node_ActorBoundEvent_212_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL3_9_K2Node_ActorBoundEvent_338_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL4_K2Node_ActorBoundEvent_339_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL5_K2Node_ActorBoundEvent_340_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL6_4_K2Node_ActorBoundEvent_341_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL7_K2Node_ActorBoundEvent_342_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL8_8_K2Node_ActorBoundEvent_343_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_IGL_BRE_NAV_ATT_2HITS_BLI_WALL9_K2Node_ActorBoundEvent_344_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_Int_DoubleDoor_Reinforced_Wood_02_2_K2Node_ActorBoundEvent_55_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_Int_DoubleDoor_Reinforced_Wood_3_K2Node_ActorBoundEvent_54_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State);
+	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypad_sabotagePoint1_K2Node_ActorBoundEvent_319_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypad_sabotagePoint2_K2Node_ActorBoundEvent_280_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_1_K2Node_ActorBoundEvent_174_SBZMultiCodeDelegate__DelegateSignature(int32 CorrectCodesNum);
+	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_1_K2Node_ActorBoundEvent_175_SBZOnCodeEntered__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_1_K2Node_ActorBoundEvent_304_onInitialActivation__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_1_K2Node_ActorBoundEvent_93_SBZOnCodeEntered__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_2_K2Node_ActorBoundEvent_191_SBZMultiCodeDelegate__DelegateSignature(int32 CorrectCodesNum);
+	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_2_K2Node_ActorBoundEvent_192_SBZOnCodeEntered__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_2_K2Node_ActorBoundEvent_281_SBZOnCodeEntered__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_MulticodeKeypadTest_Booth_2_K2Node_ActorBoundEvent_305_onInitialActivation__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack11_K2Node_ActorBoundEvent_46_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack12_K2Node_ActorBoundEvent_44_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack13_K2Node_ActorBoundEvent_45_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack14_K2Node_ActorBoundEvent_10_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack15_K2Node_ActorBoundEvent_96_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack16_K2Node_ActorBoundEvent_97_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack21_K2Node_ActorBoundEvent_47_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack22_K2Node_ActorBoundEvent_49_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack23_K2Node_ActorBoundEvent_48_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack24_K2Node_ActorBoundEvent_98_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack25_K2Node_ActorBoundEvent_99_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_PaperStack26_K2Node_ActorBoundEvent_100_ActorDestroyedSignature__DelegateSignature(class AActor* DestroyedActor);
+	void BndEvt__G_Stonk_Scripting_BP_Place_SleepingGasCanister1_K2Node_ActorBoundEvent_223_onObjectPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Place_SleepingGasCanister2_K2Node_ActorBoundEvent_222_onObjectPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_PocketDrill_1_K2Node_ActorBoundEvent_182_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_PocketDrill_1_K2Node_ActorBoundEvent_183_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_PocketDrill_2_K2Node_ActorBoundEvent_177_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_PocketDrill_2_K2Node_ActorBoundEvent_184_SBZBreachingEquipmentDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_QRPhone_2_K2Node_ActorBoundEvent_73_OnInteractedComplete__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_RedKeycardReader1_K2Node_ActorBoundEvent_57_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Stonk_Scripting_BP_RedKeycardReader2_5_K2Node_ActorBoundEvent_56_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Stonk_Scripting_BP_ReplicatedBinaryActor_Ventilation10_K2Node_ActorBoundEvent_302_VentOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ReplicatedBinaryActor_Ventilation11_K2Node_ActorBoundEvent_117_VentOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ReplicatedBinaryActor_Ventilation8_K2Node_ActorBoundEvent_207_VentOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_ReplicatedBinaryActor_Ventilation9_K2Node_ActorBoundEvent_249_VentOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_RFIDTagReaderRed_11_K2Node_ActorBoundEvent_261_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Stonk_Scripting_BP_RFIDTagReaderRed_12_K2Node_ActorBoundEvent_227_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Stonk_Scripting_BP_RFIDTagReaderRed_21_K2Node_ActorBoundEvent_271_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Stonk_Scripting_BP_RFIDTagReaderRed_22_K2Node_ActorBoundEvent_276_SBZModuleActorStateChangedDelegate__DelegateSignature(ESBZModuleActorState NewState);
+	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed1_K2Node_ActorBoundEvent_321_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
+	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed2_K2Node_ActorBoundEvent_324_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
+	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed3_K2Node_ActorBoundEvent_320_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
+	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed4_K2Node_ActorBoundEvent_334_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
+	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed5_K2Node_ActorBoundEvent_335_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
+	void BndEvt__G_Stonk_Scripting_BP_RFIDTagRed6_K2Node_ActorBoundEvent_336_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor);
+	void BndEvt__G_Stonk_Scripting_BP_Safe_01_2_K2Node_ActorBoundEvent_259_SBZOnMinigameDoneDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_Safe_12_K2Node_ActorBoundEvent_260_SBZOnMinigameDoneDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_SatelliteDishBag2_K2Node_ActorBoundEvent_256_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_SatelliteDishBag3_K2Node_ActorBoundEvent_118_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_SatelliteDishBag_2_K2Node_ActorBoundEvent_120_SBZBagPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister1_K2Node_ActorBoundEvent_69_onPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister2_K2Node_ActorBoundEvent_30_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister2_K2Node_ActorBoundEvent_70_onPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister_2_K2Node_ActorBoundEvent_221_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister_Location2_K2Node_ActorBoundEvent_64_Event_SleepCanister_Placed__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_SleepingGasCanister_Location_6_K2Node_ActorBoundEvent_66_Event_SleepCanister_Placed__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_ConstructionCrane_01_2_K2Node_ActorBoundEvent_251_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached);
+	void BndEvt__G_Stonk_Scripting_BP_STO_ConstructionCrane_01_2_K2Node_ActorBoundEvent_258_SBZTimerDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_11_K2Node_ActorBoundEvent_229_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_11_K2Node_ActorBoundEvent_230_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_11_K2Node_ActorBoundEvent_325_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_12_K2Node_ActorBoundEvent_231_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_12_K2Node_ActorBoundEvent_232_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_12_K2Node_ActorBoundEvent_326_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_13_K2Node_ActorBoundEvent_233_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_13_K2Node_ActorBoundEvent_234_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_13_K2Node_ActorBoundEvent_327_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_14_K2Node_ActorBoundEvent_235_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_14_K2Node_ActorBoundEvent_236_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_14_K2Node_ActorBoundEvent_322_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_15_K2Node_ActorBoundEvent_237_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_15_K2Node_ActorBoundEvent_238_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_15_K2Node_ActorBoundEvent_328_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_21_K2Node_ActorBoundEvent_239_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_21_K2Node_ActorBoundEvent_240_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_21_K2Node_ActorBoundEvent_329_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_22_K2Node_ActorBoundEvent_241_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_22_K2Node_ActorBoundEvent_242_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_22_K2Node_ActorBoundEvent_330_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_23_K2Node_ActorBoundEvent_243_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_23_K2Node_ActorBoundEvent_244_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_23_K2Node_ActorBoundEvent_331_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_24_K2Node_ActorBoundEvent_245_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_24_K2Node_ActorBoundEvent_246_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_24_K2Node_ActorBoundEvent_332_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_25_K2Node_ActorBoundEvent_247_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_25_K2Node_ActorBoundEvent_248_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_DesktopComputer_25_K2Node_ActorBoundEvent_333_SBZHackableActorDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_SatelliteDish_1_K2Node_ActorBoundEvent_224_SecondPartPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_SatelliteDish_1_K2Node_ActorBoundEvent_272_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Stonk_Scripting_BP_STO_SatelliteDish_2_K2Node_ActorBoundEvent_257_SecondPartPlaced__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_SatelliteDish_2_K2Node_ActorBoundEvent_273_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_11_K2Node_ActorBoundEvent_284_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_12_K2Node_ActorBoundEvent_285_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_13_K2Node_ActorBoundEvent_286_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_14_K2Node_ActorBoundEvent_287_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_21_K2Node_ActorBoundEvent_288_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_22_K2Node_ActorBoundEvent_289_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_23_K2Node_ActorBoundEvent_290_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_24_K2Node_ActorBoundEvent_291_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_31_K2Node_ActorBoundEvent_123_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_32_K2Node_ActorBoundEvent_124_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_33_K2Node_ActorBoundEvent_125_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_34_K2Node_ActorBoundEvent_126_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_35_K2Node_ActorBoundEvent_127_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_36_K2Node_ActorBoundEvent_303_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_37_K2Node_ActorBoundEvent_306_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_41_K2Node_ActorBoundEvent_307_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_42_K2Node_ActorBoundEvent_308_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_43_K2Node_ActorBoundEvent_309_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_44_K2Node_ActorBoundEvent_310_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_45_K2Node_ActorBoundEvent_311_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_46_K2Node_ActorBoundEvent_312_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_VideoTape_47_K2Node_ActorBoundEvent_313_onObjectPickedUp__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_WirlessCraneController_01_2_K2Node_ActorBoundEvent_75_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Stonk_Scripting_BP_STO_WirlessCraneController_1_K2Node_ActorBoundEvent_275_onActivated__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_STO_WirlessCraneController_7_K2Node_ActorBoundEvent_77_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged);
+	void BndEvt__G_Stonk_Scripting_BP_STO_WirlessCraneController_8_K2Node_ActorBoundEvent_277_onActivated__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_UP_ElevatorDoorPryable1_K2Node_ActorBoundEvent_193_onOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_UP_ElevatorDoorPryable2_K2Node_ActorBoundEvent_194_onOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_UP_ElevatorDoorPryable3_K2Node_ActorBoundEvent_195_onOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate11_K2Node_ActorBoundEvent_215_onCrateOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate21_K2Node_ActorBoundEvent_216_onCrateOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Device1_K2Node_ActorBoundEvent_218_onCrateOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Device2_K2Node_ActorBoundEvent_220_onCrateOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Device3_K2Node_ActorBoundEvent_348_onCrateOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Sat1_K2Node_ActorBoundEvent_217_onCrateOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Sat2_K2Node_ActorBoundEvent_219_onCrateOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_BP_WoodenCrate_Sat3_K2Node_ActorBoundEvent_347_onCrateOpened__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Device12_K2Node_ActorBoundEvent_228_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Device_K2Node_ActorBoundEvent_95_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Dish2_1_K2Node_ActorBoundEvent_268_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Dish2_K2Node_ActorBoundEvent_270_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ElevatorZipline2_K2Node_ActorBoundEvent_24_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ElevatorZipline3_K2Node_ActorBoundEvent_25_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_EMP2_K2Node_ActorBoundEvent_112_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_EMP3_K2Node_ActorBoundEvent_110_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_EMP_K2Node_ActorBoundEvent_80_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_UP_Zipline2_K2Node_ActorBoundEvent_76_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_UP_Zipline3_K2Node_ActorBoundEvent_74_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_UP_Zipline_K2Node_ActorBoundEvent_68_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Zipline2GriefProtection_K2Node_ActorBoundEvent_279_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Zipline3_2_K2Node_ActorBoundEvent_1_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_Zipline3GriefProtection_K2Node_ActorBoundEvent_169_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ZiplineGriefProtection_K2Node_ActorBoundEvent_278_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ZiplineReuse1_K2Node_ActorBoundEvent_102_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ZiplineReuse2_K2Node_ActorBoundEvent_103_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZBagTriggerVolume_ZiplineReuse3_K2Node_ActorBoundEvent_105_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi12_K2Node_ActorBoundEvent_67_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi13_K2Node_ActorBoundEvent_78_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi14_K2Node_ActorBoundEvent_196_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi21_K2Node_ActorBoundEvent_198_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi22_K2Node_ActorBoundEvent_199_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi23_K2Node_ActorBoundEvent_200_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi24_K2Node_ActorBoundEvent_201_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi25_K2Node_ActorBoundEvent_202_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi32_K2Node_ActorBoundEvent_203_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi33_K2Node_ActorBoundEvent_204_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi34_K2Node_ActorBoundEvent_205_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZFilteredTrigger_CrewAi_K2Node_ActorBoundEvent_43_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors);
+	void BndEvt__G_Stonk_Scripting_SBZModifiableTimer_EMP_K2Node_ActorBoundEvent_81_SBZTimerDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_SBZModifiableTimer_HackBox_K2Node_ActorBoundEvent_173_SBZTimerDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_SBZModifiableTimer_HackBox_K2Node_ActorBoundEvent_176_SBZProgressionReachedDelegate__DelegateSignature(int32 ProgressionIndexReached);
+	void BndEvt__G_Stonk_Scripting_SBZModifiableTimer_PONR_K2Node_ActorBoundEvent_92_SBZTimerDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_SBZModifiableTimer_SilentAlarm_K2Node_ActorBoundEvent_134_SBZTimerDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_SBZObjective_FindZipline_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_SBZObjective_ForceOpenElevator_K2Node_ActorBoundEvent_4_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_SBZObjective_PlaceController_K2Node_ActorBoundEvent_90_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_SBZObjective_SearchPappers_K2Node_ActorBoundEvent_50_SBZOnObjective__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_SBZPlayerEscapeVolume_Escape_Loud_K2Node_ActorBoundEvent_101_SBZEscapeTimerDelegate__DelegateSignature();
+	void BndEvt__G_Stonk_Scripting_SBZPlayerLookAt_Elevator2_K2Node_ActorBoundEvent_171_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerLookAt_Elevator3_K2Node_ActorBoundEvent_301_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerLookAtTrigger_elevator1_K2Node_ActorBoundEvent_172_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerStartGroup1_K2Node_ActorBoundEvent_11_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerStartGroup2_K2Node_ActorBoundEvent_26_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerStartGroup3_K2Node_ActorBoundEvent_42_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerStartGroup_PP2_K2Node_ActorBoundEvent_274_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerStartGroup_PP_K2Node_ActorBoundEvent_13_SBZOnSpawnGroupChosen__DelegateSignature(class ASBZPlayerStartGroup* PlayerStartGroup);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_bokeInOffice1_K2Node_ActorBoundEvent_34_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_BokeInOffice2_K2Node_ActorBoundEvent_35_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_ControllRoom1_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_ControllRoom2_K2Node_ActorBoundEvent_52_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_EnterControl2_4_K2Node_ActorBoundEvent_63_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_EnterControl2_K2Node_ActorBoundEvent_62_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_FoundBox11_K2Node_ActorBoundEvent_166_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_FoundBox21_K2Node_ActorBoundEvent_167_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_foundJordanOffice_K2Node_ActorBoundEvent_41_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_foundSwamp2_K2Node_ActorBoundEvent_58_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_foundSwamp_K2Node_ActorBoundEvent_71_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_ObjectivesFromfloor_K2Node_ActorBoundEvent_33_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_ShowWPReminder_K2Node_ActorBoundEvent_337_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint1_K2Node_ActorBoundEvent_60_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint2_K2Node_ActorBoundEvent_314_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint3_K2Node_ActorBoundEvent_59_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint4_K2Node_ActorBoundEvent_315_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint5_K2Node_ActorBoundEvent_316_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTrigger_USBHint6_K2Node_ActorBoundEvent_317_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume2_2_K2Node_ActorBoundEvent_122_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_ActivateWP_K2Node_ActorBoundEvent_323_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_AllPlayersOnRoof_K2Node_ActorBoundEvent_5_SBZBooleanStateDynamicDelegate__DelegateSignature(bool State);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_backRoof_K2Node_ActorBoundEvent_206_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_BottomElevator1_K2Node_ActorBoundEvent_27_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_BottomElevator2_K2Node_ActorBoundEvent_28_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_BottomElevator3_K2Node_ActorBoundEvent_29_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip10_K2Node_ActorBoundEvent_292_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip11_K2Node_ActorBoundEvent_293_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip12_K2Node_ActorBoundEvent_294_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip13_K2Node_ActorBoundEvent_94_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip1_K2Node_ActorBoundEvent_21_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip2_K2Node_ActorBoundEvent_22_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip3_K2Node_ActorBoundEvent_23_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip4_K2Node_ActorBoundEvent_0_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip5_K2Node_ActorBoundEvent_153_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip6_2_K2Node_ActorBoundEvent_252_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip7_K2Node_ActorBoundEvent_253_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip8_K2Node_ActorBoundEvent_254_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_DevSkip9_K2Node_ActorBoundEvent_14_ActorBeginOverlapSignature__DelegateSignature(class AActor* OverlappedActor, class AActor* OtherActor);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_iFplayersExitFromWindow_K2Node_ActorBoundEvent_17_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator1_K2Node_ActorBoundEvent_83_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator1_Up_K2Node_ActorBoundEvent_86_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator2_3_K2Node_ActorBoundEvent_84_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator2_Up_K2Node_ActorBoundEvent_87_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator3_5_K2Node_ActorBoundEvent_85_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoElevator3_Up_K2Node_ActorBoundEvent_88_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerGotoRoof_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerInside2_K2Node_ActorBoundEvent_209_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayerInside3_K2Node_ActorBoundEvent_210_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZPlayerTriggerVolume_PlayersOnEscapeRoof_K2Node_ActorBoundEvent_168_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn);
+	void BndEvt__G_Stonk_Scripting_SBZTickingLootManager_K2Node_ActorBoundEvent_269_SBZTickingLootFloatDelegate__DelegateSignature(float Value);
+	void BndEvt__G_Stonk_Scripting_SBZTickingLootManager_Normal_K2Node_ActorBoundEvent_318_SBZTickingLootFloatDelegate__DelegateSignature(float Value);
+	void BndEvt__G_Stonk_Scripting_SBZTrafficSpline_Escape_FlyIn_K2Node_ActorBoundEvent_91_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
+	void BndEvt__G_Stonk_Scripting_SBZTrafficSpline_EscapeLoud_FlyIn_K2Node_ActorBoundEvent_197_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor);
+	void Breach_the_Controll_room();
+	void BrokeIntoOffice();
+	void BrokeWindowOffice1();
+	void BrokeWindowOffice2();
+	void CircuitOBJComplete();
+	void Continue_with_load_USB();
+	void ContinueObjEscapePONR();
+	void ContinueObjMoveCrane();
+	void ContinueObjShutDownMarket();
+	void ControllRoomDoorBreached();
+	void CountMaxLoot();
+	void CraneControllerLocation();
+	void CraneMovingDone();
+	void DebugMainpulateCircuit();
+	void DebugSleppingGasPP();
+	void Drill_open_the_door();
+	void DriveAwayStealthGetaway();
+	void ElectricanWorkingRoof();
+	void ExecuteUbergraph_G_Stonk_Scripting(int32 EntryPoint);
+	void Find_Office();
+	void Force_hack_unlock();
+	void ForceOpenElevator();
+	void GasPickedup();
+	void GetToTheRoof();
+	void HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState);
+	void KeepSwitch1();
+	void KeepSwitch2();
+	void KeepSwitch3();
+	void LocatePapers();
+	void LoudBefore_SilentAlarm();
+	void LoudDuringCurcuitBreaker();
+	void LoudHackOpenDoor();
+	void LoudWhileSilentAlarm();
+	void ManipulateCircuits();
+	void OnAllRandomizedRoomsPlaced();
+	void OnLevelModifiersApplied(ESBZDifficulty InDifficulty, const TArray<ESBZSecurityCompany>& InCompanies);
+	void OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle);
+	void OnPlayersCarryBagChanged(const struct FSBZPlayersCarryBagChangedEvent& Data);
+	void OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer);
+	void OnRandomPlacementStarted();
+	void PowerRoomtHintWP();
+	void PPCompleteFound_all_tapes();
+	void PPEnableOfficeKeyHint();
+	void PPLesscivilliansDebug();
+	void PPSleepingGasEvent();
+	void PPUniversalZipline();
+	void PPZiplineMarker();
+	void PrepareEscape();
+	void Random_Door_State();
+	void RandomControlRoom();
+	void RandomElevatorDown();
+	void RandomizeAmmo();
+	void RandomizeEMPbag();
+	void RandomizeShortCompany();
+	void RandomizeZiplineRoofStash();
+	void RandomKeyOffice();
+	void RandomZiplineHIddenExchange();
+	void RemoveBlindersInt();
+	void RemoveSleepingGas();
+	void RemoveTapes();
+	void ResetSecureLoot();
+	void SelectPCOffice1();
+	void SelectPCOffice2();
+	void SetupElevatorExchangeEscape();
+	void ShowGoHereWPElevator1();
+	void ShowGoHereWPElevator2();
+	void ShowGoHereWPElevator3();
+	void StartCraneFlavor();
+	void StartHackPCObjective();
+	void StealCredentials();
+	void StoleUSB();
+	void TargetReached26WhileWaiting();
+	void Tell_players_to_head_back_to_zipline();
+	void Trigger_Alarm();
+	void TriggerSilentAlarmOBJ();
+	void TryActivateSecureZone();
+	void TurnOffAIAnimationTriggers();
+	void USBInsertedToPanel();
+	void ZiplineUpElevator1();
+	void ZiplineUpElevator2();
+	void ZiplineUpElevator3();
 
 public:
 	static class UClass* StaticClass()

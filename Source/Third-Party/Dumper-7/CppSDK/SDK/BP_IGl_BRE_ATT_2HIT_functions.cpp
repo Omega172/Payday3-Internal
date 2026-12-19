@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_IGl_BRE_ATT_2HIT.BP_IGl_BRE_ATT_2HIT_C.ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_IGl_BRE_ATT_2HIT_C::ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_IGl_BRE_ATT_2HIT_C", "ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT", FuncInfo);
-
-	Params::BP_IGl_BRE_ATT_2HIT_C_ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_IGl_BRE_ATT_2HIT.BP_IGl_BRE_ATT_2HIT_C.BndEvt__NewBlueprint_PropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -55,6 +37,42 @@ void ABP_IGl_BRE_ATT_2HIT_C::BndEvt__NewBlueprint_PropDamage_K2Node_ComponentBou
 	Parms.DamageContext = std::move(DamageContext);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_IGl_BRE_ATT_2HIT.BP_IGl_BRE_ATT_2HIT_C.ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_IGl_BRE_ATT_2HIT_C::ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_IGl_BRE_ATT_2HIT_C", "ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT", FuncInfo);
+
+	Params::BP_IGl_BRE_ATT_2HIT_C_ExecuteUbergraph_BP_IGl_BRE_ATT_2HIT Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_IGl_BRE_ATT_2HIT.BP_IGl_BRE_ATT_2HIT_C.IsWindow
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+bool ABP_IGl_BRE_ATT_2HIT_C::IsWindow()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsWindow", FnName));
+
+	Params::BP_IGl_BRE_ATT_2HIT_C_IsWindow Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 

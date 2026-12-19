@@ -16,19 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_SHI_ConstructionCrane_01.BP_SHI_ConstructionCrane_01_C.setContainerVisibility
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_SHI_ConstructionCrane_01.BP_SHI_ConstructionCrane_01_C.BndEvt__BP_SHI_ConstructionCrane_01_containerVisibility_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bState                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_SHI_ConstructionCrane_01_C::setContainerVisibility(bool enabled)
+void ABP_SHI_ConstructionCrane_01_C::BndEvt__BP_SHI_ConstructionCrane_01_containerVisibility_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setContainerVisibility", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_SHI_ConstructionCrane_01_containerVisibility_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature", FnName));
 
-	Params::BP_SHI_ConstructionCrane_01_C_setContainerVisibility Parms{};
+	Params::BP_SHI_ConstructionCrane_01_C_BndEvt__BP_SHI_ConstructionCrane_01_containerVisibility_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature Parms{};
 
-	Parms.enabled = enabled;
+	Parms.bState = bState;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -52,21 +54,19 @@ void ABP_SHI_ConstructionCrane_01_C::ExecuteUbergraph_BP_SHI_ConstructionCrane_0
 }
 
 
-// Function BP_SHI_ConstructionCrane_01.BP_SHI_ConstructionCrane_01_C.BndEvt__BP_SHI_ConstructionCrane_01_containerVisibility_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature
-// (BlueprintEvent)
+// Function BP_SHI_ConstructionCrane_01.BP_SHI_ConstructionCrane_01_C.setContainerVisibility
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    bState                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    enabled                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_SHI_ConstructionCrane_01_C::BndEvt__BP_SHI_ConstructionCrane_01_containerVisibility_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature(bool bState, bool bDoCosmetics)
+void ABP_SHI_ConstructionCrane_01_C::setContainerVisibility(bool enabled)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_SHI_ConstructionCrane_01_containerVisibility_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setContainerVisibility", FnName));
 
-	Params::BP_SHI_ConstructionCrane_01_C_BndEvt__BP_SHI_ConstructionCrane_01_containerVisibility_SBZBinaryState_K2Node_ComponentBoundEvent_0_SBZBinaryStateChangedSignature__DelegateSignature Parms{};
+	Params::BP_SHI_ConstructionCrane_01_C_setContainerVisibility Parms{};
 
-	Parms.bState = bState;
-	Parms.bDoCosmetics = bDoCosmetics;
+	Parms.enabled = enabled;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

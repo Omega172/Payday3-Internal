@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_StaticVehicle_Minivan_01.BP_StaticVehicle_Minivan_01_C
-// 0x0000 (0x03D8 - 0x03D8)
+// 0x0008 (0x03E0 - 0x03D8)
 class ABP_StaticVehicle_Minivan_01_C final : public ASBZStaticVehicle
 {
+public:
+	class UDecalComponent*                        Decal;                                             // 0x03D8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+
 public:
 	static class UClass* StaticClass()
 	{

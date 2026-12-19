@@ -15,13 +15,6 @@
 
 SDK_NAMESPACE_START
 
-// ScriptStruct ABP_Mask_Balaclava.ABP_Mask_Balaclava_C.AnimBlueprintGeneratedMutableData
-// 0x0000 (0x0001 - 0x0001)
-struct ABP_Mask_Balaclava::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
-{
-};
-DUMPER7_ASSERTS_ABP_Mask_Balaclava__FAnimBlueprintGeneratedMutableData;
-
 // ScriptStruct ABP_Mask_Balaclava.ABP_Mask_Balaclava_C.AnimBlueprintGeneratedConstantData
 // 0x022F (0x0230 - 0x0001)
 struct ABP_Mask_Balaclava::FAnimBlueprintGeneratedConstantData final : public FAnimBlueprintConstantData
@@ -42,5 +35,12 @@ public:
 	struct FAnimNodeExposedValueHandler_PropertyAccess AnimGraphNode_LayeredBoneBlend;               // 0x01F8(0x0038)()
 };
 DUMPER7_ASSERTS_ABP_Mask_Balaclava__FAnimBlueprintGeneratedConstantData;
+
+// ScriptStruct ABP_Mask_Balaclava.ABP_Mask_Balaclava_C.AnimBlueprintGeneratedMutableData
+// 0x0000 (0x0001 - 0x0001)
+struct ABP_Mask_Balaclava::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
+{
+};
+DUMPER7_ASSERTS_ABP_Mask_Balaclava__FAnimBlueprintGeneratedMutableData;
 
 SDK_NAMESPACE_END

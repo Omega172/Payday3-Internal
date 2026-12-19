@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_ChallengeManager.BP_ChallengeManager_C
-// 0x0000 (0x02B8 - 0x02B8)
+// 0x0000 (0x0268 - 0x0268)
 class UBP_ChallengeManager_C final : public USBZChallengeManager
 {
 public:

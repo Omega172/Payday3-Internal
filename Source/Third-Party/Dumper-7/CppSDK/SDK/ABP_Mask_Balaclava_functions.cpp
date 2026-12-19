@@ -16,39 +16,22 @@
 
 SDK_NAMESPACE_START
 
-// Function ABP_Mask_Balaclava.ABP_Mask_Balaclava_C.ExecuteUbergraph_ABP_Mask_Balaclava
-// (Final, UbergraphFunction)
+// Function ABP_Mask_Balaclava.ABP_Mask_Balaclava_C.AnimGraph
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// struct FPoseLink*                       AnimGraph_0                                            (Parm, OutParm, NoDestructor)
 
-void UABP_Mask_Balaclava_C::ExecuteUbergraph_ABP_Mask_Balaclava(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "ABP_Mask_Balaclava_C", "ExecuteUbergraph_ABP_Mask_Balaclava", FuncInfo);
-
-	Params::ABP_Mask_Balaclava_C_ExecuteUbergraph_ABP_Mask_Balaclava Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function ABP_Mask_Balaclava.ABP_Mask_Balaclava_C.BlueprintUpdateAnimation
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// float                                   DeltaTimeX_BlueprintUpdateAnimation                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UABP_Mask_Balaclava_C::BlueprintUpdateAnimation(float DeltaTimeX_BlueprintUpdateAnimation)
+void UABP_Mask_Balaclava_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintUpdateAnimation", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
 
-	Params::ABP_Mask_Balaclava_C_BlueprintUpdateAnimation Parms{};
-
-	Parms.DeltaTimeX_BlueprintUpdateAnimation = DeltaTimeX_BlueprintUpdateAnimation;
+	Params::ABP_Mask_Balaclava_C_AnimGraph Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
+
+	if (AnimGraph_0 != nullptr)
+		*AnimGraph_0 = std::move(Parms.AnimGraph_0);
 }
 
 
@@ -64,22 +47,39 @@ void UABP_Mask_Balaclava_C::BlueprintInitializeAnimation()
 }
 
 
-// Function ABP_Mask_Balaclava.ABP_Mask_Balaclava_C.AnimGraph
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function ABP_Mask_Balaclava.ABP_Mask_Balaclava_C.BlueprintUpdateAnimation
+// (Event, Public, BlueprintEvent)
 // Parameters:
-// struct FPoseLink*                       AnimGraph                                              (Parm, OutParm, NoDestructor)
+// float                                   DeltaTimeX                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UABP_Mask_Balaclava_C::AnimGraph(struct FPoseLink* AnimGraph)
+void UABP_Mask_Balaclava_C::BlueprintUpdateAnimation(float DeltaTimeX)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintUpdateAnimation", FnName));
 
-	Params::ABP_Mask_Balaclava_C_AnimGraph Parms{};
+	Params::ABP_Mask_Balaclava_C_BlueprintUpdateAnimation Parms{};
+
+	Parms.DeltaTimeX = DeltaTimeX;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
 
-	if (AnimGraph != nullptr)
-		*AnimGraph = std::move(Parms.AnimGraph);
+
+// Function ABP_Mask_Balaclava.ABP_Mask_Balaclava_C.ExecuteUbergraph_ABP_Mask_Balaclava
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UABP_Mask_Balaclava_C::ExecuteUbergraph_ABP_Mask_Balaclava(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ABP_Mask_Balaclava_C", "ExecuteUbergraph_ABP_Mask_Balaclava", FuncInfo);
+
+	Params::ABP_Mask_Balaclava_C_ExecuteUbergraph_ABP_Mask_Balaclava Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

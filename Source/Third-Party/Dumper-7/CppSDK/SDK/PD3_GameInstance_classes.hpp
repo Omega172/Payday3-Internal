@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass PD3_GameInstance.PD3_GameInstance_C
-// 0x0000 (0x0640 - 0x0640)
+// 0x0000 (0x0648 - 0x0648)
 class UPD3_GameInstance_C final : public USBZGameInstance
 {
 public:

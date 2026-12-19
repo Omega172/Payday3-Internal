@@ -16,76 +16,43 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_Wardrobe_Door_Lockpickable_1_C::UserConstructionScript()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
-
-void ABP_Wardrobe_Door_Lockpickable_1_C::Timeline_0__UpdateFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.Timeline_0__FinishedFunc
-// (BlueprintEvent)
-
-void ABP_Wardrobe_Door_Lockpickable_1_C::Timeline_0__FinishedFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.PopulateSpawnInformationMap
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.BndEvt__BP_Wardrobe_Door_Lockpickable_1_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
+// (HasOutParams, BlueprintEvent)
 // Parameters:
-// TMap<class USceneComponent*, struct FTransform>*InOutSpawnDataMap                                      (Parm, OutParm, ContainsInstancedReference)
+// class UActorComponent*                  PoolComponent                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// int32                                   Hits                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZPropDamageContext&     DamageContext                                          (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
 
-void ABP_Wardrobe_Door_Lockpickable_1_C::PopulateSpawnInformationMap(TMap<class USceneComponent*, struct FTransform>* InOutSpawnDataMap)
+void ABP_Wardrobe_Door_Lockpickable_1_C::BndEvt__BP_Wardrobe_Door_Lockpickable_1_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateSpawnInformationMap", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_Wardrobe_Door_Lockpickable_1_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature", FnName));
 
-	Params::BP_Wardrobe_Door_Lockpickable_1_C_PopulateSpawnInformationMap Parms{};
+	Params::BP_Wardrobe_Door_Lockpickable_1_C_BndEvt__BP_Wardrobe_Door_Lockpickable_1_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature Parms{};
+
+	Parms.PoolComponent = PoolComponent;
+	Parms.Hits = Hits;
+	Parms.bDoCosmetics = bDoCosmetics;
+	Parms.DamageContext = std::move(DamageContext);
 
 	UObject::ProcessEvent(Func, &Parms);
-
-	if (InOutSpawnDataMap != nullptr)
-		*InOutSpawnDataMap = std::move(Parms.InOutSpawnDataMap);
 }
 
 
-// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.OnActorSpawned
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.BP_OnMiniGameSuccess
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// class AActor*                           SpawnedActor                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USceneComponent*                  AttachParent                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Wardrobe_Door_Lockpickable_1_C::OnActorSpawned(class AActor* SpawnedActor, class USceneComponent* AttachParent)
+void ABP_Wardrobe_Door_Lockpickable_1_C::BP_OnMiniGameSuccess(bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActorSpawned", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnMiniGameSuccess", FnName));
 
-	Params::BP_Wardrobe_Door_Lockpickable_1_C_OnActorSpawned Parms{};
+	Params::BP_Wardrobe_Door_Lockpickable_1_C_BP_OnMiniGameSuccess Parms{};
 
-	Parms.SpawnedActor = SpawnedActor;
-	Parms.AttachParent = AttachParent;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -109,45 +76,78 @@ void ABP_Wardrobe_Door_Lockpickable_1_C::ExecuteUbergraph_BP_Wardrobe_Door_Lockp
 }
 
 
-// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.BP_OnMiniGameSuccess
-// (Event, Protected, BlueprintEvent)
+// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.OnActorSpawned
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    bDoCosmetics_BP_OnMiniGameSuccess                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           SpawnedActor                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USceneComponent*                  AttachParent                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Wardrobe_Door_Lockpickable_1_C::BP_OnMiniGameSuccess(bool bDoCosmetics_BP_OnMiniGameSuccess)
+void ABP_Wardrobe_Door_Lockpickable_1_C::OnActorSpawned(class AActor* SpawnedActor, class USceneComponent* AttachParent)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnMiniGameSuccess", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActorSpawned", FnName));
 
-	Params::BP_Wardrobe_Door_Lockpickable_1_C_BP_OnMiniGameSuccess Parms{};
+	Params::BP_Wardrobe_Door_Lockpickable_1_C_OnActorSpawned Parms{};
 
-	Parms.bDoCosmetics_BP_OnMiniGameSuccess = bDoCosmetics_BP_OnMiniGameSuccess;
+	Parms.SpawnedActor = SpawnedActor;
+	Parms.AttachParent = AttachParent;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.BndEvt__BP_Wardrobe_Door_Lockpickable_1_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature
-// (HasOutParams, BlueprintEvent)
+// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.PopulateSpawnInformationMap
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class UActorComponent*                  PoolComponent                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// int32                                   Hits                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZPropDamageContext&     DamageContext                                          (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+// TMap<class USceneComponent*, struct FTransform>*InOutSpawnDataMap                                      (Parm, OutParm, ContainsInstancedReference)
 
-void ABP_Wardrobe_Door_Lockpickable_1_C::BndEvt__BP_Wardrobe_Door_Lockpickable_1_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature(class UActorComponent* PoolComponent, int32 Hits, bool bDoCosmetics, const struct FSBZPropDamageContext& DamageContext)
+void ABP_Wardrobe_Door_Lockpickable_1_C::PopulateSpawnInformationMap(TMap<class USceneComponent*, struct FTransform>* InOutSpawnDataMap)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_Wardrobe_Door_Lockpickable_1_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateSpawnInformationMap", FnName));
 
-	Params::BP_Wardrobe_Door_Lockpickable_1_C_BndEvt__BP_Wardrobe_Door_Lockpickable_1_SBZPropDamage_K2Node_ComponentBoundEvent_0_SBZPropDamageHitsSignature__DelegateSignature Parms{};
-
-	Parms.PoolComponent = PoolComponent;
-	Parms.Hits = Hits;
-	Parms.bDoCosmetics = bDoCosmetics;
-	Parms.DamageContext = std::move(DamageContext);
+	Params::BP_Wardrobe_Door_Lockpickable_1_C_PopulateSpawnInformationMap Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
+
+	if (InOutSpawnDataMap != nullptr)
+		*InOutSpawnDataMap = std::move(Parms.InOutSpawnDataMap);
+}
+
+
+// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.Timeline_0__FinishedFunc
+// (BlueprintEvent)
+
+void ABP_Wardrobe_Door_Lockpickable_1_C::Timeline_0__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void ABP_Wardrobe_Door_Lockpickable_1_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Wardrobe_Door_Lockpickable_1.BP_Wardrobe_Door_Lockpickable_1_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_Wardrobe_Door_Lockpickable_1_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

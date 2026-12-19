@@ -16,2566 +16,777 @@
 
 SDK_NAMESPACE_START
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.TryOverrideGuardPatrolAK
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::TryOverrideGuardPatrolAK()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryOverrideGuardPatrolAK", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.TryOverrideGuardPatrolAF
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::TryOverrideGuardPatrolAF()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryOverrideGuardPatrolAF", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.TryActivateSecureZone
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::TryActivateSecureZone()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryActivateSecureZone", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.TryActivateEscapeZone
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::TryActivateEscapeZone()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryActivateEscapeZone", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SwitchToLoudObjective
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::SwitchToLoudObjective()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwitchToLoudObjective", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.StartTimerForHelicopterArriveVO
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::StartTimerForHelicopterArriveVO()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartTimerForHelicopterArriveVO", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.StartEquipmentHelicopterCage
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::StartEquipmentHelicopterCage()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartEquipmentHelicopterCage", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.StartCountdownBeforeDriveAway
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::StartCountdownBeforeDriveAway()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartCountdownBeforeDriveAway", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SpawnGuards
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::SpawnGuards()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnGuards", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SpawnEyeManger
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::SpawnEyeManger()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnEyeManger", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SpawnEmployees
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::SpawnEmployees()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnEmployees", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SpawnCivilians
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::SpawnCivilians()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnCivilians", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SpawnBlueKeycard
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::SpawnBlueKeycard()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBlueKeycard", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SetupEscapeVan
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::SetupEscapeVan()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupEscapeVan", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SetScaffoldingHelicopterTimes
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::SetScaffoldingHelicopterTimes()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetScaffoldingHelicopterTimes", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SetHelicopterWaitTimes
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::SetHelicopterWaitTimes()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetHelicopterWaitTimes", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SecureLoot
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   LootProgress                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bRareStone                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::SecureLoot(int32 LootProgress, bool bRareStone)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SecureLoot", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_SecureLoot Parms{};
-
-	Parms.LootProgress = LootProgress;
-	Parms.bRareStone = bRareStone;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ScaffoldingHelicopterWaitCountdown
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::ScaffoldingHelicopterWaitCountdown()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScaffoldingHelicopterWaitCountdown", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ScaffoldingHelicopterReturnCooldown
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::ScaffoldingHelicopterReturnCooldown()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScaffoldingHelicopterReturnCooldown", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ScaffoldingHelicopterArriveCountdown
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::ScaffoldingHelicopterArriveCountdown()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScaffoldingHelicopterArriveCountdown", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ResetSecureLoot
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::ResetSecureLoot()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetSecureLoot", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RemoveBagsFromArray
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// TArray<int32>&                          Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const TArray<class ABP_InteractableJewelry_HighValue_C*>&TargetArray                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_DiamondDistrict_Scripting_C::RemoveBagsFromArray(TArray<int32>& Array, const TArray<class ABP_InteractableJewelry_HighValue_C*>& TargetArray)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveBagsFromArray", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_RemoveBagsFromArray Parms{};
-
-	Parms.Array = std::move(Array);
-	Parms.TargetArray = std::move(TargetArray);
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Array = std::move(Parms.Array);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ReenablePlayerInStoreVolumes
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::ReenablePlayerInStoreVolumes()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReenablePlayerInStoreVolumes", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeStoreClosedEvent
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::RandomizeStoreClosedEvent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeStoreClosedEvent", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeLoudObjective
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::RandomizeLoudObjective()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeLoudObjective", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeDisplayCasesLootInSmallStore
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::RandomizeDisplayCasesLootInSmallStore()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeDisplayCasesLootInSmallStore", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeDisplayCasesLootInMediumStore
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::RandomizeDisplayCasesLootInMediumStore()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeDisplayCasesLootInMediumStore", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeDisplayCasesLootInLargeStore
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::RandomizeDisplayCasesLootInLargeStore()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeDisplayCasesLootInLargeStore", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeDisplayCasesLoot
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::RandomizeDisplayCasesLoot()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeDisplayCasesLoot", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeCageBagDropVolumes
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::RandomizeCageBagDropVolumes()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeCageBagDropVolumes", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeBagLootWildcard
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::RandomizeBagLootWildcard()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeBagLootWildcard", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeAmmo
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::RandomizeAmmo()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeAmmo", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PreplanningVaultOpen
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::PreplanningVaultOpen()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreplanningVaultOpen", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PreplanningPoliceVan
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::PreplanningPoliceVan()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreplanningPoliceVan", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PreplanningDumpster
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::PreplanningDumpster()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreplanningDumpster", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PreplanningAuthenticator
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::PreplanningAuthenticator()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreplanningAuthenticator", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PreplanningAmmoHealthArmor
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::PreplanningAmmoHealthArmor()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreplanningAmmoHealthArmor", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PlayVOCountLootBags
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::PlayVOCountLootBags()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayVOCountLootBags", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OpenShuttersOnStart
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::OpenShuttersOnStart()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenShuttersOnStart", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnRandomPlacementStarted
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActionPhaseStarted
 // (Event, Public, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::OnRandomPlacementStarted()
+void AG_DiamondDistrict_Scripting_C::ActionPhaseStarted()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomPlacementStarted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnPreplanningAssetsTagsApplied
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FGameplayTagContainer&     PreplanningTagContainer_OnPreplanningAssetsTagsApplied (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateCageAssemblePoint
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer_OnPreplanningAssetsTagsApplied)
+void AG_DiamondDistrict_Scripting_C::ActivateCageAssemblePoint()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreplanningAssetsTagsApplied", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_OnPreplanningAssetsTagsApplied Parms{};
-
-	Parms.PreplanningTagContainer_OnPreplanningAssetsTagsApplied = std::move(PreplanningTagContainer_OnPreplanningAssetsTagsApplied);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnPlayerPickedUpBag
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// const struct FSBZBagHandle&             BagHandle_OnPlayerPickedUpBag                          (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_DiamondDistrict_Scripting_C::OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle_OnPlayerPickedUpBag)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerPickedUpBag", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_OnPlayerPickedUpBag Parms{};
-
-	Parms.BagHandle_OnPlayerPickedUpBag = std::move(BagHandle_OnPlayerPickedUpBag);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnPlayerInstantLootTaken
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// class ASBZInstantLoot*                  InstantLoot_OnPlayerInstantLootTaken                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPlayerCharacter*              TakenByPlayer_OnPlayerInstantLootTaken                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::OnPlayerInstantLootTaken(class ASBZInstantLoot* InstantLoot_OnPlayerInstantLootTaken, class ASBZPlayerCharacter* TakenByPlayer_OnPlayerInstantLootTaken)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerInstantLootTaken", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_OnPlayerInstantLootTaken Parms{};
-
-	Parms.InstantLoot_OnPlayerInstantLootTaken = InstantLoot_OnPlayerInstantLootTaken;
-	Parms.TakenByPlayer_OnPlayerInstantLootTaken = TakenByPlayer_OnPlayerInstantLootTaken;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnOverkillWeaponRequested
-// (Event, Public, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::OnOverkillWeaponRequested()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOverkillWeaponRequested", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateCageAssemblePoint", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnLevelModifiersApplied
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// ESBZDifficulty                          InDifficulty_OnLevelModifiersApplied                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TArray<ESBZSecurityCompany>&      InCompanies_OnLevelModifiersApplied                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_DiamondDistrict_Scripting_C::OnLevelModifiersApplied(ESBZDifficulty InDifficulty_OnLevelModifiersApplied, const TArray<ESBZSecurityCompany>& InCompanies_OnLevelModifiersApplied)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLevelModifiersApplied", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_OnLevelModifiersApplied Parms{};
-
-	Parms.InDifficulty_OnLevelModifiersApplied = InDifficulty_OnLevelModifiersApplied;
-	Parms.InCompanies_OnLevelModifiersApplied = std::move(InCompanies_OnLevelModifiersApplied);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.Negotiation
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateCageObjective
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::Negotiation()
+void AG_DiamondDistrict_Scripting_C::ActivateCageObjective()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Negotiation", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateCageObjective", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LowerWindowCradle
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateCageSecureZone
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::LowerWindowCradle()
+void AG_DiamondDistrict_Scripting_C::ActivateCageSecureZone()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LowerWindowCradle", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateCageSecureZone", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LoudStartedVO
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateEndlessAssault
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::LoudStartedVO()
+void AG_DiamondDistrict_Scripting_C::ActivateEndlessAssault()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoudStartedVO", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateEndlessAssault", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LoudEscapeZones
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateFirstObjective
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::LoudEscapeZones()
+void AG_DiamondDistrict_Scripting_C::ActivateFirstObjective()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoudEscapeZones", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateFirstObjective", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LootValueFilter
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          BagType                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::LootValueFilter(class UObject* BagType)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LootValueFilter", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_LootValueFilter Parms{};
-
-	Parms.BagType = BagType;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LootBagHandle
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class USBZSecuredBagVisualizeComponent* Target                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             BagHandle                                              (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_DiamondDistrict_Scripting_C::LootBagHandle(class USBZSecuredBagVisualizeComponent* Target, const struct FSBZBagHandle& BagHandle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LootBagHandle", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_LootBagHandle Parms{};
-
-	Parms.Target = Target;
-	Parms.BagHandle = std::move(BagHandle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LargeStoreThermiteCountdown
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateHoldPosition
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::LargeStoreThermiteCountdown()
+void AG_DiamondDistrict_Scripting_C::ActivateHoldPosition()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LargeStoreThermiteCountdown", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateHoldPosition", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.IncreaseMusicSuspense
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateLeserPatterns
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::IncreaseMusicSuspense()
+void AG_DiamondDistrict_Scripting_C::ActivateLeserPatterns()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IncreaseMusicSuspense", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateLeserPatterns", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.HelicopterArrived
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateLoudSecureLootObj
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::HelicopterArrived()
+void AG_DiamondDistrict_Scripting_C::ActivateLoudSecureLootObj()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HelicopterArrived", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateLoudSecureLootObj", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.HelicopterArriveCountdownVoiceLine
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivatePocketDrills
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::HelicopterArriveCountdownVoiceLine()
+void AG_DiamondDistrict_Scripting_C::ActivatePocketDrills()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HelicopterArriveCountdownVoiceLine", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePocketDrills", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.HeistStateChanged
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// EPD3HeistState                          OldHeistState_HeistStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EPD3HeistState                          CurrentHeistState_HeistStateChanged                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateStealthVanEscape
+// (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::HeistStateChanged(EPD3HeistState OldHeistState_HeistStateChanged, EPD3HeistState CurrentHeistState_HeistStateChanged)
+void AG_DiamondDistrict_Scripting_C::ActivateStealthVanEscape()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeistStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateStealthVanEscape", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_HeistStateChanged Parms{};
-
-	Parms.OldHeistState_HeistStateChanged = OldHeistState_HeistStateChanged;
-	Parms.CurrentHeistState_HeistStateChanged = CurrentHeistState_HeistStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.GetRandomNumbers
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateSWATHelicopter
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::ActivateSWATHelicopter()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateSWATHelicopter", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateWaitForEquipment
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::ActivateWaitForEquipment()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateWaitForEquipment", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.AmountOfDisplayCasesToArray
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<int32>&                          NumbersIn                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// int32                                   AmountNeeded                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<int32>*                          NumbersOut                                             (Parm, OutParm)
+// int32                                   NumberOfDisplayCases                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// TArray<int32>*                          DisplayCasesArray                                      (Parm, OutParm)
 
-void AG_DiamondDistrict_Scripting_C::GetRandomNumbers(TArray<int32>& NumbersIn, int32 AmountNeeded, TArray<int32>* NumbersOut)
+void AG_DiamondDistrict_Scripting_C::AmountOfDisplayCasesToArray(int32 NumberOfDisplayCases, TArray<int32>* DisplayCasesArray)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRandomNumbers", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AmountOfDisplayCasesToArray", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_GetRandomNumbers Parms{};
+	Params::G_DiamondDistrict_Scripting_C_AmountOfDisplayCasesToArray Parms{};
 
-	Parms.NumbersIn = std::move(NumbersIn);
-	Parms.AmountNeeded = AmountNeeded;
+	Parms.NumberOfDisplayCases = NumberOfDisplayCases;
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	NumbersIn = std::move(Parms.NumbersIn);
-
-	if (NumbersOut != nullptr)
-		*NumbersOut = std::move(Parms.NumbersOut);
+	if (DisplayCasesArray != nullptr)
+		*DisplayCasesArray = std::move(Parms.DisplayCasesArray);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.GarageThermiteCountdown
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.Assault
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::GarageThermiteCountdown()
+void AG_DiamondDistrict_Scripting_C::Assault()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GarageThermiteCountdown", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Assault", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.FlyInScaffoldingHelicopter
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.AwardAchievementsEtc
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::FlyInScaffoldingHelicopter()
+void AG_DiamondDistrict_Scripting_C::AwardAchievementsEtc()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FlyInScaffoldingHelicopter", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AwardAchievementsEtc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.FlyInCageHelicopter
-// (BlueprintCallable, BlueprintEvent)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BlackScreenStarted
+// (Event, Public, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::FlyInCageHelicopter()
+void AG_DiamondDistrict_Scripting_C::BlackScreenStarted()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FlyInCageHelicopter", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EyeManagerSpawned
-// (BlueprintCallable, BlueprintEvent)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel2_5_K2Node_ActorBoundEvent_44_OnInteracted__DelegateSignature
+// (BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel2_5_K2Node_ActorBoundEvent_44_OnInteracted__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel2_5_K2Node_ActorBoundEvent_44_OnInteracted__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel3_2_K2Node_ActorBoundEvent_46_OnInteracted__DelegateSignature
+// (BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel3_2_K2Node_ActorBoundEvent_46_OnInteracted__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel3_2_K2Node_ActorBoundEvent_46_OnInteracted__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel_2_K2Node_ActorBoundEvent_45_OnInteracted__DelegateSignature
+// (BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel_2_K2Node_ActorBoundEvent_45_OnInteracted__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel_2_K2Node_ActorBoundEvent_45_OnInteracted__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_2_K2Node_ActorBoundEvent_37_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::EyeManagerSpawned(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_2_K2Node_ActorBoundEvent_37_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EyeManagerSpawned", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_2_K2Node_ActorBoundEvent_37_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_EyeManagerSpawned Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_2_K2Node_ActorBoundEvent_37_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ExecuteUbergraph_G_DiamondDistrict_Scripting
-// (Final, UbergraphFunction, HasDefaults)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_36_SBZGateStateChangedDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::ExecuteUbergraph_G_DiamondDistrict_Scripting(int32 EntryPoint)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_36_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "G_DiamondDistrict_Scripting_C", "ExecuteUbergraph_G_DiamondDistrict_Scripting", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_36_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_ExecuteUbergraph_G_DiamondDistrict_Scripting Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_36_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableThermiteVaultLargeStore
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::EnableThermiteVaultLargeStore()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableThermiteVaultLargeStore", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableThermiteVaultGarage
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::EnableThermiteVaultGarage()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableThermiteVaultGarage", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableThermiteBags
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::EnableThermiteBags()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableThermiteBags", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableShutterLookAtTrigger
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::EnableShutterLookAtTrigger()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableShutterLookAtTrigger", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableSabotageSmallStore2
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::EnableSabotageSmallStore2()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableSabotageSmallStore2", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableSabotageSmallStore1
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::EnableSabotageSmallStore1()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableSabotageSmallStore1", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableSabotageMediumStore
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::EnableSabotageMediumStore()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableSabotageMediumStore", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableSabotageLargeStore
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::EnableSabotageLargeStore()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableSabotageLargeStore", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableOutlineEyeScannerManager
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::EnableOutlineEyeScannerManager()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableOutlineEyeScannerManager", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableCrewInStoreAloneVolume
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::EnableCrewInStoreAloneVolume()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableCrewInStoreAloneVolume", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DriveAwayStealthGetaway
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::DriveAwayStealthGetaway()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DriveAwayStealthGetaway", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DisableSmallStoreClosedVO
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::DisableSmallStoreClosedVO()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableSmallStoreClosedVO", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DisableOutlineEyeScannerManager
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::DisableOutlineEyeScannerManager()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableOutlineEyeScannerManager", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DisableMediumStoreClosedVO
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::DisableMediumStoreClosedVO()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableMediumStoreClosedVO", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DisableLargeStoreThermite
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::DisableLargeStoreThermite()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableLargeStoreThermite", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DisableGarageThermite
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::DisableGarageThermite()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableGarageThermite", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DestroyInstantLoot
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// TArray<int32>&                          Numbers                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// TArray<class ASBZDestroyGroup*>&        InstantLoot                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_DiamondDistrict_Scripting_C::DestroyInstantLoot(TArray<int32>& Numbers, TArray<class ASBZDestroyGroup*>& InstantLoot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyInstantLoot", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_DestroyInstantLoot Parms{};
-
-	Parms.Numbers = std::move(Numbers);
-	Parms.InstantLoot = std::move(InstantLoot);
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Numbers = std::move(Parms.Numbers);
-	InstantLoot = std::move(Parms.InstantLoot);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DestroyBagLoot
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// TArray<class ABP_InteractableJewelry_HighValue_C*>&Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_DiamondDistrict_Scripting_C::DestroyBagLoot(TArray<class ABP_InteractableJewelry_HighValue_C*>& Array)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyBagLoot", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_DestroyBagLoot Parms{};
-
-	Parms.Array = std::move(Array);
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Array = std::move(Parms.Array);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DeactivateStealthVanEscape
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::DeactivateStealthVanEscape()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateStealthVanEscape", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DeactivateScaffoldingEscape
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::DeactivateScaffoldingEscape()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateScaffoldingEscape", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CountMaxLoot
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::CountMaxLoot()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CountMaxLoot", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CountingDropCageEquipment
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::CountingDropCageEquipment()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CountingDropCageEquipment", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CloseStores
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::CloseStores()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseStores", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CloseShutters
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::CloseShutters()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseShutters", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CloseDumpster
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::CloseDumpster()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseDumpster", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CageHelicopterArriveCountdown
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::CageHelicopterArriveCountdown()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CageHelicopterArriveCountdown", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CageAssembled
-// (BlueprintCallable, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::CageAssembled()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CageAssembled", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_6_K2Node_ActorBoundEvent_34_SBZGateStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_6_K2Node_ActorBoundEvent_34_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_6_K2Node_ActorBoundEvent_34_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_6_K2Node_ActorBoundEvent_34_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.Spline = Spline;
-	Parms.Actor = Actor;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_26_SBZGateStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_26_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_26_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_26_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.Pawn = Pawn;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape2_K2Node_ActorBoundEvent_12_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape2_K2Node_ActorBoundEvent_12_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape2_K2Node_ActorBoundEvent_12_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape2_K2Node_ActorBoundEvent_12_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume_Escape_Loud1_K2Node_ActorBoundEvent_16_SBZEscapeTimerDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone2_5_K2Node_ActorBoundEvent_83_SBZBagPickedUp__DelegateSignature
 // (BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume_Escape_Loud1_K2Node_ActorBoundEvent_16_SBZEscapeTimerDelegate__DelegateSignature()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone2_5_K2Node_ActorBoundEvent_83_SBZBagPickedUp__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume_Escape_Loud1_K2Node_ActorBoundEvent_16_SBZEscapeTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone2_5_K2Node_ActorBoundEvent_83_SBZBagPickedUp__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone_2_K2Node_ActorBoundEvent_84_SBZBagPickedUp__DelegateSignature
 // (BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone_2_K2Node_ActorBoundEvent_84_SBZBagPickedUp__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone_2_K2Node_ActorBoundEvent_84_SBZBagPickedUp__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button2_5_K2Node_ActorBoundEvent_93_SBZActorOnInteraction__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button2_5_K2Node_ActorBoundEvent_93_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button2_5_K2Node_ActorBoundEvent_93_SBZActorOnInteraction__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button2_5_K2Node_ActorBoundEvent_93_SBZActorOnInteraction__DelegateSignature Parms{};
 
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZObjective_SecureTheLoot_K2Node_ActorBoundEvent_11_SBZOnObjective__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button3_K2Node_ActorBoundEvent_94_SBZActorOnInteraction__DelegateSignature
 // (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZObjective_SecureTheLoot_K2Node_ActorBoundEvent_11_SBZOnObjective__DelegateSignature()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button3_K2Node_ActorBoundEvent_94_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZObjective_SecureTheLoot_K2Node_ActorBoundEvent_11_SBZOnObjective__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button3_K2Node_ActorBoundEvent_94_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button3_K2Node_ActorBoundEvent_94_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button4_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button4_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button4_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button4_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button5_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button5_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button5_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button5_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill2_K2Node_ActorBoundEvent_33_SBZBreachingEquipmentDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill2_K2Node_ActorBoundEvent_33_SBZBreachingEquipmentDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill2_K2Node_ActorBoundEvent_33_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature
-// (BlueprintEvent)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill3_K2Node_ActorBoundEvent_35_SBZBreachingEquipmentDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill3_K2Node_ActorBoundEvent_35_SBZBreachingEquipmentDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill3_K2Node_ActorBoundEvent_35_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill4_K2Node_ActorBoundEvent_38_SBZBreachingEquipmentDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill4_K2Node_ActorBoundEvent_38_SBZBreachingEquipmentDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Escape_Loud_K2Node_ActorBoundEvent_15_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Escape_Loud_K2Node_ActorBoundEvent_15_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Escape_Loud_K2Node_ActorBoundEvent_15_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Escape_Loud_K2Node_ActorBoundEvent_15_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_2_K2Node_ActorBoundEvent_81_SBZSplineOnEndReached__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_2_K2Node_ActorBoundEvent_81_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_2_K2Node_ActorBoundEvent_81_SBZSplineOnEndReached__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_2_K2Node_ActorBoundEvent_81_SBZSplineOnEndReached__DelegateSignature Parms{};
-
-	Parms.Spline = Spline;
-	Parms.Actor = Actor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_1_K2Node_ActorBoundEvent_79_SBZSplineOnEndReached__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_1_K2Node_ActorBoundEvent_79_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_1_K2Node_ActorBoundEvent_79_SBZSplineOnEndReached__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_1_K2Node_ActorBoundEvent_79_SBZSplineOnEndReached__DelegateSignature Parms{};
-
-	Parms.Spline = Spline;
-	Parms.Actor = Actor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyOutRoof_K2Node_ActorBoundEvent_74_SBZSplineOnEndReached__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyOutRoof_K2Node_ActorBoundEvent_74_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyOutRoof_K2Node_ActorBoundEvent_74_SBZSplineOnEndReached__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyOutRoof_K2Node_ActorBoundEvent_74_SBZSplineOnEndReached__DelegateSignature Parms{};
-
-	Parms.Spline = Spline;
-	Parms.Actor = Actor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyInRoof_K2Node_ActorBoundEvent_71_SBZSplineOnEndReached__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyInRoof_K2Node_ActorBoundEvent_71_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyInRoof_K2Node_ActorBoundEvent_71_SBZSplineOnEndReached__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyInRoof_K2Node_ActorBoundEvent_71_SBZSplineOnEndReached__DelegateSignature Parms{};
-
-	Parms.Spline = Spline;
-	Parms.Actor = Actor;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore2_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore2_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore2_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore2_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore1_K2Node_ActorBoundEvent_18_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore1_K2Node_ActorBoundEvent_18_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore1_K2Node_ActorBoundEvent_18_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore1_K2Node_ActorBoundEvent_18_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideMediumStore_K2Node_ActorBoundEvent_20_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideMediumStore_K2Node_ActorBoundEvent_20_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideMediumStore_K2Node_ActorBoundEvent_20_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideMediumStore_K2Node_ActorBoundEvent_20_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_EnableOutlineEyeGuy_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_EnableOutlineEyeGuy_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_EnableOutlineEyeGuy_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_EnableOutlineEyeGuy_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume2_3_K2Node_ActorBoundEvent_43_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume2_3_K2Node_ActorBoundEvent_43_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume2_3_K2Node_ActorBoundEvent_43_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume2_3_K2Node_ActorBoundEvent_43_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_VaultLargeStore_K2Node_ActorBoundEvent_86_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_VaultLargeStore_K2Node_ActorBoundEvent_86_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_VaultLargeStore_K2Node_ActorBoundEvent_86_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_VaultLargeStore_K2Node_ActorBoundEvent_86_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOSmall_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOSmall_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOSmall_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOSmall_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOMedium_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOMedium_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOMedium_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOMedium_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOLArge_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOLArge_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOLArge_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOLArge_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOGarage_K2Node_ActorBoundEvent_21_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOGarage_K2Node_ActorBoundEvent_21_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOGarage_K2Node_ActorBoundEvent_21_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOGarage_K2Node_ActorBoundEvent_21_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineWorkshop_K2Node_ActorBoundEvent_88_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineWorkshop_K2Node_ActorBoundEvent_88_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineWorkshop_K2Node_ActorBoundEvent_88_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineWorkshop_K2Node_ActorBoundEvent_88_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineLarge_K2Node_ActorBoundEvent_87_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineLarge_K2Node_ActorBoundEvent_87_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineLarge_K2Node_ActorBoundEvent_87_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineLarge_K2Node_ActorBoundEvent_87_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineGarage_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineGarage_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineGarage_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineGarage_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOSmall_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOSmall_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOSmall_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOSmall_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOMedium_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOMedium_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOMedium_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOMedium_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_1_K2Node_ActorBoundEvent_85_SBZPawnDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_1_K2Node_ActorBoundEvent_85_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_1_K2Node_ActorBoundEvent_85_SBZPawnDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_1_K2Node_ActorBoundEvent_85_SBZPawnDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Pawn = Pawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud3_K2Node_ActorBoundEvent_72_SBZEscapeTimerDelegate__DelegateSignature
-// (BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud3_K2Node_ActorBoundEvent_72_SBZEscapeTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud3_K2Node_ActorBoundEvent_72_SBZEscapeTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill4_K2Node_ActorBoundEvent_38_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud2_K2Node_ActorBoundEvent_70_SBZEscapeTimerDelegate__DelegateSignature
-// (BlueprintEvent)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill_2_K2Node_ActorBoundEvent_32_SBZBreachingEquipmentDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud2_K2Node_ActorBoundEvent_70_SBZEscapeTimerDelegate__DelegateSignature()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill_2_K2Node_ActorBoundEvent_32_SBZBreachingEquipmentDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud2_K2Node_ActorBoundEvent_70_SBZEscapeTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill_2_K2Node_ActorBoundEvent_32_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerAndItemTriggerVolume2_3_K2Node_ActorBoundEvent_73_SBZPlayerAndItemTriggerVolumeEmptyDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_75_SBZThermiteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_75_SBZThermiteDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_75_SBZThermiteDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_76_SBZThermiteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_76_SBZThermiteDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_76_SBZThermiteDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_77_SBZThermiteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_77_SBZThermiteDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_77_SBZThermiteDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_39_SBZThermiteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_39_SBZThermiteDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_39_SBZThermiteDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_41_SBZThermiteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_41_SBZThermiteDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_41_SBZThermiteDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_42_SBZThermiteDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_42_SBZThermiteDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_42_SBZThermiteDelegate__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Smoke_machine2_K2Node_ActorBoundEvent_48_SBZActorOnInteraction__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Smoke_machine2_K2Node_ActorBoundEvent_48_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Smoke_machine2_K2Node_ActorBoundEvent_48_SBZActorOnInteraction__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_Smoke_machine2_K2Node_ActorBoundEvent_48_SBZActorOnInteraction__DelegateSignature Parms{};
+
+	Parms.Interactable = Interactable;
+	Parms.Interactor = Interactor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_2_K2Node_ActorBoundEvent_63_SBZSabotagePointDelegate__DelegateSignature
 // (BlueprintAuthorityOnly, BlueprintEvent)
 // Parameters:
-// class ASBZPlayerAndItemTriggerVolume*   Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsInitialCheck                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerAndItemTriggerVolume2_3_K2Node_ActorBoundEvent_73_SBZPlayerAndItemTriggerVolumeEmptyDelegate__DelegateSignature(class ASBZPlayerAndItemTriggerVolume* Volume, bool bIsInitialCheck)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_2_K2Node_ActorBoundEvent_63_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerAndItemTriggerVolume2_3_K2Node_ActorBoundEvent_73_SBZPlayerAndItemTriggerVolumeEmptyDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_2_K2Node_ActorBoundEvent_63_SBZSabotagePointDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerAndItemTriggerVolume2_3_K2Node_ActorBoundEvent_73_SBZPlayerAndItemTriggerVolumeEmptyDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_2_K2Node_ActorBoundEvent_63_SBZSabotagePointDelegate__DelegateSignature Parms{};
 
-	Parms.Volume = Volume;
-	Parms.bIsInitialCheck = bIsInitialCheck;
+	Parms.bSabotaged = bSabotaged;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_110_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_LargeStore_K2Node_ActorBoundEvent_65_SBZSabotagePointDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_LargeStore_K2Node_ActorBoundEvent_65_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_LargeStore_K2Node_ActorBoundEvent_65_SBZSabotagePointDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_LargeStore_K2Node_ActorBoundEvent_65_SBZSabotagePointDelegate__DelegateSignature Parms{};
+
+	Parms.bSabotaged = bSabotaged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_MediumStore_K2Node_ActorBoundEvent_62_SBZSabotagePointDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_MediumStore_K2Node_ActorBoundEvent_62_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_MediumStore_K2Node_ActorBoundEvent_62_SBZSabotagePointDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_MediumStore_K2Node_ActorBoundEvent_62_SBZSabotagePointDelegate__DelegateSignature Parms{};
+
+	Parms.bSabotaged = bSabotaged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_SmallStore1_K2Node_ActorBoundEvent_64_SBZSabotagePointDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_SmallStore1_K2Node_ActorBoundEvent_64_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_SmallStore1_K2Node_ActorBoundEvent_64_SBZSabotagePointDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_SmallStore1_K2Node_ActorBoundEvent_64_SBZSabotagePointDelegate__DelegateSignature Parms{};
+
+	Parms.bSabotaged = bSabotaged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag3_K2Node_ActorBoundEvent_40_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag3_K2Node_ActorBoundEvent_40_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag3_K2Node_ActorBoundEvent_40_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag4_K2Node_ActorBoundEvent_78_SBZBagPickedUp__DelegateSignature
+// (BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag4_K2Node_ActorBoundEvent_78_SBZBagPickedUp__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag4_K2Node_ActorBoundEvent_78_SBZBagPickedUp__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium2_2_K2Node_ActorBoundEvent_58_SBZGateStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_110_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium2_2_K2Node_ActorBoundEvent_58_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_110_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium2_2_K2Node_ActorBoundEvent_58_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_110_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium2_2_K2Node_ActorBoundEvent_58_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic1_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium_2_K2Node_ActorBoundEvent_91_SBZGateStateChangedDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic1_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium_2_K2Node_ActorBoundEvent_91_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic1_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium_2_K2Node_ActorBoundEvent_91_SBZGateStateChangedDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic1_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium_2_K2Node_ActorBoundEvent_91_SBZGateStateChangedDelegate__DelegateSignature Parms{};
 
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
+	Parms.OldState = OldState;
+	Parms.State = State;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_80_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle2_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_80_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle2_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_80_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle2_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_80_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_GuardAK_K2Node_ActorBoundEvent_104_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle3_6_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_GuardAK_K2Node_ActorBoundEvent_104_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle3_6_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_GuardAK_K2Node_ActorBoundEvent_104_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle3_6_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_GuardAK_K2Node_ActorBoundEvent_104_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_97_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle4_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_97_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle4_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_97_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle4_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_97_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard5_K2Node_ActorBoundEvent_24_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle_2_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard5_K2Node_ActorBoundEvent_24_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle_2_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard5_K2Node_ActorBoundEvent_24_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle_2_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard5_K2Node_ActorBoundEvent_24_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard1_K2Node_ActorBoundEvent_98_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard1_K2Node_ActorBoundEvent_98_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard1_K2Node_ActorBoundEvent_98_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard1_K2Node_ActorBoundEvent_98_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard11_K2Node_ActorBoundEvent_99_SBZSpawnRequestCompletedDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard11_K2Node_ActorBoundEvent_99_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard11_K2Node_ActorBoundEvent_99_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard11_K2Node_ActorBoundEvent_99_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
-
-	Parms.SpawnedPawn = SpawnedPawn;
-	Parms.Spawnedloot = Spawnedloot;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid_1_K2Node_ActorBoundEvent_6_SBZOnLaserGridTriggered__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZLaserGrid*                    LaserGrid                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPlayerCharacter*              PlayerCharacter                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid_1_K2Node_ActorBoundEvent_6_SBZOnLaserGridTriggered__DelegateSignature(class ASBZLaserGrid* LaserGrid, class ASBZPlayerCharacter* PlayerCharacter)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid_1_K2Node_ActorBoundEvent_6_SBZOnLaserGridTriggered__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid_1_K2Node_ActorBoundEvent_6_SBZOnLaserGridTriggered__DelegateSignature Parms{};
-
-	Parms.LaserGrid = LaserGrid;
-	Parms.PlayerCharacter = PlayerCharacter;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid3_K2Node_ActorBoundEvent_7_SBZOnLaserGridTriggered__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZLaserGrid*                    LaserGrid                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPlayerCharacter*              PlayerCharacter                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid3_K2Node_ActorBoundEvent_7_SBZOnLaserGridTriggered__DelegateSignature(class ASBZLaserGrid* LaserGrid, class ASBZPlayerCharacter* PlayerCharacter)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid3_K2Node_ActorBoundEvent_7_SBZOnLaserGridTriggered__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid3_K2Node_ActorBoundEvent_7_SBZOnLaserGridTriggered__DelegateSignature Parms{};
-
-	Parms.LaserGrid = LaserGrid;
-	Parms.PlayerCharacter = PlayerCharacter;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid2_K2Node_ActorBoundEvent_8_SBZOnLaserGridTriggered__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZLaserGrid*                    LaserGrid                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZPlayerCharacter*              PlayerCharacter                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid2_K2Node_ActorBoundEvent_8_SBZOnLaserGridTriggered__DelegateSignature(class ASBZLaserGrid* LaserGrid, class ASBZPlayerCharacter* PlayerCharacter)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid2_K2Node_ActorBoundEvent_8_SBZOnLaserGridTriggered__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid2_K2Node_ActorBoundEvent_8_SBZOnLaserGridTriggered__DelegateSignature Parms{};
-
-	Parms.LaserGrid = LaserGrid;
-	Parms.PlayerCharacter = PlayerCharacter;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon3_K2Node_ActorBoundEvent_49_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon3_K2Node_ActorBoundEvent_49_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon3_K2Node_ActorBoundEvent_49_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon3_K2Node_ActorBoundEvent_49_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon2_K2Node_ActorBoundEvent_50_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon2_K2Node_ActorBoundEvent_50_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon2_K2Node_ActorBoundEvent_50_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon2_K2Node_ActorBoundEvent_50_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon1_K2Node_ActorBoundEvent_61_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon1_K2Node_ActorBoundEvent_61_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon1_K2Node_ActorBoundEvent_61_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon1_K2Node_ActorBoundEvent_61_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_108_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_108_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_108_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_108_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_107_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_107_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_107_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_107_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_106_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_106_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_106_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_106_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_105_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_105_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_105_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_105_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInSmallStore_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInSmallStore_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInSmallStore_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInSmallStore_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInMediumStore_K2Node_ActorBoundEvent_55_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInMediumStore_K2Node_ActorBoundEvent_55_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInMediumStore_K2Node_ActorBoundEvent_55_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInMediumStore_K2Node_ActorBoundEvent_55_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInLargeStore_K2Node_ActorBoundEvent_17_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInLargeStore_K2Node_ActorBoundEvent_17_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInLargeStore_K2Node_ActorBoundEvent_17_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInLargeStore_K2Node_ActorBoundEvent_17_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInGarageStore_K2Node_ActorBoundEvent_92_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInGarageStore_K2Node_ActorBoundEvent_92_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInGarageStore_K2Node_ActorBoundEvent_92_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInGarageStore_K2Node_ActorBoundEvent_92_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_1_K2Node_ActorBoundEvent_25_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_1_K2Node_ActorBoundEvent_25_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_1_K2Node_ActorBoundEvent_25_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_1_K2Node_ActorBoundEvent_25_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume6_K2Node_ActorBoundEvent_31_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume6_K2Node_ActorBoundEvent_31_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume6_K2Node_ActorBoundEvent_31_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume6_K2Node_ActorBoundEvent_31_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume5_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume5_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume5_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume5_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume4_K2Node_ActorBoundEvent_29_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume4_K2Node_ActorBoundEvent_29_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume4_K2Node_ActorBoundEvent_29_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume4_K2Node_ActorBoundEvent_29_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume3_K2Node_ActorBoundEvent_28_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume3_K2Node_ActorBoundEvent_28_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume3_K2Node_ActorBoundEvent_28_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume3_K2Node_ActorBoundEvent_28_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume2_K2Node_ActorBoundEvent_27_SBZFilterActorDynamicDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume2_K2Node_ActorBoundEvent_27_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume2_K2Node_ActorBoundEvent_27_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume2_K2Node_ActorBoundEvent_27_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.Identifier = Identifier;
-	Parms.Actor = Actor;
-	Parms.CurrentTotalActors = CurrentTotalActors;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_Opal_K2Node_ActorBoundEvent_0_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature
-// (HasOutParams, BlueprintEvent)
-// Parameters:
-// const TArray<class AActor*>&            KeptActors                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const TArray<class AActor*>&            DestroyedActors                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_Opal_K2Node_ActorBoundEvent_0_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature(const TArray<class AActor*>& KeptActors, const TArray<class AActor*>& DestroyedActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_Opal_K2Node_ActorBoundEvent_0_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_Opal_K2Node_ActorBoundEvent_0_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.KeptActors = std::move(KeptActors);
-	Parms.DestroyedActors = std::move(DestroyedActors);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_JewelryMachine_K2Node_ActorBoundEvent_90_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature
-// (HasOutParams, BlueprintEvent)
-// Parameters:
-// const TArray<class AActor*>&            KeptActors                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const TArray<class AActor*>&            DestroyedActors                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_JewelryMachine_K2Node_ActorBoundEvent_90_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature(const TArray<class AActor*>& KeptActors, const TArray<class AActor*>& DestroyedActors)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_JewelryMachine_K2Node_ActorBoundEvent_90_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_JewelryMachine_K2Node_ActorBoundEvent_90_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature Parms{};
-
-	Parms.KeptActors = std::move(KeptActors);
-	Parms.DestroyedActors = std::move(DestroyedActors);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle4_K2Node_ActorBoundEvent_60_SBZBagEnteredDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTrigger_Dumpster_PP_K2Node_ActorBoundEvent_82_SBZBagEnteredDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle4_K2Node_ActorBoundEvent_60_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTrigger_Dumpster_PP_K2Node_ActorBoundEvent_82_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle4_K2Node_ActorBoundEvent_60_SBZBagEnteredDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTrigger_Dumpster_PP_K2Node_ActorBoundEvent_82_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle4_K2Node_ActorBoundEvent_60_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle3_K2Node_ActorBoundEvent_51_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle3_K2Node_ActorBoundEvent_51_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle3_K2Node_ActorBoundEvent_51_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle3_K2Node_ActorBoundEvent_51_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle2_K2Node_ActorBoundEvent_52_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle2_K2Node_ActorBoundEvent_52_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle2_K2Node_ActorBoundEvent_52_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle2_K2Node_ActorBoundEvent_52_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_ScaffoldingHelicopter_K2Node_ActorBoundEvent_13_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_ScaffoldingHelicopter_K2Node_ActorBoundEvent_13_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_ScaffoldingHelicopter_K2Node_ActorBoundEvent_13_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_ScaffoldingHelicopter_K2Node_ActorBoundEvent_13_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_Loud2_K2Node_ActorBoundEvent_69_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_Loud2_K2Node_ActorBoundEvent_69_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_Loud2_K2Node_ActorBoundEvent_69_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_Loud2_K2Node_ActorBoundEvent_69_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature Parms{};
-
-	Parms.Volume = Volume;
-	Parms.Bag = Bag;
-	Parms.Handle = std::move(Handle);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage2_K2Node_ActorBoundEvent_68_SBZBagEnteredDelegate__DelegateSignature
-// (BlueprintEvent)
-// Parameters:
-// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage2_K2Node_ActorBoundEvent_68_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage2_K2Node_ActorBoundEvent_68_SBZBagEnteredDelegate__DelegateSignature", FnName));
-
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage2_K2Node_ActorBoundEvent_68_SBZBagEnteredDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTrigger_Dumpster_PP_K2Node_ActorBoundEvent_82_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
 	Parms.Volume = Volume;
 	Parms.Bag = Bag;
@@ -2607,19 +818,19 @@ void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagT
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTrigger_Dumpster_PP_K2Node_ActorBoundEvent_82_SBZBagEnteredDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage2_K2Node_ActorBoundEvent_68_SBZBagEnteredDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
 // class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTrigger_Dumpster_PP_K2Node_ActorBoundEvent_82_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage2_K2Node_ActorBoundEvent_68_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTrigger_Dumpster_PP_K2Node_ActorBoundEvent_82_SBZBagEnteredDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage2_K2Node_ActorBoundEvent_68_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTrigger_Dumpster_PP_K2Node_ActorBoundEvent_82_SBZBagEnteredDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage2_K2Node_ActorBoundEvent_68_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
 	Parms.Volume = Volume;
 	Parms.Bag = Bag;
@@ -2629,759 +840,2548 @@ void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagT
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle_2_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle_2_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle_2_K2Node_ActorBoundEvent_101_SBZTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle4_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle4_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle4_K2Node_ActorBoundEvent_103_SBZTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle3_6_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle3_6_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle3_6_K2Node_ActorBoundEvent_102_SBZTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle2_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle2_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_WindowCleaningCradle2_K2Node_ActorBoundEvent_100_SBZTimerDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium_2_K2Node_ActorBoundEvent_91_SBZGateStateChangedDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium_2_K2Node_ActorBoundEvent_91_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium_2_K2Node_ActorBoundEvent_91_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium_2_K2Node_ActorBoundEvent_91_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_HeliCage_K2Node_ActorBoundEvent_22_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
-	Parms.OldState = OldState;
-	Parms.State = State;
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium2_2_K2Node_ActorBoundEvent_58_SBZGateStateChangedDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_Loud2_K2Node_ActorBoundEvent_69_SBZBagEnteredDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium2_2_K2Node_ActorBoundEvent_58_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_Loud2_K2Node_ActorBoundEvent_69_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium2_2_K2Node_ActorBoundEvent_58_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_Loud2_K2Node_ActorBoundEvent_69_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_VaultDoor_Medium2_2_K2Node_ActorBoundEvent_58_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_Loud2_K2Node_ActorBoundEvent_69_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
-	Parms.OldState = OldState;
-	Parms.State = State;
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag4_K2Node_ActorBoundEvent_78_SBZBagPickedUp__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_ScaffoldingHelicopter_K2Node_ActorBoundEvent_13_SBZBagEnteredDelegate__DelegateSignature
 // (BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag4_K2Node_ActorBoundEvent_78_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag4_K2Node_ActorBoundEvent_78_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag3_K2Node_ActorBoundEvent_40_SBZBagPickedUp__DelegateSignature
-// (BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag3_K2Node_ActorBoundEvent_40_SBZBagPickedUp__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_StashedSmallThermiteBag3_K2Node_ActorBoundEvent_40_SBZBagPickedUp__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_SmallStore1_K2Node_ActorBoundEvent_64_SBZSabotagePointDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
 // Parameters:
-// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_SmallStore1_K2Node_ActorBoundEvent_64_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_ScaffoldingHelicopter_K2Node_ActorBoundEvent_13_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_SmallStore1_K2Node_ActorBoundEvent_64_SBZSabotagePointDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_ScaffoldingHelicopter_K2Node_ActorBoundEvent_13_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_SmallStore1_K2Node_ActorBoundEvent_64_SBZSabotagePointDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_ScaffoldingHelicopter_K2Node_ActorBoundEvent_13_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
-	Parms.bSabotaged = bSabotaged;
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_MediumStore_K2Node_ActorBoundEvent_62_SBZSabotagePointDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle2_K2Node_ActorBoundEvent_52_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_MediumStore_K2Node_ActorBoundEvent_62_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle2_K2Node_ActorBoundEvent_52_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_MediumStore_K2Node_ActorBoundEvent_62_SBZSabotagePointDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle2_K2Node_ActorBoundEvent_52_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_MediumStore_K2Node_ActorBoundEvent_62_SBZSabotagePointDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle2_K2Node_ActorBoundEvent_52_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
-	Parms.bSabotaged = bSabotaged;
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_LargeStore_K2Node_ActorBoundEvent_65_SBZSabotagePointDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle3_K2Node_ActorBoundEvent_51_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_LargeStore_K2Node_ActorBoundEvent_65_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle3_K2Node_ActorBoundEvent_51_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_LargeStore_K2Node_ActorBoundEvent_65_SBZSabotagePointDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle3_K2Node_ActorBoundEvent_51_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_LargeStore_K2Node_ActorBoundEvent_65_SBZSabotagePointDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle3_K2Node_ActorBoundEvent_51_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
-	Parms.bSabotaged = bSabotaged;
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_2_K2Node_ActorBoundEvent_63_SBZSabotagePointDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle4_K2Node_ActorBoundEvent_60_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
 // Parameters:
-// bool                                    bSabotaged                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_2_K2Node_ActorBoundEvent_63_SBZSabotagePointDelegate__DelegateSignature(bool bSabotaged)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle4_K2Node_ActorBoundEvent_60_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_2_K2Node_ActorBoundEvent_63_SBZSabotagePointDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle4_K2Node_ActorBoundEvent_60_SBZBagEnteredDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_SprinklerSabotagePoint_2_K2Node_ActorBoundEvent_63_SBZSabotagePointDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZBagTriggerVolume_WindowCradle4_K2Node_ActorBoundEvent_60_SBZBagEnteredDelegate__DelegateSignature Parms{};
 
-	Parms.bSabotaged = bSabotaged;
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Smoke_machine2_K2Node_ActorBoundEvent_48_SBZActorOnInteraction__DelegateSignature
-// (BlueprintEvent)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_JewelryMachine_K2Node_ActorBoundEvent_90_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature
+// (HasOutParams, BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// const TArray<class AActor*>&            KeptActors                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const TArray<class AActor*>&            DestroyedActors                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Smoke_machine2_K2Node_ActorBoundEvent_48_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_JewelryMachine_K2Node_ActorBoundEvent_90_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature(const TArray<class AActor*>& KeptActors, const TArray<class AActor*>& DestroyedActors)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Smoke_machine2_K2Node_ActorBoundEvent_48_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_JewelryMachine_K2Node_ActorBoundEvent_90_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_Smoke_machine2_K2Node_ActorBoundEvent_48_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_JewelryMachine_K2Node_ActorBoundEvent_90_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.KeptActors = std::move(KeptActors);
+	Parms.DestroyedActors = std::move(DestroyedActors);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_42_SBZThermiteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_42_SBZThermiteDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_42_SBZThermiteDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_41_SBZThermiteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_41_SBZThermiteDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_41_SBZThermiteDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_39_SBZThermiteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_39_SBZThermiteDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite_4_K2Node_ActorBoundEvent_39_SBZThermiteDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_77_SBZThermiteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_77_SBZThermiteDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_77_SBZThermiteDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_76_SBZThermiteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_76_SBZThermiteDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_76_SBZThermiteDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_75_SBZThermiteDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_75_SBZThermiteDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_SmallLockThermite2_K2Node_ActorBoundEvent_75_SBZThermiteDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill_2_K2Node_ActorBoundEvent_32_SBZBreachingEquipmentDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill_2_K2Node_ActorBoundEvent_32_SBZBreachingEquipmentDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill_2_K2Node_ActorBoundEvent_32_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill4_K2Node_ActorBoundEvent_38_SBZBreachingEquipmentDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill4_K2Node_ActorBoundEvent_38_SBZBreachingEquipmentDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill4_K2Node_ActorBoundEvent_38_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill3_K2Node_ActorBoundEvent_35_SBZBreachingEquipmentDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill3_K2Node_ActorBoundEvent_35_SBZBreachingEquipmentDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill3_K2Node_ActorBoundEvent_35_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill2_K2Node_ActorBoundEvent_33_SBZBreachingEquipmentDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
-
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill2_K2Node_ActorBoundEvent_33_SBZBreachingEquipmentDelegate__DelegateSignature()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_PocketDrill2_K2Node_ActorBoundEvent_33_SBZBreachingEquipmentDelegate__DelegateSignature", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button5_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature
-// (BlueprintEvent)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_Opal_K2Node_ActorBoundEvent_0_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature
+// (HasOutParams, BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// const TArray<class AActor*>&            KeptActors                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const TArray<class AActor*>&            DestroyedActors                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button5_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_Opal_K2Node_ActorBoundEvent_0_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature(const TArray<class AActor*>& KeptActors, const TArray<class AActor*>& DestroyedActors)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button5_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_Opal_K2Node_ActorBoundEvent_0_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button5_K2Node_ActorBoundEvent_96_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZDestroyGroup_Opal_K2Node_ActorBoundEvent_0_SBZOnDestroyActorsDoneDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.KeptActors = std::move(KeptActors);
+	Parms.DestroyedActors = std::move(DestroyedActors);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button4_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume2_K2Node_ActorBoundEvent_27_SBZFilterActorDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button4_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume2_K2Node_ActorBoundEvent_27_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button4_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume2_K2Node_ActorBoundEvent_27_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button4_K2Node_ActorBoundEvent_95_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume2_K2Node_ActorBoundEvent_27_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button3_K2Node_ActorBoundEvent_94_SBZActorOnInteraction__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume3_K2Node_ActorBoundEvent_28_SBZFilterActorDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button3_K2Node_ActorBoundEvent_94_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume3_K2Node_ActorBoundEvent_28_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button3_K2Node_ActorBoundEvent_94_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume3_K2Node_ActorBoundEvent_28_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button3_K2Node_ActorBoundEvent_94_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume3_K2Node_ActorBoundEvent_28_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button2_5_K2Node_ActorBoundEvent_93_SBZActorOnInteraction__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume4_K2Node_ActorBoundEvent_29_SBZFilterActorDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// class ASBZInteractionActor*             Interactable                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class USBZInteractorComponent*          Interactor                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button2_5_K2Node_ActorBoundEvent_93_SBZActorOnInteraction__DelegateSignature(class ASBZInteractionActor* Interactable, class USBZInteractorComponent* Interactor)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume4_K2Node_ActorBoundEvent_29_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button2_5_K2Node_ActorBoundEvent_93_SBZActorOnInteraction__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume4_K2Node_ActorBoundEvent_29_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_One_Step_Animated_Button2_5_K2Node_ActorBoundEvent_93_SBZActorOnInteraction__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume4_K2Node_ActorBoundEvent_29_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.Interactable = Interactable;
-	Parms.Interactor = Interactor;
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone_2_K2Node_ActorBoundEvent_84_SBZBagPickedUp__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume5_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone_2_K2Node_ActorBoundEvent_84_SBZBagPickedUp__DelegateSignature()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume5_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone_2_K2Node_ActorBoundEvent_84_SBZBagPickedUp__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume5_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume5_K2Node_ActorBoundEvent_30_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume6_K2Node_ActorBoundEvent_31_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume6_K2Node_ActorBoundEvent_31_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume6_K2Node_ActorBoundEvent_31_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume6_K2Node_ActorBoundEvent_31_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_1_K2Node_ActorBoundEvent_25_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_1_K2Node_ActorBoundEvent_25_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_1_K2Node_ActorBoundEvent_25_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_1_K2Node_ActorBoundEvent_25_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInGarageStore_K2Node_ActorBoundEvent_92_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInGarageStore_K2Node_ActorBoundEvent_92_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInGarageStore_K2Node_ActorBoundEvent_92_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInGarageStore_K2Node_ActorBoundEvent_92_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInLargeStore_K2Node_ActorBoundEvent_17_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInLargeStore_K2Node_ActorBoundEvent_17_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInLargeStore_K2Node_ActorBoundEvent_17_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInLargeStore_K2Node_ActorBoundEvent_17_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInMediumStore_K2Node_ActorBoundEvent_55_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInMediumStore_K2Node_ActorBoundEvent_55_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInMediumStore_K2Node_ActorBoundEvent_55_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInMediumStore_K2Node_ActorBoundEvent_55_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInSmallStore_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInSmallStore_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInSmallStore_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_CrewInSmallStore_K2Node_ActorBoundEvent_59_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_105_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_105_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_105_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_105_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_106_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_106_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_106_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAKStore_K2Node_ActorBoundEvent_106_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_107_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_107_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_107_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_107_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_108_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_108_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_108_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_GuardAshtonFine_K2Node_ActorBoundEvent_108_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon1_K2Node_ActorBoundEvent_61_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon1_K2Node_ActorBoundEvent_61_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon1_K2Node_ActorBoundEvent_61_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon1_K2Node_ActorBoundEvent_61_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon2_K2Node_ActorBoundEvent_50_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon2_K2Node_ActorBoundEvent_50_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon2_K2Node_ActorBoundEvent_50_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon2_K2Node_ActorBoundEvent_50_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon3_K2Node_ActorBoundEvent_49_SBZFilterActorDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class FName                             Identifier                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32                                   CurrentTotalActors                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon3_K2Node_ActorBoundEvent_49_SBZFilterActorDynamicDelegate__DelegateSignature(class FName Identifier, class AActor* Actor, int32 CurrentTotalActors)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon3_K2Node_ActorBoundEvent_49_SBZFilterActorDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZFilteredTriggerVolume_OvkWeapon3_K2Node_ActorBoundEvent_49_SBZFilterActorDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Identifier = Identifier;
+	Parms.Actor = Actor;
+	Parms.CurrentTotalActors = CurrentTotalActors;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid2_K2Node_ActorBoundEvent_8_SBZOnLaserGridTriggered__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZLaserGrid*                    LaserGrid                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPlayerCharacter*              PlayerCharacter                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid2_K2Node_ActorBoundEvent_8_SBZOnLaserGridTriggered__DelegateSignature(class ASBZLaserGrid* LaserGrid, class ASBZPlayerCharacter* PlayerCharacter)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid2_K2Node_ActorBoundEvent_8_SBZOnLaserGridTriggered__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid2_K2Node_ActorBoundEvent_8_SBZOnLaserGridTriggered__DelegateSignature Parms{};
+
+	Parms.LaserGrid = LaserGrid;
+	Parms.PlayerCharacter = PlayerCharacter;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid3_K2Node_ActorBoundEvent_7_SBZOnLaserGridTriggered__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZLaserGrid*                    LaserGrid                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPlayerCharacter*              PlayerCharacter                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid3_K2Node_ActorBoundEvent_7_SBZOnLaserGridTriggered__DelegateSignature(class ASBZLaserGrid* LaserGrid, class ASBZPlayerCharacter* PlayerCharacter)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid3_K2Node_ActorBoundEvent_7_SBZOnLaserGridTriggered__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid3_K2Node_ActorBoundEvent_7_SBZOnLaserGridTriggered__DelegateSignature Parms{};
+
+	Parms.LaserGrid = LaserGrid;
+	Parms.PlayerCharacter = PlayerCharacter;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid_1_K2Node_ActorBoundEvent_6_SBZOnLaserGridTriggered__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZLaserGrid*                    LaserGrid                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPlayerCharacter*              PlayerCharacter                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid_1_K2Node_ActorBoundEvent_6_SBZOnLaserGridTriggered__DelegateSignature(class ASBZLaserGrid* LaserGrid, class ASBZPlayerCharacter* PlayerCharacter)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid_1_K2Node_ActorBoundEvent_6_SBZOnLaserGridTriggered__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZLaserGrid_1_K2Node_ActorBoundEvent_6_SBZOnLaserGridTriggered__DelegateSignature Parms{};
+
+	Parms.LaserGrid = LaserGrid;
+	Parms.PlayerCharacter = PlayerCharacter;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard11_K2Node_ActorBoundEvent_99_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard11_K2Node_ActorBoundEvent_99_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard11_K2Node_ActorBoundEvent_99_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard11_K2Node_ActorBoundEvent_99_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard1_K2Node_ActorBoundEvent_98_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard1_K2Node_ActorBoundEvent_98_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard1_K2Node_ActorBoundEvent_98_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard1_K2Node_ActorBoundEvent_98_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard5_K2Node_ActorBoundEvent_24_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard5_K2Node_ActorBoundEvent_24_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard5_K2Node_ActorBoundEvent_24_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard5_K2Node_ActorBoundEvent_24_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_97_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_97_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_97_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_Guard7_K2Node_ActorBoundEvent_97_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_GuardAK_K2Node_ActorBoundEvent_104_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_GuardAK_K2Node_ActorBoundEvent_104_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_GuardAK_K2Node_ActorBoundEvent_104_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_GuardAK_K2Node_ActorBoundEvent_104_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_80_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_80_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_80_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_80_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic1_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic1_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic1_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic1_K2Node_ActorBoundEvent_109_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_110_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_110_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_110_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPawnSpawnPredefined_ManagerPublic2_K2Node_ActorBoundEvent_110_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerAndItemTriggerVolume2_3_K2Node_ActorBoundEvent_73_SBZPlayerAndItemTriggerVolumeEmptyDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
+// Parameters:
+// class ASBZPlayerAndItemTriggerVolume*   Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsInitialCheck                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerAndItemTriggerVolume2_3_K2Node_ActorBoundEvent_73_SBZPlayerAndItemTriggerVolumeEmptyDelegate__DelegateSignature(class ASBZPlayerAndItemTriggerVolume* Volume, bool bIsInitialCheck)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerAndItemTriggerVolume2_3_K2Node_ActorBoundEvent_73_SBZPlayerAndItemTriggerVolumeEmptyDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerAndItemTriggerVolume2_3_K2Node_ActorBoundEvent_73_SBZPlayerAndItemTriggerVolumeEmptyDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.bIsInitialCheck = bIsInitialCheck;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud2_K2Node_ActorBoundEvent_70_SBZEscapeTimerDelegate__DelegateSignature
+// (BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud2_K2Node_ActorBoundEvent_70_SBZEscapeTimerDelegate__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud2_K2Node_ActorBoundEvent_70_SBZEscapeTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone2_5_K2Node_ActorBoundEvent_83_SBZBagPickedUp__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud3_K2Node_ActorBoundEvent_72_SBZEscapeTimerDelegate__DelegateSignature
 // (BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone2_5_K2Node_ActorBoundEvent_83_SBZBagPickedUp__DelegateSignature()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud3_K2Node_ActorBoundEvent_72_SBZEscapeTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Interactable_RareStone2_5_K2Node_ActorBoundEvent_83_SBZBagPickedUp__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerEscapeVolume_Escape_Loud3_K2Node_ActorBoundEvent_72_SBZEscapeTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_26_SBZGateStateChangedDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_1_K2Node_ActorBoundEvent_85_SBZPawnDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_26_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_1_K2Node_ActorBoundEvent_85_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_26_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_1_K2Node_ActorBoundEvent_85_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_9_K2Node_ActorBoundEvent_26_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_1_K2Node_ActorBoundEvent_85_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.OldState = OldState;
-	Parms.State = State;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_6_K2Node_ActorBoundEvent_34_SBZGateStateChangedDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOMedium_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_6_K2Node_ActorBoundEvent_34_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOMedium_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_6_K2Node_ActorBoundEvent_34_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOMedium_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_6_K2Node_ActorBoundEvent_34_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOMedium_K2Node_ActorBoundEvent_67_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.OldState = OldState;
-	Parms.State = State;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_36_SBZGateStateChangedDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOSmall_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_36_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOSmall_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_36_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOSmall_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_3_K2Node_ActorBoundEvent_36_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ClosedStoreVOSmall_K2Node_ActorBoundEvent_1_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.OldState = OldState;
-	Parms.State = State;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_2_K2Node_ActorBoundEvent_37_SBZGateStateChangedDelegate__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineGarage_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature
 // (BlueprintEvent)
 // Parameters:
-// ESBZGateState                           OldState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ESBZGateState                           State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_2_K2Node_ActorBoundEvent_37_SBZGateStateChangedDelegate__DelegateSignature(ESBZGateState OldState, ESBZGateState State)
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineGarage_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_2_K2Node_ActorBoundEvent_37_SBZGateStateChangedDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineGarage_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_BP_Int_SingleDoor_Reinforced_Industrial_2_K2Node_ActorBoundEvent_37_SBZGateStateChangedDelegate__DelegateSignature Parms{};
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineGarage_K2Node_ActorBoundEvent_89_SBZPawnDynamicDelegate__DelegateSignature Parms{};
 
-	Parms.OldState = OldState;
-	Parms.State = State;
+	Parms.Pawn = Pawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel_2_K2Node_ActorBoundEvent_45_OnInteracted__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineLarge_K2Node_ActorBoundEvent_87_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineLarge_K2Node_ActorBoundEvent_87_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineLarge_K2Node_ActorBoundEvent_87_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineLarge_K2Node_ActorBoundEvent_87_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineWorkshop_K2Node_ActorBoundEvent_88_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineWorkshop_K2Node_ActorBoundEvent_88_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineWorkshop_K2Node_ActorBoundEvent_88_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_JewelryMachineWorkshop_K2Node_ActorBoundEvent_88_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOGarage_K2Node_ActorBoundEvent_21_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOGarage_K2Node_ActorBoundEvent_21_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOGarage_K2Node_ActorBoundEvent_21_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOGarage_K2Node_ActorBoundEvent_21_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOLArge_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOLArge_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOLArge_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOLArge_K2Node_ActorBoundEvent_53_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOMedium_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOMedium_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOMedium_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOMedium_K2Node_ActorBoundEvent_66_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOSmall_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOSmall_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOSmall_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_ShutterVOSmall_K2Node_ActorBoundEvent_47_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_VaultLargeStore_K2Node_ActorBoundEvent_86_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_VaultLargeStore_K2Node_ActorBoundEvent_86_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_VaultLargeStore_K2Node_ActorBoundEvent_86_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerLookAtTrigger_VaultLargeStore_K2Node_ActorBoundEvent_86_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume2_3_K2Node_ActorBoundEvent_43_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume2_3_K2Node_ActorBoundEvent_43_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume2_3_K2Node_ActorBoundEvent_43_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume2_3_K2Node_ActorBoundEvent_43_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_EnableOutlineEyeGuy_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_EnableOutlineEyeGuy_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_EnableOutlineEyeGuy_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_EnableOutlineEyeGuy_K2Node_ActorBoundEvent_54_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideMediumStore_K2Node_ActorBoundEvent_20_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideMediumStore_K2Node_ActorBoundEvent_20_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideMediumStore_K2Node_ActorBoundEvent_20_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideMediumStore_K2Node_ActorBoundEvent_20_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore1_K2Node_ActorBoundEvent_18_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore1_K2Node_ActorBoundEvent_18_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore1_K2Node_ActorBoundEvent_18_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore1_K2Node_ActorBoundEvent_18_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore2_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore2_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore2_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZPlayerTriggerVolume_InsideSmallStore2_K2Node_ActorBoundEvent_19_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyInRoof_K2Node_ActorBoundEvent_71_SBZSplineOnEndReached__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyInRoof_K2Node_ActorBoundEvent_71_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyInRoof_K2Node_ActorBoundEvent_71_SBZSplineOnEndReached__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyInRoof_K2Node_ActorBoundEvent_71_SBZSplineOnEndReached__DelegateSignature Parms{};
+
+	Parms.Spline = Spline;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyOutRoof_K2Node_ActorBoundEvent_74_SBZSplineOnEndReached__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyOutRoof_K2Node_ActorBoundEvent_74_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyOutRoof_K2Node_ActorBoundEvent_74_SBZSplineOnEndReached__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_BileFlyOutRoof_K2Node_ActorBoundEvent_74_SBZSplineOnEndReached__DelegateSignature Parms{};
+
+	Parms.Spline = Spline;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_1_K2Node_ActorBoundEvent_79_SBZSplineOnEndReached__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_1_K2Node_ActorBoundEvent_79_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_1_K2Node_ActorBoundEvent_79_SBZSplineOnEndReached__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_1_K2Node_ActorBoundEvent_79_SBZSplineOnEndReached__DelegateSignature Parms{};
+
+	Parms.Spline = Spline;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_2_K2Node_ActorBoundEvent_81_SBZSplineOnEndReached__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_2_K2Node_ActorBoundEvent_81_SBZSplineOnEndReached__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_2_K2Node_ActorBoundEvent_81_SBZSplineOnEndReached__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_DiamondDistrict_Scripting_SBZTrafficSpline_FlyInCageHeli_2_K2Node_ActorBoundEvent_81_SBZSplineOnEndReached__DelegateSignature Parms{};
+
+	Parms.Spline = Spline;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Escape_Loud_K2Node_ActorBoundEvent_15_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Escape_Loud_K2Node_ActorBoundEvent_15_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Escape_Loud_K2Node_ActorBoundEvent_15_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_Escape_Loud_K2Node_ActorBoundEvent_15_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZBagTriggerVolume*             Volume                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZBagItem*                      Bag                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature(class ASBZBagTriggerVolume* Volume, class ASBZBagItem* Bag, const struct FSBZBagHandle& Handle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZBagTriggerVolume_StealthEscape1_K2Node_ActorBoundEvent_5_SBZBagEnteredDelegate__DelegateSignature Parms{};
+
+	Parms.Volume = Volume;
+	Parms.Bag = Bag;
+	Parms.Handle = std::move(Handle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature
 // (BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel_2_K2Node_ActorBoundEvent_45_OnInteracted__DelegateSignature()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel_2_K2Node_ActorBoundEvent_45_OnInteracted__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZObjective_FirstObj_K2Node_ActorBoundEvent_3_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel3_2_K2Node_ActorBoundEvent_46_OnInteracted__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZObjective_SecureTheLoot_K2Node_ActorBoundEvent_11_SBZOnObjective__DelegateSignature
 // (BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel3_2_K2Node_ActorBoundEvent_46_OnInteracted__DelegateSignature()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZObjective_SecureTheLoot_K2Node_ActorBoundEvent_11_SBZOnObjective__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel3_2_K2Node_ActorBoundEvent_46_OnInteracted__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZObjective_SecureTheLoot_K2Node_ActorBoundEvent_11_SBZOnObjective__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel2_5_K2Node_ActorBoundEvent_44_OnInteracted__DelegateSignature
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPawnSpawnPredefined_LeadGuard_K2Node_ActorBoundEvent_4_SBZSpawnRequestCompletedDelegate__DelegateSignature Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature
 // (BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel2_5_K2Node_ActorBoundEvent_44_OnInteracted__DelegateSignature()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_DiamondDistrict_Scripting_BP_ElevatorDoor_ControlPanel2_5_K2Node_ActorBoundEvent_44_OnInteracted__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume1_K2Node_ActorBoundEvent_9_SBZEscapeTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BlackScreenStarted
-// (Event, Public, BlueprintEvent)
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume_Escape_Loud1_K2Node_ActorBoundEvent_16_SBZEscapeTimerDelegate__DelegateSignature
+// (BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::BlackScreenStarted()
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume_Escape_Loud1_K2Node_ActorBoundEvent_16_SBZEscapeTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerEscapeVolume_Escape_Loud1_K2Node_ActorBoundEvent_16_SBZEscapeTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.AwardAchievementsEtc
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape1_K2Node_ActorBoundEvent_10_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape2_K2Node_ActorBoundEvent_12_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape2_K2Node_ActorBoundEvent_12_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape2_K2Node_ActorBoundEvent_12_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggeredVoiceVolume_PlayerNearStealthEscape2_K2Node_ActorBoundEvent_12_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class APawn*                            Pawn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature(class APawn* Pawn)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZPlayerTriggerVolume_1_K2Node_ActorBoundEvent_2_SBZPawnDynamicDelegate__DelegateSignature Parms{};
+
+	Parms.Pawn = Pawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// class ASBZSpline*                       Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature(class ASBZSpline* Spline, class AActor* Actor)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_BndEvt__G_ScriptTemplate_Scripting_SBZTrafficSpline_Escape_FlyOut_K2Node_ActorBoundEvent_14_SBZSplineOnEnter__DelegateSignature Parms{};
+
+	Parms.Spline = Spline;
+	Parms.Actor = Actor;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CageAssembled
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::AwardAchievementsEtc()
+void AG_DiamondDistrict_Scripting_C::CageAssembled()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AwardAchievementsEtc", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CageAssembled", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.Assault
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CageHelicopterArriveCountdown
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::Assault()
+void AG_DiamondDistrict_Scripting_C::CageHelicopterArriveCountdown()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Assault", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CageHelicopterArriveCountdown", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.AmountOfDisplayCasesToArray
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CloseDumpster
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::CloseDumpster()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseDumpster", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CloseShutters
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::CloseShutters()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseShutters", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CloseStores
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::CloseStores()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseStores", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CountingDropCageEquipment
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::CountingDropCageEquipment()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CountingDropCageEquipment", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.CountMaxLoot
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::CountMaxLoot()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CountMaxLoot", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DeactivateScaffoldingEscape
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::DeactivateScaffoldingEscape()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateScaffoldingEscape", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DeactivateStealthVanEscape
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::DeactivateStealthVanEscape()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateStealthVanEscape", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DestroyBagLoot
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// TArray<class ABP_InteractableJewelry_HighValue_C*>&Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void AG_DiamondDistrict_Scripting_C::DestroyBagLoot(TArray<class ABP_InteractableJewelry_HighValue_C*>& Array)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyBagLoot", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_DestroyBagLoot Parms{};
+
+	Parms.Array = std::move(Array);
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Array = std::move(Parms.Array);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DestroyInstantLoot
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   NumberOfDisplayCases                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<int32>*                          DisplayCasesArray                                      (Parm, OutParm)
+// TArray<int32>&                          Numbers                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// TArray<class ASBZDestroyGroup*>&        InstantLoot                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 
-void AG_DiamondDistrict_Scripting_C::AmountOfDisplayCasesToArray(int32 NumberOfDisplayCases, TArray<int32>* DisplayCasesArray)
+void AG_DiamondDistrict_Scripting_C::DestroyInstantLoot(TArray<int32>& Numbers, TArray<class ASBZDestroyGroup*>& InstantLoot)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AmountOfDisplayCasesToArray", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyInstantLoot", FnName));
 
-	Params::G_DiamondDistrict_Scripting_C_AmountOfDisplayCasesToArray Parms{};
+	Params::G_DiamondDistrict_Scripting_C_DestroyInstantLoot Parms{};
 
-	Parms.NumberOfDisplayCases = NumberOfDisplayCases;
+	Parms.Numbers = std::move(Numbers);
+	Parms.InstantLoot = std::move(InstantLoot);
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	if (DisplayCasesArray != nullptr)
-		*DisplayCasesArray = std::move(Parms.DisplayCasesArray);
+	Numbers = std::move(Parms.Numbers);
+	InstantLoot = std::move(Parms.InstantLoot);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateWaitForEquipment
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DisableGarageThermite
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateWaitForEquipment()
+void AG_DiamondDistrict_Scripting_C::DisableGarageThermite()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateWaitForEquipment", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableGarageThermite", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateSWATHelicopter
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DisableLargeStoreThermite
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateSWATHelicopter()
+void AG_DiamondDistrict_Scripting_C::DisableLargeStoreThermite()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateSWATHelicopter", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableLargeStoreThermite", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateStealthVanEscape
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DisableMediumStoreClosedVO
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateStealthVanEscape()
+void AG_DiamondDistrict_Scripting_C::DisableMediumStoreClosedVO()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateStealthVanEscape", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableMediumStoreClosedVO", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivatePocketDrills
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DisableOutlineEyeScannerManager
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivatePocketDrills()
+void AG_DiamondDistrict_Scripting_C::DisableOutlineEyeScannerManager()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePocketDrills", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableOutlineEyeScannerManager", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateLoudSecureLootObj
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DisableSmallStoreClosedVO
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateLoudSecureLootObj()
+void AG_DiamondDistrict_Scripting_C::DisableSmallStoreClosedVO()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateLoudSecureLootObj", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableSmallStoreClosedVO", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateLeserPatterns
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.DriveAwayStealthGetaway
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateLeserPatterns()
+void AG_DiamondDistrict_Scripting_C::DriveAwayStealthGetaway()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateLeserPatterns", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DriveAwayStealthGetaway", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateHoldPosition
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableCrewInStoreAloneVolume
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateHoldPosition()
+void AG_DiamondDistrict_Scripting_C::EnableCrewInStoreAloneVolume()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateHoldPosition", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableCrewInStoreAloneVolume", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateFirstObjective
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableOutlineEyeScannerManager
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateFirstObjective()
+void AG_DiamondDistrict_Scripting_C::EnableOutlineEyeScannerManager()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateFirstObjective", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableOutlineEyeScannerManager", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateEndlessAssault
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableSabotageLargeStore
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateEndlessAssault()
+void AG_DiamondDistrict_Scripting_C::EnableSabotageLargeStore()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateEndlessAssault", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableSabotageLargeStore", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateCageSecureZone
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableSabotageMediumStore
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateCageSecureZone()
+void AG_DiamondDistrict_Scripting_C::EnableSabotageMediumStore()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateCageSecureZone", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableSabotageMediumStore", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateCageObjective
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableSabotageSmallStore1
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateCageObjective()
+void AG_DiamondDistrict_Scripting_C::EnableSabotageSmallStore1()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateCageObjective", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableSabotageSmallStore1", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActivateCageAssemblePoint
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableSabotageSmallStore2
 // (BlueprintCallable, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActivateCageAssemblePoint()
+void AG_DiamondDistrict_Scripting_C::EnableSabotageSmallStore2()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateCageAssemblePoint", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableSabotageSmallStore2", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ActionPhaseStarted
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableShutterLookAtTrigger
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::EnableShutterLookAtTrigger()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableShutterLookAtTrigger", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableThermiteBags
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::EnableThermiteBags()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableThermiteBags", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableThermiteVaultGarage
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::EnableThermiteVaultGarage()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableThermiteVaultGarage", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EnableThermiteVaultLargeStore
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::EnableThermiteVaultLargeStore()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableThermiteVaultLargeStore", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ExecuteUbergraph_G_DiamondDistrict_Scripting
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::ExecuteUbergraph_G_DiamondDistrict_Scripting(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "G_DiamondDistrict_Scripting_C", "ExecuteUbergraph_G_DiamondDistrict_Scripting", FuncInfo);
+
+	Params::G_DiamondDistrict_Scripting_C_ExecuteUbergraph_G_DiamondDistrict_Scripting Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.EyeManagerSpawned
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class APawn*                            SpawnedPawn                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZCarriedStaticInteractionActor*Spawnedloot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::EyeManagerSpawned(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EyeManagerSpawned", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_EyeManagerSpawned Parms{};
+
+	Parms.SpawnedPawn = SpawnedPawn;
+	Parms.Spawnedloot = Spawnedloot;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.FlyInCageHelicopter
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::FlyInCageHelicopter()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FlyInCageHelicopter", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.FlyInScaffoldingHelicopter
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::FlyInScaffoldingHelicopter()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FlyInScaffoldingHelicopter", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.GarageThermiteCountdown
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::GarageThermiteCountdown()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GarageThermiteCountdown", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.GetRandomNumbers
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// TArray<int32>&                          NumbersIn                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// int32                                   AmountNeeded                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// TArray<int32>*                          NumbersOut                                             (Parm, OutParm)
+
+void AG_DiamondDistrict_Scripting_C::GetRandomNumbers(TArray<int32>& NumbersIn, int32 AmountNeeded, TArray<int32>* NumbersOut)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRandomNumbers", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_GetRandomNumbers Parms{};
+
+	Parms.NumbersIn = std::move(NumbersIn);
+	Parms.AmountNeeded = AmountNeeded;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	NumbersIn = std::move(Parms.NumbersIn);
+
+	if (NumbersOut != nullptr)
+		*NumbersOut = std::move(Parms.NumbersOut);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.HeistStateChanged
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// EPD3HeistState                          OldHeistState                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPD3HeistState                          CurrentHeistState_0                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::HeistStateChanged(EPD3HeistState OldHeistState, EPD3HeistState CurrentHeistState_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeistStateChanged", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_HeistStateChanged Parms{};
+
+	Parms.OldHeistState = OldHeistState;
+	Parms.CurrentHeistState_0 = CurrentHeistState_0;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.HelicopterArriveCountdownVoiceLine
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::HelicopterArriveCountdownVoiceLine()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HelicopterArriveCountdownVoiceLine", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.HelicopterArrived
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::HelicopterArrived()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HelicopterArrived", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.IncreaseMusicSuspense
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::IncreaseMusicSuspense()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IncreaseMusicSuspense", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LargeStoreThermiteCountdown
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::LargeStoreThermiteCountdown()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LargeStoreThermiteCountdown", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LootBagHandle
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class USBZSecuredBagVisualizeComponent* Target                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// const struct FSBZBagHandle&             BagHandle                                              (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_DiamondDistrict_Scripting_C::LootBagHandle(class USBZSecuredBagVisualizeComponent* Target, const struct FSBZBagHandle& BagHandle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LootBagHandle", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_LootBagHandle Parms{};
+
+	Parms.Target = Target;
+	Parms.BagHandle = std::move(BagHandle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LootValueFilter
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          BagType                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::LootValueFilter(class UObject* BagType)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LootValueFilter", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_LootValueFilter Parms{};
+
+	Parms.BagType = BagType;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LoudEscapeZones
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::LoudEscapeZones()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoudEscapeZones", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LoudStartedVO
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::LoudStartedVO()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoudStartedVO", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.LowerWindowCradle
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::LowerWindowCradle()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LowerWindowCradle", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.Negotiation
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::Negotiation()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Negotiation", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnLevelModifiersApplied
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// ESBZDifficulty                          InDifficulty                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const TArray<ESBZSecurityCompany>&      InCompanies                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void AG_DiamondDistrict_Scripting_C::OnLevelModifiersApplied(ESBZDifficulty InDifficulty, const TArray<ESBZSecurityCompany>& InCompanies)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLevelModifiersApplied", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_OnLevelModifiersApplied Parms{};
+
+	Parms.InDifficulty = InDifficulty;
+	Parms.InCompanies = std::move(InCompanies);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnOverkillWeaponRequested
 // (Event, Public, BlueprintEvent)
 
-void AG_DiamondDistrict_Scripting_C::ActionPhaseStarted()
+void AG_DiamondDistrict_Scripting_C::OnOverkillWeaponRequested()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionPhaseStarted", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOverkillWeaponRequested", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnPlayerInstantLootTaken
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// class ASBZInstantLoot*                  InstantLoot                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class ASBZPlayerCharacter*              TakenByPlayer                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::OnPlayerInstantLootTaken(class ASBZInstantLoot* InstantLoot, class ASBZPlayerCharacter* TakenByPlayer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerInstantLootTaken", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_OnPlayerInstantLootTaken Parms{};
+
+	Parms.InstantLoot = InstantLoot;
+	Parms.TakenByPlayer = TakenByPlayer;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnPlayerPickedUpBag
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// const struct FSBZBagHandle&             BagHandle                                              (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void AG_DiamondDistrict_Scripting_C::OnPlayerPickedUpBag(const struct FSBZBagHandle& BagHandle)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerPickedUpBag", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_OnPlayerPickedUpBag Parms{};
+
+	Parms.BagHandle = std::move(BagHandle);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnPreplanningAssetsTagsApplied
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FGameplayTagContainer&     PreplanningTagContainer                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void AG_DiamondDistrict_Scripting_C::OnPreplanningAssetsTagsApplied(const struct FGameplayTagContainer& PreplanningTagContainer)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreplanningAssetsTagsApplied", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_OnPreplanningAssetsTagsApplied Parms{};
+
+	Parms.PreplanningTagContainer = std::move(PreplanningTagContainer);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OnRandomPlacementStarted
+// (Event, Public, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::OnRandomPlacementStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomPlacementStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.OpenShuttersOnStart
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::OpenShuttersOnStart()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenShuttersOnStart", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PlayVOCountLootBags
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::PlayVOCountLootBags()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayVOCountLootBags", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PreplanningAmmoHealthArmor
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::PreplanningAmmoHealthArmor()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreplanningAmmoHealthArmor", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PreplanningAuthenticator
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::PreplanningAuthenticator()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreplanningAuthenticator", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PreplanningDumpster
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::PreplanningDumpster()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreplanningDumpster", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PreplanningPoliceVan
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::PreplanningPoliceVan()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreplanningPoliceVan", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.PreplanningVaultOpen
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::PreplanningVaultOpen()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreplanningVaultOpen", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeAmmo
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::RandomizeAmmo()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeAmmo", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeBagLootWildcard
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::RandomizeBagLootWildcard()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeBagLootWildcard", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeCageBagDropVolumes
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::RandomizeCageBagDropVolumes()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeCageBagDropVolumes", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeDisplayCasesLoot
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::RandomizeDisplayCasesLoot()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeDisplayCasesLoot", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeDisplayCasesLootInLargeStore
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::RandomizeDisplayCasesLootInLargeStore()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeDisplayCasesLootInLargeStore", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeDisplayCasesLootInMediumStore
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::RandomizeDisplayCasesLootInMediumStore()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeDisplayCasesLootInMediumStore", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeDisplayCasesLootInSmallStore
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::RandomizeDisplayCasesLootInSmallStore()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeDisplayCasesLootInSmallStore", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeLoudObjective
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::RandomizeLoudObjective()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeLoudObjective", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RandomizeStoreClosedEvent
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::RandomizeStoreClosedEvent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RandomizeStoreClosedEvent", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ReenablePlayerInStoreVolumes
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::ReenablePlayerInStoreVolumes()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReenablePlayerInStoreVolumes", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.RemoveBagsFromArray
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// TArray<int32>&                          Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const TArray<class ABP_InteractableJewelry_HighValue_C*>&TargetArray                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void AG_DiamondDistrict_Scripting_C::RemoveBagsFromArray(TArray<int32>& Array, const TArray<class ABP_InteractableJewelry_HighValue_C*>& TargetArray)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveBagsFromArray", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_RemoveBagsFromArray Parms{};
+
+	Parms.Array = std::move(Array);
+	Parms.TargetArray = std::move(TargetArray);
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Array = std::move(Parms.Array);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ResetSecureLoot
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::ResetSecureLoot()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetSecureLoot", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ScaffoldingHelicopterArriveCountdown
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::ScaffoldingHelicopterArriveCountdown()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScaffoldingHelicopterArriveCountdown", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ScaffoldingHelicopterReturnCooldown
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::ScaffoldingHelicopterReturnCooldown()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScaffoldingHelicopterReturnCooldown", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.ScaffoldingHelicopterWaitCountdown
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::ScaffoldingHelicopterWaitCountdown()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScaffoldingHelicopterWaitCountdown", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SecureLoot
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   LootProgress                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bRareStone                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void AG_DiamondDistrict_Scripting_C::SecureLoot(int32 LootProgress, bool bRareStone)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SecureLoot", FnName));
+
+	Params::G_DiamondDistrict_Scripting_C_SecureLoot Parms{};
+
+	Parms.LootProgress = LootProgress;
+	Parms.bRareStone = bRareStone;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SetHelicopterWaitTimes
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::SetHelicopterWaitTimes()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetHelicopterWaitTimes", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SetScaffoldingHelicopterTimes
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::SetScaffoldingHelicopterTimes()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetScaffoldingHelicopterTimes", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SetupEscapeVan
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::SetupEscapeVan()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupEscapeVan", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SpawnBlueKeycard
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::SpawnBlueKeycard()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBlueKeycard", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SpawnCivilians
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::SpawnCivilians()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnCivilians", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SpawnEmployees
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::SpawnEmployees()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnEmployees", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SpawnEyeManger
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::SpawnEyeManger()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnEyeManger", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SpawnGuards
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::SpawnGuards()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnGuards", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.StartCountdownBeforeDriveAway
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::StartCountdownBeforeDriveAway()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartCountdownBeforeDriveAway", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.StartEquipmentHelicopterCage
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::StartEquipmentHelicopterCage()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartEquipmentHelicopterCage", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.StartTimerForHelicopterArriveVO
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::StartTimerForHelicopterArriveVO()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartTimerForHelicopterArriveVO", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.SwitchToLoudObjective
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::SwitchToLoudObjective()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwitchToLoudObjective", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.TryActivateEscapeZone
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::TryActivateEscapeZone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryActivateEscapeZone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.TryActivateSecureZone
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::TryActivateSecureZone()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryActivateSecureZone", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.TryOverrideGuardPatrolAF
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::TryOverrideGuardPatrolAF()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryOverrideGuardPatrolAF", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function G_DiamondDistrict_Scripting.G_DiamondDistrict_Scripting_C.TryOverrideGuardPatrolAK
+// (BlueprintCallable, BlueprintEvent)
+
+void AG_DiamondDistrict_Scripting_C::TryOverrideGuardPatrolAK()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryOverrideGuardPatrolAK", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

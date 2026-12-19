@@ -165,8 +165,9 @@ void UWBP_Results_Payout_C::SequenceEvent__ENTRYPOINTWBP_Results_Payout()
 // Parameters:
 // const struct FSBZEndMissionResultData&  ResultData                                             (BlueprintVisible, BlueprintReadOnly, Parm)
 // int32                                   PlayerId                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    IsTickingLoot                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_Results_Payout_C::SetPayoutData(const struct FSBZEndMissionResultData& ResultData, int32 PlayerId)
+void UWBP_Results_Payout_C::SetPayoutData(const struct FSBZEndMissionResultData& ResultData, int32 PlayerId, bool IsTickingLoot)
 {
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPayoutData", FnName));
@@ -175,6 +176,7 @@ void UWBP_Results_Payout_C::SetPayoutData(const struct FSBZEndMissionResultData&
 
 	Parms.ResultData = std::move(ResultData);
 	Parms.PlayerId = PlayerId;
+	Parms.IsTickingLoot = IsTickingLoot;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -17,27 +17,16 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function BP_ArmoredTransport_underbelly_hatch.BP_ArmoredTransport_underbelly_hatch_C.OnStateChanged
-// 0x0002 (0x0002 - 0x0000)
-struct BP_ArmoredTransport_underbelly_hatch_C_OnStateChanged final
+// Function BP_ArmoredTransport_underbelly_hatch.BP_ArmoredTransport_underbelly_hatch_C.BndEvt__BP_ArmoredTransport_underbelly_hatchUnredeNewBlueprint_hatch_interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
+// 0x0018 (0x0018 - 0x0000)
+struct BP_ArmoredTransport_underbelly_hatch_C_BndEvt__BP_ArmoredTransport_underbelly_hatchUnredeNewBlueprint_hatch_interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature final
 {
 public:
-	bool                                          bStateToChangeTo_OnStateChanged;                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bDoCosmetics_OnStateChanged;                       // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_ArmoredTransport_underbelly_hatch_C_OnStateChanged;
-
-// Function BP_ArmoredTransport_underbelly_hatch.BP_ArmoredTransport_underbelly_hatch_C.Interaction_Enable
-// 0x0020 (0x0020 - 0x0000)
-struct BP_ArmoredTransport_underbelly_hatch_C_Interaction_Enable final
-{
-public:
-	struct FVector                                CallFunc_K2_GetComponentLocation_ReturnValue;      // 0x0000(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_19[0x3];                                       // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_AddReplicatedMarker_ReturnValue;          // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_ArmoredTransport_underbelly_hatch_C_Interaction_Enable;
+DUMPER7_ASSERTS_BP_ArmoredTransport_underbelly_hatch_C_BndEvt__BP_ArmoredTransport_underbelly_hatchUnredeNewBlueprint_hatch_interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature;
 
 // Function BP_ArmoredTransport_underbelly_hatch.BP_ArmoredTransport_underbelly_hatch_C.ExecuteUbergraph_BP_ArmoredTransport_underbelly_hatch
 // 0x00F8 (0x00F8 - 0x0000)
@@ -81,16 +70,27 @@ public:
 };
 DUMPER7_ASSERTS_BP_ArmoredTransport_underbelly_hatch_C_ExecuteUbergraph_BP_ArmoredTransport_underbelly_hatch;
 
-// Function BP_ArmoredTransport_underbelly_hatch.BP_ArmoredTransport_underbelly_hatch_C.BndEvt__BP_ArmoredTransport_underbelly_hatchUnredeNewBlueprint_hatch_interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature
-// 0x0018 (0x0018 - 0x0000)
-struct BP_ArmoredTransport_underbelly_hatch_C_BndEvt__BP_ArmoredTransport_underbelly_hatchUnredeNewBlueprint_hatch_interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature final
+// Function BP_ArmoredTransport_underbelly_hatch.BP_ArmoredTransport_underbelly_hatch_C.Interaction_Enable
+// 0x0020 (0x0020 - 0x0000)
+struct BP_ArmoredTransport_underbelly_hatch_C_Interaction_Enable final
 {
 public:
-	class USBZBaseInteractableComponent*          Interactable;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class USBZInteractorComponent*                Interactor;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIsLocallyControlledInteractor;                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_K2_GetComponentLocation_ReturnValue;      // 0x0000(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_19[0x3];                                       // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_AddReplicatedMarker_ReturnValue;          // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_ArmoredTransport_underbelly_hatch_C_BndEvt__BP_ArmoredTransport_underbelly_hatchUnredeNewBlueprint_hatch_interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature;
+DUMPER7_ASSERTS_BP_ArmoredTransport_underbelly_hatch_C_Interaction_Enable;
+
+// Function BP_ArmoredTransport_underbelly_hatch.BP_ArmoredTransport_underbelly_hatch_C.OnStateChanged
+// 0x0002 (0x0002 - 0x0000)
+struct BP_ArmoredTransport_underbelly_hatch_C_OnStateChanged final
+{
+public:
+	bool                                          bStateToChangeTo;                                  // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bDoCosmetics;                                      // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_ArmoredTransport_underbelly_hatch_C_OnStateChanged;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

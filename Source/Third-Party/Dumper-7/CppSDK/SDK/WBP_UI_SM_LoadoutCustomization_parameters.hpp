@@ -167,28 +167,28 @@ public:
 DUMPER7_ASSERTS_WBP_UI_SM_LoadoutCustomization_C_ExecuteUbergraph_WBP_UI_SM_LoadoutCustomization;
 
 // Function WBP_UI_SM_LoadoutCustomization.WBP_UI_SM_LoadoutCustomization_C.GetWeaponConfig
-// 0x0348 (0x0348 - 0x0000)
+// 0x0370 (0x0370 - 0x0000)
 struct WBP_UI_SM_LoadoutCustomization_C_GetWeaponConfig final
 {
 public:
 	ESBZEquippableLoadoutSlot                     InEquippableSlot;                                  // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZEquippableConfig                   Equippable_Config;                                 // 0x0008(0x0088)(Parm, OutParm)
-	uint8                                         Temp_byte_Variable;                                // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_91[0x7];                                       // 0x0091(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZEquippableConfig                   Temp_struct_Variable;                              // 0x0098(0x0088)()
-	struct FSBZEquippableConfig                   Temp_struct_Variable_1;                            // 0x0120(0x0088)()
-	ESBZEquippableLoadoutSlot                     Temp_byte_Variable_1;                              // 0x01A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1A9[0x3];                                      // 0x01A9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Temp_int_Variable;                                 // 0x01AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class USBZSaveManager*                        CallFunc_Get_ReturnValue;                          // 0x01B0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class USBZProgressionSaveGame*                CallFunc_GetProgressionSaveGame_ReturnValue;       // 0x01B8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_GetEquippedWeaponInventorySlotIndex_ReturnValue; // 0x01C0(0x0004)(ConstParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_GetEquippedWeaponInventorySlotIndex_ReturnValue_1; // 0x01C4(0x0004)(ConstParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         K2Node_Select_Default;                             // 0x01C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1CC[0x4];                                      // 0x01CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZWeaponInventorySlot                CallFunc_GetWeaponConfigSlot_ReturnValue;          // 0x01D0(0x00F0)(ConstParm)
-	struct FSBZEquippableConfig                   K2Node_Select_Default_1;                           // 0x02C0(0x0088)()
+	struct FSBZEquippableConfig                   Equippable_Config;                                 // 0x0008(0x0090)(Parm, OutParm)
+	uint8                                         Temp_byte_Variable;                                // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_99[0x7];                                       // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZEquippableConfig                   Temp_struct_Variable;                              // 0x00A0(0x0090)()
+	struct FSBZEquippableConfig                   Temp_struct_Variable_1;                            // 0x0130(0x0090)()
+	ESBZEquippableLoadoutSlot                     Temp_byte_Variable_1;                              // 0x01C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1C1[0x3];                                      // 0x01C1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         Temp_int_Variable;                                 // 0x01C4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USBZSaveManager*                        CallFunc_Get_ReturnValue;                          // 0x01C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class USBZProgressionSaveGame*                CallFunc_GetProgressionSaveGame_ReturnValue;       // 0x01D0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_GetEquippedWeaponInventorySlotIndex_ReturnValue; // 0x01D8(0x0004)(ConstParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_GetEquippedWeaponInventorySlotIndex_ReturnValue_1; // 0x01DC(0x0004)(ConstParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         K2Node_Select_Default;                             // 0x01E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1E4[0x4];                                      // 0x01E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSBZWeaponInventorySlot                CallFunc_GetWeaponConfigSlot_ReturnValue;          // 0x01E8(0x00F8)(ConstParm)
+	struct FSBZEquippableConfig                   K2Node_Select_Default_1;                           // 0x02E0(0x0090)()
 };
 DUMPER7_ASSERTS_WBP_UI_SM_LoadoutCustomization_C_GetWeaponConfig;
 

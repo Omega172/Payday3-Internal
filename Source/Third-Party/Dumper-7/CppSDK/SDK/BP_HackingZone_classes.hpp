@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -34,13 +34,13 @@ public:
 	double                                        TimeEnabled;                                       // 0x03A0(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void Timeline_ON__UpdateFunc();
-	void Timeline_ON__FinishedFunc();
-	void ReceiveTick(float DeltaSeconds_ReceiveTick);
+	void BP_EnabledStateChanged(bool bNewState, bool bDoCosmetics);
+	void BP_OnOverlapBegin(bool bDoCosmetics);
+	void BP_OnOverlapEnd(bool bDoCosmetics);
 	void ExecuteUbergraph_BP_HackingZone(int32 EntryPoint);
-	void BP_OnOverlapEnd(bool bDoCosmetics_BP_OnOverlapEnd);
-	void BP_OnOverlapBegin(bool bDoCosmetics_BP_OnOverlapBegin);
-	void BP_EnabledStateChanged(bool bNewState_BP_EnabledStateChanged, bool bDoCosmetics_BP_EnabledStateChanged);
+	void ReceiveTick(float DeltaSeconds);
+	void Timeline_ON__FinishedFunc();
+	void Timeline_ON__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

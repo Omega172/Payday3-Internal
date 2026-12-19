@@ -29,8 +29,8 @@ public:
 	class FText                                   Room_Name;                                         // 0x0318(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 
 public:
-	void setState(int32 state);
 	void ExecuteUbergraph_WBP_MulticodeKeypad_sabotagePoint(int32 EntryPoint);
+	void setState(int32 state);
 
 public:
 	static class UClass* StaticClass()

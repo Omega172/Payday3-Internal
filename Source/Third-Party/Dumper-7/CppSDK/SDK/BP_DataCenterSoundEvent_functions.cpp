@@ -16,21 +16,19 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_DataCenterSoundEvent.BP_DataCenterSoundEvent_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
+// Function BP_DataCenterSoundEvent.BP_DataCenterSoundEvent_C.ExecuteUbergraph_BP_DataCenterSoundEvent
+// (Final, UbergraphFunction)
 // Parameters:
-// bool                                    bStateToChangeTo_OnStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DataCenterSoundEvent_C::OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged)
+void ABP_DataCenterSoundEvent_C::ExecuteUbergraph_BP_DataCenterSoundEvent(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_DataCenterSoundEvent_C", "ExecuteUbergraph_BP_DataCenterSoundEvent", FuncInfo);
 
-	Params::BP_DataCenterSoundEvent_C_OnStateChanged Parms{};
+	Params::BP_DataCenterSoundEvent_C_ExecuteUbergraph_BP_DataCenterSoundEvent Parms{};
 
-	Parms.bStateToChangeTo_OnStateChanged = bStateToChangeTo_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -56,19 +54,21 @@ void ABP_DataCenterSoundEvent_C::OnCompleted(EAkCallbackType CallbackType, class
 }
 
 
-// Function BP_DataCenterSoundEvent.BP_DataCenterSoundEvent_C.ExecuteUbergraph_BP_DataCenterSoundEvent
-// (Final, UbergraphFunction)
+// Function BP_DataCenterSoundEvent.BP_DataCenterSoundEvent_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bStateToChangeTo                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_DataCenterSoundEvent_C::ExecuteUbergraph_BP_DataCenterSoundEvent(int32 EntryPoint)
+void ABP_DataCenterSoundEvent_C::OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_DataCenterSoundEvent_C", "ExecuteUbergraph_BP_DataCenterSoundEvent", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
 
-	Params::BP_DataCenterSoundEvent_C_ExecuteUbergraph_BP_DataCenterSoundEvent Parms{};
+	Params::BP_DataCenterSoundEvent_C_OnStateChanged Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.bStateToChangeTo = bStateToChangeTo;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

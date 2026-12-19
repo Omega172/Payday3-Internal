@@ -16,23 +16,45 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_Tablet.BP_Tablet_C.setGlitching
-// (Private, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// double                                  isOff                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double                                  glitchStep                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// double                                  glitchSpeed                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_Tablet.BP_Tablet_C.BP_Activate
+// (Event, Protected, BlueprintEvent)
 
-void ABP_Tablet_C::setGlitching(double isOff, double glitchStep, double glitchSpeed)
+void ABP_Tablet_C::BP_Activate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setGlitching", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_Activate", FnName));
 
-	Params::BP_Tablet_C_setGlitching Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.isOff = isOff;
-	Parms.glitchStep = glitchStep;
-	Parms.glitchSpeed = glitchSpeed;
+
+// Function BP_Tablet.BP_Tablet_C.BP_Deactivate
+// (Event, Protected, BlueprintEvent)
+
+void ABP_Tablet_C::BP_Deactivate()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_Deactivate", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Tablet.BP_Tablet_C.BP_OnReactorStateChanged
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// ESBZEventReactorState                   NewState                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Tablet_C::BP_OnReactorStateChanged(ESBZEventReactorState NewState, bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnReactorStateChanged", FnName));
+
+	Params::BP_Tablet_C_BP_OnReactorStateChanged Parms{};
+
+	Parms.NewState = NewState;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -56,47 +78,25 @@ void ABP_Tablet_C::ExecuteUbergraph_BP_Tablet(int32 EntryPoint)
 }
 
 
-// Function BP_Tablet.BP_Tablet_C.BP_OnReactorStateChanged
-// (Event, Protected, BlueprintEvent)
+// Function BP_Tablet.BP_Tablet_C.setGlitching
+// (Private, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// ESBZEventReactorState                   NewState_BP_OnReactorStateChanged                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_BP_OnReactorStateChanged                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  isOff                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  glitchStep                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  glitchSpeed                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_Tablet_C::BP_OnReactorStateChanged(ESBZEventReactorState NewState_BP_OnReactorStateChanged, bool bDoCosmetics_BP_OnReactorStateChanged)
+void ABP_Tablet_C::setGlitching(double isOff, double glitchStep, double glitchSpeed)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnReactorStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setGlitching", FnName));
 
-	Params::BP_Tablet_C_BP_OnReactorStateChanged Parms{};
+	Params::BP_Tablet_C_setGlitching Parms{};
 
-	Parms.NewState_BP_OnReactorStateChanged = NewState_BP_OnReactorStateChanged;
-	Parms.bDoCosmetics_BP_OnReactorStateChanged = bDoCosmetics_BP_OnReactorStateChanged;
+	Parms.isOff = isOff;
+	Parms.glitchStep = glitchStep;
+	Parms.glitchSpeed = glitchSpeed;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_Tablet.BP_Tablet_C.BP_Deactivate
-// (Event, Protected, BlueprintEvent)
-
-void ABP_Tablet_C::BP_Deactivate()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_Deactivate", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_Tablet.BP_Tablet_C.BP_Activate
-// (Event, Protected, BlueprintEvent)
-
-void ABP_Tablet_C::BP_Activate()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_Activate", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

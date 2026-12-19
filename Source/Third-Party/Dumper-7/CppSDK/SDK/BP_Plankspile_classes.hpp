@@ -26,12 +26,12 @@ public:
 	class UStaticMeshComponent*                   StaticMesh;                                        // 0x0360(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void Set_Visibility_ON();
-	void Set_Visibility_OFF();
-	void Set_Interaction_ON();
-	void Set_Interaction_OFF();
+	void BndEvt__BP_Plankspile_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable_0, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
 	void ExecuteUbergraph_BP_Plankspile(int32 EntryPoint);
-	void BndEvt__BP_Plankspile_Interactable_K2Node_ComponentBoundEvent_0_SBZOnInteraction__DelegateSignature(class USBZBaseInteractableComponent* Interactable, class USBZInteractorComponent* Interactor, bool bIsLocallyControlledInteractor);
+	void Set_Interaction_OFF();
+	void Set_Interaction_ON();
+	void Set_Visibility_OFF();
+	void Set_Visibility_ON();
 
 public:
 	static class UClass* StaticClass()

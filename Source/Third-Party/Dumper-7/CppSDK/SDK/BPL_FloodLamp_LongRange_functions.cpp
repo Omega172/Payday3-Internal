@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPL_FloodLamp_LongRange.BPL_FloodLamp_LongRange_C.ExecuteUbergraph_BPL_FloodLamp_LongRange
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPL_FloodLamp_LongRange_C::ExecuteUbergraph_BPL_FloodLamp_LongRange(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPL_FloodLamp_LongRange_C", "ExecuteUbergraph_BPL_FloodLamp_LongRange", FuncInfo);
-
-	Params::BPL_FloodLamp_LongRange_C_ExecuteUbergraph_BPL_FloodLamp_LongRange Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPL_FloodLamp_LongRange.BPL_FloodLamp_LongRange_C.BndEvt__BPL_FloodLamp_LongRange_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPL_FloodLamp_LongRange_C::BndEvt__BPL_FloodLamp_LongRange_SBZCosmeticDest
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPL_FloodLamp_LongRange.BPL_FloodLamp_LongRange_C.ExecuteUbergraph_BPL_FloodLamp_LongRange
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPL_FloodLamp_LongRange_C::ExecuteUbergraph_BPL_FloodLamp_LongRange(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPL_FloodLamp_LongRange_C", "ExecuteUbergraph_BPL_FloodLamp_LongRange", FuncInfo);
+
+	Params::BPL_FloodLamp_LongRange_C_ExecuteUbergraph_BPL_FloodLamp_LongRange Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

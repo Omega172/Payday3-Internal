@@ -16,6 +16,18 @@
 
 SDK_NAMESPACE_START
 
+// Function G_FirstPlayable_LivingWorld.G_FirstPlayable_LivingWorld_C.BlackScreenStarted
+// (Event, Public, BlueprintEvent)
+
+void AG_FirstPlayable_LivingWorld_C::BlackScreenStarted()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function G_FirstPlayable_LivingWorld.G_FirstPlayable_LivingWorld_C.ExecuteUbergraph_G_FirstPlayable_LivingWorld
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -31,18 +43,6 @@ void AG_FirstPlayable_LivingWorld_C::ExecuteUbergraph_G_FirstPlayable_LivingWorl
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function G_FirstPlayable_LivingWorld.G_FirstPlayable_LivingWorld_C.BlackScreenStarted
-// (Event, Public, BlueprintEvent)
-
-void AG_FirstPlayable_LivingWorld_C::BlackScreenStarted()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlackScreenStarted", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -18,7 +18,7 @@ SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function WBP_StealConfirmation.WBP_StealConfirmation_C.ExecuteUbergraph_WBP_StealConfirmation
-// 0x0400 (0x0400 - 0x0000)
+// 0x0410 (0x0410 - 0x0000)
 struct WBP_StealConfirmation_C_ExecuteUbergraph_WBP_StealConfirmation final
 {
 public:
@@ -33,33 +33,33 @@ public:
 	class USBZInfamyManager*                      CallFunc_GetInfamyManager_ReturnValue;             // 0x0028(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_ClientGetCurrentRenownLevel_ReturnValue;  // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_34[0x4];                                       // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSBZStoreItemUIData                    K2Node_Event_StoreItemUIData;                      // 0x0038(0x0180)(ConstParm)
-	class UWidget*                                K2Node_Select_Default;                             // 0x01B8(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	struct FSBZStoreBaseItem                      K2Node_CustomEvent_SBZStoreBaseItem;               // 0x01C0(0x0150)(ConstParm)
-	ESBZUIPurchaseFlowState                       K2Node_Event_NewState;                             // 0x0310(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0311(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x0312(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_313[0x5];                                      // 0x0313(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	int64                                         CallFunc_Conv_IntToInt64_ReturnValue;              // 0x0318(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0320(0x0048)(HasGetValueTypeHash)
-	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x0368(0x0048)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x03B0(0x0010)(ReferenceParm)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x03C0(0x0010)(ReferenceParm)
-	class FText                                   CallFunc_Format_ReturnValue;                       // 0x03D0(0x0010)()
-	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x03E0(0x0010)()
-	int32                                         CallFunc_Play2DSound_ReturnValue;                  // 0x03F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ESBZUIPurchaseFlowState                       Temp_byte_Variable;                                // 0x03F4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3F5[0x3];                                      // 0x03F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class UWidget*                                K2Node_Select_Default_1;                           // 0x03F8(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FSBZStoreItemUIData                    K2Node_Event_StoreItemUIData;                      // 0x0038(0x0188)(ConstParm)
+	class UWidget*                                K2Node_Select_Default;                             // 0x01C0(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	struct FSBZStoreBaseItem                      K2Node_CustomEvent_SBZStoreBaseItem;               // 0x01C8(0x0158)(ConstParm)
+	ESBZUIPurchaseFlowState                       K2Node_Event_NewState;                             // 0x0320(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0321(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x0322(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_323[0x5];                                      // 0x0323(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	int64                                         CallFunc_Conv_IntToInt64_ReturnValue;              // 0x0328(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0330(0x0048)(HasGetValueTypeHash)
+	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x0378(0x0048)(HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x03C0(0x0010)(ReferenceParm)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x03D0(0x0010)(ReferenceParm)
+	class FText                                   CallFunc_Format_ReturnValue;                       // 0x03E0(0x0010)()
+	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x03F0(0x0010)()
+	int32                                         CallFunc_Play2DSound_ReturnValue;                  // 0x0400(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ESBZUIPurchaseFlowState                       Temp_byte_Variable;                                // 0x0404(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_405[0x3];                                      // 0x0405(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class UWidget*                                K2Node_Select_Default_1;                           // 0x0408(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_StealConfirmation_C_ExecuteUbergraph_WBP_StealConfirmation;
 
 // Function WBP_StealConfirmation.WBP_StealConfirmation_C.OnFlowConfigured
-// 0x0180 (0x0180 - 0x0000)
+// 0x0188 (0x0188 - 0x0000)
 struct WBP_StealConfirmation_C_OnFlowConfigured final
 {
 public:
-	struct FSBZStoreItemUIData                    StoreItemUIData;                                   // 0x0000(0x0180)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	struct FSBZStoreItemUIData                    StoreItemUIData;                                   // 0x0000(0x0188)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 };
 DUMPER7_ASSERTS_WBP_StealConfirmation_C_OnFlowConfigured;
 
@@ -91,11 +91,11 @@ public:
 DUMPER7_ASSERTS_WBP_StealConfirmation_C_SetItem;
 
 // Function WBP_StealConfirmation.WBP_StealConfirmation_C.SetStoreItem
-// 0x0150 (0x0150 - 0x0000)
+// 0x0158 (0x0158 - 0x0000)
 struct WBP_StealConfirmation_C_SetStoreItem final
 {
 public:
-	struct FSBZStoreBaseItem                      SBZStoreBaseItem;                                  // 0x0000(0x0150)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	struct FSBZStoreBaseItem                      SBZStoreBaseItem;                                  // 0x0000(0x0158)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 };
 DUMPER7_ASSERTS_WBP_StealConfirmation_C_SetStoreItem;
 

@@ -16,27 +16,21 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_AmbientAudioMultiplePos_base.BP_AmbientAudioMultiplePos_base_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_AmbientAudioMultiplePos_base.BP_AmbientAudioMultiplePos_base_C.ExecuteUbergraph_BP_AmbientAudioMultiplePos_base
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_AmbientAudioMultiplePos_base_C::UserConstructionScript()
+void ABP_AmbientAudioMultiplePos_base_C::ExecuteUbergraph_BP_AmbientAudioMultiplePos_base(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_AmbientAudioMultiplePos_base_C", "ExecuteUbergraph_BP_AmbientAudioMultiplePos_base", FuncInfo);
 
-	UObject::ProcessEvent(Func, nullptr);
-}
+	Params::BP_AmbientAudioMultiplePos_base_C_ExecuteUbergraph_BP_AmbientAudioMultiplePos_base Parms{};
 
+	Parms.EntryPoint = EntryPoint;
 
-// Function BP_AmbientAudioMultiplePos_base.BP_AmbientAudioMultiplePos_base_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_AmbientAudioMultiplePos_base_C::ReceiveBeginPlay()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -59,21 +53,27 @@ void ABP_AmbientAudioMultiplePos_base_C::getWorldPositions(TArray<struct FTransf
 }
 
 
-// Function BP_AmbientAudioMultiplePos_base.BP_AmbientAudioMultiplePos_base_C.ExecuteUbergraph_BP_AmbientAudioMultiplePos_base
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_AmbientAudioMultiplePos_base.BP_AmbientAudioMultiplePos_base_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void ABP_AmbientAudioMultiplePos_base_C::ExecuteUbergraph_BP_AmbientAudioMultiplePos_base(int32 EntryPoint)
+void ABP_AmbientAudioMultiplePos_base_C::ReceiveBeginPlay()
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_AmbientAudioMultiplePos_base_C", "ExecuteUbergraph_BP_AmbientAudioMultiplePos_base", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	Params::BP_AmbientAudioMultiplePos_base_C_ExecuteUbergraph_BP_AmbientAudioMultiplePos_base Parms{};
+	UObject::ProcessEvent(Func, nullptr);
+}
 
-	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+// Function BP_AmbientAudioMultiplePos_base.BP_AmbientAudioMultiplePos_base_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_AmbientAudioMultiplePos_base_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

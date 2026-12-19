@@ -476,6 +476,24 @@ void UWBP_ServerBrowser_Screen_C::BndEvt__WBP_ServerBrowser_Screen_WBP_Local_Nav
 }
 
 
+// Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.BndEvt__WBP_ServerBrowser_Screen_WBP_RiskPanel_K2Node_ComponentBoundEvent_4_OnTotalRiskValueChanged__DelegateSignature
+// (BlueprintEvent)
+// Parameters:
+// int32                                   TotalRiskValue                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_ServerBrowser_Screen_C::BndEvt__WBP_ServerBrowser_Screen_WBP_RiskPanel_K2Node_ComponentBoundEvent_4_OnTotalRiskValueChanged__DelegateSignature(int32 TotalRiskValue)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ServerBrowser_Screen_WBP_RiskPanel_K2Node_ComponentBoundEvent_4_OnTotalRiskValueChanged__DelegateSignature", FnName));
+
+	Params::WBP_ServerBrowser_Screen_C_BndEvt__WBP_ServerBrowser_Screen_WBP_RiskPanel_K2Node_ComponentBoundEvent_4_OnTotalRiskValueChanged__DelegateSignature Parms{};
+
+	Parms.TotalRiskValue = TotalRiskValue;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.BP_OnHostableHeistDataUpdated
 // (Event, Protected, HasOutParams, BlueprintEvent)
 // Parameters:
@@ -557,24 +575,6 @@ class UWidget* UWBP_ServerBrowser_Screen_C::DoCustomNavigation(EUINavigation Nav
 }
 
 
-// Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.DoesCollectionContainsStoryModeContent
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-bool UWBP_ServerBrowser_Screen_C::DoesCollectionContainsStoryModeContent()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoesCollectionContainsStoryModeContent", FnName));
-
-	Params::WBP_ServerBrowser_Screen_C_DoesCollectionContainsStoryModeContent Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
 // Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.ExecuteUbergraph_WBP_ServerBrowser_Screen
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -648,27 +648,6 @@ void UWBP_ServerBrowser_Screen_C::GetRandomIndex(int32* Output)
 }
 
 
-// Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.GetSecurityCompanyName
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// class USBZSecurityCompanyVisualsWidget* Widget                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash)
-
-class FString UWBP_ServerBrowser_Screen_C::GetSecurityCompanyName(class USBZSecurityCompanyVisualsWidget* Widget)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSecurityCompanyName", FnName));
-
-	Params::WBP_ServerBrowser_Screen_C_GetSecurityCompanyName Parms{};
-
-	Parms.Widget = Widget;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
 // Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.GetTacticPerHeistType
 // (Private, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -737,26 +716,6 @@ void UWBP_ServerBrowser_Screen_C::HandleHeistModeChanged()
 }
 
 
-// Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.InitializeSecurityCompanies
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UVerticalBox*                     SecurityCompaniesContainer                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// bool                                    bUseTitleOnly                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_ServerBrowser_Screen_C::InitializeSecurityCompanies(class UVerticalBox* SecurityCompaniesContainer, bool bUseTitleOnly)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeSecurityCompanies", FnName));
-
-	Params::WBP_ServerBrowser_Screen_C_InitializeSecurityCompanies Parms{};
-
-	Parms.SecurityCompaniesContainer = SecurityCompaniesContainer;
-	Parms.bUseTitleOnly = bUseTitleOnly;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.InitialPinPlacement
 // (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 
@@ -804,27 +763,6 @@ bool UWBP_ServerBrowser_Screen_C::IsHeistListVisible()
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsHeistListVisible", FnName));
 
 	Params::WBP_ServerBrowser_Screen_C_IsHeistListVisible Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.LoopHeistScrollBox
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// EUINavigation                           Navigation_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UWidget*                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-class UWidget* UWBP_ServerBrowser_Screen_C::LoopHeistScrollBox(EUINavigation Navigation_0)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoopHeistScrollBox", FnName));
-
-	Params::WBP_ServerBrowser_Screen_C_LoopHeistScrollBox Parms{};
-
-	Parms.Navigation_0 = Navigation_0;
 
 	UObject::ProcessEvent(Func, &Parms);
 
@@ -1581,23 +1519,19 @@ void UWBP_ServerBrowser_Screen_C::UpdateMenuControlsReference()
 }
 
 
-// Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.UpdateSecurityCompaniesForDifficulty
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function WBP_ServerBrowser_Screen.WBP_ServerBrowser_Screen_C.UpdateTotalRiskValue
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class UVerticalBox*                     SecurityCompaniesContainer                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// class UWidget*                          NoMods                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-// ESBZDifficulty                          InDifficulty                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   TotalRiskValue                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_ServerBrowser_Screen_C::UpdateSecurityCompaniesForDifficulty(class UVerticalBox* SecurityCompaniesContainer, class UWidget* NoMods, ESBZDifficulty InDifficulty)
+void UWBP_ServerBrowser_Screen_C::UpdateTotalRiskValue(int32 TotalRiskValue)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSecurityCompaniesForDifficulty", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTotalRiskValue", FnName));
 
-	Params::WBP_ServerBrowser_Screen_C_UpdateSecurityCompaniesForDifficulty Parms{};
+	Params::WBP_ServerBrowser_Screen_C_UpdateTotalRiskValue Parms{};
 
-	Parms.SecurityCompaniesContainer = SecurityCompaniesContainer;
-	Parms.NoMods = NoMods;
-	Parms.InDifficulty = InDifficulty;
+	Parms.TotalRiskValue = TotalRiskValue;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

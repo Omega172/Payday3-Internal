@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "SBZSmallCosmeticDestruction_fading_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -27,8 +27,8 @@ public:
 	class USBZCosmeticDestructionComponent*       SBZCosmeticDestruction;                            // 0x0370(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_GlassCup_01_B_SmallDestruction(int32 EntryPoint);
 	void BndEvt__BP_GlassCup_01_B_SmallDestruction_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_ActorComponentActivatedSignature__DelegateSignature(class UActorComponent* Component, bool bReset);
+	void ExecuteUbergraph_BP_GlassCup_01_B_SmallDestruction(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

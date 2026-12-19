@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_DesktopComputer_01_Monitor_GoldSharke.BP_DesktopComputer_01_Monitor_GoldSharke_C.ExecuteUbergraph_BP_DesktopComputer_01_Monitor_GoldSharke
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_DesktopComputer_01_Monitor_GoldSharke_C::ExecuteUbergraph_BP_DesktopComputer_01_Monitor_GoldSharke(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_DesktopComputer_01_Monitor_GoldSharke_C", "ExecuteUbergraph_BP_DesktopComputer_01_Monitor_GoldSharke", FuncInfo);
-
-	Params::BP_DesktopComputer_01_Monitor_GoldSharke_C_ExecuteUbergraph_BP_DesktopComputer_01_Monitor_GoldSharke Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_DesktopComputer_01_Monitor_GoldSharke.BP_DesktopComputer_01_Monitor_GoldSharke_C.BndEvt__BP_CashRegister_01_Monitor_SmallDestruction_SBZCosmeticDestruction_1_K2Node_ComponentBoundEvent_5_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABP_DesktopComputer_01_Monitor_GoldSharke_C::BndEvt__BP_CashRegister_01_Mon
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_DesktopComputer_01_Monitor_GoldSharke.BP_DesktopComputer_01_Monitor_GoldSharke_C.ExecuteUbergraph_BP_DesktopComputer_01_Monitor_GoldSharke
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_DesktopComputer_01_Monitor_GoldSharke_C::ExecuteUbergraph_BP_DesktopComputer_01_Monitor_GoldSharke(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_DesktopComputer_01_Monitor_GoldSharke_C", "ExecuteUbergraph_BP_DesktopComputer_01_Monitor_GoldSharke", FuncInfo);
+
+	Params::BP_DesktopComputer_01_Monitor_GoldSharke_C_ExecuteUbergraph_BP_DesktopComputer_01_Monitor_GoldSharke Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

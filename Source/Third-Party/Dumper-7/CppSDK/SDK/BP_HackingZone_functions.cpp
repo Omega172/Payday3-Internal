@@ -16,43 +16,57 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_HackingZone.BP_HackingZone_C.Timeline_ON__UpdateFunc
-// (BlueprintEvent)
-
-void ABP_HackingZone_C::Timeline_ON__UpdateFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_ON__UpdateFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_HackingZone.BP_HackingZone_C.Timeline_ON__FinishedFunc
-// (BlueprintEvent)
-
-void ABP_HackingZone_C::Timeline_ON__FinishedFunc()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_ON__FinishedFunc", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_HackingZone.BP_HackingZone_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
+// Function BP_HackingZone.BP_HackingZone_C.BP_EnabledStateChanged
+// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
 // Parameters:
-// float                                   DeltaSeconds_ReceiveTick                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bNewState                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_HackingZone_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
+void ABP_HackingZone_C::BP_EnabledStateChanged(bool bNewState, bool bDoCosmetics)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_EnabledStateChanged", FnName));
 
-	Params::BP_HackingZone_C_ReceiveTick Parms{};
+	Params::BP_HackingZone_C_BP_EnabledStateChanged Parms{};
 
-	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
+	Parms.bNewState = bNewState;
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_HackingZone.BP_HackingZone_C.BP_OnOverlapBegin
+// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_HackingZone_C::BP_OnOverlapBegin(bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnOverlapBegin", FnName));
+
+	Params::BP_HackingZone_C_BP_OnOverlapBegin Parms{};
+
+	Parms.bDoCosmetics = bDoCosmetics;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_HackingZone.BP_HackingZone_C.BP_OnOverlapEnd
+// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_HackingZone_C::BP_OnOverlapEnd(bool bDoCosmetics)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnOverlapEnd", FnName));
+
+	Params::BP_HackingZone_C_BP_OnOverlapEnd Parms{};
+
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -76,59 +90,45 @@ void ABP_HackingZone_C::ExecuteUbergraph_BP_HackingZone(int32 EntryPoint)
 }
 
 
-// Function BP_HackingZone.BP_HackingZone_C.BP_OnOverlapEnd
-// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
+// Function BP_HackingZone.BP_HackingZone_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
 // Parameters:
-// bool                                    bDoCosmetics_BP_OnOverlapEnd                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_HackingZone_C::BP_OnOverlapEnd(bool bDoCosmetics_BP_OnOverlapEnd)
+void ABP_HackingZone_C::ReceiveTick(float DeltaSeconds)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnOverlapEnd", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
-	Params::BP_HackingZone_C_BP_OnOverlapEnd Parms{};
+	Params::BP_HackingZone_C_ReceiveTick Parms{};
 
-	Parms.bDoCosmetics_BP_OnOverlapEnd = bDoCosmetics_BP_OnOverlapEnd;
+	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_HackingZone.BP_HackingZone_C.BP_OnOverlapBegin
-// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bDoCosmetics_BP_OnOverlapBegin                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_HackingZone.BP_HackingZone_C.Timeline_ON__FinishedFunc
+// (BlueprintEvent)
 
-void ABP_HackingZone_C::BP_OnOverlapBegin(bool bDoCosmetics_BP_OnOverlapBegin)
+void ABP_HackingZone_C::Timeline_ON__FinishedFunc()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnOverlapBegin", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_ON__FinishedFunc", FnName));
 
-	Params::BP_HackingZone_C_BP_OnOverlapBegin Parms{};
-
-	Parms.bDoCosmetics_BP_OnOverlapBegin = bDoCosmetics_BP_OnOverlapBegin;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_HackingZone.BP_HackingZone_C.BP_EnabledStateChanged
-// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bNewState_BP_EnabledStateChanged                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_BP_EnabledStateChanged                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_HackingZone.BP_HackingZone_C.Timeline_ON__UpdateFunc
+// (BlueprintEvent)
 
-void ABP_HackingZone_C::BP_EnabledStateChanged(bool bNewState_BP_EnabledStateChanged, bool bDoCosmetics_BP_EnabledStateChanged)
+void ABP_HackingZone_C::Timeline_ON__UpdateFunc()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_EnabledStateChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_ON__UpdateFunc", FnName));
 
-	Params::BP_HackingZone_C_BP_EnabledStateChanged Parms{};
-
-	Parms.bNewState_BP_EnabledStateChanged = bNewState_BP_EnabledStateChanged;
-	Parms.bDoCosmetics_BP_EnabledStateChanged = bDoCosmetics_BP_EnabledStateChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_RangedWeapon_AR_AI_Crew.BP_RangedWeapon_AR_AI_Crew_C
-// 0x0000 (0x0810 - 0x0810)
+// 0x0000 (0x0820 - 0x0820)
 class ABP_RangedWeapon_AR_AI_Crew_C final : public ASBZRangedWeapon
 {
 public:

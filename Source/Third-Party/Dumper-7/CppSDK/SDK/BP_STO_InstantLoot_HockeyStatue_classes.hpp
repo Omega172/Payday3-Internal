@@ -25,8 +25,8 @@ public:
 	class UBoxComponent*                          Box;                                               // 0x0380(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void Set_Interaction_Enabled();
 	void Set_Interaction_Disabled();
+	void Set_Interaction_Enabled();
 
 public:
 	static class UClass* StaticClass()

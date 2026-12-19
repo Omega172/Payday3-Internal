@@ -16,103 +16,31 @@
 
 SDK_NAMESPACE_START
 
-// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.UserConstructionScript
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.BndEvt__BP_ONE_TimedClock_01_timer_K2Node_ComponentBoundEvent_0_SBZTimerDelegate__DelegateSignature
+// (BlueprintAuthorityOnly, BlueprintEvent)
 
-void ABP_ONE_TimedClock_01_C::UserConstructionScript()
+void ABP_ONE_TimedClock_01_C::BndEvt__BP_ONE_TimedClock_01_timer_K2Node_ComponentBoundEvent_0_SBZTimerDelegate__DelegateSignature()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_ONE_TimedClock_01_timer_K2Node_ComponentBoundEvent_0_SBZTimerDelegate__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.setWatchHead
-// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.ExecuteUbergraph_BP_ONE_TimedClock_01
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// int32                                   hour                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   minute                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ONE_TimedClock_01_C::setWatchHead(int32 hour, int32 minute)
+void ABP_ONE_TimedClock_01_C::ExecuteUbergraph_BP_ONE_TimedClock_01(int32 EntryPoint)
 {
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setWatchHead", FnName));
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_ONE_TimedClock_01_C", "ExecuteUbergraph_BP_ONE_TimedClock_01", FuncInfo);
 
-	Params::BP_ONE_TimedClock_01_C_setWatchHead Parms{};
+	Params::BP_ONE_TimedClock_01_C_ExecuteUbergraph_BP_ONE_TimedClock_01 Parms{};
 
-	Parms.hour = hour;
-	Parms.minute = minute;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.setTargetTime
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   targetHour                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   targetMinute                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ONE_TimedClock_01_C::setTargetTime(int32 targetHour, int32 targetMinute)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setTargetTime", FnName));
-
-	Params::BP_ONE_TimedClock_01_C_setTargetTime Parms{};
-
-	Parms.targetHour = targetHour;
-	Parms.targetMinute = targetMinute;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// float                                   DeltaSeconds_ReceiveTick                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ONE_TimedClock_01_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
-
-	Params::BP_ONE_TimedClock_01_C_ReceiveTick Parms{};
-
-	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.postTimerUpdate
-// (Private, BlueprintCallable, BlueprintEvent)
-
-void ABP_ONE_TimedClock_01_C::postTimerUpdate()
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"postTimerUpdate", FnName));
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.OnStateChanged
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    bStateToChangeTo_OnStateChanged                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    bDoCosmetics_OnStateChanged                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_ONE_TimedClock_01_C::OnStateChanged(bool bStateToChangeTo_OnStateChanged, bool bDoCosmetics_OnStateChanged)
-{
-	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
-
-	Params::BP_ONE_TimedClock_01_C_OnStateChanged Parms{};
-
-	Parms.bStateToChangeTo_OnStateChanged = bStateToChangeTo_OnStateChanged;
-	Parms.bDoCosmetics_OnStateChanged = bDoCosmetics_OnStateChanged;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -141,31 +69,103 @@ void ABP_ONE_TimedClock_01_C::getCurrentTime(int32* Hours, int32* Minutes)
 }
 
 
-// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.ExecuteUbergraph_BP_ONE_TimedClock_01
-// (Final, UbergraphFunction, HasDefaults)
+// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.OnStateChanged
+// (Event, Protected, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bStateToChangeTo                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bDoCosmetics                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ONE_TimedClock_01_C::ExecuteUbergraph_BP_ONE_TimedClock_01(int32 EntryPoint)
+void ABP_ONE_TimedClock_01_C::OnStateChanged(bool bStateToChangeTo, bool bDoCosmetics)
 {
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BP_ONE_TimedClock_01_C", "ExecuteUbergraph_BP_ONE_TimedClock_01", FuncInfo);
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
 
-	Params::BP_ONE_TimedClock_01_C_ExecuteUbergraph_BP_ONE_TimedClock_01 Parms{};
+	Params::BP_ONE_TimedClock_01_C_OnStateChanged Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.bStateToChangeTo = bStateToChangeTo;
+	Parms.bDoCosmetics = bDoCosmetics;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.BndEvt__BP_ONE_TimedClock_01_timer_K2Node_ComponentBoundEvent_0_SBZTimerDelegate__DelegateSignature
-// (BlueprintAuthorityOnly, BlueprintEvent)
+// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.postTimerUpdate
+// (Private, BlueprintCallable, BlueprintEvent)
 
-void ABP_ONE_TimedClock_01_C::BndEvt__BP_ONE_TimedClock_01_timer_K2Node_ComponentBoundEvent_0_SBZTimerDelegate__DelegateSignature()
+void ABP_ONE_TimedClock_01_C::postTimerUpdate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_ONE_TimedClock_01_timer_K2Node_ComponentBoundEvent_0_SBZTimerDelegate__DelegateSignature", FnName));
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"postTimerUpdate", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ONE_TimedClock_01_C::ReceiveTick(float DeltaSeconds)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
+
+	Params::BP_ONE_TimedClock_01_C_ReceiveTick Parms{};
+
+	Parms.DeltaSeconds = DeltaSeconds;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.setTargetTime
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   targetHour_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   targetMinute_0                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ONE_TimedClock_01_C::setTargetTime(int32 targetHour_0, int32 targetMinute_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setTargetTime", FnName));
+
+	Params::BP_ONE_TimedClock_01_C_setTargetTime Parms{};
+
+	Parms.targetHour_0 = targetHour_0;
+	Parms.targetMinute_0 = targetMinute_0;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.setWatchHead
+// (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   hour                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   minute                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ONE_TimedClock_01_C::setWatchHead(int32 hour, int32 minute)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setWatchHead", FnName));
+
+	Params::BP_ONE_TimedClock_01_C_setWatchHead Parms{};
+
+	Parms.hour = hour;
+	Parms.minute = minute;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ONE_TimedClock_01.BP_ONE_TimedClock_01_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ONE_TimedClock_01_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

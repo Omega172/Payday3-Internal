@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "BP_WheeledVehicle_Base_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_WheeledVehicle_Base_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -36,12 +36,12 @@ public:
 	TArray<class APawn*>                          SpawnedPawns;                                      // 0x0A88(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
 
 public:
-	void ReceiveBeginPlay();
-	void On_End_Of_Spline(class ASBZWheeledVehicle* Vehicle, class ASBZSpline* Spline);
-	void ExecuteUbergraph_BP_Sedan_FirstResponders_Base(int32 EntryPoint);
-	void CustomEvent_2(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
-	void CustomEvent_1(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
 	void BndEvt__BP_Sedan_FirstResponders_Base_SplineFollowingComponent_K2Node_ComponentBoundEvent_0_SBZVehicleOnStarted__DelegateSignature();
+	void CustomEvent_1(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void CustomEvent_2(class APawn* SpawnedPawn, class ASBZCarriedStaticInteractionActor* Spawnedloot);
+	void ExecuteUbergraph_BP_Sedan_FirstResponders_Base(int32 EntryPoint);
+	void On_End_Of_Spline(class ASBZWheeledVehicle* Vehicle, class ASBZSpline* Spline);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

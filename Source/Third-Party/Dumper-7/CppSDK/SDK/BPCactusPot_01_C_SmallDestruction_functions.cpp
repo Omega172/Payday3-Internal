@@ -16,24 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function BPCactusPot_01_C_SmallDestruction.BPCactusPot_01_C_SmallDestruction_C.ExecuteUbergraph_BPCactusPot_01_C_SmallDestruction
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABPCactusPot_01_C_SmallDestruction_C::ExecuteUbergraph_BPCactusPot_01_C_SmallDestruction(int32 EntryPoint)
-{
-	static ReloadableFuncInfo FuncInfo;
-	class UFunction* Func = GetStaticFunction(Class, "BPCactusPot_01_C_SmallDestruction_C", "ExecuteUbergraph_BPCactusPot_01_C_SmallDestruction", FuncInfo);
-
-	Params::BPCactusPot_01_C_SmallDestruction_C_ExecuteUbergraph_BPCactusPot_01_C_SmallDestruction Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BPCactusPot_01_C_SmallDestruction.BPCactusPot_01_C_SmallDestruction_C.BndEvt__BP_PlantPot_01_SmallDestruction_SBZCosmeticDestruction_K2Node_ComponentBoundEvent_0_SBZCosmeticDestructionComponenteSignature__DelegateSignature
 // (HasOutParams, BlueprintEvent)
 // Parameters:
@@ -49,6 +31,24 @@ void ABPCactusPot_01_C_SmallDestruction_C::BndEvt__BP_PlantPot_01_SmallDestructi
 
 	Parms.Type = Type;
 	Parms.HitContext = std::move(HitContext);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BPCactusPot_01_C_SmallDestruction.BPCactusPot_01_C_SmallDestruction_C.ExecuteUbergraph_BPCactusPot_01_C_SmallDestruction
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABPCactusPot_01_C_SmallDestruction_C::ExecuteUbergraph_BPCactusPot_01_C_SmallDestruction(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPCactusPot_01_C_SmallDestruction_C", "ExecuteUbergraph_BPCactusPot_01_C_SmallDestruction", FuncInfo);
+
+	Params::BPCactusPot_01_C_SmallDestruction_C_ExecuteUbergraph_BPCactusPot_01_C_SmallDestruction Parms{};
+
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -41,4 +41,11 @@ public:
 };
 DUMPER7_ASSERTS_ABP_HandCuffsAnimation__FAnimBlueprintGeneratedConstantData;
 
+// ScriptStruct ABP_HandCuffsAnimation.ABP_HandCuffsAnimation_C.AnimBlueprintGeneratedMutableData
+// 0x0000 (0x0001 - 0x0001)
+struct ABP_HandCuffsAnimation::FAnimBlueprintGeneratedMutableData final : public FAnimBlueprintMutableData
+{
+};
+DUMPER7_ASSERTS_ABP_HandCuffsAnimation__FAnimBlueprintGeneratedMutableData;
+
 SDK_NAMESPACE_END

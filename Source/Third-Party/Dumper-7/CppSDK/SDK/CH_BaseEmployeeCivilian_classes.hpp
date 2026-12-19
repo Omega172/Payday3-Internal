@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CH_BaseEmployeeCivilian.CH_BaseEmployeeCivilian_C
-// 0x0000 (0x2290 - 0x2290)
+// 0x0000 (0x2310 - 0x2310)
 class ACH_BaseEmployeeCivilian_C : public ACH_BaseCivilian_C
 {
 public:

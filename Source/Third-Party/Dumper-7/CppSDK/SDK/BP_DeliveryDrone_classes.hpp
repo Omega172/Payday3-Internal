@@ -10,24 +10,24 @@
 
 #include "Basic.hpp"
 
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Starbreeze_classes.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BP_DeliveryDrone.BP_DeliveryDrone_C
-// 0x0010 (0x08A0 - 0x0890)
+// 0x0010 (0x08B0 - 0x08A0)
 class ABP_DeliveryDrone_C final : public ASBZAIDeliveryDrone
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0890(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class USkeletalMeshComponentBudgeted*         SkeletalMeshComponentBudgeted;                     // 0x0898(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x08A0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class USkeletalMeshComponentBudgeted*         SkeletalMeshComponentBudgeted;                     // 0x08A8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_DeliveryDrone(int32 EntryPoint);
 	void BP_OnBagDropped();
+	void ExecuteUbergraph_BP_DeliveryDrone(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()
